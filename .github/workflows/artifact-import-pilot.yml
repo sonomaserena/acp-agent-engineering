@@ -1,0 +1,72 @@
+name: Dot Cloud artifact qualification pilot
+on:
+  workflow_dispatch:
+    inputs:
+      inbox_commit:
+        description: Exact commit containing the approved pilot ZIP on the inbox branch
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: dot-cloud-artifact-pilot
+  cancel-in-progress: false
+jobs:
+  qualify:
+    if: github.repository == 'sonomaserena/acp-agent-engineering' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+      - name: Validate and stage approved public library only
+        env:
+          INBOX_COMMIT: ${{ inputs.inbox_commit }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$INBOX_COMMIT" =~ ^[0-9a-f]{40}$ ]]
+          git fetch --no-tags --depth=1 origin refs/heads/chat/dot-cloud-pilot-inbox
+          test "$(git rev-parse FETCH_HEAD)" = "$INBOX_COMMIT"
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          git show "$INBOX_COMMIT:qualification/inbox/ext-tasks-knowledge-pilot.zip" > "$tmp/pilot.zip"
+          python3 .github/scripts/test_import_pilot.py "$tmp/pilot.zip" -v
+          python3 .github/scripts/import_pilot.py "$tmp/pilot.zip" "$tmp/knowledge"
+          export PILOT_DIR="$tmp/knowledge"
+          python3 - <<'PY'
+          import os, subprocess
+          from pathlib import Path
+          root = Path(os.environ['PILOT_DIR'])
+          prefix = 'qualification/dot-cloud/ext-tasks/knowledge/'
+          if subprocess.check_output(['git', 'ls-files', '-z', '--', prefix]):
+              raise SystemExit('Destination already exists on main')
+          records = []
+          expected = {}
+          for p in sorted(root.rglob('*')):
+              if not p.is_file():
+                  continue
+              name = prefix + p.relative_to(root).as_posix()
+              sha = subprocess.check_output(['git', 'hash-object', '-w', '--no-filters', '--', str(p)]).strip()
+              expected[name.encode()] = sha
+              records.append(b'100644 ' + sha + b'\t' + name.encode() + b'\0')
+          if len(expected) != 31:
+              raise SystemExit('Expected exactly 31 files')
+          subprocess.run(['git', 'update-index', '-z', '--index-info'], input=b''.join(records), check=True)
+          changed = set(subprocess.check_output(['git', 'diff', '--cached', '--name-only', '-z']).split(b'\0')) - {b''}
+          if changed != set(expected):
+              raise SystemExit('Unexpected staged paths')
+          for path, sha in expected.items():
+              staged = subprocess.check_output(['git', 'rev-parse', ':' + path.decode()]).strip()
+              if staged != sha:
+                  raise SystemExit('Staged blob mismatch')
+          print('All 31 staged blobs match extracted bytes')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -c core.hooksPath=/dev/null -c commit.gpgsign=false commit -m 'Qualify complete Dot Cloud library transport (not production)'
+          branch="chat/dot-cloud-full-qualification-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git push origin "HEAD:refs/heads/$branch"
+          printf 'Qualification only: %s at %s\n' "$branch" "$(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
