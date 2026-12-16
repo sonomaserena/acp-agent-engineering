@@ -3,64 +3,64 @@
     "collection": null,
     "id": "res-083e19f5fd54830e4b70",
     "path": "src/checkActorPermissions.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Checks whether a workflow actor may run the action, including collaborator write access and explicitly permitted bots.",
     "title": "checkActorPermissions.ts"
   },
   {
     "collection": null,
     "id": "res-a4eeec4a616f5f6d4aa1",
     "path": "src/checkOutput.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Runs a command asynchronously and returns its captured standard output.",
     "title": "checkOutput.ts"
   },
   {
     "collection": null,
     "id": "res-cf0401cd11abb450b614",
     "path": "src/dropSudo.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements the action's Linux privilege-reduction step and checks that the isolated runner retains required socket access.",
     "title": "dropSudo.ts"
   },
   {
     "collection": null,
     "id": "res-3751c387700a8726e8ba",
     "path": "src/linuxCredentials.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Validates and captures Linux runner user and group IDs, including supplementary account groups.",
     "title": "linuxCredentials.ts"
   },
   {
     "collection": null,
     "id": "res-4fab5baaca5c14d2de62",
     "path": "src/main.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Orchestrates the GitHub Action by parsing inputs, applying safety settings and invoking the Codex run.",
     "title": "main.ts"
   },
   {
     "collection": null,
     "id": "res-6644cfc3f10e1861362d",
     "path": "src/readServerInfo.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Reads server information from a file for the action's server-backed execution path.",
     "title": "readServerInfo.ts"
   },
   {
     "collection": null,
     "id": "res-eba3c5606adff50cd529",
     "path": "src/runCodexExec.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Builds and runs the Codex CLI invocation with the selected prompt, output and sandbox settings.",
     "title": "runCodexExec.ts"
   },
   {
     "collection": null,
     "id": "res-cf0505e0fe0109d0cc9b",
     "path": "src/writeProxyConfig.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Writes the action's proxy configuration for its restricted networking setup.",
     "title": "writeProxyConfig.ts"
   }
 ]

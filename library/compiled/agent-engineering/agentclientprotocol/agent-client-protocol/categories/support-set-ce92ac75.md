@@ -4,11 +4,9 @@
 
 ## schema
 
-res-081af5474f301a88b042 · 8 files · review · structure only
+res-081af5474f301a88b042 · 8 files · described · enrichment
 
 schema/
 
-Description pending.
-
-Review — needs description
+Contains the retained v1 and v2 Agent Client Protocol schema trees.
 

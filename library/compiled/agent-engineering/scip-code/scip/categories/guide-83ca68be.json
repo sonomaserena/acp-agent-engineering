@@ -19,8 +19,8 @@
     "collection": null,
     "id": "res-8bcca02f44752535a434",
     "path": "bindings/haskell/README.md",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Explains how to decode SCIP indexes with Haskell types and lenses generated from the protocol schema.",
     "title": "scip --- Haskell bindings for SCIP"
   },
   {

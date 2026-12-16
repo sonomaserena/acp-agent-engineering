@@ -4,11 +4,11 @@
 
 ## @modelcontextprotocol/ext-tasks
 
-res-2942a71f50285e814954 · 15 files · review · source metadata
+res-2942a71f50285e814954 · 15 files · review · enrichment
 
 packages/ext-tasks/package.json
 
-Client and protocol support for MCP Tasks
+Defines the published extension package, including its distribution files and entry points.
 
 Review — unclassified file format
 

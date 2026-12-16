@@ -1,14 +1,5 @@
 [
   {
-    "fingerprint": "df8345857c601b203a0601b55a7b5a178e5630e47dc0f7f18095be957c7258f4",
-    "id": "res-081af5474f301a88b042",
-    "issues": [
-      "needs description"
-    ],
-    "path": "schema/",
-    "title": "schema"
-  },
-  {
     "fingerprint": "7624ae01e39c44b823c1bf5f62ee8ae2c8385a2d58398a9b18c978d07604be05",
     "id": "ref-8753727d08089f9c0a6f",
     "issues": [

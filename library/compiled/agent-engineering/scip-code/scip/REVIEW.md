@@ -6,9 +6,7 @@ A record can have multiple flags. Inspect the source before supplying a summary.
 
 | ID | Reason | Source |
 |---|---|---|
-| res-60391b8e2c349a3f1b4c | needs description | bindings/ |
-| res-8bcca02f44752535a434 | needs description | bindings/haskell/README.md |
-| res-1560f8e662487c02eec7 | needs description, unclassified file format | scip.proto |
+| res-1560f8e662487c02eec7 | unclassified file format | scip.proto |
 | ref-55073c5bd6e531cd44f4 | external reference not inspected | https://github.com/Workiva/scip-dart |
 | ref-b9ad2f5010d6c75185e5 | external reference not inspected | https://github.com/davidrjenni/scip-php |
 | ref-272c03575cdb144a50a6 | external reference not inspected | https://github.com/jelmer/debian-lsp |

@@ -58,44 +58,52 @@
       "title": "`Scip`"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "bindings/",
+        "fingerprint": "b0f4a10ff20facfc2ce86725f474af4048d3f72c4e529bf2d16616c03f67fb95",
+        "summary": "Groups protocol bindings for .NET, Go, Haskell, and TypeScript."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "b0f4a10ff20facfc2ce86725f474af4048d3f72c4e529bf2d16616c03f67fb95",
       "id": "res-60391b8e2c349a3f1b4c",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "support-set",
       "path": "bindings/",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Groups protocol bindings for .NET, Go, Haskell, and TypeScript.",
       "title": "bindings"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "guide",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "bindings/haskell/README.md",
+        "fingerprint": "30b6dadc321ade1da5754933defd05dc9ec87a758b49cacb37be10d342b67d2d",
+        "summary": "Explains how to decode SCIP indexes with Haskell types and lenses generated from the protocol schema."
+      },
       "file_kinds": {
         "guide": 1
       },
       "files": 1,
       "fingerprint": "30b6dadc321ade1da5754933defd05dc9ec87a758b49cacb37be10d342b67d2d",
       "id": "res-8bcca02f44752535a434",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "guide",
       "metadata": {
         "title": "scip --- Haskell bindings for SCIP"
       },
       "path": "bindings/haskell/README.md",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Explains how to decode SCIP indexes with Haskell types and lenses generated from the protocol schema.",
       "title": "scip --- Haskell bindings for SCIP"
     },
     {
@@ -183,9 +191,15 @@
       "title": "Developing SCIP"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "unknown",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "scip.proto",
+        "fingerprint": "8e3d9c1511f72c61f93a277949370f954b228feae3c483750464202d0d09992e",
+        "summary": "Defines the SCIP protobuf wire format for source-code indexes, documents, symbols, occurrences, and relationships."
+      },
       "file_kinds": {
         "unknown": 1
       },
@@ -193,19 +207,24 @@
       "fingerprint": "8e3d9c1511f72c61f93a277949370f954b228feae3c483750464202d0d09992e",
       "id": "res-1560f8e662487c02eec7",
       "issues": [
-        "needs description",
         "unclassified file format"
       ],
       "kind": "unknown",
       "path": "scip.proto",
       "status": "review",
-      "summary": "",
+      "summary": "Defines the SCIP protobuf wire format for source-code indexes, documents, symbols, occurrences, and relationships.",
       "title": "scip.proto"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "70ff819a136ad397709e0e887e5c8c901c9430f42646cd396bec274c5becfee4",
+        "summary": "The README lists this project as an indexer for Dart."
+      },
       "files": 0,
       "fingerprint": "70ff819a136ad397709e0e887e5c8c901c9430f42646cd396bec274c5becfee4",
       "id": "ref-55073c5bd6e531cd44f4",
@@ -221,13 +240,19 @@
         "upstream": "https://github.com/Workiva/scip-dart"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README lists this project as an indexer for Dart.",
       "title": "https://github.com/Workiva/scip-dart"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "fce698bfb44501e1161db5d3345ec4ddd92c8e09dad89dfb614fd79258f41175",
+        "summary": "The README lists this project as an indexer for PHP."
+      },
       "files": 0,
       "fingerprint": "fce698bfb44501e1161db5d3345ec4ddd92c8e09dad89dfb614fd79258f41175",
       "id": "ref-b9ad2f5010d6c75185e5",
@@ -243,13 +268,19 @@
         "upstream": "https://github.com/davidrjenni/scip-php"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README lists this project as an indexer for PHP.",
       "title": "https://github.com/davidrjenni/scip-php"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "61eb5d0d67a8023b37352b4d1285f9889a73cdf767968f3ec9f978c4aec40b6b",
+        "summary": "The README lists this project as an indexer for Debian packaging files."
+      },
       "files": 0,
       "fingerprint": "61eb5d0d67a8023b37352b4d1285f9889a73cdf767968f3ec9f978c4aec40b6b",
       "id": "ref-272c03575cdb144a50a6",
@@ -265,13 +296,19 @@
         "upstream": "https://github.com/jelmer/debian-lsp"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README lists this project as an indexer for Debian packaging files.",
       "title": "https://github.com/jelmer/debian-lsp"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "c79a90d46d124581436b1658e48872185764c389a22d0bd5519535219e6d476a",
+        "summary": "The README lists rust-analyzer as an indexer for Rust."
+      },
       "files": 0,
       "fingerprint": "c79a90d46d124581436b1658e48872185764c389a22d0bd5519535219e6d476a",
       "id": "ref-b30bad81c1ac8bfaf1d2",
@@ -287,13 +324,19 @@
         "upstream": "https://github.com/rust-lang/rust-analyzer"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README lists rust-analyzer as an indexer for Rust.",
       "title": "https://github.com/rust-lang/rust-analyzer"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "57a74982e6b434f829850353b06fb6fadd64bb20d2637ec9c0daa95aecab44c1",
+        "summary": "The README lists this project as an indexer for C and C++."
+      },
       "files": 0,
       "fingerprint": "57a74982e6b434f829850353b06fb6fadd64bb20d2637ec9c0daa95aecab44c1",
       "id": "ref-5c50f9d9ca2c832db090",
@@ -309,13 +352,19 @@
         "upstream": "https://github.com/sourcegraph/scip-clang"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README lists this project as an indexer for C and C++.",
       "title": "https://github.com/sourcegraph/scip-clang"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "b5dfb95801ccf7f1ea35fd0171941978bcdffa8ac405279e2926c4df5810ba2a",
+        "summary": "The README lists this project as an indexer for C# and Visual Basic."
+      },
       "files": 0,
       "fingerprint": "b5dfb95801ccf7f1ea35fd0171941978bcdffa8ac405279e2926c4df5810ba2a",
       "id": "ref-f64b1e9deaa24c8a5956",
@@ -331,13 +380,19 @@
         "upstream": "https://github.com/sourcegraph/scip-dotnet"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README lists this project as an indexer for C# and Visual Basic.",
       "title": "https://github.com/sourcegraph/scip-dotnet"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "4d9adb0c73b36131cfaa34fdf982a7cad9a5b36dd027d1b8e663e8e33cc8b441",
+        "summary": "The README lists this project as an indexer for Java, Scala, and Kotlin."
+      },
       "files": 0,
       "fingerprint": "4d9adb0c73b36131cfaa34fdf982a7cad9a5b36dd027d1b8e663e8e33cc8b441",
       "id": "ref-6a15deb3c2334417f6f4",
@@ -353,13 +408,19 @@
         "upstream": "https://github.com/sourcegraph/scip-java"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README lists this project as an indexer for Java, Scala, and Kotlin.",
       "title": "https://github.com/sourcegraph/scip-java"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "e9d2d19180d1444c2c7d691a94f99bb5bf31f2a56b95d396e392e12c975193d2",
+        "summary": "The README lists this project as an indexer for Python."
+      },
       "files": 0,
       "fingerprint": "e9d2d19180d1444c2c7d691a94f99bb5bf31f2a56b95d396e392e12c975193d2",
       "id": "ref-524bf8597ed28718e6dd",
@@ -375,13 +436,19 @@
         "upstream": "https://github.com/sourcegraph/scip-python"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README lists this project as an indexer for Python.",
       "title": "https://github.com/sourcegraph/scip-python"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "e4f1f218de85bc7b98a7710e8cedfc2157c186f830376fdfaf311592688efaed",
+        "summary": "The README lists this project as an indexer for Ruby."
+      },
       "files": 0,
       "fingerprint": "e4f1f218de85bc7b98a7710e8cedfc2157c186f830376fdfaf311592688efaed",
       "id": "ref-3758cff860349ef4aee7",
@@ -397,13 +464,19 @@
         "upstream": "https://github.com/sourcegraph/scip-ruby"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README lists this project as an indexer for Ruby.",
       "title": "https://github.com/sourcegraph/scip-ruby"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "61613f9f2be81090f694e8b2495c133d9ddb1856e4635fac27b9518b2a9be3d5",
+        "summary": "The README lists this project as an indexer for TypeScript and JavaScript."
+      },
       "files": 0,
       "fingerprint": "61613f9f2be81090f694e8b2495c133d9ddb1856e4635fac27b9518b2a9be3d5",
       "id": "ref-fd580b69eec91b432c2e",
@@ -419,13 +492,19 @@
         "upstream": "https://github.com/sourcegraph/scip-typescript"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README lists this project as an indexer for TypeScript and JavaScript.",
       "title": "https://github.com/sourcegraph/scip-typescript"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "3db35fec3a0fa4621bb446908c0272a7ea7f91e50678f32b2403d182bf1d8ca9",
+        "summary": "The README identifies the Sourcegraph CLI as another tool that uses SCIP."
+      },
       "files": 0,
       "fingerprint": "3db35fec3a0fa4621bb446908c0272a7ea7f91e50678f32b2403d182bf1d8ca9",
       "id": "ref-36f961854dbf1caf63a5",
@@ -441,7 +520,7 @@
         "upstream": "https://github.com/sourcegraph/src-cli"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README identifies the Sourcegraph CLI as another tool that uses SCIP.",
       "title": "https://github.com/sourcegraph/src-cli"
     }
   ],

@@ -3,32 +3,32 @@
     "collection": null,
     "id": "res-8d331dfe85aeca585697",
     "path": "src/solidlsp/__init__.py",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Provides the SolidLSP package initializer for the Python language server integration.",
     "title": "__init__.py"
   },
   {
     "collection": null,
     "id": "res-418971dadeeac2f6d46b",
     "path": "src/solidlsp/dependency_provider.py",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines the interface language integrations use to supply launch commands, launch environments and dependency setup.",
     "title": "dependency_provider.py"
   },
   {
     "collection": null,
     "id": "res-011f89abfcba517dc495",
     "path": "src/solidlsp/initialize_params.py",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Builds language server initialization parameters from base options and accumulated updates.",
     "title": "initialize_params.py"
   },
   {
     "collection": null,
     "id": "res-7db72b09b78805bc7c55",
     "path": "src/solidlsp/ls.py",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Maintains language server and open-file state and coordinates workspace requests such as symbol and reference lookup.",
     "title": "ls.py"
   },
   {
@@ -51,16 +51,16 @@
     "collection": null,
     "id": "res-559ca67d45d94ba22f52",
     "path": "src/solidlsp/ls_process.py",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Handles language server process communication, including JSON-RPC request and response handling and content-change errors.",
     "title": "ls_process.py"
   },
   {
     "collection": null,
     "id": "res-de23e19da108412e245f",
     "path": "src/solidlsp/ls_request.py",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Wraps typed language server requests such as definition, implementation and reference queries.",
     "title": "ls_request.py"
   },
   {

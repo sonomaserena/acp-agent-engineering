@@ -22,20 +22,24 @@ resources:
     concrete syntax tree for a source file and efficiently update the syntax tree as the source file is
     edited. Tree-sitter aims to be:'
   title: tree-sitter
-- basis: structure only
+- basis: enrichment
   category: support-set
   collection: null
+  enrichment:
+    by: "Momo \xB7 pinned-source editorial review"
+    evidence: crates/
+    fingerprint: 4af318b35f84de0aa136e8c4371bb448b97addb0463d0217a054cf6c36c7d845
+    summary: Groups the retained Rust crates for syntax highlighting and symbol tagging.
   file_kinds:
     rights: 2
   files: 2
   fingerprint: 4af318b35f84de0aa136e8c4371bb448b97addb0463d0217a054cf6c36c7d845
   id: res-90130fa991d9c9ab0c76
-  issues:
-  - needs description
+  issues: []
   kind: support-set
   path: crates/
-  status: review
-  summary: ''
+  status: described
+  summary: Groups the retained Rust crates for syntax highlighting and symbol tagging.
   title: crates
 - basis: source excerpt
   category: document
@@ -182,36 +186,45 @@ resources:
     all programming languages. Although we'll explore some C-specific details that are valuable for direct
     C API usage or creating new language bindings, the core concepts remain the same.
   title: Using Parsers
-- basis: structure only
+- basis: enrichment
   category: code
   collection: null
+  enrichment:
+    by: "Momo \xB7 pinned-source editorial review"
+    evidence: lib/
+    fingerprint: c961da3085cf3eee541b9df9d6ffa3c62cf00690ec07a6ad9e4a8b97c60c2c43
+    summary: Contains the Tree-sitter C runtime, public headers, native implementation, and license.
   file_kinds:
     code: 1
     rights: 1
   files: 2
   fingerprint: c961da3085cf3eee541b9df9d6ffa3c62cf00690ec07a6ad9e4a8b97c60c2c43
   id: res-8f4fe2729d881ad860c9
-  issues:
-  - needs description
+  issues: []
   kind: support-set
   path: lib/
-  status: review
-  summary: ''
+  status: described
+  summary: Contains the Tree-sitter C runtime, public headers, native implementation, and license.
   title: lib
-- basis: structure only
+- basis: enrichment
   category: code
   collection: null
+  enrichment:
+    by: "Momo \xB7 pinned-source editorial review"
+    evidence: lib/src/query.c
+    fingerprint: 85b7b3cf05d6124b407ffeecd9a47e51d03d4375b896d70f05a54c9100c64480
+    summary: Implements native syntax-tree query parsing, analysis, and cursor execution with progress
+      handling.
   file_kinds:
     code: 1
   files: 1
   fingerprint: 85b7b3cf05d6124b407ffeecd9a47e51d03d4375b896d70f05a54c9100c64480
   id: res-cfcaac4236741ab3da24
-  issues:
-  - needs description
+  issues: []
   kind: code
   path: lib/src/query.c
-  status: review
-  summary: ''
+  status: described
+  summary: Implements native syntax-tree query parsing, analysis, and cursor execution with progress handling.
   title: query.c
 snapshots: {}
 source:

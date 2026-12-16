@@ -9,4 +9,4 @@ Counts refer to structural resource records. Equal bytes can belong to different
 | [document](categories/document-43cc23fa.md) | 53 | 0 | [Records](categories/document-43cc23fa.json) |
 | [external](categories/external-3c462384.md) | 3 | 3 | [Records](categories/external-3c462384.json) |
 | [guide](categories/guide-83ca68be.md) | 1 | 0 | [Records](categories/guide-83ca68be.json) |
-| [support-set](categories/support-set-ce92ac75.md) | 1 | 1 | [Records](categories/support-set-ce92ac75.json) |
+| [support-set](categories/support-set-ce92ac75.md) | 1 | 0 | [Records](categories/support-set-ce92ac75.json) |

@@ -1,1 +1,50 @@
-{}
+{
+  "ref-3941fa1a018a795a8589": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "76d1306168e7244b5b76e89207d974a4b85c268a020601a3f20eabf00ae52e00",
+    "summary": "The README links to SWE-bench as an earlier project associated with the authors."
+  },
+  "ref-d6d0d00eea768d32e3e6": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "ef2fe5506347b874302f949437d798d7836e48bd982b501e3959c34b485e5b2a",
+    "summary": "The README links to SWE-agent as a predecessor and contrasts its tool interfaces with mini-SWE-agent."
+  },
+  "res-13e64fdc1021ca6f4623": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/minisweagent/agents/README.md",
+    "fingerprint": "8e0e4589f396afd59d69597fb3a5c5faf20bc2044dbfd5e58322cf9880b468b2",
+    "summary": "Contrasts the minimal default agent with the interactive agent, which adds human confirmation."
+  },
+  "res-14925b0b5d5fb28a2086": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/minisweagent/environments/docker.py",
+    "fingerprint": "a62b496e59cfd74382da21d8856ffe50f7851a79af36a05483471c85ea447db4",
+    "summary": "Implements the execution environment that runs agent commands inside a configured Docker or Podman container."
+  },
+  "res-501aee04b6fcdb7945d9": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/minisweagent/environments/local.py",
+    "fingerprint": "a2200c62f7ef46e4c8a710934f4003955129e73163bb19f683f2512dc6c4a89d",
+    "summary": "Implements the execution environment that runs agent commands as local subprocesses with a working directory, environment, and timeout."
+  },
+  "res-578be93cfca54c65a701": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/minisweagent/environments/singularity.py",
+    "fingerprint": "253ba504f844b8794b8138bb738bb7474eb9a4fd801e317d34a23ed729992c6a",
+    "summary": "Implements the execution environment that runs agent commands in a Singularity or Apptainer container."
+  },
+  "res-b83adfdfac0ca75aac8c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/minisweagent/exceptions.py",
+    "fingerprint": "d26c86b6dab0a177dbbe779c17dab8417b129916f9ae0815eea78c778d554d4b",
+    "summary": "Defines control-flow exceptions distinguishing submission, time and other limits, interruption, and invalid output format."
+  },
+  "res-c79ce2bb78be5e4c1ab0": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/minisweagent/environments/README.md",
+    "fingerprint": "fc901585cbbc305c71348c8773e08d35c3dd9fdf3e6019cd60c4c53b09cbd5e3",
+    "summary": "Compares local subprocess execution with Docker, Podman, Singularity, and Apptainer environments and points to optional SWE-ReX backends."
+  }
+}

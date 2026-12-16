@@ -1,1 +1,50 @@
-{}
+{
+  "res-083e19f5fd54830e4b70": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/checkActorPermissions.ts",
+    "fingerprint": "3dab6506d311cb7d6ad9e4046b53a34c0d22a88924fedf4f51529db50526a171",
+    "summary": "Checks whether a workflow actor may run the action, including collaborator write access and explicitly permitted bots."
+  },
+  "res-3751c387700a8726e8ba": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/linuxCredentials.ts",
+    "fingerprint": "54b08928858764b80bc7386cf2fbeaf70d35824cd151bb7ba0b2102104f89bb1",
+    "summary": "Validates and captures Linux runner user and group IDs, including supplementary account groups."
+  },
+  "res-4fab5baaca5c14d2de62": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/main.ts",
+    "fingerprint": "26f96c93aad3f1cf1fc7e3ad817de962a6a8c34d1015b587efa93af33c228d80",
+    "summary": "Orchestrates the GitHub Action by parsing inputs, applying safety settings and invoking the Codex run."
+  },
+  "res-6644cfc3f10e1861362d": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/readServerInfo.ts",
+    "fingerprint": "df66eb81386d7b10d89c9d5669b6f1d9d1dd45d2976eac9956cfc3757544efa2",
+    "summary": "Reads server information from a file for the action's server-backed execution path."
+  },
+  "res-a4eeec4a616f5f6d4aa1": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/checkOutput.ts",
+    "fingerprint": "9054fecc39ccb8e33b4013c48e086de3602e5976daf539d04173647dfe9f1e93",
+    "summary": "Runs a command asynchronously and returns its captured standard output."
+  },
+  "res-cf0401cd11abb450b614": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/dropSudo.ts",
+    "fingerprint": "c7c4f9421e49b830c2607a5f23f16eb2da39df1525721ff2074f4b3f1be95422",
+    "summary": "Implements the action's Linux privilege-reduction step and checks that the isolated runner retains required socket access."
+  },
+  "res-cf0505e0fe0109d0cc9b": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/writeProxyConfig.ts",
+    "fingerprint": "0ec5fa2cc346ed83bb197f578cceee06c74a02479f1c37ec13bec1b9f2ef3349",
+    "summary": "Writes the action's proxy configuration for its restricted networking setup."
+  },
+  "res-eba3c5606adff50cd529": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/runCodexExec.ts",
+    "fingerprint": "8be7baf3f1cb64aa0175f250d956b3bbbe2499731dc106bc45669ee268cf8f9e",
+    "summary": "Builds and runs the Codex CLI invocation with the selected prompt, output and sandbox settings."
+  }
+}

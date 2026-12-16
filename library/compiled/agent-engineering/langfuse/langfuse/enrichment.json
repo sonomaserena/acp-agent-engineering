@@ -1,1 +1,608 @@
-{}
+{
+  "ref-029b9d95445c31fabe95": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "2f79073579e418f443791601d0ceafdd7201670b961d7cd3cb0dfbd0df3fd644",
+    "summary": "The pinned Langfuse README lists suitenumerique/meet among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-055d5188bd71e70cc16d": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "4ecf1893eb2b6bb10042deff8f9414f382778c8bd2f78a34e3231ed58f1b3ae1",
+    "summary": "The pinned Langfuse README lists plastic-labs/honcho among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-0718f8d625f0f102ca2c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "a952c692f770e8dcbde204b971ef453e7eadc0b023ef57f9ebedffb76acf2f7e",
+    "summary": "The pinned Langfuse README lists openai/openai-cookbook among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-0adf0a147d15ae6cab08": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "bbde7e8c30e571a7de668710d738838f74e240f3137b549c331525b1dbb73323",
+    "summary": "The pinned Langfuse README lists hashgraph-online/awesome-codex-plugins among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-0bd698e8a9fb9ef3571d": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "d73f421b8a6b73f1f30434084b50a609eb71205c184edde9ec11b9b2b70315b7",
+    "summary": "The pinned Langfuse README lists Gsync/jobsync among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-12960631b0d0bc7e79b4": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "1a5f4eee73999189b0d2afe4bb42acfe87b23b4dc68eaf527f4bdc61855d491a",
+    "summary": "The pinned Langfuse README lists plastic-labs/tutor-gpt among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-134916e26204392cdbb8": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "937c5fcf1f79d7180a290b1401858f53e140b862c53af3257e71aca5ac0e1c22",
+    "summary": "The pinned Langfuse README lists HKUDS/LightRAG among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-14946e847430337657b5": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "98b9821106406b288c034a965b0ef9281081f055eac3beb8cf781c1738dc2be6",
+    "summary": "The pinned Langfuse README lists dynamiq-ai/dynamiq among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-16389f32495280ea98c7": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "5c4565ecd84fcd954f41c4fe03ad111ab89440bfbe9d75475ece8be4c5b85f1f",
+    "summary": "The pinned Langfuse README lists bytedance/deer-flow among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-19c1fb556084b78651bb": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "8a1db5f7feb75879550ae3dbe4cb367fcb8cbc8d0419bc32da71f5e4a4a0fcb1",
+    "summary": "The pinned Langfuse README lists The-PR-Agent/pr-agent among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-1dc3850eab21749c65ce": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "f416e9d88b6992b92b1617fd1972b5cce301d9a89d9d831961e0d9410604a987",
+    "summary": "The pinned Langfuse README lists cognizant-ai-lab/neuro-san-studio among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-2082f1f92524491b56ca": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "508877c0dfda16ff2167d8e566184abbe509ace6f67bf273426ec6e5acaf9470",
+    "summary": "The pinned Langfuse README lists agentconnect-md/agentconnect among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-218d3033f1c77f326cea": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "06d4aba45382a01dc50ee882298fac7cdca5e9a9548729bb1f7a1de887fec60e",
+    "summary": "The pinned Langfuse README lists The-Pocket/PocketFlow among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-22127f4fa23517e80536": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "2b1086824cdb09f3fc6c41ebaf271e6fdc6ea3151b08838ab2db3fb841251cb6",
+    "summary": "The pinned Langfuse README lists wanxingai/LightAgent among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-255f429cfb84a00fd0da": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "ee0331dbde5764c349b5e78d46c761345991204b5bb08bad789668ca6340f8b4",
+    "summary": "The pinned Langfuse README lists yugabyte/yugabyte-db among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-2b3e76e41027a8e7adcf": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "6391627b850bda5bebda9e4a9643e3483b9b71fa1209a8b6c065ff1ae99ef2b5",
+    "summary": "The pinned Langfuse README lists okou-ai/okou among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-2b9f976fb36f2ac2bc94": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "b4e25c5195a08291920768e2b8fe03005337701db8817464e9b193865d5e127d",
+    "summary": "The pinned Langfuse README lists trendy-design/llmchat among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-2d15abd8a5757aef7d6c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "1c8a013544dbdd8e0c8e5e334384c5dec54cc69e29d749b10fd9aa16f4a2df1c",
+    "summary": "The pinned Langfuse README lists cuga-project/cuga-agent among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-2d1fc86cb638e537fc81": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "4b5a94ff68a31ddefe89f4425b7a6c00773f50d29e3e8c8d6fae78631ba3f424",
+    "summary": "The pinned Langfuse README lists hotovo/aider-desk among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-2da04484cb377b8844b2": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "8472cf5c2084f8310ebb407496a01604301d7dfaa5b04eadf6614942273a9650",
+    "summary": "The pinned Langfuse README lists tsedio/tsed among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-2de51b2be29698967557": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "8af2150c9fadfce007d06ec3a51dd98613a2f23c53629b117c747d09e42dd8f4",
+    "summary": "The pinned Langfuse README lists camel-ai/camel among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-300cf535a19bd31a9b0c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "597ed61db33afaf9ebb97a676a683e60aa8ab760e0161291260de41122202711",
+    "summary": "The pinned Langfuse README lists openops-cloud/openops among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-30eff70d2736bc08d3fb": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "f80f47e0a663b736c3a9dcf2afdcdff0faec651c3636f91080793f485b064f25",
+    "summary": "The pinned Langfuse README lists directus/directus among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-328a7b2dd544e1886d6c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "306cc03457788abb5319672c9d599f6ea7a3e1e3031cd7b38dd5de0305ded268",
+    "summary": "The pinned Langfuse README lists openai/codex-security among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-33fcd1e47dee13a4196c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "41f5ed5bd05ce6603f14e82d4490ae814c7ceaac78ec947824c2efa31f5e598c",
+    "summary": "The pinned Langfuse README lists JoshuaC215/agent-service-toolkit among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-34821772784587e16c3c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "21408c2bf62f924c5402de7b2118cbfac299b7b597e4115d003450ba42696e6e",
+    "summary": "The pinned Langfuse README lists china-qijizhifeng/agentic-harness-engineering among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-385c19a396dc45aecd3c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "4a2eda7a54e46234281b3605d9707d72d71371c1dc6ec964e97ebfb023132953",
+    "summary": "The pinned Langfuse README lists cheaper-inference/OmniRoute among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-3e9f3715115871e5af7f": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "5b3f4bfeb6fbc0cdc733862018b70dff9fea5ff6433ca5c35b48a272be8935e6",
+    "summary": "The pinned Langfuse README lists strukto-ai/mirage among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-421194116008617f77f3": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "9da074fb623910e501e798b6fc41680735e743ed5091dc6d63ad7dec16f4c091",
+    "summary": "The pinned Langfuse README lists ZTE-AICloud/Co-Sight among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-4aa06da78b19a293c429": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "8451f57353c2f5f074744c460c77f5bd7163a1e4da16e6715c5df8907edc90a7",
+    "summary": "The pinned Langfuse README lists VoltAgent/voltagent among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-4b0af828e3cd89fe409e": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "8aef811ddd1544aa3587f45bf02876b40b6670cab45d1c5ad8b55c3e1c8ecdeb",
+    "summary": "The pinned Langfuse README lists panaversity/learn-agentic-ai among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-50ca18c11f1c3bcf7e4c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "f14cc021b9d86ae0a5eaa3527cc4da76b8973ffd476f6c3f844515d0e4231de9",
+    "summary": "The pinned Langfuse README lists sanity-io/next-sanity among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-51d6155061d60774c495": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "14444d6d5d0dce2f41260edb4337d8d655e08bf9ec866c68541dbda9550f99a8",
+    "summary": "The pinned Langfuse README lists lobehub/lobehub among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-51eccd4e9254500e5cf1": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "bc8d0e2294ea505c2fdb04f039f73b46b3fe7900cc53d835d8f267ae13198f77",
+    "summary": "The pinned Langfuse README lists bugbasesecurity/pentest-copilot among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-533d51d9d3dea76fea8f": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "fa1c0df7cb4f5d7c50cc64902f92a23eb61a58a8a26133bc47f2786ec1d980da",
+    "summary": "The pinned Langfuse README lists cline/cline among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-53c9cfc459730775b617": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "96859d999d56ddd9f1f62327bd01a9f6837e77d4a71b0786bd71e76eb568d6ad",
+    "summary": "The pinned Langfuse README lists onlook-dev/onlook among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-54a38fc8b661b55fbe5b": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "c78f4ac2f933892b257268cff5e3f19a1a0905192d32f65a766566affc468711",
+    "summary": "The pinned Langfuse README lists cline/kanban among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-568df4b749d9275c6234": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "b224be2dc8a2737f0e0335216a49329cd2ae8db3dc59606788cae302f109072a",
+    "summary": "The pinned Langfuse README lists miurla/morphic among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-5b0b0e38d2ff256ca333": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "3592f025bc558c352174f374d4317d2540a8eb4f4753edbea63787e3a9bc64a3",
+    "summary": "The pinned Langfuse README lists ding113/claude-code-hub among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-5ca4d2df824d350af266": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "be20a6efc07bf44d20842c10e5c4d31038ca14c517220569fc3297780ed81598",
+    "summary": "The pinned Langfuse README lists droidrun/mobilerun among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-6257d28dc9fa189e5921": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "0d385ca8898d61b44fd07bfad05b9efb5951e2eb55bac49f728b6c739418cbcd",
+    "summary": "The pinned Langfuse README lists crestalnetwork/intentkit among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-67b64e0ba6bed5671e9e": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "c5d9a0a7524984d044235690f10622b7ab1e596bce74f815e3e9d51dd1d5808a",
+    "summary": "The pinned Langfuse README lists FranciscoMoretti/chat-js among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-6811d1dd4db1f13b26af": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "183528cc0610310e4f9d173a6e0059a1e6d5b5e62cfcdf5b8f766f1912d09af9",
+    "summary": "The pinned Langfuse README lists wassim249/fastapi-langgraph-agent-production-ready-template among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-6d5173d63e5de4bca1fe": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "4a5d766f34d073f7f612528818d87b73983b64eecda31f5b4fe8aadcbcd3f60f",
+    "summary": "The pinned Langfuse README lists apify/apify-mcp-server among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-73582451a698b90c9807": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "2b3dff61d8378b597af21379a8721ac4cf53657aadd00cc42ba515f33338ef27",
+    "summary": "The pinned Langfuse README lists tambo-ai/tambo among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-75e6313256cd0ca82172": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "a8118e8425baad52640c8983540a35e0a9aae1beeb6a66d36c7d583b8eb0bc23",
+    "summary": "The pinned Langfuse README lists zstar1003/ragflow-plus among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-79a87dc27b70e70408b0": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "4aa3b0d01fd7d900958e301d6adfb211ead503cd7d17927d3a8fa74542b70bb6",
+    "summary": "The pinned Langfuse README lists MLSysOps/MLE-agent among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-7aa8183a5a0b9fb74f8f": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "5e5a9df6be623a3d176ac86add69652d6af803accb12d4fc182641b75955323b",
+    "summary": "The pinned Langfuse README lists getzep/zep among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-7af51f043b61b8b57b12": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "4e7638f0191576a31ccbdb76f80668113759a6bf3214b950e858f19e3d4ec2ff",
+    "summary": "The pinned Langfuse README lists MervinPraison/PraisonAI among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-7ba64475a424de00f493": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "a3fac1f2ad63cd729c4c75fa8dbbb9eb9771965de694eb1e317276c74ab1c81e",
+    "summary": "The pinned Langfuse README lists labring/FastGPT among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-7fc08de27bce1b0c7e7a": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "72a4d966739eb02d76e1aae52158e7d3dc85c55a5844b45210d06880ac7626ec",
+    "summary": "The pinned Langfuse README lists Significant-Gravitas/AutoGPT among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-808298f5dffb5f6d203f": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "e20994dfb5b151d1acca9919dcf18c728672bb753523eefd447189e626ab5011",
+    "summary": "The pinned Langfuse README lists Agent-Field/agentfield among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-876fe6c1edb8596cc21b": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "bf757d74f25c8d1d0d24b3af0292a86a5ad38a29d41da40fba5aacb1deb19f25",
+    "summary": "The pinned Langfuse README lists volcengine/OpenViking among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-8ae54920ca9edc741755": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "99f96b10e06dc4e1a8f228001f16d305e93ab2046025ec9e1a4250b3df4a90e1",
+    "summary": "The pinned Langfuse README lists rpamis/comet among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-8cf13597e808f080a287": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "15f87775f87d2508cae6fb3236d826459b45f29f197684dc04472c32c4988921",
+    "summary": "The pinned Langfuse README lists refly-ai/refly among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-8ea7b5016269d351c8be": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "8960c105dff59e1ca64180c137752aedb48adbf75f8f39d37e723c2b2440aa87",
+    "summary": "The pinned Langfuse README lists microsoft/ai-agents-for-beginners among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-8f1df2e9aa37fbf156e1": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "4ff0a53ad3c3665cc02a30647d81e8d4c2ac0e170a61d7d6c619809d81ae7a97",
+    "summary": "The pinned Langfuse README lists 2FastLabs/agent-squad among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-931990cf08277dedbdf3": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "481716f3f05f956ad0763f295a78cd4c7613be447c5fc1cd76da9ce427af43fd",
+    "summary": "The pinned Langfuse README lists andysingal/llm-course among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-97dcab4759c83fdbf316": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "182666a82fa47fb415db55cf51257e38d6d87460004aba910223003a601b65f7",
+    "summary": "The pinned Langfuse README lists langgenius/dify among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-9813825049c75bfe758c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "9d1317a362a215b0ebdd5a08fc8768be040e99abbc3b6c57794fefbc38401279",
+    "summary": "The pinned Langfuse README lists langflow-ai/langflow among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-99e873930158fa3ac143": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "fdf0eeef90c4493cf6db23ad553a2464aceb64bbde2602cc4ea8b159fafeddb9",
+    "summary": "The pinned Langfuse README lists TIGER-AI-Lab/TheoremExplainAgent among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-9e09a6f36599806b548d": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "4f42af5f8cf098fe95036e4906b0e5704be6fa225f795e9af6d27b1df7e936ea",
+    "summary": "The pinned Langfuse README lists MetaMask/metamask-mobile among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-a4d0111ec9678d8ae5ac": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "50eb9e624b293a3bdd2207abde7e57c5656b9abcee75b2be58cefcf2421c82d4",
+    "summary": "The pinned Langfuse README lists kodustech/kodus-ai among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-a6bf9c02fcb09a7b4c23": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "f0ffe56618155eb0bd9d15a2b7f584a18c90874eb5635bd24449b8882c285c23",
+    "summary": "The pinned Langfuse README lists strands-agents/samples among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-a6f3cd0aec885397bb2b": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "9733b9582e5fab306a8e41f3f341741cca934e7ed577d48dbf809a726a584593",
+    "summary": "The pinned Langfuse README lists YFGaia/dify-plus among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-a79661a3e9ab285df050": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "d7385c7c2ab91a3f783a05312b8121f2763842c6dceb543cc903e4997f146f7e",
+    "summary": "The pinned Langfuse README lists mcp-use/mcp-use among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-ac9f2eb701cf2463f51b": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "507fe7daf38977a5410b24cb9741b566516a93910bdc237165e526f846532505",
+    "summary": "The pinned Langfuse README lists kortix-ai/CompanyOS among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-ad5e3b1d8018e6ad6e75": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "ec2ea747e5a113093e198757c5bfb79afff79f4f6720c4c489e38d585ecbfb11",
+    "summary": "The pinned Langfuse README lists DayuanJiang/next-ai-draw-io among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-afef75d2fc43212ba48c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "e3f8dab079c8014fe41bca481911b4ec3d83b0d30ed41750b12d4c22077cd4bb",
+    "summary": "The pinned Langfuse README lists LibreChat-AI/LibreChat among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-b6795dfb33536582fe10": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "be4f1a0a3468d4d4399b3f8387fa93120c1f3594df04efe142e0cf55d36e378f",
+    "summary": "The pinned Langfuse README lists alishobeiri/thread-notebook among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-b6a803a2c827c895d288": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "59da38f769eab7cef25c6a028afd607fac75ea26b01ce459fb88b48956267fb5",
+    "summary": "The pinned Langfuse README lists microsoft/agent-framework among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-baf9cbcdf7e11126e6bf": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "4c8b98e64cfe520109c01a0e216ad038b682e2808dabfa52e6fdcdc18922eb44",
+    "summary": "The pinned Langfuse README lists promptfoo/promptfoo among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-bc3a4485775e6de12dee": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "2c32c6e5c13218346deb155acc486725bcaae961ecc9058a6b1e7e5a94a75414",
+    "summary": "The pinned Langfuse README lists trailofbits/buttercup among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-c3ff92dd1d07bb0d4c2f": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "da5c33d717c114af0071b6ec14f3aa8643fd594f0e0751b66cb3faad549607b1",
+    "summary": "The pinned Langfuse README lists Minima-AI-Inc/minima among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-c597b1a88f392da5207a": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "6c47e6426cdd1c76c24d5f6cfe6d427b25227b8114182db6d195ef27bbdd2384",
+    "summary": "The pinned Langfuse README lists mastra-ai/mastra among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-cbd713a360b394be13e4": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "f66f7c7077c6594d106ccc1023e2660ce9bf910f6c7cdf5317a2f23acdeecf35",
+    "summary": "The pinned Langfuse README lists zenml-io/zenml among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-d1a1f21c8eaf734d6060": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "6ca75ca1b5e13f8c9ded94fe7c30629e87d2e1831843b33fc4737f4873c55f4d",
+    "summary": "The pinned Langfuse README lists PrimeIntellect-ai/prime-rl among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-d251b25d05c8f23aee0e": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "1f89559b485b8a948674e35a73cf30ae61322821954c2aa442b068164fd91baf",
+    "summary": "The pinned Langfuse README lists bragai/bRAG-langchain among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-d5dc20f0c1ffd6c4ccae": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "401eb59dff1769b87384b29dc161519c09af4524b5cecaa23945631a31ba9274",
+    "summary": "The pinned Langfuse README lists raycast/extensions among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-d7921179bf9e4629cfa1": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "49238415521e94ac24a3b616e2aab9deb5d89208bbc71be0fd70dc98d3196a1c",
+    "summary": "The pinned Langfuse README lists gastownhall/gastown among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-d8c9d6baaa7078aa2cdd": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "45e7fb7c2be37e5bd2c911918118b6653c04973a46b4c60400441688d9495b80",
+    "summary": "The pinned Langfuse README lists remix-project-org/remix-project among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-dab892839df45099e3fc": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "574b764fc3c81ef92547f2b789fca1476a50f7213a3937ffe0a056c9d5b1b956",
+    "summary": "The pinned Langfuse README lists BerriAI/litellm among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-dcbd7e908150d969bbf2": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "d935c889e093aa286efe97f4abe86d51ac93d1e5e87c85e70a6e32afa68a7c16",
+    "summary": "The pinned Langfuse README lists ai-hero-dev/ai-hero among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-dcce08d08c23d7ba3a5c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "3555a4272d4e24805c25a350bd43d020e17b95207973e244f7e206f210a83989",
+    "summary": "The pinned Langfuse README lists inkeep/agents among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-de3e2955aed3e9311d71": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "a4e4fe3da7d0c3f7dfc14393e1090871bf458e0d1d9776cc413c3c066c398891",
+    "summary": "The pinned Langfuse README lists onyx-dot-app/onyx among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-de860f714a7fd4d23ef8": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "8d4b43d398c1b72f2ceb893164d1eb0511d0ab1839628c9edd94a4394bb41faf",
+    "summary": "The pinned Langfuse README lists Arindam200/awesome-ai-apps among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-defe8b238245ae9f95a1": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "07f9526b12ef9efb9975ef48c67ee6bccc290fbecf2437b01578e0dc295d3483",
+    "summary": "The pinned Langfuse quickstart links to this Agent Skill as a way for coding agents to add application tracing; the linked repository itself was not inspected."
+  },
+  "ref-e07c54b7bd0bafc45886": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "93287364545e1e3877319ca1cad5744da93f3c7db7658b121036dc8ab72b4e95",
+    "summary": "The pinned Langfuse README lists suitenumerique/docs among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-e0a1f5e6402cbe51c4ec": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "4c9fef3f042a3f01e581de8cc596bb64b491713e685d5dca9857f55646ef9948",
+    "summary": "The pinned Langfuse README lists groq/openbench among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-e511d6537c8554f63877": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "6ad0e133ad32753313546dc7f9e0dc8984ab2d890a526e094b7b19deaae9447f",
+    "summary": "The pinned Langfuse README lists langflow-ai/openrag among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-e7f1aab302e1f0371ea5": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "2eb80e4930aa01298c64d17d1de4a624d04bf565667a893b07db50ee2e8db5e0",
+    "summary": "The pinned Langfuse README lists run-llama/llama_index among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-e83addae0dd91a0be986": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "ad6b985af061b49bd2133654be6e3ac4457c51011723b0935183796021528322",
+    "summary": "The pinned Langfuse README lists awslabs/agentcore-samples among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-e8d0f9e9ecf9556f11f1": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "fdadcec5403045ca3db1baf7bed7fb238fc8ba02617c19a7999cfcdea51f74ed",
+    "summary": "The pinned Langfuse README lists coleam00/ottomator-agents among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-e91d3acb51aea29cc4f8": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "0e8e1c1b047ee5950b22abe58c6acfe6da051364c251149d702383a79493f0f7",
+    "summary": "The pinned Langfuse README lists xerrors/Yuxi among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-ef17663e884139a89dcb": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "db6a2bb5bfa596c07048fe9fd49f36b3e45cacd09cf296fff3f7b38f0ddb4cfa",
+    "summary": "The pinned Langfuse README lists abi/screenshot-to-code among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-f4bde2c02733b9777530": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "ef3f02182855ea0663256eefdbbca62245533362258e558ea6f1b5c9073dd71d",
+    "summary": "The pinned Langfuse README lists TheSpaghettiDetective/obico-server among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-fb5f4880d72bbd22bff9": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "bd5c9e6fb1420b3b7948b7e225b42448f2a86e035ab073c86ff90ea8de398e23",
+    "summary": "The pinned Langfuse README lists pingcap/autoflow among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-fc17bb5898ed5eb983e5": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "126ea6627f5c8e6bfd48a9e83b82690926f27b6f0a834927e35bd24c8cc5ef06",
+    "summary": "The pinned Langfuse README lists arabold/docs-mcp-server among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-fd3a7d14eedf00147905": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "0924ba6c1c983c01882885c96f26c71f936da74b3d162c5cb23c2578ec590896",
+    "summary": "The pinned Langfuse README lists FlowElement-xinliuyuansu/m_flow among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-fdc98e4e70aebb2dde61": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "9c671da271e8f3c901d58f52d05c55ce1cc45f618a16c3f76f54e1c030a589e0",
+    "summary": "The pinned Langfuse README lists vercel/ai among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  },
+  "ref-fff0573dc7b70915aca9": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "caccce111c3fbf0afa1baf96178a5e04da74e3fd22cf90dfa6e7b5b69b0fbf91",
+    "summary": "The pinned Langfuse README lists colanode/colanode among open-source projects using its Python or JS/TS SDK, without specifying which SDK this project uses or independently establishing its current integration."
+  }
+}

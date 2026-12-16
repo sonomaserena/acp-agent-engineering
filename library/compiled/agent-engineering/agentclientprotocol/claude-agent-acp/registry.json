@@ -150,1352 +150,1636 @@
       "title": "Subagent sessions"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/permissions/effects.ts",
+        "fingerprint": "b15046c36be5a42012a2915dbf4ecc64ebf14ec5193ac98a7a2e1ba8781bf431",
+        "summary": "Parses the ACP permission selection and converts it into the SDK effect appropriate to the tool that requested permission."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "b15046c36be5a42012a2915dbf4ecc64ebf14ec5193ac98a7a2e1ba8781bf431",
       "id": "res-51cedb27135b774351c6",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/permissions/effects.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Parses the ACP permission selection and converts it into the SDK effect appropriate to the tool that requested permission.",
       "title": "effects.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/permissions/modes.ts",
+        "fingerprint": "94b30eafbbb5751b1a4ab9883ca030a694e749df9976b456c8a349cbcde2830c",
+        "summary": "Resolves Claude permission modes under the supported runtime settings and determines whether automatic mode is disabled."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "94b30eafbbb5751b1a4ab9883ca030a694e749df9976b456c8a349cbcde2830c",
       "id": "res-93c27b6b323c608f68af",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/permissions/modes.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Resolves Claude permission modes under the supported runtime settings and determines whether automatic mode is disabled.",
       "title": "modes.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/permissions/normalization.ts",
+        "fingerprint": "b08f7a86aa0e6d86ed31d849d5e5e081920f6d06e5f917a1a23f774e757cf6bf",
+        "summary": "Validates and snapshots proposed changes to permission rules, modes and directory scope before they are offered for durable approval."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "b08f7a86aa0e6d86ed31d849d5e5e081920f6d06e5f917a1a23f774e757cf6bf",
       "id": "res-dcc3214fee1a7cbc800b",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/permissions/normalization.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Validates and snapshots proposed changes to permission rules, modes and directory scope before they are offered for durable approval.",
       "title": "normalization.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/permissions/options.ts",
+        "fingerprint": "d63b8cfbbc67458830098639349daf7c2cd1ca4cbc739ae9a2bb41de59a5540b",
+        "summary": "Builds tool-specific ACP permission options and orders rejection first when Claude\u2019s request indicates a default of no."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "d63b8cfbbc67458830098639349daf7c2cd1ca4cbc739ae9a2bb41de59a5540b",
       "id": "res-32adb70778048a481a80",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/permissions/options.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Builds tool-specific ACP permission options and orders rejection first when Claude\u2019s request indicates a default of no.",
       "title": "options.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/permissions/presentation.ts",
+        "fingerprint": "ec3383f0ab93d48b3ca300afc646d006ba74fee2a90a7f1e14a8b6b090ad86d9",
+        "summary": "Builds client-facing permission requests with tool-call information and the explanation metadata expected by JetBrains AIR."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "ec3383f0ab93d48b3ca300afc646d006ba74fee2a90a7f1e14a8b6b090ad86d9",
       "id": "res-5fcf069f1f74d3f70797",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/permissions/presentation.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Builds client-facing permission requests with tool-call information and the explanation metadata expected by JetBrains AIR.",
       "title": "presentation.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/permissions/response.ts",
+        "fingerprint": "9f26e55c096e1f34ca2b147f86c951d3562736dc57085f00e4da130664913f8c",
+        "summary": "Checks that the selected permission option was actually offered before translating the response into an SDK permission result."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "9f26e55c096e1f34ca2b147f86c951d3562736dc57085f00e4da130664913f8c",
       "id": "res-f7e581d3bcf8fb203a00",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/permissions/response.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Checks that the selected permission option was actually offered before translating the response into an SDK permission result.",
       "title": "response.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/activity.ts",
+        "fingerprint": "f718ecf3081e3d7d971530bc77d791f1e8a77362d3b9450c55271bb00f64f539",
+        "summary": "Tracks running, idle, waiting and error states for session list rows, along with usage cost reported by the session."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "f718ecf3081e3d7d971530bc77d791f1e8a77362d3b9450c55271bb00f64f539",
       "id": "res-21f2140e43468a9601e1",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/activity.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Tracks running, idle, waiting and error states for session list rows, along with usage cost reported by the session.",
       "title": "activity.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/archive-title.ts",
+        "fingerprint": "74b6d893c36577816d343b5c103da6ced0dcfc0d914ca7da3e4014d2bb3dbbfc",
+        "summary": "Normalizes stored titles and translates between visible names and the archive marker used by AIR."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "74b6d893c36577816d343b5c103da6ced0dcfc0d914ca7da3e4014d2bb3dbbfc",
       "id": "res-562b18994db2acc51d2e",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/archive-title.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Normalizes stored titles and translates between visible names and the archive marker used by AIR.",
       "title": "archive-title.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/background-tasks.ts",
+        "fingerprint": "e65ce804905bed96229f247f904c93e112fdb3f260d7583d66c6db9d215642b5",
+        "summary": "Scans transcript task records to determine which background commands and subagents remain unfinished."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "e65ce804905bed96229f247f904c93e112fdb3f260d7583d66c6db9d215642b5",
       "id": "res-fd1e0783543e103f0363",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/background-tasks.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Scans transcript task records to determine which background commands and subagents remain unfinished.",
       "title": "background-tasks.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/connection.ts",
+        "fingerprint": "7f55b2916f58c93f28198366c8b59a4d5b748a27f51eefa276536cc7ee233c73",
+        "summary": "Owns the session index, list subscriptions and live-row state for one ACP connection."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "7f55b2916f58c93f28198366c8b59a4d5b748a27f51eefa276536cc7ee233c73",
       "id": "res-24b03aa2e344eab15187",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/connection.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Owns the session index, list subscriptions and live-row state for one ACP connection.",
       "title": "connection.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/dir-listing.ts",
+        "fingerprint": "a8b3151f27c34f515c15474699adbce0b0ff973db9eba9961f8a7923355b8ab0",
+        "summary": "Bounds concurrent filesystem stat calls and caches project directory listings to support large session stores."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "a8b3151f27c34f515c15474699adbce0b0ff973db9eba9961f8a7923355b8ab0",
       "id": "res-01433860bc8d24aceaef",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/dir-listing.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Bounds concurrent filesystem stat calls and caches project directory listings to support large session stores.",
       "title": "dir-listing.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/explicit-title.ts",
+        "fingerprint": "de5b67926c97d921c605feeaf4e94c23c00d314d3b7a652c720e7823d5d142ad",
+        "summary": "Tracks the explicit client-assigned session title separately from generated or transcript-derived titles."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "de5b67926c97d921c605feeaf4e94c23c00d314d3b7a652c720e7823d5d142ad",
       "id": "res-4d20f4583fa2e0df98cb",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/explicit-title.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Tracks the explicit client-assigned session title separately from generated or transcript-derived titles.",
       "title": "explicit-title.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/first-prompt.ts",
+        "fingerprint": "7b9ffb620b78b64c1b0f8066996c5c4b7310006d28a670f7aa8fb3d1475aa73e",
+        "summary": "Extracts the first meaningful user prompt from transcript entries for title generation, falling back to a slash command when needed."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "7b9ffb620b78b64c1b0f8066996c5c4b7310006d28a670f7aa8fb3d1475aa73e",
       "id": "res-a9d165767fba9ee59129",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/first-prompt.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Extracts the first meaningful user prompt from transcript entries for title generation, falling back to a slash command when needed.",
       "title": "first-prompt.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/list-subscriptions.ts",
+        "fingerprint": "8cad904c6bbb3171b9b407bf6f08dcdfefae7e811e79f43b237db52e0a76d7ec",
+        "summary": "Watches working directories for session list changes and coalesces best-effort notifications to subscribed clients."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "8cad904c6bbb3171b9b407bf6f08dcdfefae7e811e79f43b237db52e0a76d7ec",
       "id": "res-f26bb1d19e96c9f7c4d2",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/list-subscriptions.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Watches working directories for session list changes and coalesces best-effort notifications to subscribed clients.",
       "title": "list-subscriptions.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/live-registry.ts",
+        "fingerprint": "cd30c6c2bdf14b8d29b2c33521f246c92cb058ca89ec1000d8b639d5642fa074",
+        "summary": "Reads and caches the Claude Code live process registry so session rows can distinguish running processes from stale records."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "cd30c6c2bdf14b8d29b2c33521f246c92cb058ca89ec1000d8b639d5642fa074",
       "id": "res-c03e7f4fa0a1ae4c95b4",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/live-registry.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Reads and caches the Claude Code live process registry so session rows can distinguish running processes from stale records.",
       "title": "live-registry.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/project-dirs.ts",
+        "fingerprint": "415aeaeb3963a426a1bdfa40937eb996b7e42eda82d8d6a1cb5fb3335947333c",
+        "summary": "Maps working-directory paths to Claude Code project storage directories using the SDK\u2019s encoding and long-name rules."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "415aeaeb3963a426a1bdfa40937eb996b7e42eda82d8d6a1cb5fb3335947333c",
       "id": "res-6f0969d2383b44fae02f",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/project-dirs.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Maps working-directory paths to Claude Code project storage directories using the SDK\u2019s encoding and long-name rules.",
       "title": "project-dirs.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/rename.ts",
+        "fingerprint": "51f5f529ed7e66423be0589caa8990dcfef3aa3de4f9db225eb23b0e3199bfdb",
+        "summary": "Handles explicit session renames without overwriting archive status or letting generated titles replace a client-selected name."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "51f5f529ed7e66423be0589caa8990dcfef3aa3de4f9db225eb23b0e3199bfdb",
       "id": "res-c9c5bbe17a38e7451eab",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/rename.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Handles explicit session renames without overwriting archive status or letting generated titles replace a client-selected name.",
       "title": "rename.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/service.ts",
+        "fingerprint": "1365039a9cba1d5ed70db35e42c37f84e82307147a15fe184f0225a445c238a4",
+        "summary": "Implements the AIR session-index request handlers for listing, batch lookup, renaming and archive state."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "1365039a9cba1d5ed70db35e42c37f84e82307147a15fe184f0225a445c238a4",
       "id": "res-0697209409eef94af249",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/service.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Implements the AIR session-index request handlers for listing, batch lookup, renaming and archive state.",
       "title": "service.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/session-index.ts",
+        "fingerprint": "e0d36106f0ac5b02f0a79b22191173f78a5e268be1968a0f2dfb4e99dc9820b6",
+        "summary": "Discovers stored transcripts for the requested directory and worktrees, then indexes and orders sessions by recent user activity."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "e0d36106f0ac5b02f0a79b22191173f78a5e268be1968a0f2dfb4e99dc9820b6",
       "id": "res-e787fee638f0c65aea76",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/session-index.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Discovers stored transcripts for the requested directory and worktrees, then indexes and orders sessions by recent user activity.",
       "title": "session-index.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/session-info.ts",
+        "fingerprint": "5a47ddfd686b0f0dcd811e13014c2d4847eb9833cbf7d75b3603510bb0f392f8",
+        "summary": "Converts internal index rows into ACP session information and computes a signature for detecting meaningful row changes."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "5a47ddfd686b0f0dcd811e13014c2d4847eb9833cbf7d75b3603510bb0f392f8",
       "id": "res-403ebb8e644018780236",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/session-info.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Converts internal index rows into ACP session information and computes a signature for detecting meaningful row changes.",
       "title": "session-info.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/transcript-scan.ts",
+        "fingerprint": "ac58d3abf2bebcf36c961661a23faa773ed4fcc1c1c87b9105a1d6b39be4663f",
+        "summary": "Reads bounded transcript head and tail windows to recover recent messages, turn state and activity for session listings."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "ac58d3abf2bebcf36c961661a23faa773ed4fcc1c1c87b9105a1d6b39be4663f",
       "id": "res-9c43483092b1004112d8",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/transcript-scan.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Reads bounded transcript head and tail windows to recover recent messages, turn state and activity for session listings.",
       "title": "transcript-scan.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/transcript-text.ts",
+        "fingerprint": "2b49c98410aac410621e04f2907ba62c919c85901bfe19e350b9b3342cb91a9c",
+        "summary": "Returns a transcript revision or a bounded text snapshot reconstructed across compaction and checked for concurrent changes."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "2b49c98410aac410621e04f2907ba62c919c85901bfe19e350b9b3342cb91a9c",
       "id": "res-2da592c77e4c2d73e542",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/transcript-text.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Returns a transcript revision or a bounded text snapshot reconstructed across compaction and checked for concurrent changes.",
       "title": "transcript-text.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/session-index/worktrees.ts",
+        "fingerprint": "d3edd1e56b90babfe23deee777304ccd2eb5dbb0c8e21193025d9299c6698210",
+        "summary": "Finds corresponding directories in existing Git worktrees so the session index can include their transcripts."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "d3edd1e56b90babfe23deee777304ccd2eb5dbb0c8e21193025d9299c6698210",
       "id": "res-e781f70d9d14df3f6924",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/session-index/worktrees.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Finds corresponding directories in existing Git worktrees so the session index can include their transcripts.",
       "title": "worktrees.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v1/acp-agent.ts",
+        "fingerprint": "db44362233874f820d852be829b59332dca0986d97390e5c950f0b8bab5cff9f",
+        "summary": "Implements the ACP v1 Claude agent, coordinating the SDK query, prompt turns, subprocess-backed session state and client updates."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "db44362233874f820d852be829b59332dca0986d97390e5c950f0b8bab5cff9f",
       "id": "res-81f35d95cd01dca1dee3",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v1/acp-agent.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Implements the ACP v1 Claude agent, coordinating the SDK query, prompt turns, subprocess-backed session state and client updates.",
       "title": "acp-agent.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v1/adapter-commands.ts",
+        "fingerprint": "b373e34cf75b6fbd1740af00fea10905b3aa1c413aa6fe50f8ef30fc46a2d57f",
+        "summary": "Serves adapter-owned slash commands on the v1 core and returns their replies outside the normal Claude turn queue."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "b373e34cf75b6fbd1740af00fea10905b3aa1c413aa6fe50f8ef30fc46a2d57f",
       "id": "res-240fda3ed65fea949f4f",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v1/adapter-commands.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Serves adapter-owned slash commands on the v1 core and returns their replies outside the normal Claude turn queue.",
       "title": "adapter-commands.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v1/async-task-stop.ts",
+        "fingerprint": "067d097ed36834aa8e33f131dcc31be18c95f8208ae082087ef49ee665587f04",
+        "summary": "Implements stopping an individual background task without cancelling the parent prompt, including identifying prompts still waiting in the turn queue."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "067d097ed36834aa8e33f131dcc31be18c95f8208ae082087ef49ee665587f04",
       "id": "res-c7eb673a5d3255916162",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v1/async-task-stop.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Implements stopping an individual background task without cancelling the parent prompt, including identifying prompts still waiting in the turn queue.",
       "title": "async-task-stop.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v1/background-work.ts",
+        "fingerprint": "de0442454fd8fb7710a7ec688d6656a9b0c0a3c51a34d894d0b0ff04c07aef7c",
+        "summary": "Tracks command display terminals for a root session and its subagents and produces updates for foreground command output."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "de0442454fd8fb7710a7ec688d6656a9b0c0a3c51a34d894d0b0ff04c07aef7c",
       "id": "res-af86458538054ffc5860",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v1/background-work.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Tracks command display terminals for a root session and its subagents and produces updates for foreground command output.",
       "title": "background-work.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v1/client-connection.ts",
+        "fingerprint": "b71d26353d2e43abeaa7b55da60ae129a6b57e531f40ff5eb9612624e272547b",
+        "summary": "Bridges the v1 ACP client and connection context, with a wrapper for sending session updates and changed metadata."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "b71d26353d2e43abeaa7b55da60ae129a6b57e531f40ff5eb9612624e272547b",
       "id": "res-ec654fac2f98fe9de0c8",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v1/client-connection.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Bridges the v1 ACP client and connection context, with a wrapper for sending session updates and changed metadata.",
       "title": "client-connection.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v1/goal-extension.ts",
+        "fingerprint": "5a73db57951068345ab0457b2abbd56adb0f842b902f9c100e70c55ccdfd32f1",
+        "summary": "Defines the ACP v1 goal control extension and converts prompt or SDK goal messages into shared status snapshots."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "5a73db57951068345ab0457b2abbd56adb0f842b902f9c100e70c55ccdfd32f1",
       "id": "res-8748d94e634ff212046f",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v1/goal-extension.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Defines the ACP v1 goal control extension and converts prompt or SDK goal messages into shared status snapshots.",
       "title": "goal-extension.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v1/model-list-refresh.ts",
+        "fingerprint": "c88d8eb09c67c84d88dfbcb473ef795e0a94ebb7996859224226fd358e485f5f",
+        "summary": "Refreshes the models available to a running v1 session on route changes, deferring the refresh when the session is busy."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "c88d8eb09c67c84d88dfbcb473ef795e0a94ebb7996859224226fd358e485f5f",
       "id": "res-a1668e9bcf46c26c957e",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v1/model-list-refresh.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Refreshes the models available to a running v1 session on route changes, deferring the refresh when the session is busy.",
       "title": "model-list-refresh.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v1/remote-control.ts",
+        "fingerprint": "a8e555c7232b475048ba700e1da23168069365a7d63fac990516bac461fd686e",
+        "summary": "Starts a session\u2019s requested Claude Remote Control connection alongside its v1 query."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "a8e555c7232b475048ba700e1da23168069365a7d63fac990516bac461fd686e",
       "id": "res-64908aec9dd7a74e765c",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v1/remote-control.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Starts a session\u2019s requested Claude Remote Control connection alongside its v1 query.",
       "title": "remote-control.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v1/session-fingerprint.ts",
+        "fingerprint": "904416038e462d1aab1b432981985c5169dffb3fb54739b27aace39de3dfb086",
+        "summary": "Computes a stable fingerprint of v1 session-defining parameters with canonical object key ordering."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "904416038e462d1aab1b432981985c5169dffb3fb54739b27aace39de3dfb086",
       "id": "res-8d9d1e862afe2daa81a3",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v1/session-fingerprint.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Computes a stable fingerprint of v1 session-defining parameters with canonical object key ordering.",
       "title": "session-fingerprint.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v1/session-index.ts",
+        "fingerprint": "48beb66f7f181a4004fa127bb777718ee899d727d43469e4cbc33e72d68456d6",
+        "summary": "Connects the shared AIR session index to ACP v1, including its batch lookup and list subscription methods."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "48beb66f7f181a4004fa127bb777718ee899d727d43469e4cbc33e72d68456d6",
       "id": "res-9fe02eed8617d3e82ff0",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v1/session-index.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Connects the shared AIR session index to ACP v1, including its batch lookup and list subscription methods.",
       "title": "session-index.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v1/session-read.ts",
+        "fingerprint": "93ced5904f32afa8ad9f40fc84b2bafdae9241502044f0e5405bddc5e946363b",
+        "summary": "Handles v1 session reads and holds detached transcript replay updates until the read cursor is validated."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "93ced5904f32afa8ad9f40fc84b2bafdae9241502044f0e5405bddc5e946363b",
       "id": "res-377cdf28087e2af81669",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v1/session-read.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Handles v1 session reads and holds detached transcript replay updates until the read cursor is validated.",
       "title": "session-read.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v1/session-writers.ts",
+        "fingerprint": "3050dcca783b2fc918b65ba5de39c06e98fe54407442c7bbafa33d0fd531c8ac",
+        "summary": "Tracks live session writers and prevents a second process from writing to an already-held Claude session."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "3050dcca783b2fc918b65ba5de39c06e98fe54407442c7bbafa33d0fd531c8ac",
       "id": "res-8f81b4d48ea1aae300e2",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v1/session-writers.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Tracks live session writers and prevents a second process from writing to an already-held Claude session.",
       "title": "session-writers.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v1/steering.ts",
+        "fingerprint": "d70c13feab1cdf1f1285d13fefd40286409fc7f6ebe77af89ea8831a576f8db9",
+        "summary": "Validates ACP v1 steering requests and defines the result returned when the client redirects a running turn."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "d70c13feab1cdf1f1285d13fefd40286409fc7f6ebe77af89ea8831a576f8db9",
       "id": "res-7245b1d8c1bae2ae32d0",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v1/steering.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Validates ACP v1 steering requests and defines the result returned when the client redirects a running turn.",
       "title": "steering.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v1/turn-events.ts",
+        "fingerprint": "462496b069eb44b0e3a9194996a964d9a8b6783e55f38f82c554284866ea2a55",
+        "summary": "Defines v1 turn lifecycle callbacks and shared shapes for stop reasons, outcomes and usage."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "462496b069eb44b0e3a9194996a964d9a8b6783e55f38f82c554284866ea2a55",
       "id": "res-d5f7111a846cffc17213",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v1/turn-events.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Defines v1 turn lifecycle callbacks and shared shapes for stop reasons, outcomes and usage.",
       "title": "turn-events.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/adapter-commands.ts",
+        "fingerprint": "1d463c3653feda77002e135ed75681ff9fab78236ea5aba549d771ad0ea9af73",
+        "summary": "Runs shared adapter-owned slash commands as local v2 turns and aborts a running command on cancellation or closure."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "1d463c3653feda77002e135ed75681ff9fab78236ea5aba549d771ad0ea9af73",
       "id": "res-3b501ec11e02b6f494e8",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/adapter-commands.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Runs shared adapter-owned slash commands as local v2 turns and aborts a running command on cancellation or closure.",
       "title": "adapter-commands.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/agent.ts",
+        "fingerprint": "3530d2e9ff9656b4f280745e7853509d6e4d5de2eaa4fd358eff90b80ee9dcaf",
+        "summary": "Implements the connection-scoped ACP v2 agent directly over Claude Code, with handlers for initialization and session operations."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "3530d2e9ff9656b4f280745e7853509d6e4d5de2eaa4fd358eff90b80ee9dcaf",
       "id": "res-6a026ffe76212aa4bdeb",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/agent.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Implements the connection-scoped ACP v2 agent directly over Claude Code, with handlers for initialization and session operations.",
       "title": "agent.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/air.ts",
+        "fingerprint": "9ac6c885e9799a96db741299b3e2fba2b4df156de55ded0bbd342b9badd46cfd",
+        "summary": "Negotiates JetBrains AIR-specific ACP v2 features from the client\u2019s advertised capabilities."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "9ac6c885e9799a96db741299b3e2fba2b4df156de55ded0bbd342b9badd46cfd",
       "id": "res-eec2c2633bca3e8b014e",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/air.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Negotiates JetBrains AIR-specific ACP v2 features from the client\u2019s advertised capabilities.",
       "title": "air.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/auth.ts",
+        "fingerprint": "0eca674dfd4a06c45169d48f678111a55ba40d28b0ea0132e6dc1e23aea340b5",
+        "summary": "Manages ACP v2 authentication status and provider routing, including model and gateway changes that affect later session starts."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "0eca674dfd4a06c45169d48f678111a55ba40d28b0ea0132e6dc1e23aea340b5",
       "id": "res-e457fba8269f4306f503",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/auth.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Manages ACP v2 authentication status and provider routing, including model and gateway changes that affect later session starts.",
       "title": "auth.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/background.ts",
+        "fingerprint": "14f113eeba42c6f5e550ddab54d6e61f3a7f7b7bd2bdd753de4c7f38c6c8b91b",
+        "summary": "Tracks background work for root and child ACP v2 sessions and includes it when reporting session state."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "14f113eeba42c6f5e550ddab54d6e61f3a7f7b7bd2bdd753de4c7f38c6c8b91b",
       "id": "res-ae0c95b2c188e1e0d33c",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/background.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Tracks background work for root and child ACP v2 sessions and includes it when reporting session state.",
       "title": "background.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/child-config.ts",
+        "fingerprint": "d5823b5284085adbf95d6d453ecb9d06c6fdcae33f7324690da2f30a3c344a82",
+        "summary": "Tracks child-session configuration and buffers subagent hook reports that arrive before the child is announced."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "d5823b5284085adbf95d6d453ecb9d06c6fdcae33f7324690da2f30a3c344a82",
       "id": "res-a472938c7152cafe339e",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/child-config.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Tracks child-session configuration and buffers subagent hook reports that arrive before the child is announced.",
       "title": "child-config.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/commands.ts",
+        "fingerprint": "f3e44330d88db6eeaac8a160f68a327383743d6a036cda813ddc9a475e498eda",
+        "summary": "Builds the ACP v2 slash-command list using shared v1 rules and supplies it during session setup."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "f3e44330d88db6eeaac8a160f68a327383743d6a036cda813ddc9a475e498eda",
       "id": "res-b11048fe862798423001",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/commands.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Builds the ACP v2 slash-command list using shared v1 rules and supplies it during session setup.",
       "title": "commands.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/config.ts",
+        "fingerprint": "719453a1d424a20b3047322a3663ff5044cfc8765c2a9a12001d64441e2e6c4c",
+        "summary": "Exposes ACP v2 session settings such as model, effort and Fast mode using shared rules, applying changes in order."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "719453a1d424a20b3047322a3663ff5044cfc8765c2a9a12001d64441e2e6c4c",
       "id": "res-be94db5ddeb1ff9a36d9",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/config.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Exposes ACP v2 session settings such as model, effort and Fast mode using shared rules, applying changes in order.",
       "title": "config.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/elicitation.ts",
+        "fingerprint": "00153ca38797284de72b8c4f2a5a2cde9eeef65c38a7a3a8e4085a667ac7cd09",
+        "summary": "Translates Claude\u2019s non-permission user input requests into ACP v2 elicitations and tracks them while awaiting replies."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "00153ca38797284de72b8c4f2a5a2cde9eeef65c38a7a3a8e4085a667ac7cd09",
       "id": "res-c7f9896785c1eabca31c",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/elicitation.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Translates Claude\u2019s non-permission user input requests into ACP v2 elicitations and tracks them while awaiting replies.",
       "title": "elicitation.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/file-changes.ts",
+        "fingerprint": "27e016a01bfcbbb5a674be2592649f4ec95cf5efa5d5e38da6b2b6242b8ef6f4",
+        "summary": "Tracks per-turn file changes for the report sent to JetBrains AIR by an ACP v2 session."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "27e016a01bfcbbb5a674be2592649f4ec95cf5efa5d5e38da6b2b6242b8ef6f4",
       "id": "res-fdd1e0e593e68b5e1028",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/file-changes.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Tracks per-turn file changes for the report sent to JetBrains AIR by an ACP v2 session.",
       "title": "file-changes.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/file-preview.ts",
+        "fingerprint": "4be0f95720d112641f5f2e3f1a2f7de73cba4dc678df881c4f7b178bd1c13eec",
+        "summary": "Builds a pre-tool hook to preview an Edit or Write patch before the actual file change is applied."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "4be0f95720d112641f5f2e3f1a2f7de73cba4dc678df881c4f7b178bd1c13eec",
       "id": "res-f7aacfa06a9f1cdc05a1",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/file-preview.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Builds a pre-tool hook to preview an Edit or Write patch before the actual file change is applied.",
       "title": "file-preview.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/initialize.ts",
+        "fingerprint": "dc242a21f30b4a846c32fe5be08c168f89a1b37357692893d8a4c71b6d5d3b90",
+        "summary": "Declares ACP v2 initialization capabilities and converts authentication method records into the v2 format."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "dc242a21f30b4a846c32fe5be08c168f89a1b37357692893d8a4c71b6d5d3b90",
       "id": "res-57fab3de6aeef6820704",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/initialize.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Declares ACP v2 initialization capabilities and converts authentication method records into the v2 format.",
       "title": "initialize.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/outcome.ts",
+        "fingerprint": "997095c0b242d97bd2da7cb2050ca6ac398a014bd71bd14133737edca3f0abbe",
+        "summary": "Builds idle outcomes from Claude turn results, including stop reason, token usage and quota metadata where present."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "997095c0b242d97bd2da7cb2050ca6ac398a014bd71bd14133737edca3f0abbe",
       "id": "res-d48a4645849122e0ec2a",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/outcome.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Builds idle outcomes from Claude turn results, including stop reason, token usage and quota metadata where present.",
       "title": "outcome.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/permissions.ts",
+        "fingerprint": "eb4c9043fc87b5289e23f36da4bcdd1e6487a0902fa98e0af70c95ee55861cd2",
+        "summary": "Translates Claude tool permission checks into ACP v2 requests using shared validation and rejects calls from cancelled work."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "eb4c9043fc87b5289e23f36da4bcdd1e6487a0902fa98e0af70c95ee55861cd2",
       "id": "res-42af4a1830a03ca6e50e",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/permissions.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Translates Claude tool permission checks into ACP v2 requests using shared validation and rejects calls from cancelled work.",
       "title": "permissions.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/prompt-keys.ts",
+        "fingerprint": "93ff4f87e64364192a4d36374349262b4f6131b0a5a9f4811f28a844f66b692e",
+        "summary": "Tracks ACP v2 prompt idempotency keys so a retried request can be reconciled with the earlier attempt."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "93ff4f87e64364192a4d36374349262b4f6131b0a5a9f4811f28a844f66b692e",
       "id": "res-f66139abe39c5fbad2f9",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/prompt-keys.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Tracks ACP v2 prompt idempotency keys so a retried request can be reconciled with the earlier attempt.",
       "title": "prompt-keys.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/prompt.ts",
+        "fingerprint": "b475c048c7d25fd695e2c1b1e6efaa9cc4bb6ba6ef00bbde7d1e11f5ff162b7e",
+        "summary": "Converts ACP v2 prompt requests and content blocks to the form consumed by the shared v1 prompt handling."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "b475c048c7d25fd695e2c1b1e6efaa9cc4bb6ba6ef00bbde7d1e11f5ff162b7e",
       "id": "res-69b2f1a21da8a2eee6fc",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/prompt.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Converts ACP v2 prompt requests and content blocks to the form consumed by the shared v1 prompt handling.",
       "title": "prompt.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/replay-hold.ts",
+        "fingerprint": "26dcf5bb2a1d02908033e8d5c8c465d7e099ffe8a7382f917d64e11c1e9dfb3e",
+        "summary": "Buffers live session updates during a resumed transcript replay so history is delivered before the held live output."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "26dcf5bb2a1d02908033e8d5c8c465d7e099ffe8a7382f917d64e11c1e9dfb3e",
       "id": "res-43562a486d8f9e38b6c5",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/replay-hold.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Buffers live session updates during a resumed transcript replay so history is delivered before the held live output.",
       "title": "replay-hold.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/reports.ts",
+        "fingerprint": "2901243ea97d6e430e08be89721e53ab6f202b0ded796c297739b12f1f59387e",
+        "summary": "Assembles non-output session reports and connects hooks such as post-compaction summaries to those reports."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "2901243ea97d6e430e08be89721e53ab6f202b0ded796c297739b12f1f59387e",
       "id": "res-fed74d36426c5fcbe20a",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/reports.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Assembles non-output session reports and connects hooks such as post-compaction summaries to those reports.",
       "title": "reports.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/restarts.ts",
+        "fingerprint": "79b4121aba29705076b349e3761af7e4d8fa22c017e3e269a2e588d883413735",
+        "summary": "Coordinates replacing a v2 session query for routing or session changes while preserving the old query if the new one fails to start."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "79b4121aba29705076b349e3761af7e4d8fa22c017e3e269a2e588d883413735",
       "id": "res-354e1ba10766a5fc0e5a",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/restarts.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Coordinates replacing a v2 session query for routing or session changes while preserving the old query if the new one fails to start.",
       "title": "restarts.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/session-index.ts",
+        "fingerprint": "76a8b66452da151b8efcce62a4ba2e385899107f441de9861557cf3d4879d57f",
+        "summary": "Adapts the shared AIR session index to the ACP v2 connection lifecycle."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "76a8b66452da151b8efcce62a4ba2e385899107f441de9861557cf3d4879d57f",
       "id": "res-23120e21083d868b07c7",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/session-index.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Adapts the shared AIR session index to the ACP v2 connection lifecycle.",
       "title": "session-index.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/session-read.ts",
+        "fingerprint": "a08ab266eb3f9f89ab6dbaca5d2609628869be9344256e76809c35606ae8df76",
+        "summary": "Renders a stored v2 session history without including the connection\u2019s live tool calls or child sessions."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "a08ab266eb3f9f89ab6dbaca5d2609628869be9344256e76809c35606ae8df76",
       "id": "res-0773d87cea638f809218",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/session-read.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Renders a stored v2 session history without including the connection\u2019s live tool calls or child sessions.",
       "title": "session-read.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/session-requests.ts",
+        "fingerprint": "faf707cbf12c47fe7d11a3df22f25e26dde40882a8df08463eaf9ab227477f58",
+        "summary": "Translates ACP v2 session setup, fork and configuration requests into the forms expected by shared v1 helpers."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "faf707cbf12c47fe7d11a3df22f25e26dde40882a8df08463eaf9ab227477f58",
       "id": "res-fae1b1f2036bfd19f1d2",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/session-requests.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Translates ACP v2 session setup, fork and configuration requests into the forms expected by shared v1 helpers.",
       "title": "session-requests.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/session-update.ts",
+        "fingerprint": "4f64ddd0cfec53ece92e7268bb8e0eef69c24a8b5e1acc172f8e8dcd38faa05f",
+        "summary": "Maps the supported v1 session and subagent updates into ACP v2 shapes and explicitly identifies unhandled update kinds."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "4f64ddd0cfec53ece92e7268bb8e0eef69c24a8b5e1acc172f8e8dcd38faa05f",
       "id": "res-9fa92e17dfe66d09993f",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/session-update.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Maps the supported v1 session and subagent updates into ACP v2 shapes and explicitly identifies unhandled update kinds.",
       "title": "session-update.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/session.ts",
+        "fingerprint": "8a644f5e711c7f9d515860fa0d1d69341641744de765cf368c2b1135fd43b8f7",
+        "summary": "Runs one ACP v2 session over a Claude Code query, accepting prompts, steering active work and emitting output and session state."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "8a644f5e711c7f9d515860fa0d1d69341641744de765cf368c2b1135fd43b8f7",
       "id": "res-17dddf9dbd666ae58c8e",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/session.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Runs one ACP v2 session over a Claude Code query, accepting prompts, steering active work and emitting output and session state.",
       "title": "session.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/setup.ts",
+        "fingerprint": "bd85342dd2fb154b2787c8914e7b98e2f454ab28c08613fa09b3e2d234408f22",
+        "summary": "Builds session query parameters, hooks and model choices from setup settings using the shared v1 rules."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "bd85342dd2fb154b2787c8914e7b98e2f454ab28c08613fa09b3e2d234408f22",
       "id": "res-0b5a41ad922ba6190085",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/setup.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Builds session query parameters, hooks and model choices from setup settings using the shared v1 rules.",
       "title": "setup.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/stopped-work.ts",
+        "fingerprint": "671d4042f9e01d6831fe6f60868a268044cdaab3446bfc62d198740528b60427",
+        "summary": "Tracks prompts and tool calls abandoned by ACP v2 cancellation so their late results are not treated as active work."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "671d4042f9e01d6831fe6f60868a268044cdaab3446bfc62d198740528b60427",
       "id": "res-8bbded1a60ebb558e4db",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/stopped-work.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Tracks prompts and tool calls abandoned by ACP v2 cancellation so their late results are not treated as active work.",
       "title": "stopped-work.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/stream.ts",
+        "fingerprint": "1d07fa37603b445b5172bc807ba4fd54e0625f30ec80e0063a76531ca9c376cf",
+        "summary": "Projects live and replayed Claude Code output into ACP v2 session updates, including tool calls and associated display information."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "1d07fa37603b445b5172bc807ba4fd54e0625f30ec80e0063a76531ca9c376cf",
       "id": "res-84739835cff01d22f99c",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/stream.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Projects live and replayed Claude Code output into ACP v2 session updates, including tool calls and associated display information.",
       "title": "stream.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/subagent-replay.ts",
+        "fingerprint": "430f879c8fed833d9d55f4f764e6d82740c601b53f1237adec7f88daf0c01045",
+        "summary": "Reconstructs child-session history during root replay and emits historical and current child state in the required order."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "430f879c8fed833d9d55f4f764e6d82740c601b53f1237adec7f88daf0c01045",
       "id": "res-c1fbc699c5b8c615094d",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/subagent-replay.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Reconstructs child-session history during root replay and emits historical and current child state in the required order.",
       "title": "subagent-replay.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/subscription-guard.ts",
+        "fingerprint": "98f6f55696a23d31a6e6820815cd2241b69b29ddc5da82bb755b80a38e48a018",
+        "summary": "Applies the shared Claude subscription access policy to ACP v2 and distinguishes adapter-owned commands from Claude requests."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "98f6f55696a23d31a6e6820815cd2241b69b29ddc5da82bb755b80a38e48a018",
       "id": "res-675990d7b87cff20bd12",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/subscription-guard.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Applies the shared Claude subscription access policy to ACP v2 and distinguishes adapter-owned commands from Claude requests.",
       "title": "subscription-guard.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/tasks.ts",
+        "fingerprint": "98279d663cc50fc3be8bb364464d0773b9cfcd0b93be31cb093342018b49b9df",
+        "summary": "Tracks Claude background and subagent tasks and maps task lifecycle and input requests onto ACP v2 session updates."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "98279d663cc50fc3be8bb364464d0773b9cfcd0b93be31cb093342018b49b9df",
       "id": "res-28cbfa0cda43bb72e4d7",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/tasks.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Tracks Claude background and subagent tasks and maps task lifecycle and input requests onto ACP v2 session updates.",
       "title": "tasks.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/terminal.ts",
+        "fingerprint": "22a99b3e78558b06b34705b127e9982efe22bc519846c8de354e7270cab60e2f",
+        "summary": "Converts shared command terminal metadata into ACP v2 display terminal updates for tool calls."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "22a99b3e78558b06b34705b127e9982efe22bc519846c8de354e7270cab60e2f",
       "id": "res-7dba7bdf1c4bb04b47bf",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/terminal.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Converts shared command terminal metadata into ACP v2 display terminal updates for tool calls.",
       "title": "terminal.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/tool-call-meta.ts",
+        "fingerprint": "4cdc13513edaaf47a73bafa4ce3ce638146af3f5f08b0a05e501a547e0eead7b",
+        "summary": "Tracks tool-call metadata already sent to each ACP v2 client so updates respect how that client merges metadata."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "4cdc13513edaaf47a73bafa4ce3ce638146af3f5f08b0a05e501a547e0eead7b",
       "id": "res-9fbd36b1e93dd8ca3910",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/tool-call-meta.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Tracks tool-call metadata already sent to each ACP v2 client so updates respect how that client merges metadata.",
       "title": "tool-call-meta.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/tool-call.ts",
+        "fingerprint": "2b5d73c74270a78020a73458f8b59adf350f482d1a901a50788a58cdb514216b",
+        "summary": "Converts shared v1 tool-call reports into ACP v2 updates, combining them with file-diff information generated for v2."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "2b5d73c74270a78020a73458f8b59adf350f482d1a901a50788a58cdb514216b",
       "id": "res-3ca883a03c7fd69ac6d7",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/tool-call.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Converts shared v1 tool-call reports into ACP v2 updates, combining them with file-diff information generated for v2.",
       "title": "tool-call.ts"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/v2/update-translator.ts",
+        "fingerprint": "269a0de8384cec337c1a03ff9940381bcc95545f5435fc236602225b844e034c",
+        "summary": "Translates shared SDK-derived v1 updates into ACP v2 events and handles replay-related message clearing."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "269a0de8384cec337c1a03ff9940381bcc95545f5435fc236602225b844e034c",
       "id": "res-284aed07684ea809b660",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/v2/update-translator.ts",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Translates shared SDK-derived v1 updates into ACP v2 events and handles replay-related message clearing.",
       "title": "update-translator.ts"
     }
   ],

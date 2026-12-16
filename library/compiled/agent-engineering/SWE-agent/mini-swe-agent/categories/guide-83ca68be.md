@@ -4,23 +4,19 @@
 
 ## Agent implementations
 
-res-13e64fdc1021ca6f4623 · 1 file · review · structure only
+res-13e64fdc1021ca6f4623 · 1 file · described · enrichment
 
 src/minisweagent/agents/README.md
 
-Description pending.
-
-Review — needs description
+Contrasts the minimal default agent with the interactive agent, which adds human confirmation.
 
 ## Environments
 
-res-c79ce2bb78be5e4c1ab0 · 1 file · review · structure only
+res-c79ce2bb78be5e4c1ab0 · 1 file · described · enrichment
 
 src/minisweagent/environments/README.md
 
-Description pending.
-
-Review — needs description
+Compares local subprocess execution with Docker, Podman, Singularity, and Apptainer environments and points to optional SWE-ReX backends.
 
 ## The minimal AI software engineering agent
 

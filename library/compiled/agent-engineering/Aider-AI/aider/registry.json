@@ -27,28 +27,38 @@
       "title": "Change directory into your codebase"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "aider/",
+        "fingerprint": "14bb9034959ef8c89a0d9daf977b69aeefb99f7fefa4e93e8297ff0be2af5244",
+        "summary": "Contains the retained Aider repository-map implementation and supporting diagnostic dump code."
+      },
       "file_kinds": {
         "code": 2
       },
       "files": 2,
       "fingerprint": "14bb9034959ef8c89a0d9daf977b69aeefb99f7fefa4e93e8297ff0be2af5244",
       "id": "res-76f8f07d9c62418fa2fe",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "support-set",
       "path": "aider/",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Contains the retained Aider repository-map implementation and supporting diagnostic dump code.",
       "title": "aider"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "c1f813b29a305e61fb80e621b74e507eaa4bb9253f3e719e86fa84ff6e1468a7",
+        "summary": "The README links to Aider\u2019s canonical source repository."
+      },
       "files": 0,
       "fingerprint": "c1f813b29a305e61fb80e621b74e507eaa4bb9253f3e719e86fa84ff6e1468a7",
       "id": "ref-27b0817e8f7295c2725c",
@@ -64,7 +74,7 @@
         "upstream": "https://github.com/Aider-AI/aider"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README links to Aider\u2019s canonical source repository.",
       "title": "https://github.com/Aider-AI/aider"
     }
   ],

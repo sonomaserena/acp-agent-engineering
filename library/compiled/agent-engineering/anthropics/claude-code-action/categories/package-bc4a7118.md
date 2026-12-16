@@ -4,11 +4,9 @@
 
 ## @anthropic-ai/claude-code-action
 
-res-7ae45ad102eab3b6d7e7 · 3 files · review · structure only
+res-7ae45ad102eab3b6d7e7 · 3 files · described · enrichment
 
 package.json
 
-Description pending.
-
-Review — needs description
+Defines the GitHub Action package's dependencies, build scripts and project metadata.
 

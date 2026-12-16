@@ -1,1 +1,20 @@
-{}
+{
+  "res-63160f9f2d9d2348de8f": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/assertions/equals.ts",
+    "fingerprint": "b211198c6b6564b7f9e84aa31b1c97f51b1c62b36e2c790e145930aacfe16953",
+    "summary": "Compares evaluated output with an expected value via normalized string matching or deep JSON equality, respecting inverse assertions."
+  },
+  "res-8a67408c80c7608297ee": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/assertions/regex.ts",
+    "fingerprint": "4b1a8a87c29aa60dee84911f3803f640a87f09664f195d506c35f9b56609ac59",
+    "summary": "Tests output against a regular expression, supports inverse matching, and reports invalid patterns as grading failures."
+  },
+  "res-c62f32f8582a9f759dc1": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/assertions/index.ts",
+    "fingerprint": "5a8234fc5d1cff94fd3cc45f65a22a72370886cf93eb4061a1278ecd37f07018",
+    "summary": "Dispatches evaluation assertions and provides shared helpers for inverse assertions, trace requirements, and metric rendering."
+  }
+}

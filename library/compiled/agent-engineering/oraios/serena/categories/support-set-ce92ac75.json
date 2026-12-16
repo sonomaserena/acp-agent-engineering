@@ -3,16 +3,16 @@
     "collection": null,
     "id": "res-c14cecec97312ad116ef",
     "path": "./",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Contains the rights-scoped SolidLSP Python implementation and original license notices, not the full Serena application.",
     "title": "Repository support"
   },
   {
     "collection": null,
     "id": "res-8cc8efcd03db8ed66867",
     "path": "LICENSES/",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Preserves the upstream MIT and GPL license texts as notices; this snapshot's retained SolidLSP implementation is MIT-licensed.",
     "title": "LICENSES"
   }
 ]

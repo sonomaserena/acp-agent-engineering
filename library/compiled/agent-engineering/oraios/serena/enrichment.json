@@ -1,1 +1,50 @@
-{}
+{
+  "res-011f89abfcba517dc495": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/solidlsp/initialize_params.py",
+    "fingerprint": "e52498f54793bc3e7671f1a540cd61685b75b043da700c4ace10a19551e3cf69",
+    "summary": "Builds language server initialization parameters from base options and accumulated updates."
+  },
+  "res-418971dadeeac2f6d46b": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/solidlsp/dependency_provider.py",
+    "fingerprint": "86dade5a2df162fd11dc1355a32a70641215a431dd93d74d15c7a825632ed53e",
+    "summary": "Defines the interface language integrations use to supply launch commands, launch environments and dependency setup."
+  },
+  "res-559ca67d45d94ba22f52": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/solidlsp/ls_process.py",
+    "fingerprint": "722764bcc2ab4ee66c3131e26157811d60dc4671541e1a3f9d67b7621eba0615",
+    "summary": "Handles language server process communication, including JSON-RPC request and response handling and content-change errors."
+  },
+  "res-7db72b09b78805bc7c55": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/solidlsp/ls.py",
+    "fingerprint": "7d3a808c43161787df6f071a78c050fc0e775937d5790862fd31cb3b90ce12a8",
+    "summary": "Maintains language server and open-file state and coordinates workspace requests such as symbol and reference lookup."
+  },
+  "res-8cc8efcd03db8ed66867": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "LICENSES/",
+    "fingerprint": "06222e0e70a0b82b3cbb42e5d419f233f37fbfd177afc114d289adffb64c3432",
+    "summary": "Preserves the upstream MIT and GPL license texts as notices; this snapshot's retained SolidLSP implementation is MIT-licensed."
+  },
+  "res-8d331dfe85aeca585697": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/solidlsp/__init__.py",
+    "fingerprint": "57cb86ecd2a38d90f831ea7d3a89c71f658ece464e1a3052871720c31dab1514",
+    "summary": "Provides the SolidLSP package initializer for the Python language server integration."
+  },
+  "res-c14cecec97312ad116ef": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "./",
+    "fingerprint": "ebe0bdaef39e8ca4ee07cb6ec534eaf494626e1f346136ed6486ff39269680f9",
+    "summary": "Contains the rights-scoped SolidLSP Python implementation and original license notices, not the full Serena application."
+  },
+  "res-de23e19da108412e245f": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/solidlsp/ls_request.py",
+    "fingerprint": "62de1066c246674fee3b96e862206f7cb15fca4506cff13560668ac39c77268f",
+    "summary": "Wraps typed language server requests such as definition, implementation and reference queries."
+  }
+}

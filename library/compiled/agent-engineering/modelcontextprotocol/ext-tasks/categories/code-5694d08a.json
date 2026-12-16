@@ -3,336 +3,336 @@
     "collection": null,
     "id": "res-a0004aa6cebbaff10766",
     "path": ".vitepress/",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Contains the VitePress site configuration used to build the extension documentation.",
     "title": ".vitepress"
   },
   {
     "collection": null,
     "id": "res-2a6ca870c269246fde5c",
     "path": "packages/ext-tasks/scripts/check-exports.mjs",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Checks the package export surface by packing it and exercising the resulting package with temporary consumers.",
     "title": "check-exports.mjs"
   },
   {
     "collection": null,
     "id": "res-73bfcbe5056d8ba8e67f",
     "path": "packages/ext-tasks/scripts/check-peer-range.mjs",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Checks the published peer compatibility claim against a specified version of the MCP client SDK.",
     "title": "check-peer-range.mjs"
   },
   {
     "collection": null,
     "id": "res-f34a13f62f09f74365e4",
     "path": "packages/ext-tasks/src/client/api.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines the tasks client API's public errors, tool declarations, and application input contracts.",
     "title": "api.ts"
   },
   {
     "collection": null,
     "id": "res-1a0749b4f9ce6c535a9a",
     "path": "packages/ext-tasks/src/client/client-adapter.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests the SDK adapter's RPC framing, request options, error propagation, and handling of input and cancellation.",
     "title": "client-adapter.test.ts"
   },
   {
     "collection": null,
     "id": "res-1d52d85e29eec4084264",
     "path": "packages/ext-tasks/src/client/declarations-capabilities.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests initial tool discovery and refresh, including pagination, duplicate declarations, stale results, and cleanup.",
     "title": "declarations-capabilities.test.ts"
   },
   {
     "collection": null,
     "id": "res-0d66548d423c7d9ecfc7",
     "path": "packages/ext-tasks/src/client/execution.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements execution state and result decoding for immediate and task-backed calls, including bounded polling intervals.",
     "title": "execution.ts"
   },
   {
     "collection": null,
     "id": "res-c257a0730a41a0e82e57",
     "path": "packages/ext-tasks/src/client/immediate-session-basics.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests immediate execution result caching, metadata, call options, codecs, and pre-dispatch option validation.",
     "title": "immediate-session-basics.test.ts"
   },
   {
     "collection": null,
     "id": "res-e76c1b1c77f0b8fa0542",
     "path": "packages/ext-tasks/src/client/index.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Re-exports the supported client API, execution types, input handler, SDK adapter, and session helpers.",
     "title": "index.ts"
   },
   {
     "collection": null,
     "id": "res-1a57e381afd949715f0e",
     "path": "packages/ext-tasks/src/client/input-routing.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Projects incoming server requests into application input requests and resolves which execution context receives them.",
     "title": "input-routing.ts"
   },
   {
     "collection": null,
     "id": "res-9c11290e3f56d39a5a42",
     "path": "packages/ext-tasks/src/client/internal.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Normalizes protocol-specific tasks, tools, and capabilities into the client-facing types.",
     "title": "internal.ts"
   },
   {
     "collection": null,
     "id": "res-60cf4ca067c22d031c7e",
     "path": "packages/ext-tasks/src/client/port.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines the connected session dispatch contract and helpers for cancellation, errors, parsing, and retries.",
     "title": "port.ts"
   },
   {
     "collection": null,
     "id": "res-6d95f4aea5fd3aee14cd",
     "path": "packages/ext-tasks/src/client/protocol-matrix.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Checks that equivalent protocol paths normalize to the same state, projection, and terminal event.",
     "title": "protocol-matrix.test.ts"
   },
   {
     "collection": null,
     "id": "res-c312a6dbc848afdb4324",
     "path": "packages/ext-tasks/src/client/request-input-continuation.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests input continuations, verifying request context survives and repeated non-advancing rounds fail.",
     "title": "request-input-continuation.test.ts"
   },
   {
     "collection": null,
     "id": "res-48c8d8de20a79092c9e5",
     "path": "packages/ext-tasks/src/client/sdk-client-adapter.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Adapts the MCP SDK client to the tasks session port, including the raw dispatch and framing required by V2.",
     "title": "sdk-client-adapter.ts"
   },
   {
     "collection": null,
     "id": "res-9c5a831ff631e1c19a3a",
     "path": "packages/ext-tasks/src/client/session-facade.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests the session facade across immediate calls, task inventory, cancellation, and close behavior.",
     "title": "session-facade.test.ts"
   },
   {
     "collection": null,
     "id": "res-25c1660104525b953070",
     "path": "packages/ext-tasks/src/client/session.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Constructs task-capable session facades over connected MCP ports, including owned-session handling.",
     "title": "session.ts"
   },
   {
     "collection": null,
     "id": "res-5940be8b0c72f494899a",
     "path": "packages/ext-tasks/src/client/task-controller.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests standalone task operations across both protocol generations, with coverage for codecs and unsupported requests.",
     "title": "task-controller.test.ts"
   },
   {
     "collection": null,
     "id": "res-551c5b9b15437e4d4e3f",
     "path": "packages/ext-tasks/src/client/task-controller.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Creates a task controller that dispatches task observation, result, cancellation, and supported input updates.",
     "title": "task-controller.ts"
   },
   {
     "collection": null,
     "id": "res-0fb72eb73f66898ec598",
     "path": "packages/ext-tasks/src/client/task-lifecycle-races.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests cancellation and close races, update ownership, listener cleanup, and polling timer bounds.",
     "title": "task-lifecycle-races.test.ts"
   },
   {
     "collection": null,
     "id": "res-3f9358e24ee7fef6f42f",
     "path": "packages/ext-tasks/src/client/task-protocol-v1.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements V1 task execution over the V1 status and result operations.",
     "title": "task-protocol-v1.ts"
   },
   {
     "collection": null,
     "id": "res-20cf08a3fc51183b452e",
     "path": "packages/ext-tasks/src/client/task-protocol-v2.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements V2 execution, including terminal result resolution and projection of task input requests and response schemas.",
     "title": "task-protocol-v2.ts"
   },
   {
     "collection": null,
     "id": "res-abb444df27db510ca50b",
     "path": "packages/ext-tasks/src/client/task-resumption.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests task reference serialization, ownership transfer, and resumption across both protocol generations.",
     "title": "task-resumption.test.ts"
   },
   {
     "collection": null,
     "id": "res-62c1cff44f2f97988ab2",
     "path": "packages/ext-tasks/src/client/tool-declarations.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Manages tool declaration discovery and refresh for clients that do not supply their own provider.",
     "title": "tool-declarations.ts"
   },
   {
     "collection": null,
     "id": "res-79dea0bbccb072934ce1",
     "path": "packages/ext-tasks/src/client/v1-input-task.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests V1 task negotiation and routing of ordinary and task-related input, including ambiguous correlation and cleanup.",
     "title": "v1-input-task.test.ts"
   },
   {
     "collection": null,
     "id": "res-84028c08c2c83070551f",
     "path": "packages/ext-tasks/src/client/v2-input-task.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests V2 task completion and keyed input handling, including duplicate keys and terminal-notification cancellation.",
     "title": "v2-input-task.test.ts"
   },
   {
     "collection": null,
     "id": "res-e57befdec15d1bb3cdc6",
     "path": "packages/ext-tasks/src/core/index.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests JSON compatibility and normalization, synchronous schema adaptation, and task identifier branding.",
     "title": "index.test.ts"
   },
   {
     "collection": null,
     "id": "res-19b226d616267f505bc2",
     "path": "packages/ext-tasks/src/core/index.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines core JSON value handling, task identifiers, protocol generations, and runtime codec interfaces.",
     "title": "index.ts"
   },
   {
     "collection": null,
     "id": "res-165266d003458eb2fd90",
     "path": "packages/ext-tasks/src/core/v1/index.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests V1 protocol schemas and negotiation, including exact RPC literals, tool content, and capability rules.",
     "title": "index.test.ts"
   },
   {
     "collection": null,
     "id": "res-9f2d73a51398fae77b8f",
     "path": "packages/ext-tasks/src/core/v1/index.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Exports the V1 protocol schemas and negotiation helpers as a single entry point.",
     "title": "index.ts"
   },
   {
     "collection": null,
     "id": "res-ae8f2c7fb0953bcfc8ac",
     "path": "packages/ext-tasks/src/core/v1/negotiation.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Detects V1 capability support and decides when to augment a tool call with task metadata.",
     "title": "negotiation.ts"
   },
   {
     "collection": null,
     "id": "res-c44fe7bc310d82034670",
     "path": "packages/ext-tasks/src/core/v1/schemas.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines runtime schemas and TypeScript types for V1 task statuses, metadata, and RPC messages.",
     "title": "schemas.ts"
   },
   {
     "collection": null,
     "id": "res-3efd88b948905c1834eb",
     "path": "packages/ext-tasks/src/core/v2/index.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests V2 runtime validation for tasks, status-specific details, keyed inputs, RPC errors, and open tool objects.",
     "title": "index.test.ts"
   },
   {
     "collection": null,
     "id": "res-053cd00d18abd1b77faf",
     "path": "packages/ext-tasks/src/core/v2/index.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Provides the V2 module entry point for protocol schemas and integration helpers.",
     "title": "index.ts"
   },
   {
     "collection": null,
     "id": "res-42973f3021747ac566ce",
     "path": "packages/ext-tasks/src/core/v2/integration.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Identifies extension capabilities and validates V2 task envelopes and task-specific tool call results.",
     "title": "integration.ts"
   },
   {
     "collection": null,
     "id": "res-19568a417e8453115a9d",
     "path": "packages/ext-tasks/src/core/v2/schemas.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines V2 extension identifiers, schemas, and inferred types for tools, task data, and protocol results.",
     "title": "schemas.ts"
   },
   {
     "collection": null,
     "id": "res-6dca6e5e7f17821a8e9f",
     "path": "packages/ext-tasks/src/receiver/index.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements the receiving side of task-augmented calls with configurable retention and callback handling.",
     "title": "index.ts"
   },
   {
     "collection": null,
     "id": "res-79275a6d41c294c51fe1",
     "path": "packages/ext-tasks/src/receiver/receiver.test.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests receiver allocation, option validation, TTL expiry, supported methods, and waiting for task results.",
     "title": "receiver.test.ts"
   },
   {
     "collection": null,
     "id": "res-081af5474f301a88b042",
     "path": "schema/",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Holds the draft and versioned snapshots of the extension protocol schemas.",
     "title": "schema"
   },
   {
     "collection": null,
     "id": "res-c5ca5d6bf2123aae3877",
     "path": "scripts/fetch-spec-schema.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Vendors the canonical draft MCP JSON Schema with the upstream commit recorded for deterministic generation.",
     "title": "fetch-spec-schema.ts"
   },
   {
     "collection": null,
     "id": "res-22515702691f5358f2a5",
     "path": "scripts/generate-schemas.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Generates Zod schemas from TypeScript definitions and resolves references through the vendored canonical schema.",
     "title": "generate-schemas.ts"
   },
   {
     "collection": null,
     "id": "res-f0297859dd12f076b4da",
     "path": "scripts/snapshot-schema.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Copies the draft schema artifacts into a named versioned snapshot.",
     "title": "snapshot-schema.ts"
   }
 ]

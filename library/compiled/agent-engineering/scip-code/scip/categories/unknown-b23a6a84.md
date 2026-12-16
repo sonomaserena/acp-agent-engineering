@@ -4,11 +4,11 @@
 
 ## scip.proto
 
-res-1560f8e662487c02eec7 · 1 file · review · structure only
+res-1560f8e662487c02eec7 · 1 file · review · enrichment
 
 scip.proto
 
-Description pending.
+Defines the SCIP protobuf wire format for source-code indexes, documents, symbols, occurrences, and relationships.
 
-Review — needs description, unclassified file format
+Review — unclassified file format
 

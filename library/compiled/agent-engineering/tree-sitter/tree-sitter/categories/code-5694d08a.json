@@ -3,16 +3,16 @@
     "collection": null,
     "id": "res-8f4fe2729d881ad860c9",
     "path": "lib/",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Contains the Tree-sitter C runtime, public headers, native implementation, and license.",
     "title": "lib"
   },
   {
     "collection": null,
     "id": "res-cfcaac4236741ab3da24",
     "path": "lib/src/query.c",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements native syntax-tree query parsing, analysis, and cursor execution with progress handling.",
     "title": "query.c"
   }
 ]

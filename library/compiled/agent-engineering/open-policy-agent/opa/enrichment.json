@@ -1,1 +1,8 @@
-{}
+{
+  "res-dbb43f85605b6c9aa21d": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "v1/",
+    "fingerprint": "9075d8a2bbe4e5f26c70268cd1d5ef952d47ddd82e4dad3e66bd9f937a27ecac",
+    "summary": "Contains the selected version-one Go APIs for policy syntax, Rego evaluation, and storage contracts."
+  }
+}

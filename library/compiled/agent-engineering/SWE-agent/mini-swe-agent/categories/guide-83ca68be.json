@@ -11,16 +11,16 @@
     "collection": null,
     "id": "res-13e64fdc1021ca6f4623",
     "path": "src/minisweagent/agents/README.md",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Contrasts the minimal default agent with the interactive agent, which adds human confirmation.",
     "title": "Agent implementations"
   },
   {
     "collection": null,
     "id": "res-c79ce2bb78be5e4c1ab0",
     "path": "src/minisweagent/environments/README.md",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Compares local subprocess execution with Docker, Podman, Singularity, and Apptainer environments and points to optional SWE-ReX backends.",
     "title": "Environments"
   }
 ]

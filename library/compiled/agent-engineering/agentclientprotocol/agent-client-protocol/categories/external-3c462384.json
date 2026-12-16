@@ -4,7 +4,7 @@
     "id": "ref-8753727d08089f9c0a6f",
     "path": "https://github.com/agentclientprotocol/java-sdk",
     "status": "review",
-    "summary": "",
+    "summary": "The README lists the Java implementation and links to its examples.",
     "title": "https://github.com/agentclientprotocol/java-sdk"
   },
   {
@@ -12,7 +12,7 @@
     "id": "ref-e89a22ddb0ee8e3da1c8",
     "path": "https://github.com/agentclientprotocol/kotlin-sdk",
     "status": "review",
-    "summary": "",
+    "summary": "The README lists a Kotlin implementation with JVM support and points to its client sample.",
     "title": "https://github.com/agentclientprotocol/kotlin-sdk"
   },
   {
@@ -20,7 +20,7 @@
     "id": "ref-a93f3e40146aeefe98a9",
     "path": "https://github.com/agentclientprotocol/python-sdk",
     "status": "review",
-    "summary": "",
+    "summary": "The README lists the Python implementation and links to its examples.",
     "title": "https://github.com/agentclientprotocol/python-sdk"
   }
 ]

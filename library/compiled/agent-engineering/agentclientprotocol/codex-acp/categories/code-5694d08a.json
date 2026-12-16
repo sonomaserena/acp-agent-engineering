@@ -3,168 +3,168 @@
     "collection": null,
     "id": "res-394059c43993a34ec7a8",
     "path": "src/agent-message-text/AgentMessageText.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Provides streaming and whole-message rendering that combines Codex heartbeat filtering with file-citation formatting.",
     "title": "AgentMessageText.ts"
   },
   {
     "collection": null,
     "id": "res-4f392f10542a189531c1",
     "path": "src/agent-message-text/CodexFileCitations.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Parses bounded Codex file-citation directives and renders paths relative to the supplied working context.",
     "title": "CodexFileCitations.ts"
   },
   {
     "collection": null,
     "id": "res-432e8bd695cf39083fc9",
     "path": "src/agent-message-text/CodexHeartbeat.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Filters internal heartbeat blocks from streamed and complete agent text while limiting buffered characters.",
     "title": "CodexHeartbeat.ts"
   },
   {
     "collection": null,
     "id": "res-fa3be8bebcd929423f6c",
     "path": "src/app-server-recovery/AppServerExit.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines app-server exit details and typed availability errors and provides a heuristic for likely out-of-memory exits.",
     "title": "AppServerExit.ts"
   },
   {
     "collection": null,
     "id": "res-d7f29b74c29e8843540a",
     "path": "src/app-server-recovery/AppServerRecovery.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Coordinates recovery after app-server loss, including session recovery and configurable limits.",
     "title": "AppServerRecovery.ts"
   },
   {
     "collection": null,
     "id": "res-10b09567e2ca7127cca5",
     "path": "src/app-server-recovery/CodexAppServerSupervisor.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Supervises the Codex app-server child process and composes startup arguments from the active provider configuration.",
     "title": "CodexAppServerSupervisor.ts"
   },
   {
     "collection": null,
     "id": "res-cbb6a54dd945fd24e310",
     "path": "src/app-server-recovery/ConnectionLoss.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Represents app-server connection loss and provides an abort mechanism for operations waiting on that connection.",
     "title": "ConnectionLoss.ts"
   },
   {
     "collection": null,
     "id": "res-b8f44a39ce68acd0dcf0",
     "path": "src/app-server-recovery/CrashLoopGuard.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks server crashes in a sliding window and calculates when retries can resume for a guarded key.",
     "title": "CrashLoopGuard.ts"
   },
   {
     "collection": null,
     "id": "res-d93e4b32aef4c73b2b4a",
     "path": "src/app-server-recovery/LossAwareConnection.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Wraps ACP client requests so pending permissions and elicitations are cancelled and rejected if the app server disconnects.",
     "title": "LossAwareConnection.ts"
   },
   {
     "collection": null,
     "id": "res-0d34173fab1b8c693aad",
     "path": "src/async-tasks/AcpAsyncTasks.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines ACP-facing types for asynchronous task creation, progress, and state transitions.",
     "title": "AcpAsyncTasks.ts"
   },
   {
     "collection": null,
     "id": "res-554630c74ca238bbd445",
     "path": "src/async-tasks/AsyncTaskExtension.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines the ACP extension method and request-response contract for stopping an asynchronous task.",
     "title": "AsyncTaskExtension.ts"
   },
   {
     "collection": null,
     "id": "res-92662734610317bf1f33",
     "path": "src/async-tasks/BackgroundTerminalApi.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines the app-server protocol types for listing or terminating a thread\u2019s background terminals.",
     "title": "BackgroundTerminalApi.ts"
   },
   {
     "collection": null,
     "id": "res-8fe9007bdb349c550e27",
     "path": "src/async-tasks/CodexBackgroundTasks.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks Codex background terminals and maps observed changes to ACP asynchronous-task events.",
     "title": "CodexBackgroundTasks.ts"
   },
   {
     "collection": null,
     "id": "res-ed34abc3b610da3bfda2",
     "path": "src/permissions/CodexApprovalHandler.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements the adapter\u2019s entry point for converting Codex approval requests into ACP permission interactions.",
     "title": "CodexApprovalHandler.ts"
   },
   {
     "collection": null,
     "id": "res-40d2cbccd70f6d14820c",
     "path": "src/permissions/command-decision-contract.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Parses the command-approval decisions offered by the server into the adapter\u2019s typed decision contract.",
     "title": "command-decision-contract.ts"
   },
   {
     "collection": null,
     "id": "res-fc318c0df424df8f4959",
     "path": "src/permissions/json.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Normalizes unknown values and object records to JSON-compatible values for permission handling.",
     "title": "json.ts"
   },
   {
     "collection": null,
     "id": "res-ee32c1262abaacd04900",
     "path": "src/permissions/lifecycle.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks permission requests and prompt-scoped lifecycle state, including file-change context.",
     "title": "lifecycle.ts"
   },
   {
     "collection": null,
     "id": "res-17a343e603702552aa37",
     "path": "src/permissions/mcp.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Builds ACP permission requests for MCP elicitations and translates their outcomes back to Codex.",
     "title": "mcp.ts"
   },
   {
     "collection": null,
     "id": "res-53ab132da3471119e0b9",
     "path": "src/permissions/metadata.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines user-facing titles and request metadata for command, network, file, and MCP approvals.",
     "title": "metadata.ts"
   },
   {
     "collection": null,
     "id": "res-c98ebc59aa0558066be1",
     "path": "src/permissions/option-ids.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines stable option identifiers for translating ACP permission selections.",
     "title": "option-ids.ts"
   },
   {
     "collection": null,
     "id": "res-32adb70778048a481a80",
     "path": "src/permissions/options.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Constructs ACP option lists for command approvals, file changes, and permission profiles.",
     "title": "options.ts"
   }
 ]

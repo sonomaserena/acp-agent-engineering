@@ -3,152 +3,152 @@
     "collection": null,
     "id": "res-ea3da29dbd6c55b5496e",
     "path": "packages/mcp/src/context.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines typed keys and request-scoped values for passing an abort signal and contextual data to MCP handlers.",
     "title": "context.ts"
   },
   {
     "collection": null,
     "id": "res-5deaef31cdabad1ece97",
     "path": "packages/mcp/src/index.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Re-exports the package's MCP server, tool, resource, prompt and schema APIs as a single entry point.",
     "title": "index.ts"
   },
   {
     "collection": null,
     "id": "res-f9c92e8669ca77a725ee",
     "path": "packages/mcp/src/prompt.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines a typed MCP prompt declaration pairing argument schemas with a handler that produces prompt messages.",
     "title": "prompt.ts"
   },
   {
     "collection": null,
     "id": "res-1f6021ccca0fdc664ce0",
     "path": "packages/mcp/src/resource.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines constructors and metadata types for both fixed MCP resources and URI-template resources.",
     "title": "resource.ts"
   },
   {
     "collection": null,
     "id": "res-87b2d8449d145a124d73",
     "path": "packages/mcp/src/schema.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Bridges Standard Schema and JSON Schema so the package can infer types and represent or validate MCP inputs.",
     "title": "schema.ts"
   },
   {
     "collection": null,
     "id": "res-6712a8dfb545cac462bf",
     "path": "packages/mcp/src/server.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Builds the MCP server from registered capabilities, handling request dispatch and indexing tool, prompt and resource declarations.",
     "title": "server.ts"
   },
   {
     "collection": null,
     "id": "res-7b7da9670d3dc51ce373",
     "path": "packages/mcp/src/source.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines the source interface through which collections of tools, prompts and resources are passed to the MCP server.",
     "title": "source.ts"
   },
   {
     "collection": null,
     "id": "res-6715dc6c28a3bee0192d",
     "path": "packages/mcp/src/tool.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines typed tool declarations and a ToolError that handlers use to return intentional tool failures.",
     "title": "tool.ts"
   },
   {
     "collection": null,
     "id": "res-ffa8c3c4205ca5772666",
     "path": "src/tools/api-call-result.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Formats direct Cloudflare API responses as MCP results, classifying refusals and attaching scope challenges where relevant.",
     "title": "api-call-result.ts"
   },
   {
     "collection": null,
     "id": "res-192f5b0e7bf8b31abf88",
     "path": "src/tools/docs-search.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Registers a Cloudflare documentation search tool and returns matching documentation chunks for a query.",
     "title": "docs-search.ts"
   },
   {
     "collection": null,
     "id": "res-05d3ebdfce6c78b8b929",
     "path": "src/tools/execute.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements the hosted code-mode execution tool and tracks failures from requests sent through its Cloudflare outbound binding.",
     "title": "execute.ts"
   },
   {
     "collection": null,
     "id": "res-8bd750f2543b0f47a2f1",
     "path": "src/tools/forge-tools.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Builds and registers direct Cloudflare API tools from Forge definitions, including tools used by MCP app views.",
     "title": "forge-tools.ts"
   },
   {
     "collection": null,
     "id": "res-e2e9f2d9f7315b22a8d0",
     "path": "src/tools/network-retry.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Decides whether to resend a request after a network failure, excluding POST, PATCH and writes initiated from MCP app views.",
     "title": "network-retry.ts"
   },
   {
     "collection": null,
     "id": "res-f5f26c1827322a8db759",
     "path": "src/tools/response-body.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Reads API response bodies using bounded buffering and distinguishes JSON from other media types.",
     "title": "response-body.ts"
   },
   {
     "collection": null,
     "id": "res-aa3360856c18601915d6",
     "path": "src/tools/search.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Registers a search tool for locating relevant Cloudflare API operations across the supported products.",
     "title": "search.ts"
   },
   {
     "collection": null,
     "id": "res-909c0c18701c9b6988a0",
     "path": "src/tools/submit-feedback.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Validates feedback submissions and defines the optional endpoint and metadata used to send feedback from the MCP server.",
     "title": "submit-feedback.ts"
   },
   {
     "collection": null,
     "id": "res-b5196980e805041efe76",
     "path": "src/tools/tool-error.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Constructs classified MCP tool errors and explicitly marks requests the server did not send.",
     "title": "tool-error.ts"
   },
   {
     "collection": null,
     "id": "res-56f826950cd4fe7f171f",
     "path": "src/tools/tool-list-response.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Serves a cached direct-tool listing for eligible legacy MCP requests and leaves other requests to normal SDK handling.",
     "title": "tool-list-response.ts"
   },
   {
     "collection": null,
     "id": "res-0cb363d42810a141d29a",
     "path": "src/tools/whoami.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Builds a read-only whoami tool that describes the Cloudflare identity associated with the current connection.",
     "title": "whoami.ts"
   }
 ]
