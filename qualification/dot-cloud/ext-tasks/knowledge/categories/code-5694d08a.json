@@ -1,0 +1,338 @@
+[
+  {
+    "collection": null,
+    "id": "res-a0004aa6cebbaff10766",
+    "path": ".vitepress/",
+    "status": "review",
+    "summary": "",
+    "title": ".vitepress"
+  },
+  {
+    "collection": null,
+    "id": "res-2a6ca870c269246fde5c",
+    "path": "packages/ext-tasks/scripts/check-exports.mjs",
+    "status": "review",
+    "summary": "",
+    "title": "check-exports.mjs"
+  },
+  {
+    "collection": null,
+    "id": "res-73bfcbe5056d8ba8e67f",
+    "path": "packages/ext-tasks/scripts/check-peer-range.mjs",
+    "status": "review",
+    "summary": "",
+    "title": "check-peer-range.mjs"
+  },
+  {
+    "collection": null,
+    "id": "res-f34a13f62f09f74365e4",
+    "path": "packages/ext-tasks/src/client/api.ts",
+    "status": "review",
+    "summary": "",
+    "title": "api.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-1a0749b4f9ce6c535a9a",
+    "path": "packages/ext-tasks/src/client/client-adapter.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "client-adapter.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-1d52d85e29eec4084264",
+    "path": "packages/ext-tasks/src/client/declarations-capabilities.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "declarations-capabilities.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-0d66548d423c7d9ecfc7",
+    "path": "packages/ext-tasks/src/client/execution.ts",
+    "status": "review",
+    "summary": "",
+    "title": "execution.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-c257a0730a41a0e82e57",
+    "path": "packages/ext-tasks/src/client/immediate-session-basics.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "immediate-session-basics.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-e76c1b1c77f0b8fa0542",
+    "path": "packages/ext-tasks/src/client/index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-1a57e381afd949715f0e",
+    "path": "packages/ext-tasks/src/client/input-routing.ts",
+    "status": "review",
+    "summary": "",
+    "title": "input-routing.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-9c11290e3f56d39a5a42",
+    "path": "packages/ext-tasks/src/client/internal.ts",
+    "status": "review",
+    "summary": "",
+    "title": "internal.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-60cf4ca067c22d031c7e",
+    "path": "packages/ext-tasks/src/client/port.ts",
+    "status": "review",
+    "summary": "",
+    "title": "port.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-6d95f4aea5fd3aee14cd",
+    "path": "packages/ext-tasks/src/client/protocol-matrix.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "protocol-matrix.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-c312a6dbc848afdb4324",
+    "path": "packages/ext-tasks/src/client/request-input-continuation.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "request-input-continuation.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-48c8d8de20a79092c9e5",
+    "path": "packages/ext-tasks/src/client/sdk-client-adapter.ts",
+    "status": "review",
+    "summary": "",
+    "title": "sdk-client-adapter.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-9c5a831ff631e1c19a3a",
+    "path": "packages/ext-tasks/src/client/session-facade.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "session-facade.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-25c1660104525b953070",
+    "path": "packages/ext-tasks/src/client/session.ts",
+    "status": "review",
+    "summary": "",
+    "title": "session.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-5940be8b0c72f494899a",
+    "path": "packages/ext-tasks/src/client/task-controller.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "task-controller.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-551c5b9b15437e4d4e3f",
+    "path": "packages/ext-tasks/src/client/task-controller.ts",
+    "status": "review",
+    "summary": "",
+    "title": "task-controller.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-0fb72eb73f66898ec598",
+    "path": "packages/ext-tasks/src/client/task-lifecycle-races.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "task-lifecycle-races.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-3f9358e24ee7fef6f42f",
+    "path": "packages/ext-tasks/src/client/task-protocol-v1.ts",
+    "status": "review",
+    "summary": "",
+    "title": "task-protocol-v1.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-20cf08a3fc51183b452e",
+    "path": "packages/ext-tasks/src/client/task-protocol-v2.ts",
+    "status": "review",
+    "summary": "",
+    "title": "task-protocol-v2.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-abb444df27db510ca50b",
+    "path": "packages/ext-tasks/src/client/task-resumption.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "task-resumption.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-62c1cff44f2f97988ab2",
+    "path": "packages/ext-tasks/src/client/tool-declarations.ts",
+    "status": "review",
+    "summary": "",
+    "title": "tool-declarations.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-79dea0bbccb072934ce1",
+    "path": "packages/ext-tasks/src/client/v1-input-task.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "v1-input-task.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-84028c08c2c83070551f",
+    "path": "packages/ext-tasks/src/client/v2-input-task.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "v2-input-task.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-e57befdec15d1bb3cdc6",
+    "path": "packages/ext-tasks/src/core/index.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-19b226d616267f505bc2",
+    "path": "packages/ext-tasks/src/core/index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-165266d003458eb2fd90",
+    "path": "packages/ext-tasks/src/core/v1/index.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-9f2d73a51398fae77b8f",
+    "path": "packages/ext-tasks/src/core/v1/index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-ae8f2c7fb0953bcfc8ac",
+    "path": "packages/ext-tasks/src/core/v1/negotiation.ts",
+    "status": "review",
+    "summary": "",
+    "title": "negotiation.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-c44fe7bc310d82034670",
+    "path": "packages/ext-tasks/src/core/v1/schemas.ts",
+    "status": "review",
+    "summary": "",
+    "title": "schemas.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-3efd88b948905c1834eb",
+    "path": "packages/ext-tasks/src/core/v2/index.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-053cd00d18abd1b77faf",
+    "path": "packages/ext-tasks/src/core/v2/index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-42973f3021747ac566ce",
+    "path": "packages/ext-tasks/src/core/v2/integration.ts",
+    "status": "review",
+    "summary": "",
+    "title": "integration.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-19568a417e8453115a9d",
+    "path": "packages/ext-tasks/src/core/v2/schemas.ts",
+    "status": "review",
+    "summary": "",
+    "title": "schemas.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-6dca6e5e7f17821a8e9f",
+    "path": "packages/ext-tasks/src/receiver/index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-79275a6d41c294c51fe1",
+    "path": "packages/ext-tasks/src/receiver/receiver.test.ts",
+    "status": "review",
+    "summary": "",
+    "title": "receiver.test.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-081af5474f301a88b042",
+    "path": "schema/",
+    "status": "review",
+    "summary": "",
+    "title": "schema"
+  },
+  {
+    "collection": null,
+    "id": "res-c5ca5d6bf2123aae3877",
+    "path": "scripts/fetch-spec-schema.ts",
+    "status": "review",
+    "summary": "",
+    "title": "fetch-spec-schema.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-22515702691f5358f2a5",
+    "path": "scripts/generate-schemas.ts",
+    "status": "review",
+    "summary": "",
+    "title": "generate-schemas.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-f0297859dd12f076b4da",
+    "path": "scripts/snapshot-schema.ts",
+    "status": "review",
+    "summary": "",
+    "title": "snapshot-schema.ts"
+  }
+]

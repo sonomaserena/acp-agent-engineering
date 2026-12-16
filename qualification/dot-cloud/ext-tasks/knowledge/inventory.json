@@ -1,0 +1,1064 @@
+{
+  "directories": {
+    ".github": "b9256eb35047098e4d315afa9693855b04b6b6c7",
+    ".github/workflows": "ea122d8defa72b67a9f1e5c1237f533487ad3c50",
+    ".vitepress": "329e417cfc71efbcc46590ee2d4c26a07422a89f",
+    "packages": "1dd28da83fbfa57d318d10809adc758c7dee3f6e",
+    "packages/ext-tasks": "97adcc7357db024dc4d574225d885195bfc7f51f",
+    "packages/ext-tasks/schema": "67b5a259975a8568b7230c11cb2166c706b9d923",
+    "packages/ext-tasks/schema/v1": "382598541bd2ac1d4a1bd5d5d11ec232096821c0",
+    "packages/ext-tasks/schema/v2": "e568bb2bf3f4ba13657da43bf0b52d032ec3e82c",
+    "packages/ext-tasks/scripts": "744282c3d2aebd732d89b4e8802adeedea3c80fd",
+    "packages/ext-tasks/src": "cb0dc81c84b251535cc0a918404bfd2022e682e9",
+    "packages/ext-tasks/src/client": "4af028f4f773a5d97c9c9d0abb52cd2eeb5b4b53",
+    "packages/ext-tasks/src/core": "53b71b52f6d4e7938af4d6ffecd02a3ccfda4fe5",
+    "packages/ext-tasks/src/core/v1": "d6464607aecb8d8682f7a2e0b51bd11f9802bbe9",
+    "packages/ext-tasks/src/core/v2": "39af26ef7c257d4b254c1afcd5580f342cdab030",
+    "packages/ext-tasks/src/receiver": "a606dd77dfbe508eccd672e31c2caae311bd8cc1",
+    "packages/ext-tasks/test-support": "ddccdb8f5838371ebd431b36c46b5b24f986554f",
+    "packages/ext-tasks/test-support/client": "a781ae658a964b5576561bfe2795cf348e6f2c5d",
+    "public": "cd34e5646e771512cbf3a2ea39573ec74ad80af0",
+    "schema": "c26e2866b8f9b035de187ed163384718daa7627f",
+    "schema/2026-07-28": "6de17816e779e7c572b46c673b1ab915bd255486",
+    "schema/draft": "24f9f6da43067b21d6fc1611fe384423e64cec32",
+    "scripts": "a985584ca93603e46ed71a2f2f6d5aa74e57574d",
+    "seps": "d800f989d92a9042a845973b6bb1c1d96b01678f",
+    "specification": "6b1ea81ed75e9e2d8e2bac18a74db871ca37826d",
+    "specification/2026-07-28": "c2357f6be53efcc79345e93cabcd13e275298bfe",
+    "specification/draft": "748622645a92ac4a907c0c1931422ba508ffbbf1",
+    "typescript": "b8065d1f92caf4673ce2858a4d913f078ca7fb91",
+    "typescript/client": "241318c2030d2ae4500e81d81f894d93d9e70762"
+  },
+  "entries": [
+    {
+      "bytes": 1268,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "08eff7a13b6d8d096505c125dea551bb298281f0",
+      "path": ".github/workflows/ci.yml",
+      "resource_id": "res-b803fcb7f17ed9235f1e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1118,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "974d3204bfb3c0c15d837dcd239dcce57a003706",
+      "path": ".github/workflows/deploy.yml",
+      "resource_id": "res-28802fbf11c83a2eee09",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4965,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "04f5a9fd1b6e907633a52b1b71509ce5c7da4afa",
+      "path": ".github/workflows/release.yml",
+      "resource_id": "res-8a5ce8b612395836520d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 134,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "292adc34ba457838917a0fca33f7fbaf05cc5f49",
+      "path": ".gitignore",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2867,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f821c002988b391c4c9ae1a02736a9ab97297435",
+      "path": ".vitepress/config.mts",
+      "resource_id": "res-a0004aa6cebbaff10766",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 259,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This repository follows the same Code of Conduct as the main Model Context Protocol project.",
+        "title": "Code of Conduct"
+      },
+      "mode": "100644",
+      "oid": "5932add9d0ea03efc88789d470c0cc81401169d6",
+      "path": "CODE_OF_CONDUCT.md",
+      "resource_id": "res-ffdbe3a1e7ee93cacfc0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 877,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This repository follows the same contributing guidelines as the main Model Context Protocol project.",
+        "title": "Contributing"
+      },
+      "mode": "100644",
+      "oid": "764e4b0b7dab103bbfdf8fe2336e66b1222c7b30",
+      "path": "CONTRIBUTING.md",
+      "resource_id": "res-eca12c0a30e25b4b4652",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10786,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "83721348b21415bc1cda345305f21d17b9de95e2",
+      "path": "LICENSE",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 656,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This document lists the maintainers of the MCP Tasks extension.",
+        "title": "Tasks Extension Maintainers"
+      },
+      "mode": "100644",
+      "oid": "c83e9d0d21c87aa84f2720065b78ab38e4562340",
+      "path": "MAINTAINERS.md",
+      "resource_id": "res-39da3bd6270d44ea37b6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3427,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "This repository contains the official [Model Context Protocol](https://modelcontextprotocol.io) Tasks extension (`io.modelcontextprotocol/tasks`), based on [SEP-2663](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2663).",
+        "references": [
+          "https://github.com/fabien0102/ts-to-zod"
+        ],
+        "title": "MCP Tasks Extension"
+      },
+      "mode": "100644",
+      "oid": "70b5fd90dc9f4caf6a690e09b28a7492b0bc0bd9",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 795,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This repository follows the same security policy as the main Model Context Protocol project.",
+        "title": "Security Policy"
+      },
+      "mode": "100644",
+      "oid": "6eaed0a9b419d7da71d50a90843a438ab39c700f",
+      "path": "SECURITY.md",
+      "resource_id": "res-f6ed156e4bf5c7916806",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8748,
+      "kind": "document",
+      "metadata": {
+        "description": "MCP Tasks lets servers return durable poll handles instead of blocking on long-running tool calls. Clients poll for progress, provide mid-flight input, and retrieve results after reconnecting.",
+        "excerpt": "MCP Tasks is an extension to the Model Context Protocol. Servers return a durable task handle instead of blocking on a long-running operation; clients poll for progress and retrieve the result when ready.",
+        "title": "Overview"
+      },
+      "mode": "100644",
+      "oid": "3e7df7e68b0c203744ac48bcc0699115add86ea9",
+      "path": "index.md",
+      "resource_id": "res-f23678b4c439fd130355",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 287601,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "8719537670aa5fbf611528ead2d2cdfedeaa7f0c",
+      "path": "package-lock.json",
+      "resource_id": "res-053150b640a7ce75eff6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1710,
+      "kind": "package",
+      "metadata": {
+        "description": "MCP Tasks Extension - extension for task management in the Model Context Protocol",
+        "license": "Apache-2.0",
+        "name": "@modelcontextprotocol/ext-tasks-repository",
+        "version": "0.1.0"
+      },
+      "mode": "100644",
+      "oid": "32a839bf27b0a1d7d50f0ef938a0e94fa32e71cb",
+      "path": "package.json",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 31,
+      "kind": "unknown",
+      "mode": "100644",
+      "oid": "59541ba2d438b8699e46785418f0fe793b751c50",
+      "path": "packages/ext-tasks/.prettierignore",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10786,
+      "duplicate_of": "LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "83721348b21415bc1cda345305f21d17b9de95e2",
+      "path": "packages/ext-tasks/LICENSE",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3875,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Call tools through generation-agnostic Tasks requester APIs. The package also provides 2025-11-25 Tasks receiver support for sampling and elicitation requests.",
+        "title": "`@modelcontextprotocol/ext-tasks`"
+      },
+      "mode": "100644",
+      "oid": "0a471ab527db926df3a0e2e25b0967998183b9c4",
+      "path": "packages/ext-tasks/README.md",
+      "resource_id": "res-c75485409a3a79c7b417",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 861,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "09b34021f4c80d39347fa19467a1596682154fd3",
+      "path": "packages/ext-tasks/eslint.config.mjs",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2885,
+      "kind": "package",
+      "metadata": {
+        "description": "Client and protocol support for MCP Tasks",
+        "homepage": "https://github.com/modelcontextprotocol/ext-tasks#readme",
+        "license": "Apache-2.0",
+        "name": "@modelcontextprotocol/ext-tasks",
+        "version": "0.2.3"
+      },
+      "mode": "100644",
+      "oid": "87084c2c45a413eb22599e76f1fe2bad72cfeb5f",
+      "path": "packages/ext-tasks/package.json",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 174246,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "17cdb3dbcc577ce6cca0781e4ecc0dca84cc2c67",
+      "path": "packages/ext-tasks/schema/v1/schema.json",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 66523,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "402150cd1e6b3369f10f897125f56ec5a1af0c9f",
+      "path": "packages/ext-tasks/schema/v1/schema.ts",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 99192,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "1d0ec255bbcc5744264be53bba0e09e7eb8a5615",
+      "path": "packages/ext-tasks/schema/v2/schema.json",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8708,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b6f6bffc1c19698d75a2ce3b69525ae0c3bfb8b8",
+      "path": "packages/ext-tasks/schema/v2/schema.ts",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 17713,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f9e1cccaeb0ac6b050f3245a8e4fc3836a831e9a",
+      "path": "packages/ext-tasks/scripts/check-exports.mjs",
+      "resource_id": "res-2a6ca870c269246fde5c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5548,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f1df4661f8cdf979dc3205f0620063ba73844f8f",
+      "path": "packages/ext-tasks/scripts/check-peer-range.mjs",
+      "resource_id": "res-73bfcbe5056d8ba8e67f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 905,
+      "kind": "provenance",
+      "mode": "100644",
+      "oid": "5fbf62d21990ba4a2e8b1ab3367fad3a6e88cc7a",
+      "path": "packages/ext-tasks/scripts/check-schema-provenance.mjs",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 20836,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a9411de2b2f0b7f30255836930832eb9153ce7c1",
+      "path": "packages/ext-tasks/src/client/api.ts",
+      "resource_id": "res-f34a13f62f09f74365e4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 29655,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d6bb35eaca7149d6bc2af6b0197111e76cf0706c",
+      "path": "packages/ext-tasks/src/client/client-adapter.test.ts",
+      "resource_id": "res-1a0749b4f9ce6c535a9a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15102,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f9f50cb47644cd0e9c0ea43e254f5fe75826ec30",
+      "path": "packages/ext-tasks/src/client/declarations-capabilities.test.ts",
+      "resource_id": "res-1d52d85e29eec4084264",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 25363,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "60f097b5accc6e4582f57ac7d8c8215a2357202e",
+      "path": "packages/ext-tasks/src/client/execution.ts",
+      "resource_id": "res-0d66548d423c7d9ecfc7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 18074,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2cee726ffdc5146eb6548ae166fcd2732af0a1e8",
+      "path": "packages/ext-tasks/src/client/immediate-session-basics.test.ts",
+      "resource_id": "res-c257a0730a41a0e82e57",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2167,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "919ddef07936892f74d222585790926807c7b175",
+      "path": "packages/ext-tasks/src/client/index.ts",
+      "resource_id": "res-e76c1b1c77f0b8fa0542",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9338,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7fc45ac6403426116b3c9a0186ce5aba22118557",
+      "path": "packages/ext-tasks/src/client/input-routing.ts",
+      "resource_id": "res-1a57e381afd949715f0e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10060,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "68db664b2fe07db275b4728ba80180a1bda35e6f",
+      "path": "packages/ext-tasks/src/client/internal.ts",
+      "resource_id": "res-9c11290e3f56d39a5a42",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11135,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fe59bc5522b0fc0eb4dcad3fe1c28b3e23e5b120",
+      "path": "packages/ext-tasks/src/client/port.ts",
+      "resource_id": "res-60cf4ca067c22d031c7e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5815,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "05f056aec6cc79141ad01f598ae98424eb1752a4",
+      "path": "packages/ext-tasks/src/client/protocol-matrix.test.ts",
+      "resource_id": "res-6d95f4aea5fd3aee14cd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9100,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "45b9a5d3280198077fa2f85fd22f389914f4b038",
+      "path": "packages/ext-tasks/src/client/request-input-continuation.test.ts",
+      "resource_id": "res-c312a6dbc848afdb4324",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 18724,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1f27048fa0251ad24c189811dd6cad621506dc01",
+      "path": "packages/ext-tasks/src/client/sdk-client-adapter.ts",
+      "resource_id": "res-48c8d8de20a79092c9e5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6809,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cf9c8c84c7a811db9d04b7f6cd09c7713916136a",
+      "path": "packages/ext-tasks/src/client/session-facade.test.ts",
+      "resource_id": "res-9c5a831ff631e1c19a3a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 37005,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "192abf4efbfcf0cb9c7c1ea1fa3cafd109a43a0b",
+      "path": "packages/ext-tasks/src/client/session.ts",
+      "resource_id": "res-25c1660104525b953070",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21012,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cfcef76d2244bdabad34e671a483f770978dc15e",
+      "path": "packages/ext-tasks/src/client/task-controller.test.ts",
+      "resource_id": "res-5940be8b0c72f494899a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6489,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2715ab00112ac33f4caac91f3bcc2d025b718b33",
+      "path": "packages/ext-tasks/src/client/task-controller.ts",
+      "resource_id": "res-551c5b9b15437e4d4e3f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 42730,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0760147a93132916687100397b2c87cc8b1acfb6",
+      "path": "packages/ext-tasks/src/client/task-lifecycle-races.test.ts",
+      "resource_id": "res-0fb72eb73f66898ec598",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3231,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "bbd8c42a217aaa8eed35e5d98c57bb8ed5ec1988",
+      "path": "packages/ext-tasks/src/client/task-protocol-v1.ts",
+      "resource_id": "res-3f9358e24ee7fef6f42f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13355,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "91ec5eb65285c6d0162778694cfedb453e4eb8df",
+      "path": "packages/ext-tasks/src/client/task-protocol-v2.ts",
+      "resource_id": "res-20cf08a3fc51183b452e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 23991,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c875436e52997ba8c2870c77193c65d767c61067",
+      "path": "packages/ext-tasks/src/client/task-resumption.test.ts",
+      "resource_id": "res-abb444df27db510ca50b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6064,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "19883e23ad19b515b34f17ed96c210fab233e319",
+      "path": "packages/ext-tasks/src/client/tool-declarations.ts",
+      "resource_id": "res-62c1cff44f2f97988ab2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 27664,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a9d1405f76db71fc0eb152c8c68cb526648db771",
+      "path": "packages/ext-tasks/src/client/v1-input-task.test.ts",
+      "resource_id": "res-79dea0bbccb072934ce1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 26850,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "efa4168ae51f3b15375d2d9e74bc68320056bf28",
+      "path": "packages/ext-tasks/src/client/v2-input-task.test.ts",
+      "resource_id": "res-84028c08c2c83070551f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6022,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "170a3f9d019ee9b764253816b35f18dde6f6ccd3",
+      "path": "packages/ext-tasks/src/core/index.test.ts",
+      "resource_id": "res-e57befdec15d1bb3cdc6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6271,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "876801ff68223045ef6bcbebe915f84a656dfc86",
+      "path": "packages/ext-tasks/src/core/index.ts",
+      "resource_id": "res-19b226d616267f505bc2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 17120,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ea988aae05f4bfbb84d70937b2ef7049247e9b91",
+      "path": "packages/ext-tasks/src/core/v1/index.test.ts",
+      "resource_id": "res-165266d003458eb2fd90",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1527,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "113db08fba91fdfd1817db5be20e850d0947d52c",
+      "path": "packages/ext-tasks/src/core/v1/index.ts",
+      "resource_id": "res-9f2d73a51398fae77b8f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2075,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4f1c2640ca66683cbc6f349a2c01ef5d560b8dc4",
+      "path": "packages/ext-tasks/src/core/v1/negotiation.ts",
+      "resource_id": "res-ae8f2c7fb0953bcfc8ac",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9679,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "910c2f7b2244bcea4d2ddded260d2c816adf6c55",
+      "path": "packages/ext-tasks/src/core/v1/schemas.ts",
+      "resource_id": "res-c44fe7bc310d82034670",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 32705,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "056207c74649fb60a8adf6211ddc21e1ea6e36e8",
+      "path": "packages/ext-tasks/src/core/v2/index.test.ts",
+      "resource_id": "res-3efd88b948905c1834eb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 415,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9c48a276a8cb6efbfca84f5b31e3387a041e1fe6",
+      "path": "packages/ext-tasks/src/core/v2/index.ts",
+      "resource_id": "res-053cd00d18abd1b77faf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6947,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "73e2c1540e47f3d775e0c4689928876c281166b6",
+      "path": "packages/ext-tasks/src/core/v2/integration.ts",
+      "resource_id": "res-42973f3021747ac566ce",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 18223,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0370ffbf53ca845001fabc8ecb6ca9b5b0e7b8e3",
+      "path": "packages/ext-tasks/src/core/v2/schemas.ts",
+      "resource_id": "res-19568a417e8453115a9d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21047,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d8e352d886c370d2e9c7b350fb6944534842efa2",
+      "path": "packages/ext-tasks/src/receiver/index.ts",
+      "resource_id": "res-6dca6e5e7f17821a8e9f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 24558,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5580c8d13654db84eb79c4274549004c21cd9036",
+      "path": "packages/ext-tasks/src/receiver/receiver.test.ts",
+      "resource_id": "res-79275a6d41c294c51fe1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3635,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a035a69e5414d31bcde0a172a4ed8ba26fc5c046",
+      "path": "packages/ext-tasks/test-support/client/fake-port.ts",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1402,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "bd4059f09a34d2bd8971b42a6bccea43b67aa348",
+      "path": "packages/ext-tasks/test-support/client/semantic.ts",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 282,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "8791751ecd854d0409dccfb0d8cd34c2c9d6e475",
+      "path": "packages/ext-tasks/tsconfig.eslint.json",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 286,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "06215f4e5f32f4e86008ca87df4a2e1ba7422f6b",
+      "path": "packages/ext-tasks/tsconfig.json",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 262,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "b71f450be219df877cfbe592ec5d7c084ae6ccd3",
+      "path": "packages/ext-tasks/tsconfig.test.json",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 131,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ae847ff6d9cdd6c3e1300cfa6584201c8e3edfef",
+      "path": "packages/ext-tasks/vitest.config.ts",
+      "resource_id": "res-2942a71f50285e814954",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 41007,
+      "kind": "asset",
+      "mode": "100644",
+      "oid": "45ebd13abf5c0591c5bf4c58da79f8f485dc2995",
+      "path": "public/mcp.png",
+      "resource_id": "res-45cd7fe3aaeee6843332",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 99192,
+      "duplicate_of": "packages/ext-tasks/schema/v2/schema.json",
+      "kind": "data",
+      "mode": "100644",
+      "oid": "1d0ec255bbcc5744264be53bba0e09e7eb8a5615",
+      "path": "schema/2026-07-28/schema.json",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8708,
+      "duplicate_of": "packages/ext-tasks/schema/v2/schema.ts",
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b6f6bffc1c19698d75a2ce3b69525ae0c3bfb8b8",
+      "path": "schema/2026-07-28/schema.ts",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 147847,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "1da79666df5b06de72c80065e27cafee09038ef7",
+      "path": "schema/2026-07-28/spec.schema.json",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 98793,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2d6623aaeabf4f2825af0c5dea56b285c68491ba",
+      "path": "schema/2026-07-28/spec.types.ts",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 99181,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "2d6cfbe6b7dfc9f1174c5ac7137b6c7d736838f6",
+      "path": "schema/draft/schema.json",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8703,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6535854d790c8f2a64747521579bfcb47820d1b8",
+      "path": "schema/draft/schema.ts",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 147835,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "bb467a3203568a853bf2a59bb7232602c9a9941e",
+      "path": "schema/draft/spec.schema.json",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 98791,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c7e50be4be7809547446db68241cfe9017acbadf",
+      "path": "schema/draft/spec.types.ts",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4841,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2496c99112ffc2c0e13f2ba90c049758b6db5fd4",
+      "path": "scripts/fetch-spec-schema.ts",
+      "resource_id": "res-c5ca5d6bf2123aae3877",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16917,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "808c3cbfe021b6b52d3887fc6275d759f89b03b5",
+      "path": "scripts/generate-schemas.ts",
+      "resource_id": "res-22515702691f5358f2a5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2693,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "51f7943be001b083a26fdb6596bf5742c96ef6f6",
+      "path": "scripts/snapshot-schema.ts",
+      "resource_id": "res-f0297859dd12f076b4da",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 63227,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This SEP improves support for task-based workflows in the Model Context Protocol (MCP). It introduces both the **task primitive** and the associated **task ID**, which can be used to query the state and results of a task, up to a server-defined duration after the task has completed. This primitive is designed to\u2026",
+        "title": "SEP-1686: Tasks"
+      },
+      "mode": "100644",
+      "oid": "b10c6366378be48f20f7f0eb36f282c8bdd2e298",
+      "path": "seps/1686-tasks.md",
+      "resource_id": "res-1ee64c5f74d89842b8c1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 53339,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This SEP defines an extension that allows a server to respond to a `tools/call` request with an asynchronous _task handle_ instead of a final result, allowing the client to retrieve the eventual result by polling. The extension introduces three methods: `tasks/get`, `tasks/update`, and `tasks/cancel`; a\u2026",
+        "title": "SEP-2663: Tasks Extension"
+      },
+      "mode": "100644",
+      "oid": "b196a5094f24d4f718f47ed0177593ff38b1c998",
+      "path": "seps/2663-tasks-extension.md",
+      "resource_id": "res-2e7f93ac86b464c6dac0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 34245,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This extension allows a server to respond to a `tools/call` request with an asynchronous _task handle_ instead of a final result, allowing the client to retrieve the eventual result by polling. The extension introduces three methods: `tasks/get`, `tasks/update`, and `tasks/cancel`; a polymorphic-result\u2026",
+        "title": "Tasks"
+      },
+      "mode": "100644",
+      "oid": "110ba4137f24e622c0978eccdcc23b877a8ed972",
+      "path": "specification/2026-07-28/tasks.md",
+      "resource_id": "res-7b462953b4e74eac87b2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 34237,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This extension allows a server to respond to a `tools/call` request with an asynchronous _task handle_ instead of a final result, allowing the client to retrieve the eventual result by polling. The extension introduces three methods: `tasks/get`, `tasks/update`, and `tasks/cancel`; a polymorphic-result\u2026",
+        "title": "Tasks"
+      },
+      "mode": "100644",
+      "oid": "70cca981f2153e6ebe12c0c8067c8420c8102def",
+      "path": "specification/draft/tasks.md",
+      "resource_id": "res-9e74df9aec47bbe8a391",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 250,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "e6f480e9b7b99a6625f8b61e8caeae81e11975d5",
+      "path": "tsconfig.json",
+      "resource_id": "res-b55cdbef4907b7045f32",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 485,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "fb14f7089d20b51f831c10a7644dbf3e6e1d6c56",
+      "path": "tsconfig.package.json",
+      "resource_id": "res-1aa499865a22664e7550",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4617,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Use these APIs for V2 raw dispatch, custom transports, tool declarations, runtime codecs, and versioned wire schemas.",
+        "title": "Integrate adapters and schemas"
+      },
+      "mode": "100644",
+      "oid": "b86ebbb6fdd7ee73851e4940c2ae512fa6c35082",
+      "path": "typescript/adapters-and-schemas.md",
+      "resource_id": "res-430e558f8e2ee40a99fe",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3374,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "const execution = await session.callTool(\"render-report\", { accountId: \"acct-42\", });",
+        "title": "Observe and control execution"
+      },
+      "mode": "100644",
+      "oid": "1c292e239d4db468f046f85f1fa2631b3a59ae76",
+      "path": "typescript/client/execution.md",
+      "resource_id": "res-576c395138557a07504a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4921,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A long-running tool may pause to ask your application for something: user approval, a model response, or a list of roots. Add one input handler to the session, and the package routes each request back to the execution that caused it.",
+        "title": "Handle application input and recover tasks"
+      },
+      "mode": "100644",
+      "oid": "048f5f38701325d0a34fdbe6fced4d741ca397dc",
+      "path": "typescript/client/input-and-recovery.md",
+      "resource_id": "res-6399ea7594f063bfd3b8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1529,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Start with a connected `Client` from `@modelcontextprotocol/client`. Create one task-enabled session for that connection:",
+        "title": "Add Tasks to an MCP client"
+      },
+      "mode": "100644",
+      "oid": "71c33bd7a2d612093afed71086bac3b9ba270a44",
+      "path": "typescript/getting-started.md",
+      "resource_id": "res-7bde277383536dbb0428",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2263,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "const execution = await session.callTool(\"generate_report\", { format: \"pdf\", }); const { outcome } = await execution.settle();",
+        "title": "TypeScript API"
+      },
+      "mode": "100644",
+      "oid": "d3e5b95a3cd085d14f6c460da0d74de7e376ac4c",
+      "path": "typescript/index.md",
+      "resource_id": "res-a44317259bc97791dd49",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7325,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide starts with an MCP TypeScript SDK client that calls tools and handles elicitation and sampling. Each step keeps that behavior while adding Tasks.",
+        "title": "Migrate an MCP SDK client"
+      },
+      "mode": "100644",
+      "oid": "b62e93a0e57ce45270335f99581a9571423a6941",
+      "path": "typescript/migrating-from-the-sdk.md",
+      "resource_id": "res-f2be54a6e6b214faaee0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5265,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "const receiver = bindTaskReceiver(client, { methods: { \"sampling/createMessage\": true }, sampling: async (request, { signal }) => { return runSampling(request.params, { signal }); }, });",
+        "title": "Receive 2025-11-25 Tasks requests"
+      },
+      "mode": "100644",
+      "oid": "c12de5137f3a8b28f6639f24167cc0c049277d9f",
+      "path": "typescript/receiver.md",
+      "resource_id": "res-7498443907d4969d9e3b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3530,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Create the Tasks session after the SDK client connects:",
+        "title": "Troubleshooting"
+      },
+      "mode": "100644",
+      "oid": "533b9cfa12607f3276ed9f9549c599d69e7b4c55",
+      "path": "typescript/troubleshooting.md",
+      "resource_id": "res-601363620a4bcd6ed024",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "09781e83a0ff0367b7df591ceb21ad9562d0e229",
+    "tree": "10720810135de4b9efc2157aac77170b39c23f2d"
+  }
+}

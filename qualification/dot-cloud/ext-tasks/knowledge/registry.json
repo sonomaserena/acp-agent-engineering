@@ -1,0 +1,1427 @@
+{
+  "collections": [],
+  "resources": [
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "037d7f17a2c0f4297b20c8730bb49bd6300fb93aca9dc9789602f3ed2cd0517b",
+      "id": "res-b803fcb7f17ed9235f1e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "path": ".github/workflows/ci.yml",
+      "status": "review",
+      "summary": "",
+      "title": "ci.yml"
+    },
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "bfbfc25ee0d16cbeaa41bf48145a7277e9a63daba7188f6fa50bd42d3403a4c1",
+      "id": "res-28802fbf11c83a2eee09",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "path": ".github/workflows/deploy.yml",
+      "status": "review",
+      "summary": "",
+      "title": "deploy.yml"
+    },
+    {
+      "basis": "structure only",
+      "category": "configuration",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1
+      },
+      "files": 1,
+      "fingerprint": "2e704b48ecd96393510023048a348e90eeff24b0bb59c08a3c96383e1162745e",
+      "id": "res-8a5ce8b612395836520d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "configuration",
+      "original_path": ".github/workflows/npm-publish.yml",
+      "path": ".github/workflows/release.yml",
+      "status": "review",
+      "summary": "",
+      "title": "release.yml"
+    },
+    {
+      "basis": "source metadata",
+      "category": "package",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1,
+        "package": 1,
+        "rights": 1
+      },
+      "files": 3,
+      "fingerprint": "dec6c4c0908c3ea2f9175c309cb866fe5aa8c28f74307d678c22ea91a0052850",
+      "id": "res-7ae45ad102eab3b6d7e7",
+      "issues": [],
+      "kind": "package",
+      "metadata": {
+        "description": "MCP Tasks Extension - extension for task management in the Model Context Protocol",
+        "license": "Apache-2.0",
+        "name": "@modelcontextprotocol/ext-tasks-repository",
+        "version": "0.1.0"
+      },
+      "path": "package.json",
+      "status": "extracted",
+      "summary": "MCP Tasks Extension - extension for task management in the Model Context Protocol",
+      "title": "@modelcontextprotocol/ext-tasks-repository"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "24fbbf189808bb938cb5a2d636de820f75697d5a57eaca5fd97f548c674c0a82",
+      "id": "res-a0004aa6cebbaff10766",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "support-set",
+      "path": ".vitepress/",
+      "status": "review",
+      "summary": "",
+      "title": ".vitepress"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "8616fc6a81628752885268f9e572147026dcea7a2aa625581aa8ad1ef9717bf4",
+      "id": "res-ffdbe3a1e7ee93cacfc0",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This repository follows the same Code of Conduct as the main Model Context Protocol project.",
+        "title": "Code of Conduct"
+      },
+      "path": "CODE_OF_CONDUCT.md",
+      "status": "extracted",
+      "summary": "This repository follows the same Code of Conduct as the main Model Context Protocol project.",
+      "title": "Code of Conduct"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "0c534b88861d83716ef8aa2e6046cff34fd03fa7cef8d517f195eabffdb424b6",
+      "id": "res-eca12c0a30e25b4b4652",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This repository follows the same contributing guidelines as the main Model Context Protocol project.",
+        "title": "Contributing"
+      },
+      "path": "CONTRIBUTING.md",
+      "status": "extracted",
+      "summary": "This repository follows the same contributing guidelines as the main Model Context Protocol project.",
+      "title": "Contributing"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "073b9c12b4ca2d0b01e594297b8957e5e97920a314809360924b488fbfbe9c25",
+      "id": "res-39da3bd6270d44ea37b6",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This document lists the maintainers of the MCP Tasks extension.",
+        "title": "Tasks Extension Maintainers"
+      },
+      "path": "MAINTAINERS.md",
+      "status": "extracted",
+      "summary": "This document lists the maintainers of the MCP Tasks extension.",
+      "title": "Tasks Extension Maintainers"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "0162688e371062232983c36e55311c19638837ea9d4eb8d38b221bcbed3bad00",
+      "id": "res-b335630551682c19a781",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "This repository contains the official [Model Context Protocol](https://modelcontextprotocol.io) Tasks extension (`io.modelcontextprotocol/tasks`), based on [SEP-2663](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2663).",
+        "references": [
+          "https://github.com/fabien0102/ts-to-zod"
+        ],
+        "title": "MCP Tasks Extension"
+      },
+      "path": "README.md",
+      "status": "extracted",
+      "summary": "This repository contains the official [Model Context Protocol](https://modelcontextprotocol.io) Tasks extension (`io.modelcontextprotocol/tasks`), based on [SEP-2663](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2663).",
+      "title": "MCP Tasks Extension"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "cd9a45df59202c6cd1238460ae3fa69036b63cc32a39b99aae0eeb82cfbafabb",
+      "id": "res-f6ed156e4bf5c7916806",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This repository follows the same security policy as the main Model Context Protocol project.",
+        "title": "Security Policy"
+      },
+      "path": "SECURITY.md",
+      "status": "extracted",
+      "summary": "This repository follows the same security policy as the main Model Context Protocol project.",
+      "title": "Security Policy"
+    },
+    {
+      "basis": "source metadata",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "95f3b0d6da1387350592a23dd0dbe17596ed4eda5d1aad5b20bf05c2c18a4469",
+      "id": "res-f23678b4c439fd130355",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "description": "MCP Tasks lets servers return durable poll handles instead of blocking on long-running tool calls. Clients poll for progress, provide mid-flight input, and retrieve results after reconnecting.",
+        "excerpt": "MCP Tasks is an extension to the Model Context Protocol. Servers return a durable task handle instead of blocking on a long-running operation; clients poll for progress and retrieve the result when ready.",
+        "title": "Overview"
+      },
+      "original_path": "docs/overview.md",
+      "path": "index.md",
+      "status": "extracted",
+      "summary": "MCP Tasks lets servers return durable poll handles instead of blocking on long-running tool calls. Clients poll for progress, provide mid-flight input, and retrieve results after reconnecting.",
+      "title": "Overview"
+    },
+    {
+      "basis": "structure only",
+      "category": "data",
+      "collection": null,
+      "file_kinds": {
+        "data": 1
+      },
+      "files": 1,
+      "fingerprint": "5bc2976c77e5c09afc662982fd2f075cb4ff78bdf6fa0dc1e46e598316b304cb",
+      "id": "res-053150b640a7ce75eff6",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "data",
+      "path": "package-lock.json",
+      "status": "review",
+      "summary": "",
+      "title": "package-lock.json"
+    },
+    {
+      "basis": "source metadata",
+      "category": "package",
+      "collection": null,
+      "file_kinds": {
+        "code": 6,
+        "data": 5,
+        "package": 1,
+        "provenance": 1,
+        "rights": 1,
+        "unknown": 1
+      },
+      "files": 15,
+      "fingerprint": "622aade5abbebf8b7d77c3fb43176a65405687914ae4cd199282916f5007e804",
+      "id": "res-2942a71f50285e814954",
+      "issues": [
+        "unclassified file format"
+      ],
+      "kind": "package",
+      "metadata": {
+        "description": "Client and protocol support for MCP Tasks",
+        "homepage": "https://github.com/modelcontextprotocol/ext-tasks#readme",
+        "license": "Apache-2.0",
+        "name": "@modelcontextprotocol/ext-tasks",
+        "version": "0.2.3"
+      },
+      "path": "packages/ext-tasks/package.json",
+      "status": "review",
+      "summary": "Client and protocol support for MCP Tasks",
+      "title": "@modelcontextprotocol/ext-tasks"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "59ff944b1afab2a8730ae3e97bbe8fb456a9112fab09785ca9fc824387e89a94",
+      "id": "res-c75485409a3a79c7b417",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Call tools through generation-agnostic Tasks requester APIs. The package also provides 2025-11-25 Tasks receiver support for sampling and elicitation requests.",
+        "title": "`@modelcontextprotocol/ext-tasks`"
+      },
+      "path": "packages/ext-tasks/README.md",
+      "status": "extracted",
+      "summary": "Call tools through generation-agnostic Tasks requester APIs. The package also provides 2025-11-25 Tasks receiver support for sampling and elicitation requests.",
+      "title": "`@modelcontextprotocol/ext-tasks`"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "6059e4bea64bbc3732946391b5ed196a90aa310a28841aa9cab063e9b9ab96f2",
+      "id": "res-2a6ca870c269246fde5c",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/scripts/check-exports.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "check-exports.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "e0a577cc4f4e0d702053676b8851e789d14477e90b744057a134ea816d4a70f1",
+      "id": "res-73bfcbe5056d8ba8e67f",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/scripts/check-peer-range.mjs",
+      "status": "review",
+      "summary": "",
+      "title": "check-peer-range.mjs"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "276671e1346daf5e4e65b41c7bb204b7fce4b02bfa82aee7a93797afb8afa11a",
+      "id": "res-f34a13f62f09f74365e4",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/api.ts",
+      "status": "review",
+      "summary": "",
+      "title": "api.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "d4a4420f953b6fe0ef3d4d08b3286edf17565d708f5848580ae02a9e381aaa51",
+      "id": "res-1a0749b4f9ce6c535a9a",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/client-adapter.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "client-adapter.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "71330a288f8dcd6bca96bab32b6fe4f1c67b594dc17ae49835cbdbc5959bac10",
+      "id": "res-1d52d85e29eec4084264",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/declarations-capabilities.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "declarations-capabilities.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "590c9f9eb23b42595aa5ee3c22423a824cb16b5ac7d5e75835849f065e893e29",
+      "id": "res-0d66548d423c7d9ecfc7",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/execution.ts",
+      "status": "review",
+      "summary": "",
+      "title": "execution.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "e2f885b1c89db27248be9e1606bb13a1364d4520ffa6ac97a4b2a99af0369505",
+      "id": "res-c257a0730a41a0e82e57",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/immediate-session-basics.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "immediate-session-basics.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "51bc4db522bad720393f0380b1d9de1a2d793bf81a94047c7606ef4018e2d048",
+      "id": "res-e76c1b1c77f0b8fa0542",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "c9eea0d7a54c987d209b11f4be412d60411d602c15831e22ca2bb82edd1b18f8",
+      "id": "res-1a57e381afd949715f0e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/input-routing.ts",
+      "status": "review",
+      "summary": "",
+      "title": "input-routing.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "bcdf676a4a54bfa3784abb2d5f4c37572a9ca29ed603dec0918faa24c49cabde",
+      "id": "res-9c11290e3f56d39a5a42",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/internal.ts",
+      "status": "review",
+      "summary": "",
+      "title": "internal.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "3525e774503bb4e1c0a0b1ae01905074e265b72bc36a0a01d2a19850bc172fef",
+      "id": "res-60cf4ca067c22d031c7e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/port.ts",
+      "status": "review",
+      "summary": "",
+      "title": "port.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "6cc627e86e2fcf9979f5bde57a4c0ac67ca3515b4d272839683979542091a7ba",
+      "id": "res-6d95f4aea5fd3aee14cd",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/protocol-matrix.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "protocol-matrix.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "cedbec5f0e68b83ae8009f1cad6662dd8ac812c26cbf9e9206dee351a05dae60",
+      "id": "res-c312a6dbc848afdb4324",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/request-input-continuation.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "request-input-continuation.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "fb84cbef4d21623718ff71ad5dca82f33c4857c948821c2dabdb2c0e85cc6d26",
+      "id": "res-48c8d8de20a79092c9e5",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/sdk-client-adapter.ts",
+      "status": "review",
+      "summary": "",
+      "title": "sdk-client-adapter.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "b320090d4f4132212e3c8d6ad35c9d2b42399d2b2703fdcb4d1d9b442de4ae86",
+      "id": "res-9c5a831ff631e1c19a3a",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/session-facade.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "session-facade.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "7ccb35d43603e56a3afd7cdb56ee1ff546183d4e1f0b606e5cec95b76ab38ade",
+      "id": "res-25c1660104525b953070",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/session.ts",
+      "status": "review",
+      "summary": "",
+      "title": "session.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "db93ba1a048ad910bfd128f111c818930b55ba723882c73fb81695ed0390bd41",
+      "id": "res-5940be8b0c72f494899a",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/task-controller.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "task-controller.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "052958fc525e49e0f3c2df43b9ad24b9f79ba3e5dfbee96c20fb9e91dbcb543a",
+      "id": "res-551c5b9b15437e4d4e3f",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/task-controller.ts",
+      "status": "review",
+      "summary": "",
+      "title": "task-controller.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "7b04264c47bbc4e518ef4ed3c3f25fdf7290a613a3549e56a40a8c0c6303011b",
+      "id": "res-0fb72eb73f66898ec598",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/task-lifecycle-races.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "task-lifecycle-races.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "df015427de85caae48306fd7a40e2a6f15604b841f942fdb4fb8aa30c5bcd346",
+      "id": "res-3f9358e24ee7fef6f42f",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/task-protocol-v1.ts",
+      "status": "review",
+      "summary": "",
+      "title": "task-protocol-v1.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "cb2be5d32937a06a032eb70509695eed31398fca0b5d021a0a536cb3b8781b0e",
+      "id": "res-20cf08a3fc51183b452e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/task-protocol-v2.ts",
+      "status": "review",
+      "summary": "",
+      "title": "task-protocol-v2.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "c52516626aa6606a6499639212a6ab51a6ecd7c682184eb0044fdf03f1a91d3b",
+      "id": "res-abb444df27db510ca50b",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/task-resumption.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "task-resumption.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "c350d6d8aa827dd561cd1f457be276679b7922cb9b77485edd4359a4352cc2f4",
+      "id": "res-62c1cff44f2f97988ab2",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/tool-declarations.ts",
+      "status": "review",
+      "summary": "",
+      "title": "tool-declarations.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "7f7945366c0888185c613df223342353a17edc1202b0c5c307e290f10e10e53c",
+      "id": "res-79dea0bbccb072934ce1",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/v1-input-task.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "v1-input-task.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "2fabaf5f8ee96e7669851ccfc5597e1982cb23ba403045299d1efe585dc40458",
+      "id": "res-84028c08c2c83070551f",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/client/v2-input-task.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "v2-input-task.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "b9e49cc7935a5ba60fa6cf52c8f337648bfa92b0e956fe74429ea6ab47dcc842",
+      "id": "res-e57befdec15d1bb3cdc6",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/core/index.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "6588a3bbb551e8d9d8cf4fa45cf66354980e5b76a7c62b49d438288965949ab3",
+      "id": "res-19b226d616267f505bc2",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/core/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "451bd0c373f9a38dea42ead080888586697c9ac643b2599faaddb2336a1ee19f",
+      "id": "res-165266d003458eb2fd90",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/core/v1/index.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "454f281dacbd1b38a26739442b102ab3c8abb4d0008eff3bb8ef6802a42fdc96",
+      "id": "res-9f2d73a51398fae77b8f",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/core/v1/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "cf3e0489266cbca7400dd71ff2d980ab054ad640916d50901e2a1e8e5a79f1e7",
+      "id": "res-ae8f2c7fb0953bcfc8ac",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/core/v1/negotiation.ts",
+      "status": "review",
+      "summary": "",
+      "title": "negotiation.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "2928caf8a9dd601cc798a80debcf10c0397750e3c259985b3eaa55657a4078ff",
+      "id": "res-c44fe7bc310d82034670",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/core/v1/schemas.ts",
+      "status": "review",
+      "summary": "",
+      "title": "schemas.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "2581041cb5d8c0f73ae64a883a41fd66a17f1620b1e9435db2070f867837c3ce",
+      "id": "res-3efd88b948905c1834eb",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/core/v2/index.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "80acdb478c08b3bf45706479157f46f3632df7e5eb288ab726210b4a5c598185",
+      "id": "res-053cd00d18abd1b77faf",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/core/v2/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "959742a3b9834166758f3910bfce8fc1152865c8158b2920d9f17aadd9501b9d",
+      "id": "res-42973f3021747ac566ce",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/core/v2/integration.ts",
+      "status": "review",
+      "summary": "",
+      "title": "integration.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "7312808a4b8a09ea995fb1021bf60aa5f993b5989b9bc5df9aab9c25ac7bd046",
+      "id": "res-19568a417e8453115a9d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/core/v2/schemas.ts",
+      "status": "review",
+      "summary": "",
+      "title": "schemas.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "668b341a28ee2deccd104abcee1423b0f8b42186e67d81fd01d3d4d379ae43a3",
+      "id": "res-6dca6e5e7f17821a8e9f",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/receiver/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "72f16b8c2e63bdafe26d63c7c98080b113910b85c8f806b7c53df38ef396c315",
+      "id": "res-79275a6d41c294c51fe1",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/ext-tasks/src/receiver/receiver.test.ts",
+      "status": "review",
+      "summary": "",
+      "title": "receiver.test.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "support-set",
+      "collection": null,
+      "file_kinds": {
+        "asset": 1
+      },
+      "files": 1,
+      "fingerprint": "85024aa019fb60bc1b09eddea84d66f2672f80ad208aa1af937613fca4d5af4f",
+      "id": "res-45cd7fe3aaeee6843332",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "support-set",
+      "path": "public/",
+      "status": "review",
+      "summary": "",
+      "title": "public"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 4,
+        "data": 4
+      },
+      "files": 8,
+      "fingerprint": "35fc0c16f26fc23df1c9f24ff92ab702b2fee5b97d4f81634d49435ed61438fe",
+      "id": "res-081af5474f301a88b042",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "support-set",
+      "path": "schema/",
+      "status": "review",
+      "summary": "",
+      "title": "schema"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "0559c1ae1c6ba2f48264c28a993ba7c34076e2380cfc0818f594dd2011350881",
+      "id": "res-c5ca5d6bf2123aae3877",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/fetch-spec-schema.ts",
+      "status": "review",
+      "summary": "",
+      "title": "fetch-spec-schema.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "b064b014c9a6329ae8701c7636613387fcc318d904b0133e7489504a9ea5aac2",
+      "id": "res-22515702691f5358f2a5",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/generate-schemas.ts",
+      "status": "review",
+      "summary": "",
+      "title": "generate-schemas.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "0a52c1bd305fb8189362025fe99eec3f45428b798d408e140b40d6e0c5149648",
+      "id": "res-f0297859dd12f076b4da",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "scripts/snapshot-schema.ts",
+      "status": "review",
+      "summary": "",
+      "title": "snapshot-schema.ts"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "aa0c57d8cb68fbd5ba3768b85ff41227c26f1b6bc4e08e6dd285b14020850796",
+      "id": "res-1ee64c5f74d89842b8c1",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This SEP improves support for task-based workflows in the Model Context Protocol (MCP). It introduces both the **task primitive** and the associated **task ID**, which can be used to query the state and results of a task, up to a server-defined duration after the task has completed. This primitive is designed to\u2026",
+        "title": "SEP-1686: Tasks"
+      },
+      "path": "seps/1686-tasks.md",
+      "status": "extracted",
+      "summary": "This SEP improves support for task-based workflows in the Model Context Protocol (MCP). It introduces both the **task primitive** and the associated **task ID**, which can be used to query the state and results of a task, up to a server-defined duration after the task has completed. This primitive is designed to\u2026",
+      "title": "SEP-1686: Tasks"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "c8520031cf37ea3a307e493c36238934e442528c5c42bfb7c01fc0e5a6b2be1a",
+      "id": "res-2e7f93ac86b464c6dac0",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This SEP defines an extension that allows a server to respond to a `tools/call` request with an asynchronous _task handle_ instead of a final result, allowing the client to retrieve the eventual result by polling. The extension introduces three methods: `tasks/get`, `tasks/update`, and `tasks/cancel`; a\u2026",
+        "title": "SEP-2663: Tasks Extension"
+      },
+      "path": "seps/2663-tasks-extension.md",
+      "status": "extracted",
+      "summary": "This SEP defines an extension that allows a server to respond to a `tools/call` request with an asynchronous _task handle_ instead of a final result, allowing the client to retrieve the eventual result by polling. The extension introduces three methods: `tasks/get`, `tasks/update`, and `tasks/cancel`; a\u2026",
+      "title": "SEP-2663: Tasks Extension"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "95114af6a7f196badc98dd9fb24c1a69d3927c01228dac1696b006a8d7822018",
+      "id": "res-7b462953b4e74eac87b2",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This extension allows a server to respond to a `tools/call` request with an asynchronous _task handle_ instead of a final result, allowing the client to retrieve the eventual result by polling. The extension introduces three methods: `tasks/get`, `tasks/update`, and `tasks/cancel`; a polymorphic-result\u2026",
+        "title": "Tasks"
+      },
+      "path": "specification/2026-07-28/tasks.md",
+      "status": "extracted",
+      "summary": "This extension allows a server to respond to a `tools/call` request with an asynchronous _task handle_ instead of a final result, allowing the client to retrieve the eventual result by polling. The extension introduces three methods: `tasks/get`, `tasks/update`, and `tasks/cancel`; a polymorphic-result\u2026",
+      "title": "Tasks"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "62f6ec85f5ed9bcb3bdd2f3334c4a5078552c83802261d63b3bc180697d03bb3",
+      "id": "res-9e74df9aec47bbe8a391",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This extension allows a server to respond to a `tools/call` request with an asynchronous _task handle_ instead of a final result, allowing the client to retrieve the eventual result by polling. The extension introduces three methods: `tasks/get`, `tasks/update`, and `tasks/cancel`; a polymorphic-result\u2026",
+        "title": "Tasks"
+      },
+      "original_path": "docs/specification/draft/tasks.mdx",
+      "path": "specification/draft/tasks.md",
+      "status": "extracted",
+      "summary": "This extension allows a server to respond to a `tools/call` request with an asynchronous _task handle_ instead of a final result, allowing the client to retrieve the eventual result by polling. The extension introduces three methods: `tasks/get`, `tasks/update`, and `tasks/cancel`; a polymorphic-result\u2026",
+      "title": "Tasks"
+    },
+    {
+      "basis": "structure only",
+      "category": "data",
+      "collection": null,
+      "file_kinds": {
+        "data": 1
+      },
+      "files": 1,
+      "fingerprint": "a9bc2e30c83060187a2a766e4a3aeb2e89029b7a48fef99a7f56ab062c493832",
+      "id": "res-b55cdbef4907b7045f32",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "data",
+      "path": "tsconfig.json",
+      "status": "review",
+      "summary": "",
+      "title": "tsconfig.json"
+    },
+    {
+      "basis": "structure only",
+      "category": "data",
+      "collection": null,
+      "file_kinds": {
+        "data": 1
+      },
+      "files": 1,
+      "fingerprint": "7b3f2f94c299fc35d2bd41c35068f294f2b757a669a977cfb0929ddcd7ccd7ec",
+      "id": "res-1aa499865a22664e7550",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "data",
+      "path": "tsconfig.package.json",
+      "status": "review",
+      "summary": "",
+      "title": "tsconfig.package.json"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "f2bc3104e5f639e4567c8eb46a59cc0f1a3be9175b8186ff7e55605b22fc2008",
+      "id": "res-430e558f8e2ee40a99fe",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Use these APIs for V2 raw dispatch, custom transports, tool declarations, runtime codecs, and versioned wire schemas.",
+        "title": "Integrate adapters and schemas"
+      },
+      "path": "typescript/adapters-and-schemas.md",
+      "status": "extracted",
+      "summary": "Use these APIs for V2 raw dispatch, custom transports, tool declarations, runtime codecs, and versioned wire schemas.",
+      "title": "Integrate adapters and schemas"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "2289e3690f07a538642900f4aa48b78f293bc9cf2a6aef7dde50efbffa81b9fa",
+      "id": "res-576c395138557a07504a",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "const execution = await session.callTool(\"render-report\", { accountId: \"acct-42\", });",
+        "title": "Observe and control execution"
+      },
+      "path": "typescript/client/execution.md",
+      "status": "extracted",
+      "summary": "const execution = await session.callTool(\"render-report\", { accountId: \"acct-42\", });",
+      "title": "Observe and control execution"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "2c8b6b4ab964c57941ff894b2a6ae4c5a48cbe634e940f9a8a3e484014f12f79",
+      "id": "res-6399ea7594f063bfd3b8",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A long-running tool may pause to ask your application for something: user approval, a model response, or a list of roots. Add one input handler to the session, and the package routes each request back to the execution that caused it.",
+        "title": "Handle application input and recover tasks"
+      },
+      "path": "typescript/client/input-and-recovery.md",
+      "status": "extracted",
+      "summary": "A long-running tool may pause to ask your application for something: user approval, a model response, or a list of roots. Add one input handler to the session, and the package routes each request back to the execution that caused it.",
+      "title": "Handle application input and recover tasks"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "edc9e59cf70f5c2ea21c5035bbf3b29c4d65e8cd6ce26e293ece17b8fa41cd67",
+      "id": "res-7bde277383536dbb0428",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Start with a connected `Client` from `@modelcontextprotocol/client`. Create one task-enabled session for that connection:",
+        "title": "Add Tasks to an MCP client"
+      },
+      "path": "typescript/getting-started.md",
+      "status": "extracted",
+      "summary": "Start with a connected `Client` from `@modelcontextprotocol/client`. Create one task-enabled session for that connection:",
+      "title": "Add Tasks to an MCP client"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "a60e571d3156a9f5034483095cecae7a0373c814309a6f3399698e3906c84447",
+      "id": "res-a44317259bc97791dd49",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "const execution = await session.callTool(\"generate_report\", { format: \"pdf\", }); const { outcome } = await execution.settle();",
+        "title": "TypeScript API"
+      },
+      "path": "typescript/index.md",
+      "status": "extracted",
+      "summary": "const execution = await session.callTool(\"generate_report\", { format: \"pdf\", }); const { outcome } = await execution.settle();",
+      "title": "TypeScript API"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "f6b8e3842ccb521549d453710e09f2ec2ed9c6ade419d44138b4064ea7daefc5",
+      "id": "res-f2be54a6e6b214faaee0",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide starts with an MCP TypeScript SDK client that calls tools and handles elicitation and sampling. Each step keeps that behavior while adding Tasks.",
+        "title": "Migrate an MCP SDK client"
+      },
+      "path": "typescript/migrating-from-the-sdk.md",
+      "status": "extracted",
+      "summary": "This guide starts with an MCP TypeScript SDK client that calls tools and handles elicitation and sampling. Each step keeps that behavior while adding Tasks.",
+      "title": "Migrate an MCP SDK client"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "854f5e414c8e8c9a2c61e43a45e87d884f2f7175704d34567bfa5f86217655cf",
+      "id": "res-7498443907d4969d9e3b",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "const receiver = bindTaskReceiver(client, { methods: { \"sampling/createMessage\": true }, sampling: async (request, { signal }) => { return runSampling(request.params, { signal }); }, });",
+        "title": "Receive 2025-11-25 Tasks requests"
+      },
+      "path": "typescript/receiver.md",
+      "status": "extracted",
+      "summary": "const receiver = bindTaskReceiver(client, { methods: { \"sampling/createMessage\": true }, sampling: async (request, { signal }) => { return runSampling(request.params, { signal }); }, });",
+      "title": "Receive 2025-11-25 Tasks requests"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "d1d638a6fd68aba7c51c9a6c0a7a245f0ebec89c3cb2237770f85e70930467d5",
+      "id": "res-601363620a4bcd6ed024",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Create the Tasks session after the SDK client connects:",
+        "title": "Troubleshooting"
+      },
+      "path": "typescript/troubleshooting.md",
+      "status": "extracted",
+      "summary": "Create the Tasks session after the SDK client connects:",
+      "title": "Troubleshooting"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "d11384a75d2da2692812ead2e36aeafeb458bf25bda2b6042d225ccb9045fcd6",
+      "id": "ref-8290988eea0f94cea0a2",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/fabien0102/ts-to-zod",
+      "provenance": {
+        "repository": "https://github.com/fabien0102/ts-to-zod",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/fabien0102/ts-to-zod"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/fabien0102/ts-to-zod"
+    }
+  ],
+  "snapshots": {},
+  "source": {
+    "commit": "09781e83a0ff0367b7df591ceb21ad9562d0e229",
+    "tree": "10720810135de4b9efc2157aac77170b39c23f2d"
+  },
+  "version": 1
+}
