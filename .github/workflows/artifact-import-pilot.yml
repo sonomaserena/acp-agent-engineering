@@ -3,70 +3,108 @@ on:
   workflow_dispatch:
     inputs:
       inbox_commit:
-        description: Exact commit containing the approved pilot ZIP on the inbox branch
+        description: Exact committed batch package SHA
         required: true
         type: string
 permissions:
   contents: write
 concurrency:
-  group: dot-cloud-artifact-pilot
+  group: execution-research-batch-integration
   cancel-in-progress: false
 jobs:
-  qualify:
-    if: github.repository == 'sonomaserena/acp-agent-engineering' && github.ref == 'refs/heads/main'
+  integrate:
+    if: github.repository == 'sonomaserena/acp-agent-engineering' && github.ref == 'refs/heads/chat/apply-execution-research-batch'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Checkout exact validated patch base
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: ${{ github.sha }}
+          ref: 6aeb74f41605f993c07f4ff898fe8d9e83c96b73
           fetch-depth: 1
-      - name: Validate and stage approved public library only
+      - name: Apply verified batch to Git index only
         env:
           INBOX_COMMIT: ${{ inputs.inbox_commit }}
+          BASE: 6aeb74f41605f993c07f4ff898fe8d9e83c96b73
         shell: bash
         run: |
           set -euo pipefail
-          [[ "$INBOX_COMMIT" =~ ^[0-9a-f]{40}$ ]]
-          git fetch --no-tags --depth=1 origin refs/heads/chat/dot-cloud-pilot-inbox
+          test "$INBOX_COMMIT" = 82cde771e080dc53650d03f066af5a652f45ab8a
+          test "$(git rev-parse HEAD)" = "$BASE"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$BASE"
+          git fetch --no-tags --depth=1 origin refs/heads/chat/execution-research-batch-inbox
           test "$(git rev-parse FETCH_HEAD)" = "$INBOX_COMMIT"
           tmp=$(mktemp -d)
           trap 'rm -rf "$tmp"' EXIT
-          git show "$INBOX_COMMIT:qualification/inbox/ext-tasks-knowledge-pilot.zip" > "$tmp/pilot.zip"
-          python3 .github/scripts/test_import_pilot.py "$tmp/pilot.zip" -v
-          python3 .github/scripts/import_pilot.py "$tmp/pilot.zip" "$tmp/knowledge"
-          export PILOT_DIR="$tmp/knowledge"
+          export BATCH_TMP="$tmp"
+          dir=qualification/batch-inbox
+          git show "$INBOX_COMMIT:$dir/ACP-Agent-Engineering-Git-Patch.zip" > "$tmp/package.zip"
+          git show "$INBOX_COMMIT:$dir/ACP-Agent-Engineering-Git-Patch-MANIFEST.txt" > "$tmp/manifest.txt"
+          git config core.hooksPath /dev/null
+          git config core.autocrlf false
           python3 - <<'PY'
-          import os, subprocess
-          from pathlib import Path
-          root = Path(os.environ['PILOT_DIR'])
-          prefix = 'qualification/dot-cloud/ext-tasks/knowledge/'
-          if subprocess.check_output(['git', 'ls-files', '-z', '--', prefix]):
-              raise SystemExit('Destination already exists on main')
-          records = []
-          expected = {}
-          for p in sorted(root.rglob('*')):
-              if not p.is_file():
+          import hashlib, os, pathlib, stat, subprocess, zipfile
+          tmp = pathlib.Path(os.environ['BATCH_TMP'])
+          def require(condition, message):
+              if not condition:
+                  raise SystemExit(message)
+          def sha(data):
+              return hashlib.sha256(data).hexdigest()
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+          raw = (tmp / 'package.zip').read_bytes()
+          manifest = (tmp / 'manifest.txt').read_bytes()
+          require(len(raw) == 4289495 and sha(raw) == '3f5b12f99f0f93e6f6f2f6d151277b0122a1d3e77b41cbc450930f532118c963', 'Archive hash or size mismatch')
+          require(git('hash-object', '--no-filters', str(tmp/'manifest.txt')).strip() == b'5a09286312a74c7d8c635a3ea1d3738dbe6eb478', 'Manifest Git blob mismatch')
+          marker = 'Exact destination file inventory (all additions, relative to repository root):\n'
+          paths = manifest.decode('utf-8').split(marker, 1)[1].strip().splitlines()
+          allowed = ('catalog/execution-research/', 'extracted/agent-engineering/', 'library/compiled/agent-engineering/')
+          require(len(paths) == 1333 and len(set(paths)) == 1333, 'Inventory count mismatch')
+          for path in paths:
+              require(path.startswith(allowed) and '\\' not in path and not any(ord(c)<32 for c in path), 'Unexpected path: ' + path)
+              require(all(part and part.lower() not in ('.', '..', '.git', '.gitmodules') for part in path.split('/')), 'Unsafe path: ' + path)
+          with zipfile.ZipFile(tmp/'package.zip') as z:
+              members = z.infolist()
+              require(len(members)==2 and {i.filename for i in members}=={'APPLY.txt','agent-engineering-execution-research.patch'}, 'Unexpected ZIP members')
+              expected = {'APPLY.txt': (277, '2c9dcfcc976eb72e5bc507cfe2ca7f87b1ffdaef5937515cbad57e6e1e08649a'), 'agent-engineering-execution-research.patch': (26429990, '802d6f3ae0ce49fabda640c296aa1ffe9c1ac5a84c373f45f50e722c692ecd24')}
+              for i in members:
+                  size, digest = expected[i.filename]
+                  require(not i.is_dir() and stat.S_IFMT(i.external_attr >> 16) in (0, stat.S_IFREG) and not i.flag_bits & 1 and i.file_size == size, 'Invalid ZIP member')
+                  data = z.read(i)
+                  require(len(data) == size and sha(data) == digest, 'Member hash mismatch')
+                  if i.filename.endswith('.patch'):
+                      (tmp/'batch.patch').write_bytes(data)
+          require(not git('diff', '--cached', '--name-only', '-z'), 'Index not clean')
+          subprocess.run(['git','apply','--cached','--check','--binary',str(tmp/'batch.patch')],check=True)
+          subprocess.run(['git','apply','--cached','--binary',str(tmp/'batch.patch')],check=True)
+          changes = git('diff','--cached','--name-status','--no-renames','-z').split(b'\0')
+          require(changes[-1] == b'' and len(changes) == 2667, 'Unexpected staged change count')
+          actual = set()
+          for i in range(0,len(changes)-1,2):
+              require(changes[i] == b'A', 'Existing path modified or deleted')
+              actual.add(changes[i+1].decode('utf-8'))
+          require(actual == set(paths), 'Staged inventory differs from manifest')
+          count = 0
+          for row in git('ls-files','--stage','-z').split(b'\0'):
+              if not row:
                   continue
-              name = prefix + p.relative_to(root).as_posix()
-              sha = subprocess.check_output(['git', 'hash-object', '-w', '--no-filters', '--', str(p)]).strip()
-              expected[name.encode()] = sha
-              records.append(b'100644 ' + sha + b'\t' + name.encode() + b'\0')
-          if len(expected) != 31:
-              raise SystemExit('Expected exactly 31 files')
-          subprocess.run(['git', 'update-index', '-z', '--index-info'], input=b''.join(records), check=True)
-          changed = set(subprocess.check_output(['git', 'diff', '--cached', '--name-only', '-z']).split(b'\0')) - {b''}
-          if changed != set(expected):
-              raise SystemExit('Unexpected staged paths')
-          for path, sha in expected.items():
-              staged = subprocess.check_output(['git', 'rev-parse', ':' + path.decode()]).strip()
-              if staged != sha:
-                  raise SystemExit('Staged blob mismatch')
-          print('All 31 staged blobs match extracted bytes')
+              meta, path = row.split(b'\t',1)
+              if path.decode('utf-8',errors='surrogateescape') in actual:
+                  require(meta.split()[0] in (b'100644',b'100755'), 'Unsupported added file mode')
+                  count += 1
+          require(count == 1333, 'Index mode verification count mismatch')
+          tree = git('write-tree').decode().strip()
+          require(tree == '990abb3b6c4ba4c65dd70bf70b09ac1f24c2fdaa', 'Resulting tree differs from Momo verified tree: ' + tree)
+          print('Verified exact archive, both ZIP members, 1333 additions, no existing changes, and expected Git tree.')
           PY
+          tree=$(git write-tree)
+          test "$tree" = 990abb3b6c4ba4c65dd70bf70b09ac1f24c2fdaa
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -c core.hooksPath=/dev/null -c commit.gpgsign=false commit -m 'Qualify complete Dot Cloud library transport (not production)'
-          branch="chat/dot-cloud-full-qualification-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
-          git push origin "HEAD:refs/heads/$branch"
-          printf 'Qualification only: %s at %s\n' "$branch" "$(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+          commit=$(printf '%s\n' 'Integrate reviewed execution research batch for final review' | git -c commit.gpgsign=false commit-tree "$tree" -p "$BASE")
+          review=refs/heads/chat/execution-research-batch-review
+          test -z "$(git ls-remote origin "$review")"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$BASE"
+          git push origin "$commit:$review"
+          test "$(git ls-remote origin "$review" | cut -f1)" = "$commit"
+          printf 'Batch review commit: %s\nTree: %s\nFiles: 1333 additions\n' "$commit" "$tree" >> "$GITHUB_STEP_SUMMARY"
