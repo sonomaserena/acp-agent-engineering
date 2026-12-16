@@ -19,25 +19,23 @@
     "generated_excluded": 0,
     "imported_collections": 0,
     "lfs_pointers": 0,
-    "needing_review": 3,
+    "needing_review": 0,
     "paths": 23,
     "resources": 22,
-    "review_records": 3,
+    "review_records": 0,
     "submodules": 0,
     "support_paths": 1,
     "symlinks": 0,
     "unknown_files": 0
   },
-  "issues": {
-    "needs description": 3
-  },
+  "issues": {},
   "kinds": {
     "code": 3,
     "document": 18,
     "guide": 1,
     "rights": 1
   },
-  "semantic_review": "open",
+  "semantic_review": "no flagged records",
   "source": {
     "commit": "1c481c91e892f5e7ef432468676d66e675acb83f",
     "tree": "cdfd2a86fe623d6b407f8103f6512a4b39f4a5e8"

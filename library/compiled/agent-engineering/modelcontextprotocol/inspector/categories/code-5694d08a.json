@@ -3,8 +3,8 @@
     "collection": null,
     "id": "res-81ee925eae903a1702d0",
     "path": "core/",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Contains shared MCP client utilities for connection diagnostics, message tracking, and list recovery.",
     "title": "core"
   }
 ]

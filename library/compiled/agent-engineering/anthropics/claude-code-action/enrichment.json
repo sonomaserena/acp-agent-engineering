@@ -1,1 +1,152 @@
-{}
+{
+  "res-00e588630addfd0517fa": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/entrypoints/post-buffered-inline-comments.ts",
+    "fingerprint": "cb43e6de3e3c8a34a46ee46f1d9a93fc96cbcedb3a808dc7aed4815b8a5a8f37",
+    "summary": "Publishes queued inline comments from a completed action run."
+  },
+  "res-10b3eca8879bd5579bc9": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/entrypoints/update-comment-link.ts",
+    "fingerprint": "ab68f4346b7db80157bc611b25ea668a41f0fd5920e8d6841d37a5ac70563c9e",
+    "summary": "Updates the workflow's GitHub comment with a link to the relevant run."
+  },
+  "res-1264fb3a5f23dd487869": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/setup-claude-code-settings.ts",
+    "fingerprint": "c747e083dbddd35f482aa9f12baf0bff4d30993f7456287e593d5958309291ea",
+    "summary": "Prepares Claude Code settings for the action before starting the run."
+  },
+  "res-14e9aa46a27e5cabf394": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/index.ts",
+    "fingerprint": "27f59b2e8b58c6c7b19baed071a703e949e9df7eb04c78b7cae845bc3f1421e7",
+    "summary": "Coordinates the base action's initialization, prompt preparation, settings setup and Claude invocation."
+  },
+  "res-29ba39338e21914c45f2": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/rule-path.ts",
+    "fingerprint": "2dd20cca67ae934dd6bf76180fc5f319de7e059e2bd962f828f4c43e333cabef",
+    "summary": "Normalizes permission-rule paths and builds read-deny rules for selected files."
+  },
+  "res-3650c13500b60d891db9": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/entrypoints/cleanup-ssh-signing.ts",
+    "fingerprint": "3d7681cbcadc3d3c22237e175facedf0e3940d95875b5b20a965ed47cab1ca25",
+    "summary": "Runs the action cleanup for SSH signing state after the workflow."
+  },
+  "res-3fa8da5890efa5aa8dcd": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/run-claude.ts",
+    "fingerprint": "66177fd081893e84f2e93b796877ad94ca55b0a01f51508ee35c5c331ceb7644",
+    "summary": "Sets up and dispatches a Claude run using the parsed action options."
+  },
+  "res-469f143a3c26ab1caa67": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/program-lookup.ts",
+    "fingerprint": "c21f6f69e20b6352949cf2934331c3ae5298e559fef6c72acf76eda457a8fce1",
+    "summary": "Restricts program lookup to PATH or disables lookup where required by the action."
+  },
+  "res-46e5d33ce5d2c9d88420": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/entrypoints/run.ts",
+    "fingerprint": "bdf49c9f8bba9719dd186f79906bd5137757915a164dbe63835e20f8a69744b1",
+    "summary": "Builds the installation command and installs the configured Claude Code release when needed."
+  },
+  "res-678916219672a3134eba": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/modes/permission-mode.ts",
+    "fingerprint": "a1d0e718034a4dc803dd5c5bc7b3f526d67e3579d42c02e30a117d9f8d97bd89",
+    "summary": "Decides whether auto permission mode should be the default without overriding incompatible or explicitly selected settings."
+  },
+  "res-6868cfd22daa894761db": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/entrypoints/collect-inputs.ts",
+    "fingerprint": "ff7af05c1cfc55bd9c5823c89f31ad786ecc85586b026a5f58bf46445a3084aa",
+    "summary": "Records which action inputs are present without copying their values into the presence report."
+  },
+  "res-76bb00b7030efb095d6f": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/retry.ts",
+    "fingerprint": "658035eba1bf370e1402d3548fc76484cbd116223fa1bb5346ded55fa836c74b",
+    "summary": "Retries an operation with configurable backoff and retry limits."
+  },
+  "res-7ae45ad102eab3b6d7e7": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "package.json",
+    "fingerprint": "885c83ec5ce9ca08abe39f966077a0ea69fc47c40a4eb52b13b45a99f6f47344",
+    "summary": "Defines the GitHub Action package's dependencies, build scripts and project metadata."
+  },
+  "res-888650597932cb1d58bb": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/private-env.ts",
+    "fingerprint": "2d88ad1b6f4b5d89c8074d557a9c19254ea492073912098405495eda47250e6a",
+    "summary": "Loads the action's private environment input for internal use by the base action."
+  },
+  "res-8ec433890a1f7749761c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/parse-sdk-options.ts",
+    "fingerprint": "2ef04d379c378569dd78147b443548153a365fd78fdda2f0bcc85405c0e9a05a",
+    "summary": "Parses Claude CLI arguments into SDK configuration, including merged MCP configuration and shell-escaped inputs."
+  },
+  "res-92cddb5babc77a6d78ef": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/cancel.ts",
+    "fingerprint": "5277ce320a87dc0b53beab027c46a395bf7d8c17f22a2d2e6517a3d3be733e0d",
+    "summary": "Tracks descendant processes and signals them when the GitHub Action invocation is cancelled."
+  },
+  "res-941cfcbe40ae807ce0b6": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/modes/detector.ts",
+    "fingerprint": "f7ad6b80c3435cce7eff0ff8fcf66208d61e0bb05af030df873d4b48057aa90f",
+    "summary": "Determines which action mode applies to the triggering GitHub event and validates progress-tracking events."
+  },
+  "res-a10c18a0934ff1132931": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/prepare-prompt.ts",
+    "fingerprint": "be53e9f142cb0cc4581d10834c1ceab3e680724fde58ecd23be27e10cb7a4a78",
+    "summary": "Prepares the configured prompt for the base action before Claude execution."
+  },
+  "res-a57d43519c3bf963ed50": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/install-plugins.ts",
+    "fingerprint": "942843c16807565a924bf032ae633d4161e90cf0edf7c2222095631e9d942b6a",
+    "summary": "Validates marketplace and plugin inputs before installing the requested Claude Code plugins."
+  },
+  "res-a7b55a334bb8f904b818": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/workload-identity.ts",
+    "fingerprint": "b19c3813742e8ce4966e5fa82ff18e3a9a9483f83bdbafcecc4d20bf1220a039",
+    "summary": "Prepares and cleans up the workload identity setup when federated authentication is configured."
+  },
+  "res-aa91f1368406c7418c1e": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/execution-file.ts",
+    "fingerprint": "b5bda74db71eff9829903b6ff2bbc962ca37e49ffcf2a9017157da3a7278b1d8",
+    "summary": "Writes execution data to the configured file and exposes the file path as an action output."
+  },
+  "res-b6b3db237feefefdcda7": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/log.ts",
+    "fingerprint": "3e71565553b1accd631dd6e41d97b65fcd730f121a4d9c77609c3f050b82d52b",
+    "summary": "Escapes workflow command syntax in console messages so emitted text is not interpreted as an Actions command."
+  },
+  "res-c60674a688416bcecdbe": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/entrypoints/format-turns.ts",
+    "fingerprint": "9c07933549e5f9cfa477a133312f45f4cc696adbfcfc1d6f58c40081bce13c04",
+    "summary": "Groups Claude messages, tool calls and results into turns for display in GitHub."
+  },
+  "res-c683db7a98e1cf93264e": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/validate-env.ts",
+    "fingerprint": "49941d6c1d9a821a0c0ef49742e11e000fe860d8547bb26646ff0939b39acfa2",
+    "summary": "Checks required environment variables before starting the base action."
+  },
+  "res-f30d5291a7c720519ef6": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "base-action/src/run-claude-sdk.ts",
+    "fingerprint": "70ab3600d32b78d495ef7055beb22fc8b015246418959db4cd72a51a9f496ff3",
+    "summary": "Runs Claude through the Agent SDK and sanitizes model-usage and output data returned to the action."
+  }
+}

@@ -4,21 +4,17 @@
 
 ## LICENSES
 
-res-8cc8efcd03db8ed66867 · 2 files · review · structure only
+res-8cc8efcd03db8ed66867 · 2 files · described · enrichment
 
 LICENSES/
 
-Description pending.
-
-Review — needs description
+Preserves the upstream MIT and GPL license texts as notices; this snapshot's retained SolidLSP implementation is MIT-licensed.
 
 ## Repository support
 
-res-c14cecec97312ad116ef · 1 file · review · structure only
+res-c14cecec97312ad116ef · 1 file · described · enrichment
 
 ./
 
-Description pending.
-
-Review — needs description
+Contains the rights-scoped SolidLSP Python implementation and original license notices, not the full Serena application.
 

@@ -4,7 +4,7 @@
     "id": "ref-55073c5bd6e531cd44f4",
     "path": "https://github.com/Workiva/scip-dart",
     "status": "review",
-    "summary": "",
+    "summary": "The README lists this project as an indexer for Dart.",
     "title": "https://github.com/Workiva/scip-dart"
   },
   {
@@ -12,7 +12,7 @@
     "id": "ref-b9ad2f5010d6c75185e5",
     "path": "https://github.com/davidrjenni/scip-php",
     "status": "review",
-    "summary": "",
+    "summary": "The README lists this project as an indexer for PHP.",
     "title": "https://github.com/davidrjenni/scip-php"
   },
   {
@@ -20,7 +20,7 @@
     "id": "ref-272c03575cdb144a50a6",
     "path": "https://github.com/jelmer/debian-lsp",
     "status": "review",
-    "summary": "",
+    "summary": "The README lists this project as an indexer for Debian packaging files.",
     "title": "https://github.com/jelmer/debian-lsp"
   },
   {
@@ -28,7 +28,7 @@
     "id": "ref-b30bad81c1ac8bfaf1d2",
     "path": "https://github.com/rust-lang/rust-analyzer",
     "status": "review",
-    "summary": "",
+    "summary": "The README lists rust-analyzer as an indexer for Rust.",
     "title": "https://github.com/rust-lang/rust-analyzer"
   },
   {
@@ -36,7 +36,7 @@
     "id": "ref-5c50f9d9ca2c832db090",
     "path": "https://github.com/sourcegraph/scip-clang",
     "status": "review",
-    "summary": "",
+    "summary": "The README lists this project as an indexer for C and C++.",
     "title": "https://github.com/sourcegraph/scip-clang"
   },
   {
@@ -44,7 +44,7 @@
     "id": "ref-f64b1e9deaa24c8a5956",
     "path": "https://github.com/sourcegraph/scip-dotnet",
     "status": "review",
-    "summary": "",
+    "summary": "The README lists this project as an indexer for C# and Visual Basic.",
     "title": "https://github.com/sourcegraph/scip-dotnet"
   },
   {
@@ -52,7 +52,7 @@
     "id": "ref-6a15deb3c2334417f6f4",
     "path": "https://github.com/sourcegraph/scip-java",
     "status": "review",
-    "summary": "",
+    "summary": "The README lists this project as an indexer for Java, Scala, and Kotlin.",
     "title": "https://github.com/sourcegraph/scip-java"
   },
   {
@@ -60,7 +60,7 @@
     "id": "ref-524bf8597ed28718e6dd",
     "path": "https://github.com/sourcegraph/scip-python",
     "status": "review",
-    "summary": "",
+    "summary": "The README lists this project as an indexer for Python.",
     "title": "https://github.com/sourcegraph/scip-python"
   },
   {
@@ -68,7 +68,7 @@
     "id": "ref-3758cff860349ef4aee7",
     "path": "https://github.com/sourcegraph/scip-ruby",
     "status": "review",
-    "summary": "",
+    "summary": "The README lists this project as an indexer for Ruby.",
     "title": "https://github.com/sourcegraph/scip-ruby"
   },
   {
@@ -76,7 +76,7 @@
     "id": "ref-fd580b69eec91b432c2e",
     "path": "https://github.com/sourcegraph/scip-typescript",
     "status": "review",
-    "summary": "",
+    "summary": "The README lists this project as an indexer for TypeScript and JavaScript.",
     "title": "https://github.com/sourcegraph/scip-typescript"
   },
   {
@@ -84,7 +84,7 @@
     "id": "ref-36f961854dbf1caf63a5",
     "path": "https://github.com/sourcegraph/src-cli",
     "status": "review",
-    "summary": "",
+    "summary": "The README identifies the Sourcegraph CLI as another tool that uses SCIP.",
     "title": "https://github.com/sourcegraph/src-cli"
   }
 ]

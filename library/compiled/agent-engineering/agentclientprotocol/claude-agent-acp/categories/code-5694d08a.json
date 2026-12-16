@@ -3,568 +3,568 @@
     "collection": null,
     "id": "res-51cedb27135b774351c6",
     "path": "src/permissions/effects.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Parses the ACP permission selection and converts it into the SDK effect appropriate to the tool that requested permission.",
     "title": "effects.ts"
   },
   {
     "collection": null,
     "id": "res-93c27b6b323c608f68af",
     "path": "src/permissions/modes.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Resolves Claude permission modes under the supported runtime settings and determines whether automatic mode is disabled.",
     "title": "modes.ts"
   },
   {
     "collection": null,
     "id": "res-dcc3214fee1a7cbc800b",
     "path": "src/permissions/normalization.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Validates and snapshots proposed changes to permission rules, modes and directory scope before they are offered for durable approval.",
     "title": "normalization.ts"
   },
   {
     "collection": null,
     "id": "res-32adb70778048a481a80",
     "path": "src/permissions/options.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Builds tool-specific ACP permission options and orders rejection first when Claude\u2019s request indicates a default of no.",
     "title": "options.ts"
   },
   {
     "collection": null,
     "id": "res-5fcf069f1f74d3f70797",
     "path": "src/permissions/presentation.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Builds client-facing permission requests with tool-call information and the explanation metadata expected by JetBrains AIR.",
     "title": "presentation.ts"
   },
   {
     "collection": null,
     "id": "res-f7e581d3bcf8fb203a00",
     "path": "src/permissions/response.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Checks that the selected permission option was actually offered before translating the response into an SDK permission result.",
     "title": "response.ts"
   },
   {
     "collection": null,
     "id": "res-21f2140e43468a9601e1",
     "path": "src/session-index/activity.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks running, idle, waiting and error states for session list rows, along with usage cost reported by the session.",
     "title": "activity.ts"
   },
   {
     "collection": null,
     "id": "res-562b18994db2acc51d2e",
     "path": "src/session-index/archive-title.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Normalizes stored titles and translates between visible names and the archive marker used by AIR.",
     "title": "archive-title.ts"
   },
   {
     "collection": null,
     "id": "res-fd1e0783543e103f0363",
     "path": "src/session-index/background-tasks.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Scans transcript task records to determine which background commands and subagents remain unfinished.",
     "title": "background-tasks.ts"
   },
   {
     "collection": null,
     "id": "res-24b03aa2e344eab15187",
     "path": "src/session-index/connection.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Owns the session index, list subscriptions and live-row state for one ACP connection.",
     "title": "connection.ts"
   },
   {
     "collection": null,
     "id": "res-01433860bc8d24aceaef",
     "path": "src/session-index/dir-listing.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Bounds concurrent filesystem stat calls and caches project directory listings to support large session stores.",
     "title": "dir-listing.ts"
   },
   {
     "collection": null,
     "id": "res-4d20f4583fa2e0df98cb",
     "path": "src/session-index/explicit-title.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks the explicit client-assigned session title separately from generated or transcript-derived titles.",
     "title": "explicit-title.ts"
   },
   {
     "collection": null,
     "id": "res-a9d165767fba9ee59129",
     "path": "src/session-index/first-prompt.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Extracts the first meaningful user prompt from transcript entries for title generation, falling back to a slash command when needed.",
     "title": "first-prompt.ts"
   },
   {
     "collection": null,
     "id": "res-f26bb1d19e96c9f7c4d2",
     "path": "src/session-index/list-subscriptions.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Watches working directories for session list changes and coalesces best-effort notifications to subscribed clients.",
     "title": "list-subscriptions.ts"
   },
   {
     "collection": null,
     "id": "res-c03e7f4fa0a1ae4c95b4",
     "path": "src/session-index/live-registry.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Reads and caches the Claude Code live process registry so session rows can distinguish running processes from stale records.",
     "title": "live-registry.ts"
   },
   {
     "collection": null,
     "id": "res-6f0969d2383b44fae02f",
     "path": "src/session-index/project-dirs.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Maps working-directory paths to Claude Code project storage directories using the SDK\u2019s encoding and long-name rules.",
     "title": "project-dirs.ts"
   },
   {
     "collection": null,
     "id": "res-c9c5bbe17a38e7451eab",
     "path": "src/session-index/rename.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Handles explicit session renames without overwriting archive status or letting generated titles replace a client-selected name.",
     "title": "rename.ts"
   },
   {
     "collection": null,
     "id": "res-0697209409eef94af249",
     "path": "src/session-index/service.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements the AIR session-index request handlers for listing, batch lookup, renaming and archive state.",
     "title": "service.ts"
   },
   {
     "collection": null,
     "id": "res-e787fee638f0c65aea76",
     "path": "src/session-index/session-index.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Discovers stored transcripts for the requested directory and worktrees, then indexes and orders sessions by recent user activity.",
     "title": "session-index.ts"
   },
   {
     "collection": null,
     "id": "res-403ebb8e644018780236",
     "path": "src/session-index/session-info.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Converts internal index rows into ACP session information and computes a signature for detecting meaningful row changes.",
     "title": "session-info.ts"
   },
   {
     "collection": null,
     "id": "res-9c43483092b1004112d8",
     "path": "src/session-index/transcript-scan.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Reads bounded transcript head and tail windows to recover recent messages, turn state and activity for session listings.",
     "title": "transcript-scan.ts"
   },
   {
     "collection": null,
     "id": "res-2da592c77e4c2d73e542",
     "path": "src/session-index/transcript-text.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Returns a transcript revision or a bounded text snapshot reconstructed across compaction and checked for concurrent changes.",
     "title": "transcript-text.ts"
   },
   {
     "collection": null,
     "id": "res-e781f70d9d14df3f6924",
     "path": "src/session-index/worktrees.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Finds corresponding directories in existing Git worktrees so the session index can include their transcripts.",
     "title": "worktrees.ts"
   },
   {
     "collection": null,
     "id": "res-81f35d95cd01dca1dee3",
     "path": "src/v1/acp-agent.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements the ACP v1 Claude agent, coordinating the SDK query, prompt turns, subprocess-backed session state and client updates.",
     "title": "acp-agent.ts"
   },
   {
     "collection": null,
     "id": "res-240fda3ed65fea949f4f",
     "path": "src/v1/adapter-commands.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Serves adapter-owned slash commands on the v1 core and returns their replies outside the normal Claude turn queue.",
     "title": "adapter-commands.ts"
   },
   {
     "collection": null,
     "id": "res-c7eb673a5d3255916162",
     "path": "src/v1/async-task-stop.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements stopping an individual background task without cancelling the parent prompt, including identifying prompts still waiting in the turn queue.",
     "title": "async-task-stop.ts"
   },
   {
     "collection": null,
     "id": "res-af86458538054ffc5860",
     "path": "src/v1/background-work.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks command display terminals for a root session and its subagents and produces updates for foreground command output.",
     "title": "background-work.ts"
   },
   {
     "collection": null,
     "id": "res-ec654fac2f98fe9de0c8",
     "path": "src/v1/client-connection.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Bridges the v1 ACP client and connection context, with a wrapper for sending session updates and changed metadata.",
     "title": "client-connection.ts"
   },
   {
     "collection": null,
     "id": "res-8748d94e634ff212046f",
     "path": "src/v1/goal-extension.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines the ACP v1 goal control extension and converts prompt or SDK goal messages into shared status snapshots.",
     "title": "goal-extension.ts"
   },
   {
     "collection": null,
     "id": "res-a1668e9bcf46c26c957e",
     "path": "src/v1/model-list-refresh.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Refreshes the models available to a running v1 session on route changes, deferring the refresh when the session is busy.",
     "title": "model-list-refresh.ts"
   },
   {
     "collection": null,
     "id": "res-64908aec9dd7a74e765c",
     "path": "src/v1/remote-control.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Starts a session\u2019s requested Claude Remote Control connection alongside its v1 query.",
     "title": "remote-control.ts"
   },
   {
     "collection": null,
     "id": "res-8d9d1e862afe2daa81a3",
     "path": "src/v1/session-fingerprint.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Computes a stable fingerprint of v1 session-defining parameters with canonical object key ordering.",
     "title": "session-fingerprint.ts"
   },
   {
     "collection": null,
     "id": "res-9fe02eed8617d3e82ff0",
     "path": "src/v1/session-index.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Connects the shared AIR session index to ACP v1, including its batch lookup and list subscription methods.",
     "title": "session-index.ts"
   },
   {
     "collection": null,
     "id": "res-377cdf28087e2af81669",
     "path": "src/v1/session-read.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Handles v1 session reads and holds detached transcript replay updates until the read cursor is validated.",
     "title": "session-read.ts"
   },
   {
     "collection": null,
     "id": "res-8f81b4d48ea1aae300e2",
     "path": "src/v1/session-writers.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks live session writers and prevents a second process from writing to an already-held Claude session.",
     "title": "session-writers.ts"
   },
   {
     "collection": null,
     "id": "res-7245b1d8c1bae2ae32d0",
     "path": "src/v1/steering.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Validates ACP v1 steering requests and defines the result returned when the client redirects a running turn.",
     "title": "steering.ts"
   },
   {
     "collection": null,
     "id": "res-d5f7111a846cffc17213",
     "path": "src/v1/turn-events.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines v1 turn lifecycle callbacks and shared shapes for stop reasons, outcomes and usage.",
     "title": "turn-events.ts"
   },
   {
     "collection": null,
     "id": "res-3b501ec11e02b6f494e8",
     "path": "src/v2/adapter-commands.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Runs shared adapter-owned slash commands as local v2 turns and aborts a running command on cancellation or closure.",
     "title": "adapter-commands.ts"
   },
   {
     "collection": null,
     "id": "res-6a026ffe76212aa4bdeb",
     "path": "src/v2/agent.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements the connection-scoped ACP v2 agent directly over Claude Code, with handlers for initialization and session operations.",
     "title": "agent.ts"
   },
   {
     "collection": null,
     "id": "res-eec2c2633bca3e8b014e",
     "path": "src/v2/air.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Negotiates JetBrains AIR-specific ACP v2 features from the client\u2019s advertised capabilities.",
     "title": "air.ts"
   },
   {
     "collection": null,
     "id": "res-e457fba8269f4306f503",
     "path": "src/v2/auth.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Manages ACP v2 authentication status and provider routing, including model and gateway changes that affect later session starts.",
     "title": "auth.ts"
   },
   {
     "collection": null,
     "id": "res-ae0c95b2c188e1e0d33c",
     "path": "src/v2/background.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks background work for root and child ACP v2 sessions and includes it when reporting session state.",
     "title": "background.ts"
   },
   {
     "collection": null,
     "id": "res-a472938c7152cafe339e",
     "path": "src/v2/child-config.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks child-session configuration and buffers subagent hook reports that arrive before the child is announced.",
     "title": "child-config.ts"
   },
   {
     "collection": null,
     "id": "res-b11048fe862798423001",
     "path": "src/v2/commands.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Builds the ACP v2 slash-command list using shared v1 rules and supplies it during session setup.",
     "title": "commands.ts"
   },
   {
     "collection": null,
     "id": "res-be94db5ddeb1ff9a36d9",
     "path": "src/v2/config.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Exposes ACP v2 session settings such as model, effort and Fast mode using shared rules, applying changes in order.",
     "title": "config.ts"
   },
   {
     "collection": null,
     "id": "res-c7f9896785c1eabca31c",
     "path": "src/v2/elicitation.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Translates Claude\u2019s non-permission user input requests into ACP v2 elicitations and tracks them while awaiting replies.",
     "title": "elicitation.ts"
   },
   {
     "collection": null,
     "id": "res-fdd1e0e593e68b5e1028",
     "path": "src/v2/file-changes.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks per-turn file changes for the report sent to JetBrains AIR by an ACP v2 session.",
     "title": "file-changes.ts"
   },
   {
     "collection": null,
     "id": "res-f7aacfa06a9f1cdc05a1",
     "path": "src/v2/file-preview.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Builds a pre-tool hook to preview an Edit or Write patch before the actual file change is applied.",
     "title": "file-preview.ts"
   },
   {
     "collection": null,
     "id": "res-57fab3de6aeef6820704",
     "path": "src/v2/initialize.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Declares ACP v2 initialization capabilities and converts authentication method records into the v2 format.",
     "title": "initialize.ts"
   },
   {
     "collection": null,
     "id": "res-d48a4645849122e0ec2a",
     "path": "src/v2/outcome.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Builds idle outcomes from Claude turn results, including stop reason, token usage and quota metadata where present.",
     "title": "outcome.ts"
   },
   {
     "collection": null,
     "id": "res-42af4a1830a03ca6e50e",
     "path": "src/v2/permissions.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Translates Claude tool permission checks into ACP v2 requests using shared validation and rejects calls from cancelled work.",
     "title": "permissions.ts"
   },
   {
     "collection": null,
     "id": "res-f66139abe39c5fbad2f9",
     "path": "src/v2/prompt-keys.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks ACP v2 prompt idempotency keys so a retried request can be reconciled with the earlier attempt.",
     "title": "prompt-keys.ts"
   },
   {
     "collection": null,
     "id": "res-69b2f1a21da8a2eee6fc",
     "path": "src/v2/prompt.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Converts ACP v2 prompt requests and content blocks to the form consumed by the shared v1 prompt handling.",
     "title": "prompt.ts"
   },
   {
     "collection": null,
     "id": "res-43562a486d8f9e38b6c5",
     "path": "src/v2/replay-hold.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Buffers live session updates during a resumed transcript replay so history is delivered before the held live output.",
     "title": "replay-hold.ts"
   },
   {
     "collection": null,
     "id": "res-fed74d36426c5fcbe20a",
     "path": "src/v2/reports.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Assembles non-output session reports and connects hooks such as post-compaction summaries to those reports.",
     "title": "reports.ts"
   },
   {
     "collection": null,
     "id": "res-354e1ba10766a5fc0e5a",
     "path": "src/v2/restarts.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Coordinates replacing a v2 session query for routing or session changes while preserving the old query if the new one fails to start.",
     "title": "restarts.ts"
   },
   {
     "collection": null,
     "id": "res-23120e21083d868b07c7",
     "path": "src/v2/session-index.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Adapts the shared AIR session index to the ACP v2 connection lifecycle.",
     "title": "session-index.ts"
   },
   {
     "collection": null,
     "id": "res-0773d87cea638f809218",
     "path": "src/v2/session-read.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Renders a stored v2 session history without including the connection\u2019s live tool calls or child sessions.",
     "title": "session-read.ts"
   },
   {
     "collection": null,
     "id": "res-fae1b1f2036bfd19f1d2",
     "path": "src/v2/session-requests.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Translates ACP v2 session setup, fork and configuration requests into the forms expected by shared v1 helpers.",
     "title": "session-requests.ts"
   },
   {
     "collection": null,
     "id": "res-9fa92e17dfe66d09993f",
     "path": "src/v2/session-update.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Maps the supported v1 session and subagent updates into ACP v2 shapes and explicitly identifies unhandled update kinds.",
     "title": "session-update.ts"
   },
   {
     "collection": null,
     "id": "res-17dddf9dbd666ae58c8e",
     "path": "src/v2/session.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Runs one ACP v2 session over a Claude Code query, accepting prompts, steering active work and emitting output and session state.",
     "title": "session.ts"
   },
   {
     "collection": null,
     "id": "res-0b5a41ad922ba6190085",
     "path": "src/v2/setup.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Builds session query parameters, hooks and model choices from setup settings using the shared v1 rules.",
     "title": "setup.ts"
   },
   {
     "collection": null,
     "id": "res-8bbded1a60ebb558e4db",
     "path": "src/v2/stopped-work.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks prompts and tool calls abandoned by ACP v2 cancellation so their late results are not treated as active work.",
     "title": "stopped-work.ts"
   },
   {
     "collection": null,
     "id": "res-84739835cff01d22f99c",
     "path": "src/v2/stream.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Projects live and replayed Claude Code output into ACP v2 session updates, including tool calls and associated display information.",
     "title": "stream.ts"
   },
   {
     "collection": null,
     "id": "res-c1fbc699c5b8c615094d",
     "path": "src/v2/subagent-replay.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Reconstructs child-session history during root replay and emits historical and current child state in the required order.",
     "title": "subagent-replay.ts"
   },
   {
     "collection": null,
     "id": "res-675990d7b87cff20bd12",
     "path": "src/v2/subscription-guard.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Applies the shared Claude subscription access policy to ACP v2 and distinguishes adapter-owned commands from Claude requests.",
     "title": "subscription-guard.ts"
   },
   {
     "collection": null,
     "id": "res-28cbfa0cda43bb72e4d7",
     "path": "src/v2/tasks.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks Claude background and subagent tasks and maps task lifecycle and input requests onto ACP v2 session updates.",
     "title": "tasks.ts"
   },
   {
     "collection": null,
     "id": "res-7dba7bdf1c4bb04b47bf",
     "path": "src/v2/terminal.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Converts shared command terminal metadata into ACP v2 display terminal updates for tool calls.",
     "title": "terminal.ts"
   },
   {
     "collection": null,
     "id": "res-9fbd36b1e93dd8ca3910",
     "path": "src/v2/tool-call-meta.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks tool-call metadata already sent to each ACP v2 client so updates respect how that client merges metadata.",
     "title": "tool-call-meta.ts"
   },
   {
     "collection": null,
     "id": "res-3ca883a03c7fd69ac6d7",
     "path": "src/v2/tool-call.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Converts shared v1 tool-call reports into ACP v2 updates, combining them with file-diff information generated for v2.",
     "title": "tool-call.ts"
   },
   {
     "collection": null,
     "id": "res-284aed07684ea809b660",
     "path": "src/v2/update-translator.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Translates shared SDK-derived v1 updates into ACP v2 events and handles replay-related message clearing.",
     "title": "update-translator.ts"
   }
 ]

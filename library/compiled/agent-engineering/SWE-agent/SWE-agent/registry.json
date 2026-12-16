@@ -446,28 +446,38 @@
       "title": "What's next?"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "sweagent/",
+        "fingerprint": "ea2a95d67454b2408867461301746adfb52a1e41c0018979c8f5a93bd1243659",
+        "summary": "Groups the retained SWE-agent control loop and its environment integration for repository repair workflows."
+      },
       "file_kinds": {
         "code": 10
       },
       "files": 10,
       "fingerprint": "ea2a95d67454b2408867461301746adfb52a1e41c0018979c8f5a93bd1243659",
       "id": "res-5a8eb33fd383539b5366",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "support-set",
       "path": "sweagent/",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Groups the retained SWE-agent control loop and its environment integration for repository repair workflows.",
       "title": "sweagent"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "9f13cc020369cfa792e2cd0baa50e9f5e698c622b9d38643b0f0a6e925128513",
+        "summary": "The README points to mini-SWE-agent as the smaller successor project."
+      },
       "files": 0,
       "fingerprint": "9f13cc020369cfa792e2cd0baa50e9f5e698c622b9d38643b0f0a6e925128513",
       "id": "ref-38113cce90c0fcf2ce0b",
@@ -483,13 +493,19 @@
         "upstream": "https://github.com/SWE-agent/mini-SWE-agent"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README points to mini-SWE-agent as the smaller successor project.",
       "title": "https://github.com/SWE-agent/mini-SWE-agent"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "6ce16bac8913731102bacd4e1dc7313e8bfbaad2daea7c59797610b52ec14571",
+        "summary": "The README recommends mini-SWE-agent for new work and links to it for the latest development."
+      },
       "files": 0,
       "fingerprint": "6ce16bac8913731102bacd4e1dc7313e8bfbaad2daea7c59797610b52ec14571",
       "id": "ref-c60d0694dd28298708f3",
@@ -505,13 +521,19 @@
         "upstream": "https://github.com/SWE-agent/mini-swe-agent"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README recommends mini-SWE-agent for new work and links to it for the latest development.",
       "title": "https://github.com/SWE-agent/mini-swe-agent"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "d9a4d900733555501ade5ae173ca39b6aa790fd6f503c3fca845b88a73fd045b",
+        "summary": "The README cites SWE-smith in a project update about the SWE-agent-LM-32b model."
+      },
       "files": 0,
       "fingerprint": "d9a4d900733555501ade5ae173ca39b6aa790fd6f503c3fca845b88a73fd045b",
       "id": "ref-b88380c7177d7ee2f31a",
@@ -527,7 +549,7 @@
         "upstream": "https://github.com/SWE-bench/SWE-smith"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README cites SWE-smith in a project update about the SWE-agent-LM-32b model.",
       "title": "https://github.com/SWE-bench/SWE-smith"
     }
   ],

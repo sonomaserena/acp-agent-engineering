@@ -291,28 +291,38 @@
       "title": "CLI Commands"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "support-set",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "schemas/",
+        "fingerprint": "b166a8fa24aaf5fea330599c2380c8b2e91b4df582268bba44c26b9dbc6cec7f",
+        "summary": "Holds schemas for agent output, audit data and workflow logs in JSON and JSONL formats."
+      },
       "file_kinds": {
         "data": 4
       },
       "files": 4,
       "fingerprint": "b166a8fa24aaf5fea330599c2380c8b2e91b4df582268bba44c26b9dbc6cec7f",
       "id": "res-739332f425d4f78c8ab2",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "support-set",
       "path": "schemas/",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Holds schemas for agent output, audit data and workflow logs in JSON and JSONL formats.",
       "title": "schemas"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "https://github.com/githubnext/gh-aw-workshop",
+        "fingerprint": "126c71f1ea725cb1f32eecedc4f6aa88d7788a588e1b690ea723378068c65546",
+        "summary": "GitHub Next's Factory Tour is a hands-on workshop for learning GitHub Agentic Workflows."
+      },
       "files": 0,
       "fingerprint": "126c71f1ea725cb1f32eecedc4f6aa88d7788a588e1b690ea723378068c65546",
       "id": "ref-cc68763d09aa39199696",
@@ -328,7 +338,7 @@
         "upstream": "https://github.com/githubnext/gh-aw-workshop"
       },
       "status": "review",
-      "summary": "",
+      "summary": "GitHub Next's Factory Tour is a hands-on workshop for learning GitHub Agentic Workflows.",
       "title": "https://github.com/githubnext/gh-aw-workshop"
     }
   ],

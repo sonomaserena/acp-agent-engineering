@@ -1,1 +1,302 @@
-{}
+{
+  "ref-8290988eea0f94cea0a2": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "d11384a75d2da2692812ead2e36aeafeb458bf25bda2b6042d225ccb9045fcd6",
+    "summary": "The extension README cites ts-to-zod as a schema-generation dependency used with Zod's JSON Schema conversion."
+  },
+  "res-053150b640a7ce75eff6": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "package-lock.json",
+    "fingerprint": "5bc2976c77e5c09afc662982fd2f075cb4ff78bdf6fa0dc1e46e598316b304cb",
+    "summary": "Records resolved versions and integrity metadata for dependencies of the repository's npm workspaces."
+  },
+  "res-053cd00d18abd1b77faf": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/core/v2/index.ts",
+    "fingerprint": "80acdb478c08b3bf45706479157f46f3632df7e5eb288ab726210b4a5c598185",
+    "summary": "Provides the V2 module entry point for protocol schemas and integration helpers."
+  },
+  "res-081af5474f301a88b042": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "schema/",
+    "fingerprint": "35fc0c16f26fc23df1c9f24ff92ab702b2fee5b97d4f81634d49435ed61438fe",
+    "summary": "Holds the draft and versioned snapshots of the extension protocol schemas."
+  },
+  "res-0d66548d423c7d9ecfc7": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/execution.ts",
+    "fingerprint": "590c9f9eb23b42595aa5ee3c22423a824cb16b5ac7d5e75835849f065e893e29",
+    "summary": "Implements execution state and result decoding for immediate and task-backed calls, including bounded polling intervals."
+  },
+  "res-0fb72eb73f66898ec598": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/task-lifecycle-races.test.ts",
+    "fingerprint": "7b04264c47bbc4e518ef4ed3c3f25fdf7290a613a3549e56a40a8c0c6303011b",
+    "summary": "Tests cancellation and close races, update ownership, listener cleanup, and polling timer bounds."
+  },
+  "res-165266d003458eb2fd90": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/core/v1/index.test.ts",
+    "fingerprint": "451bd0c373f9a38dea42ead080888586697c9ac643b2599faaddb2336a1ee19f",
+    "summary": "Tests V1 protocol schemas and negotiation, including exact RPC literals, tool content, and capability rules."
+  },
+  "res-19568a417e8453115a9d": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/core/v2/schemas.ts",
+    "fingerprint": "7312808a4b8a09ea995fb1021bf60aa5f993b5989b9bc5df9aab9c25ac7bd046",
+    "summary": "Defines V2 extension identifiers, schemas, and inferred types for tools, task data, and protocol results."
+  },
+  "res-19b226d616267f505bc2": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/core/index.ts",
+    "fingerprint": "6588a3bbb551e8d9d8cf4fa45cf66354980e5b76a7c62b49d438288965949ab3",
+    "summary": "Defines core JSON value handling, task identifiers, protocol generations, and runtime codec interfaces."
+  },
+  "res-1a0749b4f9ce6c535a9a": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/client-adapter.test.ts",
+    "fingerprint": "d4a4420f953b6fe0ef3d4d08b3286edf17565d708f5848580ae02a9e381aaa51",
+    "summary": "Tests the SDK adapter's RPC framing, request options, error propagation, and handling of input and cancellation."
+  },
+  "res-1a57e381afd949715f0e": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/input-routing.ts",
+    "fingerprint": "c9eea0d7a54c987d209b11f4be412d60411d602c15831e22ca2bb82edd1b18f8",
+    "summary": "Projects incoming server requests into application input requests and resolves which execution context receives them."
+  },
+  "res-1aa499865a22664e7550": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "tsconfig.package.json",
+    "fingerprint": "7b3f2f94c299fc35d2bd41c35068f294f2b757a669a977cfb0929ddcd7ccd7ec",
+    "summary": "Configures the published package's NodeNext TypeScript build, including declaration output."
+  },
+  "res-1d52d85e29eec4084264": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/declarations-capabilities.test.ts",
+    "fingerprint": "71330a288f8dcd6bca96bab32b6fe4f1c67b594dc17ae49835cbdbc5959bac10",
+    "summary": "Tests initial tool discovery and refresh, including pagination, duplicate declarations, stale results, and cleanup."
+  },
+  "res-20cf08a3fc51183b452e": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/task-protocol-v2.ts",
+    "fingerprint": "cb2be5d32937a06a032eb70509695eed31398fca0b5d021a0a536cb3b8781b0e",
+    "summary": "Implements V2 execution, including terminal result resolution and projection of task input requests and response schemas."
+  },
+  "res-22515702691f5358f2a5": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "scripts/generate-schemas.ts",
+    "fingerprint": "b064b014c9a6329ae8701c7636613387fcc318d904b0133e7489504a9ea5aac2",
+    "summary": "Generates Zod schemas from TypeScript definitions and resolves references through the vendored canonical schema."
+  },
+  "res-25c1660104525b953070": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/session.ts",
+    "fingerprint": "7ccb35d43603e56a3afd7cdb56ee1ff546183d4e1f0b606e5cec95b76ab38ade",
+    "summary": "Constructs task-capable session facades over connected MCP ports, including owned-session handling."
+  },
+  "res-28802fbf11c83a2eee09": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": ".github/workflows/deploy.yml",
+    "fingerprint": "bfbfc25ee0d16cbeaa41bf48145a7277e9a63daba7188f6fa50bd42d3403a4c1",
+    "summary": "Checks and builds the VitePress documentation, then uploads the generated site and deploys it to GitHub Pages."
+  },
+  "res-2942a71f50285e814954": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/package.json",
+    "fingerprint": "622aade5abbebf8b7d77c3fb43176a65405687914ae4cd199282916f5007e804",
+    "summary": "Defines the published extension package, including its distribution files and entry points."
+  },
+  "res-2a6ca870c269246fde5c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/scripts/check-exports.mjs",
+    "fingerprint": "6059e4bea64bbc3732946391b5ed196a90aa310a28841aa9cab063e9b9ab96f2",
+    "summary": "Checks the package export surface by packing it and exercising the resulting package with temporary consumers."
+  },
+  "res-3efd88b948905c1834eb": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/core/v2/index.test.ts",
+    "fingerprint": "2581041cb5d8c0f73ae64a883a41fd66a17f1620b1e9435db2070f867837c3ce",
+    "summary": "Tests V2 runtime validation for tasks, status-specific details, keyed inputs, RPC errors, and open tool objects."
+  },
+  "res-3f9358e24ee7fef6f42f": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/task-protocol-v1.ts",
+    "fingerprint": "df015427de85caae48306fd7a40e2a6f15604b841f942fdb4fb8aa30c5bcd346",
+    "summary": "Implements V1 task execution over the V1 status and result operations."
+  },
+  "res-42973f3021747ac566ce": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/core/v2/integration.ts",
+    "fingerprint": "959742a3b9834166758f3910bfce8fc1152865c8158b2920d9f17aadd9501b9d",
+    "summary": "Identifies extension capabilities and validates V2 task envelopes and task-specific tool call results."
+  },
+  "res-48c8d8de20a79092c9e5": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/sdk-client-adapter.ts",
+    "fingerprint": "fb84cbef4d21623718ff71ad5dca82f33c4857c948821c2dabdb2c0e85cc6d26",
+    "summary": "Adapts the MCP SDK client to the tasks session port, including the raw dispatch and framing required by V2."
+  },
+  "res-551c5b9b15437e4d4e3f": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/task-controller.ts",
+    "fingerprint": "052958fc525e49e0f3c2df43b9ad24b9f79ba3e5dfbee96c20fb9e91dbcb543a",
+    "summary": "Creates a task controller that dispatches task observation, result, cancellation, and supported input updates."
+  },
+  "res-5940be8b0c72f494899a": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/task-controller.test.ts",
+    "fingerprint": "db93ba1a048ad910bfd128f111c818930b55ba723882c73fb81695ed0390bd41",
+    "summary": "Tests standalone task operations across both protocol generations, with coverage for codecs and unsupported requests."
+  },
+  "res-60cf4ca067c22d031c7e": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/port.ts",
+    "fingerprint": "3525e774503bb4e1c0a0b1ae01905074e265b72bc36a0a01d2a19850bc172fef",
+    "summary": "Defines the connected session dispatch contract and helpers for cancellation, errors, parsing, and retries."
+  },
+  "res-62c1cff44f2f97988ab2": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/tool-declarations.ts",
+    "fingerprint": "c350d6d8aa827dd561cd1f457be276679b7922cb9b77485edd4359a4352cc2f4",
+    "summary": "Manages tool declaration discovery and refresh for clients that do not supply their own provider."
+  },
+  "res-6d95f4aea5fd3aee14cd": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/protocol-matrix.test.ts",
+    "fingerprint": "6cc627e86e2fcf9979f5bde57a4c0ac67ca3515b4d272839683979542091a7ba",
+    "summary": "Checks that equivalent protocol paths normalize to the same state, projection, and terminal event."
+  },
+  "res-6dca6e5e7f17821a8e9f": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/receiver/index.ts",
+    "fingerprint": "668b341a28ee2deccd104abcee1423b0f8b42186e67d81fd01d3d4d379ae43a3",
+    "summary": "Implements the receiving side of task-augmented calls with configurable retention and callback handling."
+  },
+  "res-73bfcbe5056d8ba8e67f": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/scripts/check-peer-range.mjs",
+    "fingerprint": "e0a577cc4f4e0d702053676b8851e789d14477e90b744057a134ea816d4a70f1",
+    "summary": "Checks the published peer compatibility claim against a specified version of the MCP client SDK."
+  },
+  "res-79275a6d41c294c51fe1": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/receiver/receiver.test.ts",
+    "fingerprint": "72f16b8c2e63bdafe26d63c7c98080b113910b85c8f806b7c53df38ef396c315",
+    "summary": "Tests receiver allocation, option validation, TTL expiry, supported methods, and waiting for task results."
+  },
+  "res-79dea0bbccb072934ce1": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/v1-input-task.test.ts",
+    "fingerprint": "7f7945366c0888185c613df223342353a17edc1202b0c5c307e290f10e10e53c",
+    "summary": "Tests V1 task negotiation and routing of ordinary and task-related input, including ambiguous correlation and cleanup."
+  },
+  "res-84028c08c2c83070551f": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/v2-input-task.test.ts",
+    "fingerprint": "2fabaf5f8ee96e7669851ccfc5597e1982cb23ba403045299d1efe585dc40458",
+    "summary": "Tests V2 task completion and keyed input handling, including duplicate keys and terminal-notification cancellation."
+  },
+  "res-87db21a973eed4fef5f3": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": ".github/workflows/release.yml",
+    "fingerprint": "2e704b48ecd96393510023048a348e90eeff24b0bb59c08a3c96383e1162745e",
+    "summary": "Validates and publishes the ext-tasks npm package after a GitHub release is published."
+  },
+  "res-9c11290e3f56d39a5a42": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/internal.ts",
+    "fingerprint": "bcdf676a4a54bfa3784abb2d5f4c37572a9ca29ed603dec0918faa24c49cabde",
+    "summary": "Normalizes protocol-specific tasks, tools, and capabilities into the client-facing types."
+  },
+  "res-9c5a831ff631e1c19a3a": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/session-facade.test.ts",
+    "fingerprint": "b320090d4f4132212e3c8d6ad35c9d2b42399d2b2703fdcb4d1d9b442de4ae86",
+    "summary": "Tests the session facade across immediate calls, task inventory, cancellation, and close behavior."
+  },
+  "res-9f2d73a51398fae77b8f": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/core/v1/index.ts",
+    "fingerprint": "454f281dacbd1b38a26739442b102ab3c8abb4d0008eff3bb8ef6802a42fdc96",
+    "summary": "Exports the V1 protocol schemas and negotiation helpers as a single entry point."
+  },
+  "res-a0004aa6cebbaff10766": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": ".vitepress/",
+    "fingerprint": "24fbbf189808bb938cb5a2d636de820f75697d5a57eaca5fd97f548c674c0a82",
+    "summary": "Contains the VitePress site configuration used to build the extension documentation."
+  },
+  "res-abb444df27db510ca50b": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/task-resumption.test.ts",
+    "fingerprint": "c52516626aa6606a6499639212a6ab51a6ecd7c682184eb0044fdf03f1a91d3b",
+    "summary": "Tests task reference serialization, ownership transfer, and resumption across both protocol generations."
+  },
+  "res-ae8f2c7fb0953bcfc8ac": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/core/v1/negotiation.ts",
+    "fingerprint": "cf3e0489266cbca7400dd71ff2d980ab054ad640916d50901e2a1e8e5a79f1e7",
+    "summary": "Detects V1 capability support and decides when to augment a tool call with task metadata."
+  },
+  "res-b55cdbef4907b7045f32": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "tsconfig.json",
+    "fingerprint": "a9bc2e30c83060187a2a766e4a3aeb2e89029b7a48fef99a7f56ab062c493832",
+    "summary": "Enables strict no-emit checking for schema TypeScript sources while excluding generated schema files."
+  },
+  "res-b803fcb7f17ed9235f1e": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": ".github/workflows/ci.yml",
+    "fingerprint": "037d7f17a2c0f4297b20c8730bb49bd6300fb93aca9dc9789602f3ed2cd0517b",
+    "summary": "Checks the repository and documentation build in GitHub Actions and tests compatibility against a matrix of SDK peer versions."
+  },
+  "res-c257a0730a41a0e82e57": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/immediate-session-basics.test.ts",
+    "fingerprint": "e2f885b1c89db27248be9e1606bb13a1364d4520ffa6ac97a4b2a99af0369505",
+    "summary": "Tests immediate execution result caching, metadata, call options, codecs, and pre-dispatch option validation."
+  },
+  "res-c312a6dbc848afdb4324": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/request-input-continuation.test.ts",
+    "fingerprint": "cedbec5f0e68b83ae8009f1cad6662dd8ac812c26cbf9e9206dee351a05dae60",
+    "summary": "Tests input continuations, verifying request context survives and repeated non-advancing rounds fail."
+  },
+  "res-c44fe7bc310d82034670": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/core/v1/schemas.ts",
+    "fingerprint": "2928caf8a9dd601cc798a80debcf10c0397750e3c259985b3eaa55657a4078ff",
+    "summary": "Defines runtime schemas and TypeScript types for V1 task statuses, metadata, and RPC messages."
+  },
+  "res-c5ca5d6bf2123aae3877": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "scripts/fetch-spec-schema.ts",
+    "fingerprint": "0559c1ae1c6ba2f48264c28a993ba7c34076e2380cfc0818f594dd2011350881",
+    "summary": "Vendors the canonical draft MCP JSON Schema with the upstream commit recorded for deterministic generation."
+  },
+  "res-e57befdec15d1bb3cdc6": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/core/index.test.ts",
+    "fingerprint": "b9e49cc7935a5ba60fa6cf52c8f337648bfa92b0e956fe74429ea6ab47dcc842",
+    "summary": "Tests JSON compatibility and normalization, synchronous schema adaptation, and task identifier branding."
+  },
+  "res-e76c1b1c77f0b8fa0542": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/index.ts",
+    "fingerprint": "51bc4db522bad720393f0380b1d9de1a2d793bf81a94047c7606ef4018e2d048",
+    "summary": "Re-exports the supported client API, execution types, input handler, SDK adapter, and session helpers."
+  },
+  "res-f0297859dd12f076b4da": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "scripts/snapshot-schema.ts",
+    "fingerprint": "0a52c1bd305fb8189362025fe99eec3f45428b798d408e140b40d6e0c5149648",
+    "summary": "Copies the draft schema artifacts into a named versioned snapshot."
+  },
+  "res-f34a13f62f09f74365e4": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/ext-tasks/src/client/api.ts",
+    "fingerprint": "276671e1346daf5e4e65b41c7bb204b7fce4b02bfa82aee7a93797afb8afa11a",
+    "summary": "Defines the tasks client API's public errors, tool declarations, and application input contracts."
+  }
+}

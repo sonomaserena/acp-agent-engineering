@@ -4,7 +4,7 @@
     "id": "ref-d6d0d00eea768d32e3e6",
     "path": "https://github.com/swe-agent/swe-agent",
     "status": "review",
-    "summary": "",
+    "summary": "The README links to SWE-agent as a predecessor and contrasts its tool interfaces with mini-SWE-agent.",
     "title": "https://github.com/swe-agent/swe-agent"
   },
   {
@@ -12,7 +12,7 @@
     "id": "ref-3941fa1a018a795a8589",
     "path": "https://github.com/swe-bench/SWE-bench",
     "status": "review",
-    "summary": "",
+    "summary": "The README links to SWE-bench as an earlier project associated with the authors.",
     "title": "https://github.com/swe-bench/SWE-bench"
   }
 ]

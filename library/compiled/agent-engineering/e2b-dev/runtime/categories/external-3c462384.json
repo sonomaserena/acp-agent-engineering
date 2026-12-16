@@ -4,7 +4,7 @@
     "id": "ref-85cfb8c26b1b5b7524e1",
     "path": "https://github.com/e2b-dev/E2B",
     "status": "review",
-    "summary": "",
+    "summary": "The runtime README identifies the E2B repository as the companion source for SDK and CLI tooling.",
     "title": "https://github.com/e2b-dev/E2B"
   },
   {
@@ -12,7 +12,7 @@
     "id": "ref-333742262bf0e0c7034d",
     "path": "https://github.com/e2b-dev/e2b-cookbook",
     "status": "review",
-    "summary": "",
+    "summary": "The runtime README lists the E2B Cookbook as a companion collection of usage examples.",
     "title": "https://github.com/e2b-dev/e2b-cookbook"
   }
 ]

@@ -2,117 +2,141 @@
   "collections": [],
   "resources": [
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "support-set",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "./",
+        "fingerprint": "ebe0bdaef39e8ca4ee07cb6ec534eaf494626e1f346136ed6486ff39269680f9",
+        "summary": "Contains the rights-scoped SolidLSP Python implementation and original license notices, not the full Serena application."
+      },
       "file_kinds": {
         "rights": 1
       },
       "files": 1,
       "fingerprint": "ebe0bdaef39e8ca4ee07cb6ec534eaf494626e1f346136ed6486ff39269680f9",
       "id": "res-c14cecec97312ad116ef",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "support-set",
       "path": "./",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Contains the rights-scoped SolidLSP Python implementation and original license notices, not the full Serena application.",
       "title": "Repository support"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "support-set",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "LICENSES/",
+        "fingerprint": "06222e0e70a0b82b3cbb42e5d419f233f37fbfd177afc114d289adffb64c3432",
+        "summary": "Preserves the upstream MIT and GPL license texts as notices; this snapshot's retained SolidLSP implementation is MIT-licensed."
+      },
       "file_kinds": {
         "document": 2
       },
       "files": 2,
       "fingerprint": "06222e0e70a0b82b3cbb42e5d419f233f37fbfd177afc114d289adffb64c3432",
       "id": "res-8cc8efcd03db8ed66867",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "support-set",
       "path": "LICENSES/",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Preserves the upstream MIT and GPL license texts as notices; this snapshot's retained SolidLSP implementation is MIT-licensed.",
       "title": "LICENSES"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/solidlsp/__init__.py",
+        "fingerprint": "57cb86ecd2a38d90f831ea7d3a89c71f658ece464e1a3052871720c31dab1514",
+        "summary": "Provides the SolidLSP package initializer for the Python language server integration."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "57cb86ecd2a38d90f831ea7d3a89c71f658ece464e1a3052871720c31dab1514",
       "id": "res-8d331dfe85aeca585697",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/solidlsp/__init__.py",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Provides the SolidLSP package initializer for the Python language server integration.",
       "title": "__init__.py"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/solidlsp/dependency_provider.py",
+        "fingerprint": "86dade5a2df162fd11dc1355a32a70641215a431dd93d74d15c7a825632ed53e",
+        "summary": "Defines the interface language integrations use to supply launch commands, launch environments and dependency setup."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "86dade5a2df162fd11dc1355a32a70641215a431dd93d74d15c7a825632ed53e",
       "id": "res-418971dadeeac2f6d46b",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/solidlsp/dependency_provider.py",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Defines the interface language integrations use to supply launch commands, launch environments and dependency setup.",
       "title": "dependency_provider.py"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/solidlsp/initialize_params.py",
+        "fingerprint": "e52498f54793bc3e7671f1a540cd61685b75b043da700c4ace10a19551e3cf69",
+        "summary": "Builds language server initialization parameters from base options and accumulated updates."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "e52498f54793bc3e7671f1a540cd61685b75b043da700c4ace10a19551e3cf69",
       "id": "res-011f89abfcba517dc495",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/solidlsp/initialize_params.py",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Builds language server initialization parameters from base options and accumulated updates.",
       "title": "initialize_params.py"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/solidlsp/ls.py",
+        "fingerprint": "7d3a808c43161787df6f071a78c050fc0e775937d5790862fd31cb3b90ce12a8",
+        "summary": "Maintains language server and open-file state and coordinates workspace requests such as symbol and reference lookup."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "7d3a808c43161787df6f071a78c050fc0e775937d5790862fd31cb3b90ce12a8",
       "id": "res-7db72b09b78805bc7c55",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/solidlsp/ls.py",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Maintains language server and open-file state and coordinates workspace requests such as symbol and reference lookup.",
       "title": "ls.py"
     },
     {
@@ -156,41 +180,49 @@
       "title": "ls_exceptions.py"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/solidlsp/ls_process.py",
+        "fingerprint": "722764bcc2ab4ee66c3131e26157811d60dc4671541e1a3f9d67b7621eba0615",
+        "summary": "Handles language server process communication, including JSON-RPC request and response handling and content-change errors."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "722764bcc2ab4ee66c3131e26157811d60dc4671541e1a3f9d67b7621eba0615",
       "id": "res-559ca67d45d94ba22f52",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/solidlsp/ls_process.py",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Handles language server process communication, including JSON-RPC request and response handling and content-change errors.",
       "title": "ls_process.py"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "src/solidlsp/ls_request.py",
+        "fingerprint": "62de1066c246674fee3b96e862206f7cb15fca4506cff13560668ac39c77268f",
+        "summary": "Wraps typed language server requests such as definition, implementation and reference queries."
+      },
       "file_kinds": {
         "code": 1
       },
       "files": 1,
       "fingerprint": "62de1066c246674fee3b96e862206f7cb15fca4506cff13560668ac39c77268f",
       "id": "res-de23e19da108412e245f",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "code",
       "path": "src/solidlsp/ls_request.py",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Wraps typed language server requests such as definition, implementation and reference queries.",
       "title": "ls_request.py"
     },
     {

@@ -3,16 +3,16 @@
     "collection": null,
     "id": "res-75013b5dc015c5b00a1b",
     "path": "packages/agents/src/index.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Exports the Agents SDK public surface, including agent classes, routing helpers, scheduling and messaging types, and observability interfaces.",
     "title": "index.ts"
   },
   {
     "collection": null,
     "id": "res-9426d3aeed060dd634f6",
     "path": "packages/agents/src/schedule.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Re-exports the schedule parser's schema, parsed schedule type and prompt helpers, retaining unstable compatibility aliases.",
     "title": "schedule.ts"
   }
 ]

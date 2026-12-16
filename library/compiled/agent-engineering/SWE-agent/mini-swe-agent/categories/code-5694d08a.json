@@ -51,32 +51,32 @@
     "collection": null,
     "id": "res-14925b0b5d5fb28a2086",
     "path": "src/minisweagent/environments/docker.py",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements the execution environment that runs agent commands inside a configured Docker or Podman container.",
     "title": "docker.py"
   },
   {
     "collection": null,
     "id": "res-501aee04b6fcdb7945d9",
     "path": "src/minisweagent/environments/local.py",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements the execution environment that runs agent commands as local subprocesses with a working directory, environment, and timeout.",
     "title": "local.py"
   },
   {
     "collection": null,
     "id": "res-578be93cfca54c65a701",
     "path": "src/minisweagent/environments/singularity.py",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Implements the execution environment that runs agent commands in a Singularity or Apptainer container.",
     "title": "singularity.py"
   },
   {
     "collection": null,
     "id": "res-b83adfdfac0ca75aac8c",
     "path": "src/minisweagent/exceptions.py",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines control-flow exceptions distinguishing submission, time and other limits, interruption, and invalid output format.",
     "title": "exceptions.py"
   }
 ]

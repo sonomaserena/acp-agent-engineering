@@ -1,14 +1,5 @@
 [
   {
-    "fingerprint": "ea2a95d67454b2408867461301746adfb52a1e41c0018979c8f5a93bd1243659",
-    "id": "res-5a8eb33fd383539b5366",
-    "issues": [
-      "needs description"
-    ],
-    "path": "sweagent/",
-    "title": "sweagent"
-  },
-  {
     "fingerprint": "9f13cc020369cfa792e2cd0baa50e9f5e698c622b9d38643b0f0a6e925128513",
     "id": "ref-38113cce90c0fcf2ce0b",
     "issues": [

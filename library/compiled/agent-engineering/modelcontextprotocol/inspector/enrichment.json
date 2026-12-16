@@ -1,1 +1,14 @@
-{}
+{
+  "ref-72d897f262273c2f4ae5": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "52e86ac8b5dce8112942e474f93993a010a6c27f5723cf790e875c72dc135739",
+    "summary": "The Inspector README identifies Ink as the framework used to build the terminal interface."
+  },
+  "res-81ee925eae903a1702d0": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "core/",
+    "fingerprint": "afa67888e6febef2cc3542f04c63739acbe742988940e20b0888a7a2570f23e6",
+    "summary": "Contains shared MCP client utilities for connection diagnostics, message tracking, and list recovery."
+  }
+}

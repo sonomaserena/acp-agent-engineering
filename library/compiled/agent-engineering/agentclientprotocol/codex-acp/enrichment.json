@@ -1,1 +1,134 @@
-{}
+{
+  "ref-8c3dc2a0187cafccea2a": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "a168a4a201dd2da76c6a4a47a9c32bc5e3f2b019890c9413a1f725a7fd545199",
+    "summary": "The README points to OpenAI Codex as the upstream coding agent adapted by this ACP bridge."
+  },
+  "res-0d34173fab1b8c693aad": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/async-tasks/AcpAsyncTasks.ts",
+    "fingerprint": "44df86bba1b7b2cf1a2403e3a26aa1ffbfdcf5a9f7f6a05ccf33f23b0792d956",
+    "summary": "Defines ACP-facing types for asynchronous task creation, progress, and state transitions."
+  },
+  "res-10b09567e2ca7127cca5": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/app-server-recovery/CodexAppServerSupervisor.ts",
+    "fingerprint": "2f22d203484466b0092c9d5bddea72df05ff6d1f6d719beee70a23cb261a735a",
+    "summary": "Supervises the Codex app-server child process and composes startup arguments from the active provider configuration."
+  },
+  "res-17a343e603702552aa37": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/permissions/mcp.ts",
+    "fingerprint": "c52b429c810dae398b40bf503490356911b18ded65a4eac6dd9032f21d2253ae",
+    "summary": "Builds ACP permission requests for MCP elicitations and translates their outcomes back to Codex."
+  },
+  "res-32adb70778048a481a80": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/permissions/options.ts",
+    "fingerprint": "273626a90f3418bdfd9fb7082de1ed48a4de0efc84bb38101d5741bee7a78550",
+    "summary": "Constructs ACP option lists for command approvals, file changes, and permission profiles."
+  },
+  "res-394059c43993a34ec7a8": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/agent-message-text/AgentMessageText.ts",
+    "fingerprint": "9932cc8f778da09a350b2719cd552decc682cf3aa56c447ee4fc03008d1c902c",
+    "summary": "Provides streaming and whole-message rendering that combines Codex heartbeat filtering with file-citation formatting."
+  },
+  "res-40d2cbccd70f6d14820c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/permissions/command-decision-contract.ts",
+    "fingerprint": "05857bb0d2d88677dfe4a1e41ad481f80aee3b71a40368ff0fa05e1bebfa3ca6",
+    "summary": "Parses the command-approval decisions offered by the server into the adapter\u2019s typed decision contract."
+  },
+  "res-432e8bd695cf39083fc9": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/agent-message-text/CodexHeartbeat.ts",
+    "fingerprint": "3d4d0b177b080f4bc3a501e04fa96ce7e6d2222cae2bf6f4376bbda15faeefc4",
+    "summary": "Filters internal heartbeat blocks from streamed and complete agent text while limiting buffered characters."
+  },
+  "res-4f392f10542a189531c1": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/agent-message-text/CodexFileCitations.ts",
+    "fingerprint": "434c0d27a5fbd2e1e9b92ecd185636d58375bdb245f9072c03b6733726b7da3a",
+    "summary": "Parses bounded Codex file-citation directives and renders paths relative to the supplied working context."
+  },
+  "res-53ab132da3471119e0b9": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/permissions/metadata.ts",
+    "fingerprint": "025dde38a638634d9cf18ca55988d59a4c0de2058da28663dd03ca6407ed4dcb",
+    "summary": "Defines user-facing titles and request metadata for command, network, file, and MCP approvals."
+  },
+  "res-554630c74ca238bbd445": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/async-tasks/AsyncTaskExtension.ts",
+    "fingerprint": "4915c9f3da68f70bc72a42e27a67e6bc8b264275f5dae869c3a40cad0acf620b",
+    "summary": "Defines the ACP extension method and request-response contract for stopping an asynchronous task."
+  },
+  "res-8fe9007bdb349c550e27": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/async-tasks/CodexBackgroundTasks.ts",
+    "fingerprint": "7193ea6ea76f697a47244513fdd96ab785c597dc4e8dc64ad3537a1454b76903",
+    "summary": "Tracks Codex background terminals and maps observed changes to ACP asynchronous-task events."
+  },
+  "res-92662734610317bf1f33": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/async-tasks/BackgroundTerminalApi.ts",
+    "fingerprint": "ab5f4ee17bef52de9fe17b9beb037c1e0a081dd41c1cf446a0cecfc0e794dec6",
+    "summary": "Defines the app-server protocol types for listing or terminating a thread\u2019s background terminals."
+  },
+  "res-b8f44a39ce68acd0dcf0": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/app-server-recovery/CrashLoopGuard.ts",
+    "fingerprint": "9a5b8f63e3d65495a5aacefbe7d6c370ef723fe2e63d71904ff6ceecff666723",
+    "summary": "Tracks server crashes in a sliding window and calculates when retries can resume for a guarded key."
+  },
+  "res-c98ebc59aa0558066be1": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/permissions/option-ids.ts",
+    "fingerprint": "8026bd26fdebadae43873da1861cee43efba43bfb2b2828cb489dd809f4de4fa",
+    "summary": "Defines stable option identifiers for translating ACP permission selections."
+  },
+  "res-cbb6a54dd945fd24e310": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/app-server-recovery/ConnectionLoss.ts",
+    "fingerprint": "5ab0de8ed6a4cd12694f689f78bda9d1951a781b6755f66e6b092595b82a3b56",
+    "summary": "Represents app-server connection loss and provides an abort mechanism for operations waiting on that connection."
+  },
+  "res-d7f29b74c29e8843540a": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/app-server-recovery/AppServerRecovery.ts",
+    "fingerprint": "0bcff9e4086ce20c1ed378bc276bb0bf32241fa59dd47a0a369f3c41bb0edb21",
+    "summary": "Coordinates recovery after app-server loss, including session recovery and configurable limits."
+  },
+  "res-d93e4b32aef4c73b2b4a": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/app-server-recovery/LossAwareConnection.ts",
+    "fingerprint": "98b9d4e86cf8a0b530b076801d3c624a4a0880bc5a9ebc7a11cc2bac0edc538c",
+    "summary": "Wraps ACP client requests so pending permissions and elicitations are cancelled and rejected if the app server disconnects."
+  },
+  "res-ed34abc3b610da3bfda2": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/permissions/CodexApprovalHandler.ts",
+    "fingerprint": "40194080e028f0f14fb7429c06085149c9ab50266e9d42ca83cf746d737238a5",
+    "summary": "Implements the adapter\u2019s entry point for converting Codex approval requests into ACP permission interactions."
+  },
+  "res-ee32c1262abaacd04900": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/permissions/lifecycle.ts",
+    "fingerprint": "7e089817f7c9749727f0842f1bd0c2bcb49c46a76ec95450ccae411834cd0a6c",
+    "summary": "Tracks permission requests and prompt-scoped lifecycle state, including file-change context."
+  },
+  "res-fa3be8bebcd929423f6c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/app-server-recovery/AppServerExit.ts",
+    "fingerprint": "e6a10aa2c9863ea1f2a07e711c6071f2617263823863cf45e12f96a59272e5b2",
+    "summary": "Defines app-server exit details and typed availability errors and provides a heuristic for likely out-of-memory exits."
+  },
+  "res-fc318c0df424df8f4959": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "src/permissions/json.ts",
+    "fingerprint": "21180ba40691af85ba680405b28320b15da533c57e12897a62a198470cea3103",
+    "summary": "Normalizes unknown values and object records to JSON-compatible values for permission handling."
+  }
+}

@@ -3,192 +3,192 @@
     "collection": null,
     "id": "res-92cddb5babc77a6d78ef",
     "path": "base-action/src/cancel.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tracks descendant processes and signals them when the GitHub Action invocation is cancelled.",
     "title": "cancel.ts"
   },
   {
     "collection": null,
     "id": "res-aa91f1368406c7418c1e",
     "path": "base-action/src/execution-file.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Writes execution data to the configured file and exposes the file path as an action output.",
     "title": "execution-file.ts"
   },
   {
     "collection": null,
     "id": "res-14e9aa46a27e5cabf394",
     "path": "base-action/src/index.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Coordinates the base action's initialization, prompt preparation, settings setup and Claude invocation.",
     "title": "index.ts"
   },
   {
     "collection": null,
     "id": "res-a57d43519c3bf963ed50",
     "path": "base-action/src/install-plugins.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Validates marketplace and plugin inputs before installing the requested Claude Code plugins.",
     "title": "install-plugins.ts"
   },
   {
     "collection": null,
     "id": "res-b6b3db237feefefdcda7",
     "path": "base-action/src/log.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Escapes workflow command syntax in console messages so emitted text is not interpreted as an Actions command.",
     "title": "log.ts"
   },
   {
     "collection": null,
     "id": "res-8ec433890a1f7749761c",
     "path": "base-action/src/parse-sdk-options.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Parses Claude CLI arguments into SDK configuration, including merged MCP configuration and shell-escaped inputs.",
     "title": "parse-sdk-options.ts"
   },
   {
     "collection": null,
     "id": "res-a10c18a0934ff1132931",
     "path": "base-action/src/prepare-prompt.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Prepares the configured prompt for the base action before Claude execution.",
     "title": "prepare-prompt.ts"
   },
   {
     "collection": null,
     "id": "res-888650597932cb1d58bb",
     "path": "base-action/src/private-env.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Loads the action's private environment input for internal use by the base action.",
     "title": "private-env.ts"
   },
   {
     "collection": null,
     "id": "res-469f143a3c26ab1caa67",
     "path": "base-action/src/program-lookup.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Restricts program lookup to PATH or disables lookup where required by the action.",
     "title": "program-lookup.ts"
   },
   {
     "collection": null,
     "id": "res-76bb00b7030efb095d6f",
     "path": "base-action/src/retry.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Retries an operation with configurable backoff and retry limits.",
     "title": "retry.ts"
   },
   {
     "collection": null,
     "id": "res-29ba39338e21914c45f2",
     "path": "base-action/src/rule-path.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Normalizes permission-rule paths and builds read-deny rules for selected files.",
     "title": "rule-path.ts"
   },
   {
     "collection": null,
     "id": "res-f30d5291a7c720519ef6",
     "path": "base-action/src/run-claude-sdk.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Runs Claude through the Agent SDK and sanitizes model-usage and output data returned to the action.",
     "title": "run-claude-sdk.ts"
   },
   {
     "collection": null,
     "id": "res-3fa8da5890efa5aa8dcd",
     "path": "base-action/src/run-claude.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Sets up and dispatches a Claude run using the parsed action options.",
     "title": "run-claude.ts"
   },
   {
     "collection": null,
     "id": "res-1264fb3a5f23dd487869",
     "path": "base-action/src/setup-claude-code-settings.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Prepares Claude Code settings for the action before starting the run.",
     "title": "setup-claude-code-settings.ts"
   },
   {
     "collection": null,
     "id": "res-c683db7a98e1cf93264e",
     "path": "base-action/src/validate-env.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Checks required environment variables before starting the base action.",
     "title": "validate-env.ts"
   },
   {
     "collection": null,
     "id": "res-a7b55a334bb8f904b818",
     "path": "base-action/src/workload-identity.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Prepares and cleans up the workload identity setup when federated authentication is configured.",
     "title": "workload-identity.ts"
   },
   {
     "collection": null,
     "id": "res-3650c13500b60d891db9",
     "path": "src/entrypoints/cleanup-ssh-signing.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Runs the action cleanup for SSH signing state after the workflow.",
     "title": "cleanup-ssh-signing.ts"
   },
   {
     "collection": null,
     "id": "res-6868cfd22daa894761db",
     "path": "src/entrypoints/collect-inputs.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Records which action inputs are present without copying their values into the presence report.",
     "title": "collect-inputs.ts"
   },
   {
     "collection": null,
     "id": "res-c60674a688416bcecdbe",
     "path": "src/entrypoints/format-turns.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Groups Claude messages, tool calls and results into turns for display in GitHub.",
     "title": "format-turns.ts"
   },
   {
     "collection": null,
     "id": "res-00e588630addfd0517fa",
     "path": "src/entrypoints/post-buffered-inline-comments.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Publishes queued inline comments from a completed action run.",
     "title": "post-buffered-inline-comments.ts"
   },
   {
     "collection": null,
     "id": "res-46e5d33ce5d2c9d88420",
     "path": "src/entrypoints/run.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Builds the installation command and installs the configured Claude Code release when needed.",
     "title": "run.ts"
   },
   {
     "collection": null,
     "id": "res-10b3eca8879bd5579bc9",
     "path": "src/entrypoints/update-comment-link.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Updates the workflow's GitHub comment with a link to the relevant run.",
     "title": "update-comment-link.ts"
   },
   {
     "collection": null,
     "id": "res-941cfcbe40ae807ce0b6",
     "path": "src/modes/detector.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Determines which action mode applies to the triggering GitHub event and validates progress-tracking events.",
     "title": "detector.ts"
   },
   {
     "collection": null,
     "id": "res-678916219672a3134eba",
     "path": "src/modes/permission-mode.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Decides whether auto permission mode should be the default without overriding incompatible or explicitly selected settings.",
     "title": "permission-mode.ts"
   }
 ]

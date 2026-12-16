@@ -1195,28 +1195,38 @@
       "title": "Transports"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "support-set",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "schema/",
+        "fingerprint": "df8345857c601b203a0601b55a7b5a178e5630e47dc0f7f18095be957c7258f4",
+        "summary": "Contains the retained v1 and v2 Agent Client Protocol schema trees."
+      },
       "file_kinds": {
         "data": 8
       },
       "files": 8,
       "fingerprint": "df8345857c601b203a0601b55a7b5a178e5630e47dc0f7f18095be957c7258f4",
       "id": "res-081af5474f301a88b042",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "support-set",
       "path": "schema/",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Contains the retained v1 and v2 Agent Client Protocol schema trees.",
       "title": "schema"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "7624ae01e39c44b823c1bf5f62ee8ae2c8385a2d58398a9b18c978d07604be05",
+        "summary": "The README lists the Java implementation and links to its examples."
+      },
       "files": 0,
       "fingerprint": "7624ae01e39c44b823c1bf5f62ee8ae2c8385a2d58398a9b18c978d07604be05",
       "id": "ref-8753727d08089f9c0a6f",
@@ -1232,13 +1242,19 @@
         "upstream": "https://github.com/agentclientprotocol/java-sdk"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README lists the Java implementation and links to its examples.",
       "title": "https://github.com/agentclientprotocol/java-sdk"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "1ccf26e2e74139a14900ab78aba4d9d4d6b596d340ad7bfa2861eb7776346198",
+        "summary": "The README lists a Kotlin implementation with JVM support and points to its client sample."
+      },
       "files": 0,
       "fingerprint": "1ccf26e2e74139a14900ab78aba4d9d4d6b596d340ad7bfa2861eb7776346198",
       "id": "ref-e89a22ddb0ee8e3da1c8",
@@ -1254,13 +1270,19 @@
         "upstream": "https://github.com/agentclientprotocol/kotlin-sdk"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README lists a Kotlin implementation with JVM support and points to its client sample.",
       "title": "https://github.com/agentclientprotocol/kotlin-sdk"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "85082583b85667d136f0e64e8c705bc61c616f208ea43eccbde5f6f2a0739950",
+        "summary": "The README lists the Python implementation and links to its examples."
+      },
       "files": 0,
       "fingerprint": "85082583b85667d136f0e64e8c705bc61c616f208ea43eccbde5f6f2a0739950",
       "id": "ref-a93f3e40146aeefe98a9",
@@ -1276,7 +1298,7 @@
         "upstream": "https://github.com/agentclientprotocol/python-sdk"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README lists the Python implementation and links to its examples.",
       "title": "https://github.com/agentclientprotocol/python-sdk"
     }
   ],

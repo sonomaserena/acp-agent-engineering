@@ -1,27 +1,8 @@
 [
   {
-    "fingerprint": "b0f4a10ff20facfc2ce86725f474af4048d3f72c4e529bf2d16616c03f67fb95",
-    "id": "res-60391b8e2c349a3f1b4c",
-    "issues": [
-      "needs description"
-    ],
-    "path": "bindings/",
-    "title": "bindings"
-  },
-  {
-    "fingerprint": "30b6dadc321ade1da5754933defd05dc9ec87a758b49cacb37be10d342b67d2d",
-    "id": "res-8bcca02f44752535a434",
-    "issues": [
-      "needs description"
-    ],
-    "path": "bindings/haskell/README.md",
-    "title": "scip --- Haskell bindings for SCIP"
-  },
-  {
     "fingerprint": "8e3d9c1511f72c61f93a277949370f954b228feae3c483750464202d0d09992e",
     "id": "res-1560f8e662487c02eec7",
     "issues": [
-      "needs description",
       "unclassified file format"
     ],
     "path": "scip.proto",

@@ -1,59 +1,5 @@
 [
   {
-    "fingerprint": "8e0e4589f396afd59d69597fb3a5c5faf20bc2044dbfd5e58322cf9880b468b2",
-    "id": "res-13e64fdc1021ca6f4623",
-    "issues": [
-      "needs description"
-    ],
-    "path": "src/minisweagent/agents/README.md",
-    "title": "Agent implementations"
-  },
-  {
-    "fingerprint": "fc901585cbbc305c71348c8773e08d35c3dd9fdf3e6019cd60c4c53b09cbd5e3",
-    "id": "res-c79ce2bb78be5e4c1ab0",
-    "issues": [
-      "needs description"
-    ],
-    "path": "src/minisweagent/environments/README.md",
-    "title": "Environments"
-  },
-  {
-    "fingerprint": "a62b496e59cfd74382da21d8856ffe50f7851a79af36a05483471c85ea447db4",
-    "id": "res-14925b0b5d5fb28a2086",
-    "issues": [
-      "needs description"
-    ],
-    "path": "src/minisweagent/environments/docker.py",
-    "title": "docker.py"
-  },
-  {
-    "fingerprint": "a2200c62f7ef46e4c8a710934f4003955129e73163bb19f683f2512dc6c4a89d",
-    "id": "res-501aee04b6fcdb7945d9",
-    "issues": [
-      "needs description"
-    ],
-    "path": "src/minisweagent/environments/local.py",
-    "title": "local.py"
-  },
-  {
-    "fingerprint": "253ba504f844b8794b8138bb738bb7474eb9a4fd801e317d34a23ed729992c6a",
-    "id": "res-578be93cfca54c65a701",
-    "issues": [
-      "needs description"
-    ],
-    "path": "src/minisweagent/environments/singularity.py",
-    "title": "singularity.py"
-  },
-  {
-    "fingerprint": "d26c86b6dab0a177dbbe779c17dab8417b129916f9ae0815eea78c778d554d4b",
-    "id": "res-b83adfdfac0ca75aac8c",
-    "issues": [
-      "needs description"
-    ],
-    "path": "src/minisweagent/exceptions.py",
-    "title": "exceptions.py"
-  },
-  {
     "fingerprint": "ef2fe5506347b874302f949437d798d7836e48bd982b501e3959c34b485e5b2a",
     "id": "ref-d6d0d00eea768d32e3e6",
     "issues": [

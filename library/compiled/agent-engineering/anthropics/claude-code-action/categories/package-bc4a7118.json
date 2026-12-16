@@ -3,8 +3,8 @@
     "collection": null,
     "id": "res-7ae45ad102eab3b6d7e7",
     "path": "package.json",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Defines the GitHub Action package's dependencies, build scripts and project metadata.",
     "title": "@anthropic-ai/claude-code-action"
   }
 ]

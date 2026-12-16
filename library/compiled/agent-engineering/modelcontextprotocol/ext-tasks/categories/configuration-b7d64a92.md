@@ -4,31 +4,25 @@
 
 ## ci.yml
 
-res-b803fcb7f17ed9235f1e · 1 file · review · structure only
+res-b803fcb7f17ed9235f1e · 1 file · described · enrichment
 
 .github/workflows/ci.yml
 
-Description pending.
-
-Review — needs description
+Checks the repository and documentation build in GitHub Actions and tests compatibility against a matrix of SDK peer versions.
 
 ## deploy.yml
 
-res-28802fbf11c83a2eee09 · 1 file · review · structure only
+res-28802fbf11c83a2eee09 · 1 file · described · enrichment
 
 .github/workflows/deploy.yml
 
-Description pending.
-
-Review — needs description
+Checks and builds the VitePress documentation, then uploads the generated site and deploys it to GitHub Pages.
 
 ## release.yml
 
-res-87db21a973eed4fef5f3 · 1 file · review · structure only
+res-87db21a973eed4fef5f3 · 1 file · described · enrichment
 
 .github/workflows/release.yml
 
-Description pending.
-
-Review — needs description
+Validates and publishes the ext-tasks npm package after a GitHub release is published.
 

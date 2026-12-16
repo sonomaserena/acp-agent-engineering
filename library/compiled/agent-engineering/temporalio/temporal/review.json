@@ -1,14 +1,5 @@
 [
   {
-    "fingerprint": "02b0259d22a5e500fec7ea2a629a18587081793c600ad65a3347d821c92adf64",
-    "id": "res-4b0ed4fd36b0064d333d",
-    "issues": [
-      "needs description"
-    ],
-    "path": "common/",
-    "title": "common"
-  },
-  {
     "fingerprint": "1eca5848524e1cd7c94923d971392247972719119be9a547c1612c525bd3a711",
     "id": "ref-0ef690b14d5675ef9e45",
     "issues": [

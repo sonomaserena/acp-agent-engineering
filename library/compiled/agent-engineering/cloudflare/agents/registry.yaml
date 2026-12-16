@@ -1190,35 +1190,47 @@ resources:
   status: extracted
   summary: A home for your AI agents
   title: agents
-- basis: structure only
+- basis: enrichment
   category: code
   collection: null
+  enrichment:
+    by: "Momo \xB7 pinned-source editorial review"
+    evidence: packages/agents/src/index.ts
+    fingerprint: 85223cdd8a9ccbb71afe6dee189c9ac08582323492e83d3bc97dccd9b883b695
+    summary: Exports the Agents SDK public surface, including agent classes, routing helpers, scheduling
+      and messaging types, and observability interfaces.
   file_kinds:
     code: 1
   files: 1
   fingerprint: 85223cdd8a9ccbb71afe6dee189c9ac08582323492e83d3bc97dccd9b883b695
   id: res-75013b5dc015c5b00a1b
-  issues:
-  - needs description
+  issues: []
   kind: code
   path: packages/agents/src/index.ts
-  status: review
-  summary: ''
+  status: described
+  summary: Exports the Agents SDK public surface, including agent classes, routing helpers, scheduling
+    and messaging types, and observability interfaces.
   title: index.ts
-- basis: structure only
+- basis: enrichment
   category: code
   collection: null
+  enrichment:
+    by: "Momo \xB7 pinned-source editorial review"
+    evidence: packages/agents/src/schedule.ts
+    fingerprint: f6b33e4e1a70032a744df565c88c3bc4f8101b5c62a571e42282dc705ce79840
+    summary: Re-exports the schedule parser's schema, parsed schedule type and prompt helpers, retaining
+      unstable compatibility aliases.
   file_kinds:
     code: 1
   files: 1
   fingerprint: f6b33e4e1a70032a744df565c88c3bc4f8101b5c62a571e42282dc705ce79840
   id: res-9426d3aeed060dd634f6
-  issues:
-  - needs description
+  issues: []
   kind: code
   path: packages/agents/src/schedule.ts
-  status: review
-  summary: ''
+  status: described
+  summary: Re-exports the schedule parser's schema, parsed schedule type and prompt helpers, retaining
+    unstable compatibility aliases.
   title: schedule.ts
 snapshots: {}
 source:

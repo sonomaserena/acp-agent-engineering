@@ -4,11 +4,11 @@
 
 ## https://github.com/openai/codex
 
-ref-8c3dc2a0187cafccea2a · 0 files · review · README.md
+ref-8c3dc2a0187cafccea2a · 0 files · review · enrichment
 
 https://github.com/openai/codex
 
-Description pending.
+The README points to OpenAI Codex as the upstream coding agent adapted by this ACP bridge.
 
 Review — external reference not inspected
 

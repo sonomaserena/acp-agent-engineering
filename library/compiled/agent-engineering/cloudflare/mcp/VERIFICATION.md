@@ -26,8 +26,8 @@ This verifies structure only. Inspect the [review queue](REVIEW.md) for missing 
 | Unknown files | 0 |
 | Resources | 29 |
 | External | 4 |
-| Needing review | 23 |
-| Review records | 23 |
+| Needing review | 4 |
+| Review records | 4 |
 | Imported collections | 0 |
 | Acquisition records | 0 |
 
@@ -36,6 +36,5 @@ This verifies structure only. Inspect the [review queue](REVIEW.md) for missing 
 Counts overlap.
 
 - external reference not inspected — 4
-- needs description — 19
 
 [Machine report](verification.json) · [Start](START.md)
