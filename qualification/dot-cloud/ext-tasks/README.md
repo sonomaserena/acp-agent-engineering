@@ -1,0 +1,3 @@
+# Dot Cloud transfer qualification — partial test
+
+Five original generated library files, including the hidden manifest and a nested category, are staged here exclusively to test bulk Git tree writes and exact byte identity. The original manifest lists all 30 checksummed outputs; this test directory intentionally omits 26 of the 31 library files. It is not a complete library, a passed compiler check on this destination, an acquired snapshot, or a production discovery source. The source is public modelcontextprotocol/ext-tasks at 09781e83a0ff0367b7df591ceb21ad9562d0e229. Private compiler source is not included. Do not merge or index this branch as production. Full library transport remains pending.

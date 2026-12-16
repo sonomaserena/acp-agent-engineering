@@ -1,0 +1,11 @@
+{
+  "LICENSE": [
+    "packages/ext-tasks/LICENSE"
+  ],
+  "packages/ext-tasks/schema/v2/schema.json": [
+    "schema/2026-07-28/schema.json"
+  ],
+  "packages/ext-tasks/schema/v2/schema.ts": [
+    "schema/2026-07-28/schema.ts"
+  ]
+}
