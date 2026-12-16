@@ -4,7 +4,7 @@
     "id": "ref-0ef690b14d5675ef9e45",
     "path": "https://github.com/temporalio/proposals",
     "status": "review",
-    "summary": "",
+    "summary": "The README directs contributors to this repository to propose or discuss a feature.",
     "title": "https://github.com/temporalio/proposals"
   },
   {
@@ -12,7 +12,7 @@
     "id": "ref-10bbe9248364d151f1a5",
     "path": "https://github.com/temporalio/samples-go",
     "status": "review",
-    "summary": "",
+    "summary": "The README points to these Go examples for trying workflows against a local Temporal server.",
     "title": "https://github.com/temporalio/samples-go"
   },
   {
@@ -20,7 +20,7 @@
     "id": "ref-fea17e93d282dd334c98",
     "path": "https://github.com/temporalio/samples-java",
     "status": "review",
-    "summary": "",
+    "summary": "The README points to these Java examples, including introductory scenarios, for use with a local Temporal server.",
     "title": "https://github.com/temporalio/samples-java"
   }
 ]

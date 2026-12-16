@@ -3,8 +3,8 @@
     "collection": null,
     "id": "res-4b0ed4fd36b0064d333d",
     "path": "common/",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Contains the retained Temporal quota package with rate limiters, reservations, routing, and tests.",
     "title": "common"
   }
 ]

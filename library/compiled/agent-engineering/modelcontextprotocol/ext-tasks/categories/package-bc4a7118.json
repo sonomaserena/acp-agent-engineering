@@ -12,7 +12,7 @@
     "id": "res-2942a71f50285e814954",
     "path": "packages/ext-tasks/package.json",
     "status": "review",
-    "summary": "Client and protocol support for MCP Tasks",
+    "summary": "Defines the published extension package, including its distribution files and entry points.",
     "title": "@modelcontextprotocol/ext-tasks"
   }
 ]

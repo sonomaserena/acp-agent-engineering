@@ -88,20 +88,26 @@ resources:
     data and fires callbacks; all MCP state comes from the shared `@inspector/core` hooks. The backend
     proxies MCP connections,\u2026"
   title: MCP Inspector Web Client
-- basis: structure only
+- basis: enrichment
   category: code
   collection: null
+  enrichment:
+    by: "Momo \xB7 pinned-source editorial review"
+    evidence: core/
+    fingerprint: afa67888e6febef2cc3542f04c63739acbe742988940e20b0888a7a2570f23e6
+    summary: Contains shared MCP client utilities for connection diagnostics, message tracking, and list
+      recovery.
   file_kinds:
     code: 4
   files: 4
   fingerprint: afa67888e6febef2cc3542f04c63739acbe742988940e20b0888a7a2570f23e6
   id: res-81ee925eae903a1702d0
-  issues:
-  - needs description
+  issues: []
   kind: support-set
   path: core/
-  status: review
-  summary: ''
+  status: described
+  summary: Contains shared MCP client utilities for connection diagnostics, message tracking, and list
+    recovery.
   title: core
 - basis: source excerpt
   category: guide
@@ -124,9 +130,14 @@ resources:
     more maintainable Inspector from the ground up, that retains the deterministic boundary of operation,
     but exposes a plugin architecture.
   title: Inspector V2 Brief
-- basis: README.md
+- basis: enrichment
   category: external
   collection: null
+  enrichment:
+    by: "Momo \xB7 pinned-source editorial review"
+    evidence: README.md
+    fingerprint: 52e86ac8b5dce8112942e474f93993a010a6c27f5723cf790e875c72dc135739
+    summary: The Inspector README identifies Ink as the framework used to build the terminal interface.
   files: 0
   fingerprint: 52e86ac8b5dce8112942e474f93993a010a6c27f5723cf790e875c72dc135739
   id: ref-72d897f262273c2f4ae5
@@ -140,7 +151,7 @@ resources:
     status: linked
     upstream: https://github.com/vadimdemedes/ink
   status: review
-  summary: ''
+  summary: The Inspector README identifies Ink as the framework used to build the terminal interface.
   title: https://github.com/vadimdemedes/ink
 snapshots: {}
 source:

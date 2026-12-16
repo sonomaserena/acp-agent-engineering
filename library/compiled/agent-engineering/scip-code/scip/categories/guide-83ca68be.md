@@ -20,13 +20,11 @@ Generated .NET bindings for the \[SCIP Code Intelligence Protocol\].
 
 ## scip --- Haskell bindings for SCIP
 
-res-8bcca02f44752535a434 · 1 file · review · structure only
+res-8bcca02f44752535a434 · 1 file · described · enrichment
 
 bindings/haskell/README.md
 
-Description pending.
-
-Review — needs description
+Explains how to decode SCIP indexes with Haskell types and lenses generated from the protocol schema.
 
 ## SCIP Code Intelligence Protocol
 

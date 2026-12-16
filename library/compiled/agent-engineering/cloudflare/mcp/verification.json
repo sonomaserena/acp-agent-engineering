@@ -21,18 +21,17 @@
     "generated_excluded": 0,
     "imported_collections": 0,
     "lfs_pointers": 0,
-    "needing_review": 23,
+    "needing_review": 4,
     "paths": 26,
     "resources": 29,
-    "review_records": 23,
+    "review_records": 4,
     "submodules": 0,
     "support_paths": 1,
     "symlinks": 0,
     "unknown_files": 0
   },
   "issues": {
-    "external reference not inspected": 4,
-    "needs description": 19
+    "external reference not inspected": 4
   },
   "kinds": {
     "code": 19,

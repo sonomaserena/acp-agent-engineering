@@ -2,7 +2,7 @@
 
 Compiled from Git commit `47e607cfe8313038d3bec33fd592abe88627bdec`.
 
-**79 tracked paths** · **78 resource records** · **71 flagged for review**
+**79 tracked paths** · **78 resource records** · **0 flagged for review**
 
 Extracted descriptions are unreviewed source text. A review flag indicates a specific gap. No status implies qualification or installation.
 

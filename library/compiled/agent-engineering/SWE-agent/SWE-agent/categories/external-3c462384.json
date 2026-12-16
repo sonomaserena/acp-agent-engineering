@@ -4,7 +4,7 @@
     "id": "ref-38113cce90c0fcf2ce0b",
     "path": "https://github.com/SWE-agent/mini-SWE-agent",
     "status": "review",
-    "summary": "",
+    "summary": "The README points to mini-SWE-agent as the smaller successor project.",
     "title": "https://github.com/SWE-agent/mini-SWE-agent"
   },
   {
@@ -12,7 +12,7 @@
     "id": "ref-c60d0694dd28298708f3",
     "path": "https://github.com/SWE-agent/mini-swe-agent",
     "status": "review",
-    "summary": "",
+    "summary": "The README recommends mini-SWE-agent for new work and links to it for the latest development.",
     "title": "https://github.com/SWE-agent/mini-swe-agent"
   },
   {
@@ -20,7 +20,7 @@
     "id": "ref-b88380c7177d7ee2f31a",
     "path": "https://github.com/SWE-bench/SWE-smith",
     "status": "review",
-    "summary": "",
+    "summary": "The README cites SWE-smith in a project update about the SWE-agent-LM-32b model.",
     "title": "https://github.com/SWE-bench/SWE-smith"
   }
 ]

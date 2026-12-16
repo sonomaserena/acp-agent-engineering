@@ -1,1 +1,176 @@
-{}
+{
+  "res-0b8b847c35fedd6ec586": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/directory-backup/directory-backup.ts",
+    "fingerprint": "c3acf9853c546f6f85b1ca975188e03edc51aaf176894d9e4894d9d70a63699b",
+    "summary": "Coordinates directory backup creation, restoration and deletion through storage records and the sandbox runtime."
+  },
+  "res-14d97fb1801c9ebab274": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/files/command.ts",
+    "fingerprint": "4fe0088d5a9716f559ddb91f2b3c1ad68b633ffe7c3a94e574babdebc317fbf1",
+    "summary": "Starts and manages sandbox file commands, resolving paths and exchanging operation results with the shim."
+  },
+  "res-1e6762680b4e3f7c4a58": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/s3-mount/s3-gateway.ts",
+    "fingerprint": "c0b73598c40ac44538039f243f142535a6a8200377fb80bfa62471817733c531",
+    "summary": "Provides the Worker entry point that passes S3 gateway requests to the gateway handler."
+  },
+  "res-1e86e182f9a4d7fae3db": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/files/content.ts",
+    "fingerprint": "023719aa96e57431aac9cab04cd21efdcc5ea680ed06715c4221fba6615e1fb9",
+    "summary": "Converts supported file content inputs to a readable byte stream for writing in the sandbox."
+  },
+  "res-28a7ec4f77f60fa362ef": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/files/write-file.ts",
+    "fingerprint": "fa2d1317dfd6dca913db0fa33bfa45bbdb57b5912f73288c11916046879593c1",
+    "summary": "Streams bytes to the sandbox file writer and handles completion or errors reported by the shim."
+  },
+  "res-447e288a845e4cdee69b": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/directory-backup/contracts.ts",
+    "fingerprint": "0eb9cc5359f56f793b89da7324790792d3c1c94060c51ee697f2f07027ad9a5f",
+    "summary": "Declares the archive format, record and storage contracts, and options for directory backups and restores."
+  },
+  "res-4bcce3ba0ba1a25d990e": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/shared/options.ts",
+    "fingerprint": "54346b75332898ad412fe5147cc2947f345fda5bc2f40ee3a43eae27590d7558",
+    "summary": "Validates named option values against reusable rules that carry their individual requirements."
+  },
+  "res-5e5337248e410845bc57": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/s3-mount/reconcile.ts",
+    "fingerprint": "4eb020051680d16b97bc095db2d8ec2e9eaecea0295ea2b31843804fa7c2357f",
+    "summary": "Combines guest and gateway observations into a single mount inspection result."
+  },
+  "res-63bb3c6f79d34a99b962": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/s3-mount/request.ts",
+    "fingerprint": "b621b18db43a4e6a7e69d5b08ae845dcfeb7f562bc2abf1638809f3f4b2889e2",
+    "summary": "Canonicalizes and validates S3 mount requests, normalizes mount paths and checks for overlapping paths."
+  },
+  "res-77279acc7dd091d7911d": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/files/read-directory.ts",
+    "fingerprint": "ba60f90735c1b1e216adf265085705aab10d6af605df95804ecf3e1afb483ed5",
+    "summary": "Runs the directory-listing operation and decodes its binary output into typed entries."
+  },
+  "res-7d5b56a6c81727f788af": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/shared/shim.ts",
+    "fingerprint": "597f4617d8e42ca3a67c251c0429e6cc7dff1fbe48074a00911fb32c1ffe46eb",
+    "summary": "Defines the container shim protocol and transport types used to start commands, read control frames and handle cancellation."
+  },
+  "res-92d639c013b72e6db666": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/files/files.ts",
+    "fingerprint": "424e222cbe7ba58717cf38206638f583ae1c03aa7202335c1ef52afad31e2b70",
+    "summary": "Provides the SDK's file operation interface and coordinates file, directory, rename and removal requests."
+  },
+  "res-9b27dd8cd4b0970f1e20": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/s3-mount/gateway-policy.ts",
+    "fingerprint": "09e3458e760f8717fcab62b8ca5a0f015eea39657e2ad58709173eec2de9b548",
+    "summary": "Implements request authorization and operation classification for the sandbox S3 gateway."
+  },
+  "res-9d2e37ad377e53e065c5": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/s3-mount/contracts.ts",
+    "fingerprint": "6a9250e8bd667b18f97944946630c0f0aee294607669aa6eb3d72b355d727a73",
+    "summary": "Defines the public request, inspection and operation result types for S3 mounts."
+  },
+  "res-9f1419ab9148e1019ee6": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/directory-backup/gateway.ts",
+    "fingerprint": "eac26d61e1ba37718af2f9068c4b24fe02a97d05ab027d3a861cdfad129fea8c",
+    "summary": "Validates and routes backup gateway requests to the configured object storage bucket."
+  },
+  "res-a98124b4f1e9ae9899f7": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/s3-mount/s3-mount.ts",
+    "fingerprint": "31431ede2eacad0742d3084c07bed574318bb613c6a9944c66f40d9be1626bba",
+    "summary": "Coordinates S3 mount lifecycle operations and inspection through the gateway and sandbox shim."
+  },
+  "res-b0648859d217b40a1dd7": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/directory-backup/protocol.ts",
+    "fingerprint": "39ce29e0e1e92925f936893bbbd4a2d5e60fdca534c06b955a86057eb810e771",
+    "summary": "Runs a directory backup protocol exchange with the sandbox shim and converts terminal failures into SDK errors."
+  },
+  "res-b967ac9808b71b98dd59": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/s3-mount/gateway.ts",
+    "fingerprint": "ef6fe1ae2359fb10c509ea08d4e586d1043f306ec4601112df87eba67fc26161",
+    "summary": "Handles S3 gateway requests and filters forwarding headers before relaying authorized operations."
+  },
+  "res-ba32ba27370eebce4fef": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/s3-mount/protocol.ts",
+    "fingerprint": "9b8b9f09a80ffba8e0abef6521b1ca8ecca50ec826697d553d44bd83282fe5db",
+    "summary": "Defines the shim message exchange for creating, inspecting and unmounting an S3 filesystem mount."
+  },
+  "res-bf875ed9e38e8964fecc": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/directory-backup/directory-backup-gateway.ts",
+    "fingerprint": "f8e3c6610a335f0e84980e0223f3a504ab95116d3019b1d13a4a46a550646f62",
+    "summary": "Provides a Worker entry point that delegates directory backup requests to the gateway handler."
+  },
+  "res-c3432eb860854baac0fe": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/shared/node-os.d.ts",
+    "fingerprint": "1496e3fa9e48a521bed89860d8c3dbd2d726f8c7f99827b9ccec6f8afccf61e9",
+    "summary": "Declares TypeScript types for Node OS constants used by the sandbox SDK."
+  },
+  "res-c7458618dd80b5c4675b": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/files/file-type.ts",
+    "fingerprint": "e1915166edfa830200cf97bf409d93b7f4555445cfd815879ad9dc43c65a64dc",
+    "summary": "Maps the shim's numeric file-kind values into the SDK's SandboxFileType representation."
+  },
+  "res-d6342d93bd3ee52c8040": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/files/read-file.ts",
+    "fingerprint": "b4822601411d20d6b3c578cd9a202c1e9459d4ac3248faf5effd664fc2e3c1cd",
+    "summary": "Reads a sandbox file and exposes its contents as a stream while handling termination and protocol errors."
+  },
+  "res-dc294c4c3341a34b3f78": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/s3-mount/route.ts",
+    "fingerprint": "1ddc40b5c3f1e3f954a886368c58c76af3d20004cecb556da07352e343c72a65",
+    "summary": "Derives the gateway host associated with a mount route identifier."
+  },
+  "res-e2d8fc30fbfd82199263": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/shared/errors.ts",
+    "fingerprint": "ea26fe14524ed3fd0b46179d99593d254b3884541f2fe82a4f7c05310dba9dc2",
+    "summary": "Defines typed errors and contextual details for sandbox file and protocol failures."
+  },
+  "res-e35d6de0cc93f167fe82": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/index.ts",
+    "fingerprint": "4975d7d3fe3c1e78c119539a7c40fabbba8a27e9d1d93d7466927a6bb96e78a0",
+    "summary": "Exports public sandbox file, directory backup and S3 mounting classes and types."
+  },
+  "res-f4b6164e5cfcf6996eda": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/shared/bounded-body.ts",
+    "fingerprint": "12d73eba693dff25107f936c731c291cbec36ce1c78548b4d31880965f76f85c",
+    "summary": "Reads a response stream with a maximum size and reports when the bound is exceeded."
+  },
+  "res-f8a9bb2856fb567c0db3": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/s3-mount/credentials.ts",
+    "fingerprint": "3ce4cf43719da48ce92621eeba443d1809b69909c62c458dfd7f93af70660f83",
+    "summary": "Resolves credentials through the configured S3 credential mechanism and reports provider failures through a typed error."
+  },
+  "res-fd64c6a0b19dd4840c61": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "packages/sandbox/src/files/stat-file.ts",
+    "fingerprint": "e4a6408853077c218f09c21cad155b5790eef292bb9b81a7ca25b7c3e8661d3a",
+    "summary": "Reads sandbox file metadata and decodes the shim's response, including timestamps."
+  }
+}

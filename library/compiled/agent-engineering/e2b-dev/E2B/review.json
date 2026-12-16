@@ -1,14 +1,5 @@
 [
   {
-    "fingerprint": "9963be3dca48c3c4e3b7b97772fe41d716286410c050af5d637c51cffebe625d",
-    "id": "res-1eeecc17c2556ac4d39f",
-    "issues": [
-      "needs description"
-    ],
-    "path": "packages/",
-    "title": "packages"
-  },
-  {
     "fingerprint": "28ea63c6821f88b1e50bd11f914949b7f0e9d0b27a8335876714224566099265",
     "id": "ref-42b17ed466f1ea9c56c8",
     "issues": [

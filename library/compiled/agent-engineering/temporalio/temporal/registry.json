@@ -29,22 +29,26 @@
       "title": "Temporal\u2014durable execution platform"
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "code",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "common/",
+        "fingerprint": "02b0259d22a5e500fec7ea2a629a18587081793c600ad65a3347d821c92adf64",
+        "summary": "Contains the retained Temporal quota package with rate limiters, reservations, routing, and tests."
+      },
       "file_kinds": {
         "code": 36
       },
       "files": 36,
       "fingerprint": "02b0259d22a5e500fec7ea2a629a18587081793c600ad65a3347d821c92adf64",
       "id": "res-4b0ed4fd36b0064d333d",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "support-set",
       "path": "common/",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Contains the retained Temporal quota package with rate limiters, reservations, routing, and tests.",
       "title": "common"
     },
     {
@@ -422,9 +426,15 @@
       "title": "README.md"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "1eca5848524e1cd7c94923d971392247972719119be9a547c1612c525bd3a711",
+        "summary": "The README directs contributors to this repository to propose or discuss a feature."
+      },
       "files": 0,
       "fingerprint": "1eca5848524e1cd7c94923d971392247972719119be9a547c1612c525bd3a711",
       "id": "ref-0ef690b14d5675ef9e45",
@@ -440,13 +450,19 @@
         "upstream": "https://github.com/temporalio/proposals"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README directs contributors to this repository to propose or discuss a feature.",
       "title": "https://github.com/temporalio/proposals"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "a831c66bbe4fef39a725f14bbfdb965b7597f515b61f02d3b7e0246ea6bbbabc",
+        "summary": "The README points to these Go examples for trying workflows against a local Temporal server."
+      },
       "files": 0,
       "fingerprint": "a831c66bbe4fef39a725f14bbfdb965b7597f515b61f02d3b7e0246ea6bbbabc",
       "id": "ref-10bbe9248364d151f1a5",
@@ -462,13 +478,19 @@
         "upstream": "https://github.com/temporalio/samples-go"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README points to these Go examples for trying workflows against a local Temporal server.",
       "title": "https://github.com/temporalio/samples-go"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "0f3a6e2bb6484b2bc49757c3ae7a63e0e80a72137e595c0e7984edf40ad965d8",
+        "summary": "The README points to these Java examples, including introductory scenarios, for use with a local Temporal server."
+      },
       "files": 0,
       "fingerprint": "0f3a6e2bb6484b2bc49757c3ae7a63e0e80a72137e595c0e7984edf40ad965d8",
       "id": "ref-fea17e93d282dd334c98",
@@ -484,7 +506,7 @@
         "upstream": "https://github.com/temporalio/samples-java"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The README points to these Java examples, including introductory scenarios, for use with a local Temporal server.",
       "title": "https://github.com/temporalio/samples-java"
     }
   ],

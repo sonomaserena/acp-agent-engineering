@@ -3,24 +3,24 @@
     "collection": null,
     "id": "res-053150b640a7ce75eff6",
     "path": "package-lock.json",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Records resolved versions and integrity metadata for dependencies of the repository's npm workspaces.",
     "title": "package-lock.json"
   },
   {
     "collection": null,
     "id": "res-b55cdbef4907b7045f32",
     "path": "tsconfig.json",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Enables strict no-emit checking for schema TypeScript sources while excluding generated schema files.",
     "title": "tsconfig.json"
   },
   {
     "collection": null,
     "id": "res-1aa499865a22664e7550",
     "path": "tsconfig.package.json",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Configures the published package's NodeNext TypeScript build, including declaration output.",
     "title": "tsconfig.package.json"
   }
 ]

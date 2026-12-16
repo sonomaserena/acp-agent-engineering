@@ -3,24 +3,24 @@
     "collection": null,
     "id": "res-63160f9f2d9d2348de8f",
     "path": "src/assertions/equals.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Compares evaluated output with an expected value via normalized string matching or deep JSON equality, respecting inverse assertions.",
     "title": "equals.ts"
   },
   {
     "collection": null,
     "id": "res-c62f32f8582a9f759dc1",
     "path": "src/assertions/index.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Dispatches evaluation assertions and provides shared helpers for inverse assertions, trace requirements, and metric rendering.",
     "title": "index.ts"
   },
   {
     "collection": null,
     "id": "res-8a67408c80c7608297ee",
     "path": "src/assertions/regex.ts",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Tests output against a regular expression, supports inverse matching, and reports invalid patterns as grading failures.",
     "title": "regex.ts"
   }
 ]

@@ -3,8 +3,8 @@
     "collection": null,
     "id": "res-5a8eb33fd383539b5366",
     "path": "sweagent/",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Groups the retained SWE-agent control loop and its environment integration for repository repair workflows.",
     "title": "sweagent"
   }
 ]

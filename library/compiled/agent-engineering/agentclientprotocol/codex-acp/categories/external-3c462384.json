@@ -4,7 +4,7 @@
     "id": "ref-8c3dc2a0187cafccea2a",
     "path": "https://github.com/openai/codex",
     "status": "review",
-    "summary": "",
+    "summary": "The README points to OpenAI Codex as the upstream coding agent adapted by this ACP bridge.",
     "title": "https://github.com/openai/codex"
   }
 ]

@@ -4,11 +4,9 @@
 
 ## crates
 
-res-90130fa991d9c9ab0c76 · 2 files · review · structure only
+res-90130fa991d9c9ab0c76 · 2 files · described · enrichment
 
 crates/
 
-Description pending.
-
-Review — needs description
+Groups the retained Rust crates for syntax highlighting and symbol tagging.
 

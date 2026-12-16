@@ -3,24 +3,24 @@
     "collection": null,
     "id": "res-b803fcb7f17ed9235f1e",
     "path": ".github/workflows/ci.yml",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Checks the repository and documentation build in GitHub Actions and tests compatibility against a matrix of SDK peer versions.",
     "title": "ci.yml"
   },
   {
     "collection": null,
     "id": "res-28802fbf11c83a2eee09",
     "path": ".github/workflows/deploy.yml",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Checks and builds the VitePress documentation, then uploads the generated site and deploys it to GitHub Pages.",
     "title": "deploy.yml"
   },
   {
     "collection": null,
     "id": "res-87db21a973eed4fef5f3",
     "path": ".github/workflows/release.yml",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Validates and publishes the ext-tasks npm package after a GitHub release is published.",
     "title": "release.yml"
   }
 ]

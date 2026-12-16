@@ -3,8 +3,8 @@
     "collection": null,
     "id": "res-90130fa991d9c9ab0c76",
     "path": "crates/",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Groups the retained Rust crates for syntax highlighting and symbol tagging.",
     "title": "crates"
   }
 ]

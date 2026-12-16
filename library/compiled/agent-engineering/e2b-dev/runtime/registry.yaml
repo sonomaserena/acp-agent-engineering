@@ -170,9 +170,15 @@ resources:
     and the empty-type fallback to a regular sandbox. It contains no worker resources, network initialization,
     or VM lifecycle management.
   title: Shared sandbox types
-- basis: README.md
+- basis: enrichment
   category: external
   collection: null
+  enrichment:
+    by: "Momo \xB7 pinned-source editorial review"
+    evidence: README.md
+    fingerprint: 06c29d12bf965221c5cf06320da587dd76574c41c14f37aa92690bc9df9d7f09
+    summary: The runtime README identifies the E2B repository as the companion source for SDK and CLI
+      tooling.
   files: 0
   fingerprint: 06c29d12bf965221c5cf06320da587dd76574c41c14f37aa92690bc9df9d7f09
   id: ref-85cfb8c26b1b5b7524e1
@@ -186,11 +192,16 @@ resources:
     status: linked
     upstream: https://github.com/e2b-dev/E2B
   status: review
-  summary: ''
+  summary: The runtime README identifies the E2B repository as the companion source for SDK and CLI tooling.
   title: https://github.com/e2b-dev/E2B
-- basis: README.md
+- basis: enrichment
   category: external
   collection: null
+  enrichment:
+    by: "Momo \xB7 pinned-source editorial review"
+    evidence: README.md
+    fingerprint: c991bc87ad76655d52abbf37d02dac401037253a1e0829d346efdff9649b3122
+    summary: The runtime README lists the E2B Cookbook as a companion collection of usage examples.
   files: 0
   fingerprint: c991bc87ad76655d52abbf37d02dac401037253a1e0829d346efdff9649b3122
   id: ref-333742262bf0e0c7034d
@@ -204,7 +215,7 @@ resources:
     status: linked
     upstream: https://github.com/e2b-dev/e2b-cookbook
   status: review
-  summary: ''
+  summary: The runtime README lists the E2B Cookbook as a companion collection of usage examples.
   title: https://github.com/e2b-dev/e2b-cookbook
 snapshots: {}
 source:

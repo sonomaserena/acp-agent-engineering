@@ -69,22 +69,26 @@
       "title": "The async variant is exposed as well."
     },
     {
-      "basis": "structure only",
+      "basis": "enrichment",
       "category": "support-set",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "packages/",
+        "fingerprint": "9963be3dca48c3c4e3b7b97772fe41d716286410c050af5d637c51cffebe625d",
+        "summary": "Contains the JavaScript and Python SDKs and their companion code interpreter and Dockerfile utility packages."
+      },
       "file_kinds": {
         "rights": 4
       },
       "files": 4,
       "fingerprint": "9963be3dca48c3c4e3b7b97772fe41d716286410c050af5d637c51cffebe625d",
       "id": "res-1eeecc17c2556ac4d39f",
-      "issues": [
-        "needs description"
-      ],
+      "issues": [],
       "kind": "support-set",
       "path": "packages/",
-      "status": "review",
-      "summary": "",
+      "status": "described",
+      "summary": "Contains the JavaScript and Python SDKs and their companion code interpreter and Dockerfile utility packages.",
       "title": "packages"
     },
     {
@@ -162,9 +166,15 @@
       "title": "API specs"
     },
     {
-      "basis": "README.md",
+      "basis": "enrichment",
       "category": "external",
       "collection": null,
+      "enrichment": {
+        "by": "Momo \u00b7 pinned-source editorial review",
+        "evidence": "README.md",
+        "fingerprint": "28ea63c6821f88b1e50bd11f914949b7f0e9d0b27a8335876714224566099265",
+        "summary": "The SDK README points to the companion runtime repository for self-hosted infrastructure and its embedding guide."
+      },
       "files": 0,
       "fingerprint": "28ea63c6821f88b1e50bd11f914949b7f0e9d0b27a8335876714224566099265",
       "id": "ref-42b17ed466f1ea9c56c8",
@@ -180,7 +190,7 @@
         "upstream": "https://github.com/e2b-dev/runtime"
       },
       "status": "review",
-      "summary": "",
+      "summary": "The SDK README points to the companion runtime repository for self-hosted infrastructure and its embedding guide.",
       "title": "https://github.com/e2b-dev/runtime"
     }
   ],

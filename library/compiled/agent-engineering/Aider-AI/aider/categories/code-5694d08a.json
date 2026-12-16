@@ -3,8 +3,8 @@
     "collection": null,
     "id": "res-76f8f07d9c62418fa2fe",
     "path": "aider/",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Contains the retained Aider repository-map implementation and supporting diagnostic dump code.",
     "title": "aider"
   }
 ]

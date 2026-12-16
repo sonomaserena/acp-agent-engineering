@@ -1,1 +1,86 @@
-{}
+{
+  "ref-272c03575cdb144a50a6": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "61eb5d0d67a8023b37352b4d1285f9889a73cdf767968f3ec9f978c4aec40b6b",
+    "summary": "The README lists this project as an indexer for Debian packaging files."
+  },
+  "ref-36f961854dbf1caf63a5": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "3db35fec3a0fa4621bb446908c0272a7ea7f91e50678f32b2403d182bf1d8ca9",
+    "summary": "The README identifies the Sourcegraph CLI as another tool that uses SCIP."
+  },
+  "ref-3758cff860349ef4aee7": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "e4f1f218de85bc7b98a7710e8cedfc2157c186f830376fdfaf311592688efaed",
+    "summary": "The README lists this project as an indexer for Ruby."
+  },
+  "ref-524bf8597ed28718e6dd": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "e9d2d19180d1444c2c7d691a94f99bb5bf31f2a56b95d396e392e12c975193d2",
+    "summary": "The README lists this project as an indexer for Python."
+  },
+  "ref-55073c5bd6e531cd44f4": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "70ff819a136ad397709e0e887e5c8c901c9430f42646cd396bec274c5becfee4",
+    "summary": "The README lists this project as an indexer for Dart."
+  },
+  "ref-5c50f9d9ca2c832db090": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "57a74982e6b434f829850353b06fb6fadd64bb20d2637ec9c0daa95aecab44c1",
+    "summary": "The README lists this project as an indexer for C and C++."
+  },
+  "ref-6a15deb3c2334417f6f4": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "4d9adb0c73b36131cfaa34fdf982a7cad9a5b36dd027d1b8e663e8e33cc8b441",
+    "summary": "The README lists this project as an indexer for Java, Scala, and Kotlin."
+  },
+  "ref-b30bad81c1ac8bfaf1d2": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "c79a90d46d124581436b1658e48872185764c389a22d0bd5519535219e6d476a",
+    "summary": "The README lists rust-analyzer as an indexer for Rust."
+  },
+  "ref-b9ad2f5010d6c75185e5": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "fce698bfb44501e1161db5d3345ec4ddd92c8e09dad89dfb614fd79258f41175",
+    "summary": "The README lists this project as an indexer for PHP."
+  },
+  "ref-f64b1e9deaa24c8a5956": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "b5dfb95801ccf7f1ea35fd0171941978bcdffa8ac405279e2926c4df5810ba2a",
+    "summary": "The README lists this project as an indexer for C# and Visual Basic."
+  },
+  "ref-fd580b69eec91b432c2e": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "61613f9f2be81090f694e8b2495c133d9ddb1856e4635fac27b9518b2a9be3d5",
+    "summary": "The README lists this project as an indexer for TypeScript and JavaScript."
+  },
+  "res-1560f8e662487c02eec7": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "scip.proto",
+    "fingerprint": "8e3d9c1511f72c61f93a277949370f954b228feae3c483750464202d0d09992e",
+    "summary": "Defines the SCIP protobuf wire format for source-code indexes, documents, symbols, occurrences, and relationships."
+  },
+  "res-60391b8e2c349a3f1b4c": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "bindings/",
+    "fingerprint": "b0f4a10ff20facfc2ce86725f474af4048d3f72c4e529bf2d16616c03f67fb95",
+    "summary": "Groups protocol bindings for .NET, Go, Haskell, and TypeScript."
+  },
+  "res-8bcca02f44752535a434": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "bindings/haskell/README.md",
+    "fingerprint": "30b6dadc321ade1da5754933defd05dc9ec87a758b49cacb37be10d342b67d2d",
+    "summary": "Explains how to decode SCIP indexes with Haskell types and lenses generated from the protocol schema."
+  }
+}

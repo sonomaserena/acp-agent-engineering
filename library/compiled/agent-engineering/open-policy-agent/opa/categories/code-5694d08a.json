@@ -3,8 +3,8 @@
     "collection": null,
     "id": "res-dbb43f85605b6c9aa21d",
     "path": "v1/",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Contains the selected version-one Go APIs for policy syntax, Rego evaluation, and storage contracts.",
     "title": "v1"
   }
 ]

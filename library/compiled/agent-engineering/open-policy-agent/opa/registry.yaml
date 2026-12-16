@@ -167,20 +167,25 @@ resources:
   summary: This document provides guidelines for deploying OPA inside untrusted environments. You should
     read this document if you are deploying OPA as a service.
   title: Security
-- basis: structure only
+- basis: enrichment
   category: code
   collection: null
+  enrichment:
+    by: "Momo \xB7 pinned-source editorial review"
+    evidence: v1/
+    fingerprint: 9075d8a2bbe4e5f26c70268cd1d5ef952d47ddd82e4dad3e66bd9f937a27ecac
+    summary: Contains the selected version-one Go APIs for policy syntax, Rego evaluation, and storage
+      contracts.
   file_kinds:
     code: 3
   files: 3
   fingerprint: 9075d8a2bbe4e5f26c70268cd1d5ef952d47ddd82e4dad3e66bd9f937a27ecac
   id: res-dbb43f85605b6c9aa21d
-  issues:
-  - needs description
+  issues: []
   kind: support-set
   path: v1/
-  status: review
-  summary: ''
+  status: described
+  summary: Contains the selected version-one Go APIs for policy syntax, Rego evaluation, and storage contracts.
   title: v1
 snapshots: {}
 source:

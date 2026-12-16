@@ -6,5 +6,5 @@ Counts refer to structural resource records. Equal bytes can belong to different
 
 | Category | Records | Review | JSON |
 |---|---:|---:|---|
-| [code](categories/code-5694d08a.md) | 11 | 6 | [Records](categories/code-5694d08a.json) |
-| [support-set](categories/support-set-ce92ac75.md) | 2 | 2 | [Records](categories/support-set-ce92ac75.json) |
+| [code](categories/code-5694d08a.md) | 11 | 0 | [Records](categories/code-5694d08a.json) |
+| [support-set](categories/support-set-ce92ac75.md) | 2 | 0 | [Records](categories/support-set-ce92ac75.json) |

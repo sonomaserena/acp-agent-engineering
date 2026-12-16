@@ -4,7 +4,7 @@
     "id": "ref-8290988eea0f94cea0a2",
     "path": "https://github.com/fabien0102/ts-to-zod",
     "status": "review",
-    "summary": "",
+    "summary": "The extension README cites ts-to-zod as a schema-generation dependency used with Zod's JSON Schema conversion.",
     "title": "https://github.com/fabien0102/ts-to-zod"
   }
 ]

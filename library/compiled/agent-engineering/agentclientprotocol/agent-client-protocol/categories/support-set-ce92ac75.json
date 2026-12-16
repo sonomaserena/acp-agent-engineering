@@ -3,8 +3,8 @@
     "collection": null,
     "id": "res-081af5474f301a88b042",
     "path": "schema/",
-    "status": "review",
-    "summary": "",
+    "status": "described",
+    "summary": "Contains the retained v1 and v2 Agent Client Protocol schema trees.",
     "title": "schema"
   }
 ]

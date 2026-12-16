@@ -4,7 +4,7 @@
     "id": "ref-42b17ed466f1ea9c56c8",
     "path": "https://github.com/e2b-dev/runtime",
     "status": "review",
-    "summary": "",
+    "summary": "The SDK README points to the companion runtime repository for self-hosted infrastructure and its embedding guide.",
     "title": "https://github.com/e2b-dev/runtime"
   }
 ]

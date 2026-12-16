@@ -1,1 +1,14 @@
-{}
+{
+  "ref-333742262bf0e0c7034d": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "c991bc87ad76655d52abbf37d02dac401037253a1e0829d346efdff9649b3122",
+    "summary": "The runtime README lists the E2B Cookbook as a companion collection of usage examples."
+  },
+  "ref-85cfb8c26b1b5b7524e1": {
+    "by": "Momo \u00b7 pinned-source editorial review",
+    "evidence": "README.md",
+    "fingerprint": "06c29d12bf965221c5cf06320da587dd76574c41c14f37aa92690bc9df9d7f09",
+    "summary": "The runtime README identifies the E2B repository as the companion source for SDK and CLI tooling."
+  }
+}

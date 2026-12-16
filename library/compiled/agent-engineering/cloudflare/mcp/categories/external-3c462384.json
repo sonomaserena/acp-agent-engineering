@@ -4,7 +4,7 @@
     "id": "ref-d7748c24f5c1a806894d",
     "path": "https://github.com/cloudflare/api-schemas",
     "status": "review",
-    "summary": "",
+    "summary": "Cloudflare publishes API schema documents here; the MCP README identifies a pinned version as the server's OpenAPI input.",
     "title": "https://github.com/cloudflare/api-schemas"
   },
   {
@@ -12,7 +12,7 @@
     "id": "ref-a70a60d47808f7f03037",
     "path": "https://github.com/cloudflare/forge",
     "status": "review",
-    "summary": "",
+    "summary": "Cloudflare Forge supplies typed API endpoint definitions that the MCP server presents as individual tools in direct mode.",
     "title": "https://github.com/cloudflare/forge"
   },
   {
@@ -20,7 +20,7 @@
     "id": "ref-57ccfa678b7f085f94d9",
     "path": "https://github.com/cloudflare/mcp-server-cloudflare",
     "status": "review",
-    "summary": "",
+    "summary": "This is Cloudflare's separate collection of product-specific MCP servers, linked from the general Cloudflare MCP server README.",
     "title": "https://github.com/cloudflare/mcp-server-cloudflare"
   },
   {
@@ -28,7 +28,7 @@
     "id": "ref-914476e6ab8fd08cf301",
     "path": "https://github.com/cloudflare/skills",
     "status": "review",
-    "summary": "",
+    "summary": "This reference is Cloudflare's catalog of agent skills; the MCP README describes serving its materials through the MCP Skills extension.",
     "title": "https://github.com/cloudflare/skills"
   }
 ]
