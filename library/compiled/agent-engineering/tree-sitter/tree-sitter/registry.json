@@ -1,0 +1,238 @@
+{
+  "collections": [],
+  "resources": [
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1,
+        "rights": 1
+      },
+      "files": 2,
+      "fingerprint": "c1de4536bfec380242cb0bf59b23d87fe0dd973045c8a8bf4f7a0cb9cf17c794",
+      "id": "res-b335630551682c19a781",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Tree-sitter is a parser generator tool and an incremental parsing library. It can build a concrete syntax tree for a source file and efficiently update the syntax tree as the source file is edited. Tree-sitter aims to be:",
+        "title": "tree-sitter"
+      },
+      "path": "README.md",
+      "status": "extracted",
+      "summary": "Tree-sitter is a parser generator tool and an incremental parsing library. It can build a concrete syntax tree for a source file and efficiently update the syntax tree as the source file is edited. Tree-sitter aims to be:",
+      "title": "tree-sitter"
+    },
+    {
+      "basis": "structure only",
+      "category": "support-set",
+      "collection": null,
+      "file_kinds": {
+        "rights": 2
+      },
+      "files": 2,
+      "fingerprint": "4af318b35f84de0aa136e8c4371bb448b97addb0463d0217a054cf6c36c7d845",
+      "id": "res-90130fa991d9c9ab0c76",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "support-set",
+      "path": "crates/",
+      "status": "review",
+      "summary": "",
+      "title": "crates"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "44272134c4774157114cf7c4e19cc0021a7c93a8ed31b36fde4095859fde5f7e",
+      "id": "res-c4e86fad2e98e7e04edc",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "To build the library on a POSIX system, just run `make` in the Tree-sitter directory. This will create a static library called `libtree-sitter.a` as well as dynamic libraries.",
+        "title": "Getting Started"
+      },
+      "path": "docs/src/using-parsers/1-getting-started.md",
+      "status": "extracted",
+      "summary": "To build the library on a POSIX system, just run `make` in the Tree-sitter directory. This will create a static library called `libtree-sitter.a` as well as dynamic libraries.",
+      "title": "Getting Started"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "963947ac34cf245137c0c73ef7bb83e72135d4ad32f51c5dec0b4f3505c7fb1e",
+      "id": "res-ebebff500fd5ddd5b9d5",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "In the example on the previous page, we parsed source code stored in a simple string using the `ts_parser_parse_string` function:",
+        "title": "Basic Parsing"
+      },
+      "path": "docs/src/using-parsers/2-basic-parsing.md",
+      "status": "extracted",
+      "summary": "In the example on the previous page, we parsed source code stored in a simple string using the `ts_parser_parse_string` function:",
+      "title": "Basic Parsing"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "0bc83eb7333ec7969006b87538e7a8a9f88436050ef4211af523eda460d4768e",
+      "id": "res-700149ddcde627bd5c31",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "In applications like text editors, you often need to re-parse a file after its source code has changed. Tree-sitter is designed to support this use case efficiently. There are two steps required. First, you must _edit_ the syntax tree, which adjusts the ranges of its nodes so that they stay in sync with the code.",
+        "title": "Advanced Parsing"
+      },
+      "path": "docs/src/using-parsers/3-advanced-parsing.md",
+      "status": "extracted",
+      "summary": "In applications like text editors, you often need to re-parse a file after its source code has changed. Tree-sitter is designed to support this use case efficiently. There are two steps required. First, you must _edit_ the syntax tree, which adjusts the ranges of its nodes so that they stay in sync with the code.",
+      "title": "Advanced Parsing"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "68d33dd47dd75199724367516dc14fa40d0c4d1539f40b82c4052f503614bf14",
+      "id": "res-e800858bb5e7c1f45fd4",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You can access every node in a syntax tree using the `TSNode` APIs [described earlier][retrieving nodes], but if you need to access a large number of nodes, the fastest way to do so is with a _tree cursor_. A cursor is a stateful object that allows you to walk a syntax tree with maximum efficiency.",
+        "title": "Walking Trees with Tree Cursors"
+      },
+      "path": "docs/src/using-parsers/4-walking-trees.md",
+      "status": "extracted",
+      "summary": "You can access every node in a syntax tree using the `TSNode` APIs [described earlier][retrieving nodes], but if you need to access a large number of nodes, the fastest way to do so is with a _tree cursor_. A cursor is a stateful object that allows you to walk a syntax tree with maximum efficiency.",
+      "title": "Walking Trees with Tree Cursors"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "c6fba28a3c0c08f0dd7cff6365a3c3ac67ea56c831c7ce6818ff4536e21ba08b",
+      "id": "res-1dfb9c99e09d33263896",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "In languages with static typing, it can be helpful for syntax trees to provide specific type information about individual syntax nodes. Tree-sitter makes this information available via a generated file called `node-types.json`. This _node types_ file provides structured data about every possible syntax node in a\u2026",
+        "title": "Static Node Types"
+      },
+      "path": "docs/src/using-parsers/6-static-node-types.md",
+      "status": "extracted",
+      "summary": "In languages with static typing, it can be helpful for syntax trees to provide specific type information about individual syntax nodes. Tree-sitter makes this information available via a generated file called `node-types.json`. This _node types_ file provides structured data about every possible syntax node in a\u2026",
+      "title": "Static Node Types"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "60d709f180bc33a604064b5833a8dcf206fb92864895c53c2bc14eed7e142ef6",
+      "id": "res-8d2f1b9f7086921159a6",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Parsers generated with tree-sitter have an associated ABI version, which establishes hard compatibility boundaries between the generated parser and the tree-sitter library.",
+        "title": "ABI versions"
+      },
+      "path": "docs/src/using-parsers/7-abi-versions.md",
+      "status": "extracted",
+      "summary": "Parsers generated with tree-sitter have an associated ABI version, which establishes hard compatibility boundaries between the generated parser and the tree-sitter library.",
+      "title": "ABI versions"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "442a57c829f0704e17554db8851a19ee8f5dd7a307010fece0bb4aac0bc36548",
+      "id": "res-2cc1b97f4bfbf0f72195",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide covers the fundamental concepts of using Tree-sitter, which is applicable across all programming languages. Although we'll explore some C-specific details that are valuable for direct C API usage or creating new language bindings, the core concepts remain the same.",
+        "title": "Using Parsers"
+      },
+      "path": "docs/src/using-parsers/index.md",
+      "status": "extracted",
+      "summary": "This guide covers the fundamental concepts of using Tree-sitter, which is applicable across all programming languages. Although we'll explore some C-specific details that are valuable for direct C API usage or creating new language bindings, the core concepts remain the same.",
+      "title": "Using Parsers"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1,
+        "rights": 1
+      },
+      "files": 2,
+      "fingerprint": "c961da3085cf3eee541b9df9d6ffa3c62cf00690ec07a6ad9e4a8b97c60c2c43",
+      "id": "res-8f4fe2729d881ad860c9",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "support-set",
+      "path": "lib/",
+      "status": "review",
+      "summary": "",
+      "title": "lib"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "85b7b3cf05d6124b407ffeecd9a47e51d03d4375b896d70f05a54c9100c64480",
+      "id": "res-cfcaac4236741ab3da24",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "lib/src/query.c",
+      "status": "review",
+      "summary": "",
+      "title": "query.c"
+    }
+  ],
+  "snapshots": {},
+  "source": {
+    "commit": "268ebb8ddc37c0548bb5942debab779152db9fdb",
+    "tree": "9d6aaf8760248d3c5f335ddaf5c2498e00378936"
+  },
+  "version": 1
+}

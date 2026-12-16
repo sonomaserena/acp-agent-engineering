@@ -1,0 +1,207 @@
+{
+  "directories": {
+    "packages": "fd17fbb57bc54fb868ff37fbc51c8964f6b2982e",
+    "packages/code-interpreter-js": "2c27b99df1778f62de2f7838ba49c70738d8fd57",
+    "packages/code-interpreter-python": "36f92d9a63d96a00a16bd07cac0b11bd31d2f88a",
+    "packages/dockerfile-utils-js": "6473ceceac918dd9fa60fb2c403a269882168852",
+    "packages/dockerfile-utils-python": "6473ceceac918dd9fa60fb2c403a269882168852",
+    "packages/js-sdk": "e137f76e5df527de4e4596719644f3ca3795d553",
+    "packages/python-sdk": "58c75be68a4b95d41e2439d0f05697d52be721da",
+    "spec": "aeee6676b7229bcb5c01002a9debe8db24d5c2b4"
+  },
+  "entries": [
+    {
+      "bytes": 11347,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "ec47fef19f779f6b0e7d0073035cb727baf73c7a",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4187,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "JavaScript / TypeScript ``` npm i e2b ```",
+        "references": [
+          "https://github.com/e2b-dev/runtime"
+        ]
+      },
+      "mode": "100644",
+      "oid": "a7a85ff0a2d9e70c5e5223b074772bc2e4d15044",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1074,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "4aa6529d102d71d5410904a4331efeb8bac3e968",
+      "path": "packages/code-interpreter-js/LICENSE",
+      "resource_id": "res-e3cf6a976644ac0d4c24",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3490,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Source: [packages/code-interpreter-js](https://github.com/e2b-dev/E2B/tree/main/packages/code-interpreter-js)"
+      },
+      "mode": "100644",
+      "oid": "2b719ddeb27523a753781499a81378e6e235d48d",
+      "path": "packages/code-interpreter-js/README.md",
+      "resource_id": "res-e3cf6a976644ac0d4c24",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1074,
+      "duplicate_of": "packages/code-interpreter-js/LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "4aa6529d102d71d5410904a4331efeb8bac3e968",
+      "path": "packages/code-interpreter-python/LICENSE",
+      "resource_id": "res-7d281f78a80476ee79e6",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3546,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Source: [packages/code-interpreter-python](https://github.com/e2b-dev/E2B/tree/main/packages/code-interpreter-python)",
+        "title": "The async variant is exposed as well."
+      },
+      "mode": "100644",
+      "oid": "b503376f448908ec0ea55180e7430e4ec850167f",
+      "path": "packages/code-interpreter-python/README.md",
+      "resource_id": "res-7d281f78a80476ee79e6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11347,
+      "duplicate_of": "LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "ec47fef19f779f6b0e7d0073035cb727baf73c7a",
+      "path": "packages/dockerfile-utils-js/LICENSE",
+      "resource_id": "res-1eeecc17c2556ac4d39f",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 525,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "179a09761947bb49d24fc37d894c2e88ab5daa12",
+      "path": "packages/dockerfile-utils-js/NOTICE",
+      "resource_id": "res-1eeecc17c2556ac4d39f",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11347,
+      "duplicate_of": "LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "ec47fef19f779f6b0e7d0073035cb727baf73c7a",
+      "path": "packages/dockerfile-utils-python/LICENSE",
+      "resource_id": "res-1eeecc17c2556ac4d39f",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 525,
+      "duplicate_of": "packages/dockerfile-utils-js/NOTICE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "179a09761947bb49d24fc37d894c2e88ab5daa12",
+      "path": "packages/dockerfile-utils-python/NOTICE",
+      "resource_id": "res-1eeecc17c2556ac4d39f",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1073,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "d7beaa91780896fd4a185f2a368e7c177b820c93",
+      "path": "packages/js-sdk/LICENSE",
+      "resource_id": "res-3edc5df2ed4e00b04212",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3668,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "const sandbox = await Sandbox.create() const result = await sandbox.commands.run('echo \"Hello from E2B!\"') console.log(result.stdout) // Hello from E2B! ```",
+        "references": [
+          "https://github.com/e2b-dev/code-interpreter"
+        ]
+      },
+      "mode": "100644",
+      "oid": "d4d2303f178545f13e4cfe654793e3b5c1cb0df8",
+      "path": "packages/js-sdk/README.md",
+      "resource_id": "res-3edc5df2ed4e00b04212",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1074,
+      "duplicate_of": "packages/code-interpreter-js/LICENSE",
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "4aa6529d102d71d5410904a4331efeb8bac3e968",
+      "path": "packages/python-sdk/LICENSE",
+      "resource_id": "res-ca5bf64e0bea3769e843",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4744,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "with Sandbox.create() as sandbox: result = sandbox.commands.run('echo \"Hello from E2B!\"') print(result.stdout) # Hello from E2B! ```",
+        "references": [
+          "https://github.com/e2b-dev/code-interpreter"
+        ],
+        "title": "The async variants are exposed as well."
+      },
+      "mode": "100644",
+      "oid": "b0db532d10ead602a682ec06af55a57c535573e9",
+      "path": "packages/python-sdk/README.md",
+      "resource_id": "res-ca5bf64e0bea3769e843",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1798,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Most files in this directory are owned by other repositories and are synced here with [Copybara](https://github.com/google/copybara) (config in `../copy.bara.sky`) \u2014 **don't edit them by hand**; change them in their source repository and re-sync:",
+        "references": [
+          "https://github.com/e2b-dev/runtime",
+          "https://github.com/google/copybara"
+        ],
+        "title": "API specs"
+      },
+      "mode": "100644",
+      "oid": "3fa3372accacf05d31fd7f3ff6bcc946b8b22ab8",
+      "path": "spec/README.md",
+      "resource_id": "res-4a5c2f67987bb0937e19",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "5afb00236b93ac6113859c0fc0edb2ea27ba6232",
+    "tree": "787b95924c7ed5c97b7b52b63d0ac372389cf3de"
+  }
+}

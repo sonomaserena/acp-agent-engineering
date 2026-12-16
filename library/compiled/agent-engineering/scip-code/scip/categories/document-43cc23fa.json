@@ -1,0 +1,26 @@
+[
+  {
+    "collection": null,
+    "id": "res-7340b8a6d2c5b52c935f",
+    "path": "docs/CLI.md",
+    "status": "extracted",
+    "summary": "USAGE: scip [global options] [command [command options]]",
+    "title": "SCIP CLI Reference"
+  },
+  {
+    "collection": null,
+    "id": "res-27a16279e23cd453bac6",
+    "path": "docs/DESIGN.md",
+    "status": "extracted",
+    "summary": "Sourcegraph supports viewing and navigating code for many different programming languages. This is similar to an IDE, except for the actual \"editor\" part.",
+    "title": "Design rationale for SCIP"
+  },
+  {
+    "collection": null,
+    "id": "res-e5f76c8aa735529b3dd3",
+    "path": "docs/Development.md",
+    "status": "extracted",
+    "summary": "1. Regenerating definitions after changing the schema in [scip.proto](./scip.proto).",
+    "title": "Developing SCIP"
+  }
+]

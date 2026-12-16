@@ -1,0 +1,454 @@
+{
+  "collections": [],
+  "resources": [
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1,
+        "rights": 1
+      },
+      "files": 2,
+      "fingerprint": "c4f2329a15d3a083f2cb22fd5ea8b955cf59847a5914493cb1fce3e39c262463",
+      "id": "res-b335630551682c19a781",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "SCIP (pronunciation: \"skip\") is a language-agnostic protocol for indexing source code, which can be used to power code navigation functionality such as Go to definition, Find references, and Find implementations.",
+        "references": [
+          "https://github.com/Workiva/scip-dart",
+          "https://github.com/davidrjenni/scip-php",
+          "https://github.com/jelmer/debian-lsp",
+          "https://github.com/rust-lang/rust-analyzer",
+          "https://github.com/sourcegraph/scip-clang",
+          "https://github.com/sourcegraph/scip-dotnet",
+          "https://github.com/sourcegraph/scip-java",
+          "https://github.com/sourcegraph/scip-python",
+          "https://github.com/sourcegraph/scip-ruby",
+          "https://github.com/sourcegraph/scip-typescript",
+          "https://github.com/sourcegraph/src-cli"
+        ],
+        "title": "SCIP Code Intelligence Protocol"
+      },
+      "path": "README.md",
+      "status": "extracted",
+      "summary": "SCIP (pronunciation: \"skip\") is a language-agnostic protocol for indexing source code, which can be used to power code navigation functionality such as Go to definition, Find references, and Find implementations.",
+      "title": "SCIP Code Intelligence Protocol"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "8b19f7fb478f67178f4f21174371ad746fb47819a8de58f58b18cc4579d4ee24",
+      "id": "res-f15eba292fef7a78566e",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Generated .NET bindings for the [SCIP Code Intelligence Protocol].",
+        "title": "`Scip`"
+      },
+      "path": "bindings/dotnet/README.md",
+      "status": "extracted",
+      "summary": "Generated .NET bindings for the [SCIP Code Intelligence Protocol].",
+      "title": "`Scip`"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "b0f4a10ff20facfc2ce86725f474af4048d3f72c4e529bf2d16616c03f67fb95",
+      "id": "res-60391b8e2c349a3f1b4c",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "support-set",
+      "path": "bindings/",
+      "status": "review",
+      "summary": "",
+      "title": "bindings"
+    },
+    {
+      "basis": "structure only",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "30b6dadc321ade1da5754933defd05dc9ec87a758b49cacb37be10d342b67d2d",
+      "id": "res-8bcca02f44752535a434",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "guide",
+      "metadata": {
+        "title": "scip --- Haskell bindings for SCIP"
+      },
+      "path": "bindings/haskell/README.md",
+      "status": "review",
+      "summary": "",
+      "title": "scip --- Haskell bindings for SCIP"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "6948631f57d41d95db3dbca87c08f2b41abb4142101a73e38ceed5f5cce6b069",
+      "id": "res-14458b7adf4ddff28c9c",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Generated TypeScript definitions for the [SCIP Code Intelligence Protocol].",
+        "title": "`@scip-code/scip`"
+      },
+      "path": "bindings/typescript/README.md",
+      "status": "extracted",
+      "summary": "Generated TypeScript definitions for the [SCIP Code Intelligence Protocol].",
+      "title": "`@scip-code/scip`"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "f1f2f953257518d5e27de52c0bf3a89919e077d6139ee496122b9bfb97fbe273",
+      "id": "res-7340b8a6d2c5b52c935f",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "USAGE: scip [global options] [command [command options]]",
+        "title": "SCIP CLI Reference"
+      },
+      "path": "docs/CLI.md",
+      "status": "extracted",
+      "summary": "USAGE: scip [global options] [command [command options]]",
+      "title": "SCIP CLI Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "5aa8524706438d0bd53c84970e4a490e875111a75c707e14a3430ae7c8d07516",
+      "id": "res-27a16279e23cd453bac6",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Sourcegraph supports viewing and navigating code for many different programming languages. This is similar to an IDE, except for the actual \"editor\" part.",
+        "title": "Design rationale for SCIP"
+      },
+      "path": "docs/DESIGN.md",
+      "status": "extracted",
+      "summary": "Sourcegraph supports viewing and navigating code for many different programming languages. This is similar to an IDE, except for the actual \"editor\" part.",
+      "title": "Design rationale for SCIP"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "c993377f5a0e3886e1b135495ba813342ca8272698778a66cdb801ed391020a9",
+      "id": "res-e5f76c8aa735529b3dd3",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "1. Regenerating definitions after changing the schema in [scip.proto](./scip.proto).",
+        "title": "Developing SCIP"
+      },
+      "path": "docs/Development.md",
+      "status": "extracted",
+      "summary": "1. Regenerating definitions after changing the schema in [scip.proto](./scip.proto).",
+      "title": "Developing SCIP"
+    },
+    {
+      "basis": "structure only",
+      "category": "unknown",
+      "collection": null,
+      "file_kinds": {
+        "unknown": 1
+      },
+      "files": 1,
+      "fingerprint": "8e3d9c1511f72c61f93a277949370f954b228feae3c483750464202d0d09992e",
+      "id": "res-1560f8e662487c02eec7",
+      "issues": [
+        "needs description",
+        "unclassified file format"
+      ],
+      "kind": "unknown",
+      "path": "scip.proto",
+      "status": "review",
+      "summary": "",
+      "title": "scip.proto"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "70ff819a136ad397709e0e887e5c8c901c9430f42646cd396bec274c5becfee4",
+      "id": "ref-55073c5bd6e531cd44f4",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/Workiva/scip-dart",
+      "provenance": {
+        "repository": "https://github.com/Workiva/scip-dart",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/Workiva/scip-dart"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/Workiva/scip-dart"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "fce698bfb44501e1161db5d3345ec4ddd92c8e09dad89dfb614fd79258f41175",
+      "id": "ref-b9ad2f5010d6c75185e5",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/davidrjenni/scip-php",
+      "provenance": {
+        "repository": "https://github.com/davidrjenni/scip-php",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/davidrjenni/scip-php"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/davidrjenni/scip-php"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "61eb5d0d67a8023b37352b4d1285f9889a73cdf767968f3ec9f978c4aec40b6b",
+      "id": "ref-272c03575cdb144a50a6",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/jelmer/debian-lsp",
+      "provenance": {
+        "repository": "https://github.com/jelmer/debian-lsp",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/jelmer/debian-lsp"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/jelmer/debian-lsp"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "c79a90d46d124581436b1658e48872185764c389a22d0bd5519535219e6d476a",
+      "id": "ref-b30bad81c1ac8bfaf1d2",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/rust-lang/rust-analyzer",
+      "provenance": {
+        "repository": "https://github.com/rust-lang/rust-analyzer",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/rust-lang/rust-analyzer"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/rust-lang/rust-analyzer"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "57a74982e6b434f829850353b06fb6fadd64bb20d2637ec9c0daa95aecab44c1",
+      "id": "ref-5c50f9d9ca2c832db090",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/sourcegraph/scip-clang",
+      "provenance": {
+        "repository": "https://github.com/sourcegraph/scip-clang",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/sourcegraph/scip-clang"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/sourcegraph/scip-clang"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "b5dfb95801ccf7f1ea35fd0171941978bcdffa8ac405279e2926c4df5810ba2a",
+      "id": "ref-f64b1e9deaa24c8a5956",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/sourcegraph/scip-dotnet",
+      "provenance": {
+        "repository": "https://github.com/sourcegraph/scip-dotnet",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/sourcegraph/scip-dotnet"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/sourcegraph/scip-dotnet"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "4d9adb0c73b36131cfaa34fdf982a7cad9a5b36dd027d1b8e663e8e33cc8b441",
+      "id": "ref-6a15deb3c2334417f6f4",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/sourcegraph/scip-java",
+      "provenance": {
+        "repository": "https://github.com/sourcegraph/scip-java",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/sourcegraph/scip-java"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/sourcegraph/scip-java"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "e9d2d19180d1444c2c7d691a94f99bb5bf31f2a56b95d396e392e12c975193d2",
+      "id": "ref-524bf8597ed28718e6dd",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/sourcegraph/scip-python",
+      "provenance": {
+        "repository": "https://github.com/sourcegraph/scip-python",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/sourcegraph/scip-python"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/sourcegraph/scip-python"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "e4f1f218de85bc7b98a7710e8cedfc2157c186f830376fdfaf311592688efaed",
+      "id": "ref-3758cff860349ef4aee7",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/sourcegraph/scip-ruby",
+      "provenance": {
+        "repository": "https://github.com/sourcegraph/scip-ruby",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/sourcegraph/scip-ruby"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/sourcegraph/scip-ruby"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "61613f9f2be81090f694e8b2495c133d9ddb1856e4635fac27b9518b2a9be3d5",
+      "id": "ref-fd580b69eec91b432c2e",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/sourcegraph/scip-typescript",
+      "provenance": {
+        "repository": "https://github.com/sourcegraph/scip-typescript",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/sourcegraph/scip-typescript"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/sourcegraph/scip-typescript"
+    },
+    {
+      "basis": "README.md",
+      "category": "external",
+      "collection": null,
+      "files": 0,
+      "fingerprint": "3db35fec3a0fa4621bb446908c0272a7ea7f91e50678f32b2403d182bf1d8ca9",
+      "id": "ref-36f961854dbf1caf63a5",
+      "issues": [
+        "external reference not inspected"
+      ],
+      "kind": "external",
+      "path": "https://github.com/sourcegraph/src-cli",
+      "provenance": {
+        "repository": "https://github.com/sourcegraph/src-cli",
+        "source": "README.md",
+        "status": "linked",
+        "upstream": "https://github.com/sourcegraph/src-cli"
+      },
+      "status": "review",
+      "summary": "",
+      "title": "https://github.com/sourcegraph/src-cli"
+    }
+  ],
+  "snapshots": {},
+  "source": {
+    "commit": "5f63cce454cf6646958b2df43c0fde30875a8670",
+    "tree": "cf58c30d234e53fd7d9052c56aacd41e1922e33d"
+  },
+  "version": 1
+}

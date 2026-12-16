@@ -1,0 +1,194 @@
+[
+  {
+    "collection": null,
+    "id": "res-92cddb5babc77a6d78ef",
+    "path": "base-action/src/cancel.ts",
+    "status": "review",
+    "summary": "",
+    "title": "cancel.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-aa91f1368406c7418c1e",
+    "path": "base-action/src/execution-file.ts",
+    "status": "review",
+    "summary": "",
+    "title": "execution-file.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-14e9aa46a27e5cabf394",
+    "path": "base-action/src/index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-a57d43519c3bf963ed50",
+    "path": "base-action/src/install-plugins.ts",
+    "status": "review",
+    "summary": "",
+    "title": "install-plugins.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-b6b3db237feefefdcda7",
+    "path": "base-action/src/log.ts",
+    "status": "review",
+    "summary": "",
+    "title": "log.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-8ec433890a1f7749761c",
+    "path": "base-action/src/parse-sdk-options.ts",
+    "status": "review",
+    "summary": "",
+    "title": "parse-sdk-options.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-a10c18a0934ff1132931",
+    "path": "base-action/src/prepare-prompt.ts",
+    "status": "review",
+    "summary": "",
+    "title": "prepare-prompt.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-888650597932cb1d58bb",
+    "path": "base-action/src/private-env.ts",
+    "status": "review",
+    "summary": "",
+    "title": "private-env.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-469f143a3c26ab1caa67",
+    "path": "base-action/src/program-lookup.ts",
+    "status": "review",
+    "summary": "",
+    "title": "program-lookup.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-76bb00b7030efb095d6f",
+    "path": "base-action/src/retry.ts",
+    "status": "review",
+    "summary": "",
+    "title": "retry.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-29ba39338e21914c45f2",
+    "path": "base-action/src/rule-path.ts",
+    "status": "review",
+    "summary": "",
+    "title": "rule-path.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-f30d5291a7c720519ef6",
+    "path": "base-action/src/run-claude-sdk.ts",
+    "status": "review",
+    "summary": "",
+    "title": "run-claude-sdk.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-3fa8da5890efa5aa8dcd",
+    "path": "base-action/src/run-claude.ts",
+    "status": "review",
+    "summary": "",
+    "title": "run-claude.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-1264fb3a5f23dd487869",
+    "path": "base-action/src/setup-claude-code-settings.ts",
+    "status": "review",
+    "summary": "",
+    "title": "setup-claude-code-settings.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-c683db7a98e1cf93264e",
+    "path": "base-action/src/validate-env.ts",
+    "status": "review",
+    "summary": "",
+    "title": "validate-env.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-a7b55a334bb8f904b818",
+    "path": "base-action/src/workload-identity.ts",
+    "status": "review",
+    "summary": "",
+    "title": "workload-identity.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-3650c13500b60d891db9",
+    "path": "src/entrypoints/cleanup-ssh-signing.ts",
+    "status": "review",
+    "summary": "",
+    "title": "cleanup-ssh-signing.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-6868cfd22daa894761db",
+    "path": "src/entrypoints/collect-inputs.ts",
+    "status": "review",
+    "summary": "",
+    "title": "collect-inputs.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-c60674a688416bcecdbe",
+    "path": "src/entrypoints/format-turns.ts",
+    "status": "review",
+    "summary": "",
+    "title": "format-turns.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-00e588630addfd0517fa",
+    "path": "src/entrypoints/post-buffered-inline-comments.ts",
+    "status": "review",
+    "summary": "",
+    "title": "post-buffered-inline-comments.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-46e5d33ce5d2c9d88420",
+    "path": "src/entrypoints/run.ts",
+    "status": "review",
+    "summary": "",
+    "title": "run.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-10b3eca8879bd5579bc9",
+    "path": "src/entrypoints/update-comment-link.ts",
+    "status": "review",
+    "summary": "",
+    "title": "update-comment-link.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-941cfcbe40ae807ce0b6",
+    "path": "src/modes/detector.ts",
+    "status": "review",
+    "summary": "",
+    "title": "detector.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-678916219672a3134eba",
+    "path": "src/modes/permission-mode.ts",
+    "status": "review",
+    "summary": "",
+    "title": "permission-mode.ts"
+  }
+]

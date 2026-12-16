@@ -1,0 +1,98 @@
+[
+  {
+    "collection": null,
+    "id": "res-c333dfe8e994f8944c13",
+    "path": "docs/src/content/docs/introduction/ai-transparency.mdx",
+    "status": "extracted",
+    "summary": "Intended uses, limitations, safeguards, and responsible deployment considerations for GitHub Agentic Workflows.",
+    "title": "AI Transparency"
+  },
+  {
+    "collection": null,
+    "id": "res-5a2fad9fec5b31bcd100",
+    "path": "docs/src/content/docs/introduction/architecture.mdx",
+    "status": "extracted",
+    "summary": "Security architecture for GitHub Agentic Workflows across hosted runners, ARC with Docker-in-Docker, and Cloud Hypervisor microVM isolation.",
+    "title": "Security Architecture"
+  },
+  {
+    "collection": null,
+    "id": "res-2cd9531fe5227c130f5d",
+    "path": "docs/src/content/docs/introduction/how-they-work.mdx",
+    "status": "extracted",
+    "summary": "Learn how GitHub Agentic Workflows (gh-aw) compiles Markdown with YAML frontmatter into GitHub Actions workflows that run AI agents securely.",
+    "title": "How Agentic Workflows Work"
+  },
+  {
+    "collection": null,
+    "id": "res-93cb249cc123c5a99bd6",
+    "path": "docs/src/content/docs/introduction/overview.mdx",
+    "status": "extracted",
+    "summary": "Learn what GitHub Agentic Workflows (gh-aw) is, how agentic workflows use Markdown and YAML frontmatter, and how AI agents run through GitHub Actions.",
+    "title": "What are Agentic Workflows?"
+  },
+  {
+    "collection": null,
+    "id": "res-ebc00e2dfc46ea31548a",
+    "path": "docs/src/content/docs/reference/agent-runtimes.md",
+    "status": "extracted",
+    "summary": "Choose and configure Docker, Cloud Hypervisor, NVX, or ARC DinD for an agentic workflow.",
+    "title": "Agent Runtime Selection"
+  },
+  {
+    "collection": null,
+    "id": "res-50bb61706612cdae2a6e",
+    "path": "docs/src/content/docs/reference/compilation-process.md",
+    "status": "extracted",
+    "summary": "Advanced technical documentation on how GitHub Agentic Workflows compiles markdown files into GitHub Actions YAML, including job orchestration, action pinning, artifacts, and MCP integration.",
+    "title": "Compilation Process"
+  },
+  {
+    "collection": null,
+    "id": "res-254e99a4e8ecfa33817b",
+    "path": "docs/src/content/docs/reference/concurrency.md",
+    "status": "extracted",
+    "summary": "Complete guide to concurrency control in GitHub Agentic Workflows, including agent job concurrency configuration and engine isolation.",
+    "title": "Concurrency Control"
+  },
+  {
+    "collection": null,
+    "id": "res-6d478912950527786985",
+    "path": "docs/src/content/docs/reference/frontmatter.md",
+    "status": "extracted",
+    "summary": "Complete guide to all available frontmatter configuration options for GitHub Agentic Workflows, including triggers, permissions, AI engines, and workflow settings.",
+    "title": "Frontmatter"
+  },
+  {
+    "collection": null,
+    "id": "res-bb38672772af1f07de03",
+    "path": "docs/src/content/docs/reference/permissions.md",
+    "status": "extracted",
+    "summary": "Configure GitHub Actions permissions for agentic workflows",
+    "title": "GitHub Tools Read Permissions"
+  },
+  {
+    "collection": null,
+    "id": "res-b302fee23f676e914148",
+    "path": "docs/src/content/docs/reference/safe-outputs.md",
+    "status": "extracted",
+    "summary": "Learn about safe output processing features that enable creating GitHub issues, comments, and pull requests without giving workflows write permissions.",
+    "title": "Safe Outputs"
+  },
+  {
+    "collection": null,
+    "id": "res-768be6771e694415bbf8",
+    "path": "docs/src/content/docs/reference/tools.md",
+    "status": "extracted",
+    "summary": "Configure GitHub API tools, browser automation, and AI capabilities available to your agentic workflows, including GitHub tools and custom MCP servers.",
+    "title": "Tools"
+  },
+  {
+    "collection": null,
+    "id": "res-a66a7dcb94e90fa72f65",
+    "path": "docs/src/content/docs/setup/cli.md",
+    "status": "extracted",
+    "summary": "Complete guide to all available CLI commands for managing agentic workflows with the GitHub CLI extension, including installation, compilation, and execution.",
+    "title": "CLI Commands"
+  }
+]

@@ -1,0 +1,476 @@
+collections: []
+resources:
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: 4e74b4f8ceb3660c7220dbc3fa57010199748d0ced8b7757cb795098aa18bf4f
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "SWE-agent enables your language model of choice (e.g. GPT-4o or Claude Sonnet 4) to autonomously
+      use tools to [fix issues in real GitHub repositories](https://swe-agent.com/latest/usage/hello_world),
+      [find cybersecurity vulnerabilities](https://enigma-agent.com/), or [perform any custom\u2026"
+    references:
+    - https://github.com/SWE-agent/mini-SWE-agent
+    - https://github.com/SWE-agent/mini-swe-agent
+    - https://github.com/SWE-bench/SWE-smith
+  path: README.md
+  status: extracted
+  summary: "SWE-agent enables your language model of choice (e.g. GPT-4o or Claude Sonnet 4) to autonomously
+    use tools to [fix issues in real GitHub repositories](https://swe-agent.com/latest/usage/hello_world),
+    [find cybersecurity vulnerabilities](https://enigma-agent.com/), or [perform any custom\u2026"
+  title: README.md
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: ab2614f97280dafb4c52fd9d0ed677c019b72f35ace921768977082ad67199c0
+  id: res-bcc8bf4beca3fddb4f9e
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This page contains details describing how to write your own configurations to control how
+      agents can interact with the `SWEEnv` environment.
+    title: Configuration
+  path: docs/config/config.md
+  status: extracted
+  summary: This page contains details describing how to write your own configurations to control how agents
+    can interact with the `SWEEnv` environment.
+  title: Configuration
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d5a9d64a07a3585dd9587d8b281529eba0b2e548441f3b427971b46c36285e57
+  id: res-39c17d5569ca052cceca
+  issues: []
+  kind: document
+  metadata:
+    excerpt: An important way to show LMs how to use commands and interact with the environment is through
+      providing a demonstration - which is basically a completed [trajectory](../usage/trajectories.md)
+      that the LM can learn from.
+    title: Changing the demonstrations
+  path: docs/config/demonstrations.md
+  status: extracted
+  summary: An important way to show LMs how to use commands and interact with the environment is through
+    providing a demonstration - which is basically a completed [trajectory](../usage/trajectories.md)
+    that the LM can learn from.
+  title: Changing the demonstrations
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 2574ececb554c0b1ffdf3a7babbe1a31b6211c261adce04b5870c52c792a7928
+  id: res-e69092ad44d0379e6b7d
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This page details all environment variables that are currently in use by SWE-agent.
+    title: Environment variables
+  path: docs/config/env.md
+  status: extracted
+  summary: This page details all environment variables that are currently in use by SWE-agent.
+  title: Environment variables
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 7149874b5b1447de9ab0fa0c7f20554c74394ede85abf507f0c5756a4605f1eb
+  id: res-18f540b2cafa9690bc40
+  issues: []
+  kind: document
+  metadata:
+    excerpt: SWE-agent runs on docker images (`python:3.11` by default). If you are running on SWE-Bench,
+      every instance has a docker image that we pull from dockerhub.
+    title: Environments
+  path: docs/config/environments.md
+  status: extracted
+  summary: SWE-agent runs on docker images (`python:3.11` by default). If you are running on SWE-Bench,
+    every instance has a docker image that we pull from dockerhub.
+  title: Environments
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: fd2fbe6933e857643962ac89b5f49c99063b4d5b830867c9ca7e1ed1f6cf981d
+  id: res-45d63f825803095445fc
+  issues: []
+  kind: document
+  metadata:
+    excerpt: See [the model section](../installation/keys.md) in the installation guide. Remember to unset
+      spending limits and configure the action parser if you cannot support function calling.
+    title: Models
+  path: docs/config/models.md
+  status: extracted
+  summary: See [the model section](../installation/keys.md) in the installation guide. Remember to unset
+    spending limits and configure the action parser if you cannot support function calling.
+  title: Models
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d3adaa15b058821a750384542a7d643e051e203d44bae3e614c6d9eae8ef1241
+  id: res-e67e46b107127fc14c0a
+  issues: []
+  kind: document
+  metadata:
+    excerpt: The following diagram illustrates where each template is shown within a single episode of
+      solving one task instance.
+  path: docs/config/templates.md
+  status: extracted
+  summary: The following diagram illustrates where each template is shown within a single episode of solving
+    one task instance.
+  title: templates.md
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 7e9858afedf0d7a87b2868f657286168ddf8c210bb205ee3385f55704e76009a
+  id: res-af4cc2dc8a72335a0900
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Tools are one one of the ways to configure and extend the agent.
+    title: Configuring tools
+  path: docs/config/tools.md
+  status: extracted
+  summary: Tools are one one of the ways to configure and extend the agent.
+  title: Configuring tools
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 10556dce4043c17b35088f6c6a22ec5c99cfc3fc3b2675e0e4005065091d4b71
+  id: res-ad0a5e5791d324b34f3f
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'Every SWE-agent tool is organized as a "bundle" - a directory containing:'
+    title: Adding Custom Tools
+  path: docs/usage/adding_custom_tools.md
+  status: extracted
+  summary: 'Every SWE-agent tool is organized as a "bundle" - a directory containing:'
+  title: Adding Custom Tools
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 6a50408d82b82dc616bbe156e7ba8816c2d2375ea7e5610f5cd8955adc07b874
+  id: res-10d63eb98e257b0fec02
+  issues: []
+  kind: document
+  metadata:
+    excerpt: So you've decided to run SWE-agent on a lot of issues in parallel. Great, the `run-batch`
+      command is exactly here for that. Let's run on three [SWE-bench](https://www.swebench.com/) issues
+      which will be downloaded automatically.
+    title: Batch mode
+  path: docs/usage/batch_mode.md
+  status: extracted
+  summary: So you've decided to run SWE-agent on a lot of issues in parallel. Great, the `run-batch` command
+    is exactly here for that. Let's run on three [SWE-bench](https://www.swebench.com/) issues which will
+    be downloaded automatically.
+  title: Batch mode
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d8e86f64cf635927726cafc0e30dced03909a8ecd5e104f620a3b9b92d09d035
+  id: res-6d53f871acf223cd3bd9
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'Before we start with a more structured explanation of the command line options, here are
+      a few examples that you might find immediately useful:'
+    title: Command line basics
+  path: docs/usage/cl_tutorial.md
+  status: extracted
+  summary: 'Before we start with a more structured explanation of the command line options, here are a
+    few examples that you might find immediately useful:'
+  title: Command line basics
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: adee5f9824c43ecc645a33c6b40643d765065e03fed9a3dc3ca749812604fb22
+  id: res-663fe42f952ce882f90c
+  issues: []
+  kind: document
+  metadata:
+    excerpt: All functionality of SWE-agent is available via the command line interface via the `sweagent`
+      command.
+    title: SWE-agent command line interface
+  path: docs/usage/cli.md
+  status: extracted
+  summary: All functionality of SWE-agent is available via the command line interface via the `sweagent`
+    command.
+  title: SWE-agent command line interface
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: cc026fae86df50d722e103f837eb91849a06eaa38deda655642451364fca7423
+  id: res-356249844eb7af4e4802
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'Let''s start with a new problem statement. For this, put the problem you want to solve in
+      a markdown file `problem.md`, for example:'
+    title: Using SWE-agent for coding challenges
+  path: docs/usage/coding_challenges.md
+  status: extracted
+  summary: 'Let''s start with a new problem statement. For this, put the problem you want to solve in
+    a markdown file `problem.md`, for example:'
+  title: Using SWE-agent for coding challenges
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 701c1da481409c4dad7c55b1867b19a251c032760d809915c644f51b1cb44208
+  id: res-c48e33f652ca87740dfd
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'Examples of configurations for SWE-bench submissions:'
+    title: Competitive runs
+  path: docs/usage/competitive_runs.md
+  status: extracted
+  summary: 'Examples of configurations for SWE-bench submissions:'
+  title: Competitive runs
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 2881b4222fb23a41cbd216feacf62c4dc6fa6f93a4ad2a72d052929555d5601c
+  id: res-b841e7c3453dd8e1986f
+  issues: []
+  kind: document
+  metadata:
+    excerpt: After installing SWE-agent, you have the `sweagent` command available. Run `sweagent --help`
+      to see the list of subcommands. The most important ones are
+    title: Hello world
+  path: docs/usage/hello_world.md
+  status: extracted
+  summary: After installing SWE-agent, you have the `sweagent` command available. Run `sweagent --help`
+    to see the list of subcommands. The most important ones are
+  title: Hello world
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: db330f6206e7af47b46776f851074b28a8446f34bb1a7abdc260bfc2444e27df
+  id: res-15c410571e14efe10767
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This part of the documentation covers more details about configuring and developing SWE-agent.
+      Just want to run it? See [getting started](../index.md) instead!
+    title: User guides
+  path: docs/usage/index.md
+  status: extracted
+  summary: This part of the documentation covers more details about configuring and developing SWE-agent.
+    Just want to run it? See [getting started](../index.md) instead!
+  title: User guides
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: ea280d397c0aa729fea42cc004f5b815d821c88c2788426ed80bf817c15de1b4
+  id: res-65e0a4057481c8eec1db
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'You should see a folder called `trajectories` in your working directory. Let''s go to one
+      of the *experiment directories*:'
+    title: Inspecting trajectories
+  path: docs/usage/inspector.md
+  status: extracted
+  summary: 'You should see a folder called `trajectories` in your working directory. Let''s go to one
+    of the *experiment directories*:'
+  title: Inspecting trajectories
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: f59ba570070bc8f75f76f2d5516c2ffbd4a0a8add93f1c70c6926ccff9d14252
+  id: res-4eff511637cd9fe89f40
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Given an unsorted integer array nums. Return the smallest positive integer that is not present
+      in nums.
+  path: docs/usage/leetcode_example.md
+  status: extracted
+  summary: Given an unsorted integer array nums. Return the smallest positive integer that is not present
+    in nums.
+  title: leetcode_example.md
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: c97ead157bc1a5a5f8ebe750cb9118557184e85b44329e94ae5fae22f9ce31bb
+  id: res-e863837e816ea934abaa
+  issues: []
+  kind: document
+  metadata:
+    excerpt: SWE-agent supports multimodal AI models that can process both text and images. This enables
+      the agent to work with visual context from GitHub issues, such as screenshots, diagrams, and UI
+      mockups.
+    title: Multimodal Support
+  path: docs/usage/multimodal.md
+  status: extracted
+  summary: SWE-agent supports multimodal AI models that can process both text and images. This enables
+    the agent to work with visual context from GitHub issues, such as screenshots, diagrams, and UI mockups.
+  title: Multimodal Support
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: eac7c8bfc128d8fb591e4a2efd86c06663239a2c82e66c27b871ee33bb284dfb
+  id: res-41d4d570606dc21e67c6
+  issues: []
+  kind: document
+  metadata:
+    excerpt: The [`trajectories/`](https://github.com/SWE-agent/SWE-agent/tree/main/trajectories) folder
+      is the default location that experiment results (for example invocations of [`sweagent run`](cl_tutorial.md))
+      will be written to.
+    title: Output files
+  path: docs/usage/trajectories.md
+  status: extracted
+  summary: The [`trajectories/`](https://github.com/SWE-agent/SWE-agent/tree/main/trajectories) folder
+    is the default location that experiment results (for example invocations of [`sweagent run`](cl_tutorial.md))
+    will be written to.
+  title: Output files
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 793ee7b215cad06d74e11ec157affa535f4d8ccbcbeb6b1b69be2adb45c5fdb6
+  id: res-b5d6d57d0404fc31b6d4
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Congratulations, this is currently the last tutorial!
+    title: What's next?
+  path: docs/usage/whats_next.md
+  status: extracted
+  summary: Congratulations, this is currently the last tutorial!
+  title: What's next?
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 10
+  files: 10
+  fingerprint: ea2a95d67454b2408867461301746adfb52a1e41c0018979c8f5a93bd1243659
+  id: res-5a8eb33fd383539b5366
+  issues:
+  - needs description
+  kind: support-set
+  path: sweagent/
+  status: review
+  summary: ''
+  title: sweagent
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 9f13cc020369cfa792e2cd0baa50e9f5e698c622b9d38643b0f0a6e925128513
+  id: ref-38113cce90c0fcf2ce0b
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/SWE-agent/mini-SWE-agent
+  provenance:
+    repository: https://github.com/SWE-agent/mini-SWE-agent
+    source: README.md
+    status: linked
+    upstream: https://github.com/SWE-agent/mini-SWE-agent
+  status: review
+  summary: ''
+  title: https://github.com/SWE-agent/mini-SWE-agent
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 6ce16bac8913731102bacd4e1dc7313e8bfbaad2daea7c59797610b52ec14571
+  id: ref-c60d0694dd28298708f3
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/SWE-agent/mini-swe-agent
+  provenance:
+    repository: https://github.com/SWE-agent/mini-swe-agent
+    source: README.md
+    status: linked
+    upstream: https://github.com/SWE-agent/mini-swe-agent
+  status: review
+  summary: ''
+  title: https://github.com/SWE-agent/mini-swe-agent
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: d9a4d900733555501ade5ae173ca39b6aa790fd6f503c3fca845b88a73fd045b
+  id: ref-b88380c7177d7ee2f31a
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/SWE-bench/SWE-smith
+  provenance:
+    repository: https://github.com/SWE-bench/SWE-smith
+    source: README.md
+    status: linked
+    upstream: https://github.com/SWE-bench/SWE-smith
+  status: review
+  summary: ''
+  title: https://github.com/SWE-bench/SWE-smith
+snapshots: {}
+source:
+  commit: e72bc8e3df97f846a5a77e4a1e32de42562cc849
+  tree: 9f6e1896be5de13cdd6f48c49d3b452039aa7713
+version: 1

@@ -1,0 +1,58 @@
+[
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "extracted",
+    "summary": "Langfuse is an **open source AI engineering platform** for **agent evals and observability**. It is one open platform for every AI call your company makes and every agent your teams build: track usage and costs, **trace and evaluate** agents, and use production data to ship better AI. Use Langfuse Cloud or\u2026",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-df00e2eebc9dcc47561a",
+    "path": "ai-gateway/README.md",
+    "status": "extracted",
+    "summary": "A standalone Rust gateway for native provider APIs under two namespaces:",
+    "title": "AI Gateway service"
+  },
+  {
+    "collection": null,
+    "id": "res-59c20d4543e9cf6f32f6",
+    "path": "packages/shared/src/features/scores/interfaces/README.md",
+    "status": "extracted",
+    "summary": "This directory contains all type definitions, schemas, and validation logic for Langfuse scores.",
+    "title": "Score Interfaces"
+  },
+  {
+    "collection": null,
+    "id": "res-4ec639c97192821ff0e4",
+    "path": "packages/shared/src/server/eventsDispatch/README.md",
+    "status": "extracted",
+    "summary": "Live schema changes do not change V1. When the adapters stop compiling or the fixture round trip fails, decide: a compatible optional field may be added to V1 if absent values are safe for old readers; anything else starts `versions/v2.ts` with its own adapters and a read dispatch on the envelope's `schemaVersion`.\u2026",
+    "title": "Trace transcript storage"
+  },
+  {
+    "collection": null,
+    "id": "res-9e07717aad63903c4847",
+    "path": "packages/shared/src/server/instrumentation/README.md",
+    "status": "extracted",
+    "summary": "Throughout our applications we want to use as much Otel as possible. This helps us to be flexible choosing our observability backend, and we will benefit from features and packages built by the Otel community.",
+    "title": "Instrumentation at Langfuse"
+  },
+  {
+    "collection": null,
+    "id": "res-0f9d4f455ca95eac2608",
+    "path": "packages/shared/src/server/transcript/README.md",
+    "status": "extracted",
+    "summary": "Builds a conversation transcript from the observations of one trace.",
+    "title": "Transcript"
+  },
+  {
+    "collection": null,
+    "id": "res-d24889738c1fd1fac340",
+    "path": "packages/shared/src/utils/normalized-io/README.md",
+    "status": "extracted",
+    "summary": "One parser owns observation I/O interpretation. `normalizeIO(source)` turns raw observation input/output/metadata into a canonical, provider-independent representation; downstream consumers (ClickHouse tool columns, eval records, rendering) derive their shapes from that representation.",
+    "title": "Normalized I/O parser"
+  }
+]

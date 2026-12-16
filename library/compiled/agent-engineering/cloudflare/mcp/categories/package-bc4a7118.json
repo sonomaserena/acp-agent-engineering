@@ -1,0 +1,10 @@
+[
+  {
+    "collection": null,
+    "id": "res-adc96623016293ce329a",
+    "path": "packages/mcp/package.json",
+    "status": "extracted",
+    "summary": "A library to build MCP servers on Cloudflare workers.",
+    "title": "@cloudflare/mcp"
+  }
+]

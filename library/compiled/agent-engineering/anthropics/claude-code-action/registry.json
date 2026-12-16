@@ -1,0 +1,769 @@
+{
+  "collections": [],
+  "resources": [
+    {
+      "basis": "structure only",
+      "category": "package",
+      "collection": null,
+      "file_kinds": {
+        "configuration": 1,
+        "package": 1,
+        "rights": 1
+      },
+      "files": 3,
+      "fingerprint": "885c83ec5ce9ca08abe39f966077a0ea69fc47c40a4eb52b13b45a99f6f47344",
+      "id": "res-7ae45ad102eab3b6d7e7",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "package",
+      "metadata": {
+        "name": "@anthropic-ai/claude-code-action",
+        "version": "1.0.0"
+      },
+      "path": "package.json",
+      "status": "review",
+      "summary": "",
+      "title": "@anthropic-ai/claude-code-action"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "ce3af1c9b0db1db7f59ef8f9ead0992aa211d1e7231820027f411fce52e22581",
+      "id": "res-b335630551682c19a781",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A general-purpose [Claude Code](https://claude.ai/code) action for GitHub PRs and issues that can answer questions and implement code changes. This action intelligently detects when to activate based on your workflow context\u2014whether responding to @claude mentions, issue assignments, or executing automation tasks\u2026",
+        "title": "Claude Code Action"
+      },
+      "path": "README.md",
+      "status": "extracted",
+      "summary": "A general-purpose [Claude Code](https://claude.ai/code) action for GitHub PRs and issues that can answer questions and implement code changes. This action intelligently detects when to activate based on your workflow context\u2014whether responding to @claude mentions, issue assignments, or executing automation tasks\u2026",
+      "title": "Claude Code Action"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1,
+        "rights": 1
+      },
+      "files": 2,
+      "fingerprint": "53762ea97290627d8e9085f9c3b4e7cd5a565d3473bbcaff5310f055549613d7",
+      "id": "res-aa42ceb300f876e387c5",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "This GitHub Action allows you to run [Claude Code](https://www.anthropic.com/claude-code) within your GitHub Actions workflows. You can use this to build any custom workflow on top of Claude Code.",
+        "references": [
+          "https://github.com/anthropics/claude-code-action"
+        ],
+        "title": "Claude Code Base Action"
+      },
+      "path": "base-action/README.md",
+      "status": "extracted",
+      "summary": "This GitHub Action allows you to run [Claude Code](https://www.anthropic.com/claude-code) within your GitHub Actions workflows. You can use this to build any custom workflow on top of Claude Code.",
+      "title": "Claude Code Base Action"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "5277ce320a87dc0b53beab027c46a395bf7d8c17f22a2d2e6517a3d3be733e0d",
+      "id": "res-92cddb5babc77a6d78ef",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/cancel.ts",
+      "status": "review",
+      "summary": "",
+      "title": "cancel.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "b5bda74db71eff9829903b6ff2bbc962ca37e49ffcf2a9017157da3a7278b1d8",
+      "id": "res-aa91f1368406c7418c1e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/execution-file.ts",
+      "status": "review",
+      "summary": "",
+      "title": "execution-file.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "27f59b2e8b58c6c7b19baed071a703e949e9df7eb04c78b7cae845bc3f1421e7",
+      "id": "res-14e9aa46a27e5cabf394",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "942843c16807565a924bf032ae633d4161e90cf0edf7c2222095631e9d942b6a",
+      "id": "res-a57d43519c3bf963ed50",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/install-plugins.ts",
+      "status": "review",
+      "summary": "",
+      "title": "install-plugins.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "3e71565553b1accd631dd6e41d97b65fcd730f121a4d9c77609c3f050b82d52b",
+      "id": "res-b6b3db237feefefdcda7",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/log.ts",
+      "status": "review",
+      "summary": "",
+      "title": "log.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "2ef04d379c378569dd78147b443548153a365fd78fdda2f0bcc85405c0e9a05a",
+      "id": "res-8ec433890a1f7749761c",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/parse-sdk-options.ts",
+      "status": "review",
+      "summary": "",
+      "title": "parse-sdk-options.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "be53e9f142cb0cc4581d10834c1ceab3e680724fde58ecd23be27e10cb7a4a78",
+      "id": "res-a10c18a0934ff1132931",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/prepare-prompt.ts",
+      "status": "review",
+      "summary": "",
+      "title": "prepare-prompt.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "2d88ad1b6f4b5d89c8074d557a9c19254ea492073912098405495eda47250e6a",
+      "id": "res-888650597932cb1d58bb",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/private-env.ts",
+      "status": "review",
+      "summary": "",
+      "title": "private-env.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "c21f6f69e20b6352949cf2934331c3ae5298e559fef6c72acf76eda457a8fce1",
+      "id": "res-469f143a3c26ab1caa67",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/program-lookup.ts",
+      "status": "review",
+      "summary": "",
+      "title": "program-lookup.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "658035eba1bf370e1402d3548fc76484cbd116223fa1bb5346ded55fa836c74b",
+      "id": "res-76bb00b7030efb095d6f",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/retry.ts",
+      "status": "review",
+      "summary": "",
+      "title": "retry.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "2dd20cca67ae934dd6bf76180fc5f319de7e059e2bd962f828f4c43e333cabef",
+      "id": "res-29ba39338e21914c45f2",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/rule-path.ts",
+      "status": "review",
+      "summary": "",
+      "title": "rule-path.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "70ab3600d32b78d495ef7055beb22fc8b015246418959db4cd72a51a9f496ff3",
+      "id": "res-f30d5291a7c720519ef6",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/run-claude-sdk.ts",
+      "status": "review",
+      "summary": "",
+      "title": "run-claude-sdk.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "66177fd081893e84f2e93b796877ad94ca55b0a01f51508ee35c5c331ceb7644",
+      "id": "res-3fa8da5890efa5aa8dcd",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/run-claude.ts",
+      "status": "review",
+      "summary": "",
+      "title": "run-claude.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "c747e083dbddd35f482aa9f12baf0bff4d30993f7456287e593d5958309291ea",
+      "id": "res-1264fb3a5f23dd487869",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/setup-claude-code-settings.ts",
+      "status": "review",
+      "summary": "",
+      "title": "setup-claude-code-settings.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "49941d6c1d9a821a0c0ef49742e11e000fe860d8547bb26646ff0939b39acfa2",
+      "id": "res-c683db7a98e1cf93264e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/validate-env.ts",
+      "status": "review",
+      "summary": "",
+      "title": "validate-env.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "b19c3813742e8ce4966e5fa82ff18e3a9a9483f83bdbafcecc4d20bf1220a039",
+      "id": "res-a7b55a334bb8f904b818",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "base-action/src/workload-identity.ts",
+      "status": "review",
+      "summary": "",
+      "title": "workload-identity.ts"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "581c1bdad9395463e52ebe49833f140f0cc53982021981520f9c2811f6ae7c13",
+      "id": "res-363c38e222b6214cd9de",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The action doesn't give Claude tools for these. In [auto mode](./usage.md#permission-mode), the default, a tool call outside your allow rules can still run if the safety review passes it. For a strict list, use `--permission-mode acceptEdits`.",
+        "title": "Capabilities and Limitations"
+      },
+      "path": "docs/capabilities-and-limitations.md",
+      "status": "extracted",
+      "summary": "The action doesn't give Claude tools for these. In [auto mode](./usage.md#permission-mode), the default, a tool call outside your allow rules can still run if the safety review passes it. For a strict list, use `--permission-mode acceptEdits`.",
+      "title": "Capabilities and Limitations"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "6205cb725abcdcd82851f4a26511fe7c58a393c324cf601e15a39c1081063b5a",
+      "id": "res-7a0177596674a836c523",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You can authenticate with Claude using any of these four methods:",
+        "title": "Cloud Providers"
+      },
+      "path": "docs/cloud-providers.md",
+      "status": "extracted",
+      "summary": "You can authenticate with Claude using any of these four methods:",
+      "title": "Cloud Providers"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "bcac1994a17e2cec8e4462fa84ee2eaceb0cf9ce9076e6f0ca8a59e562a738b2",
+      "id": "res-17ed18489a956f326ec0",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You can add custom MCP (Model Context Protocol) servers to extend Claude's capabilities using the `--mcp-config` flag in `claude_args`. These servers merge with the built-in GitHub MCP servers.",
+        "title": "Advanced Configuration"
+      },
+      "path": "docs/configuration.md",
+      "status": "extracted",
+      "summary": "You can add custom MCP (Model Context Protocol) servers to extend Claude's capabilities using the `--mcp-config` flag in `claude_args`. These servers merge with the built-in GitHub MCP servers.",
+      "title": "Advanced Configuration"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "a8e3379d8d42449b3fabebd8b12e1c73da53d25c94291fed37c6004a277d06a8",
+      "id": "res-d7f82babe4e17de6fefb",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "These examples show how to configure Claude to act automatically based on GitHub events. When you provide a `prompt` input, the action automatically runs in agent mode without requiring manual @mentions. Without a `prompt`, it runs in interactive mode, responding to @claude mentions.",
+        "title": "Custom Automations"
+      },
+      "path": "docs/custom-automations.md",
+      "status": "extracted",
+      "summary": "These examples show how to configure Claude to act automatically based on GitHub events. When you provide a `prompt` input, the action automatically runs in agent mode without requiring manual @mentions. Without a `prompt`, it runs in interactive mode, responding to @claude mentions.",
+      "title": "Custom Automations"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "c96011f14340710fde89f0acd6670e188a6110493cc4ab2c24b0148302e88d0e",
+      "id": "res-d3c796caa8b45cf8dc1f",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The action intelligently detects the appropriate execution mode based on your workflow context, eliminating the need for manual mode configuration.",
+        "title": "Experimental Features"
+      },
+      "path": "docs/experimental.md",
+      "status": "extracted",
+      "summary": "The action intelligently detects the appropriate execution mode based on your workflow context, eliminating the need for manual mode configuration.",
+      "title": "Experimental Features"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "12dadc5a091c39d342487239eff852e39b2228a6b6ccaf745599302bb19f3a7c",
+      "id": "res-57cdcc6b6701a7ce3b3a",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This FAQ addresses common questions and gotchas when using the Claude Code GitHub Action.",
+        "title": "Frequently Asked Questions (FAQ)"
+      },
+      "path": "docs/faq.md",
+      "status": "extracted",
+      "summary": "This FAQ addresses common questions and gotchas when using the Claude Code GitHub Action.",
+      "title": "Frequently Asked Questions (FAQ)"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "e34ac7d6ef59f4765f5734a2c2124bcf69d9b36f54f91e2b92c5dd950f71ff56",
+      "id": "res-c27572d4a0b169a6124b",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide helps you migrate from Claude Code Action v0.x to v1.0. The new version introduces intelligent mode detection and simplified configuration while maintaining backward compatibility for most use cases.",
+        "title": "Migration Guide: v0.x to v1.0"
+      },
+      "path": "docs/migration-guide.md",
+      "status": "extracted",
+      "summary": "This guide helps you migrate from Claude Code Action v0.x to v1.0. The new version introduces intelligent mode detection and simplified configuration while maintaining backward compatibility for most use cases.",
+      "title": "Migration Guide: v0.x to v1.0"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "9d48851f504d14482551ea582d8b189b8b310909e4991d25e3f9e2a000db57df",
+      "id": "res-2c506cc756a5333f8fb5",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "For `workflow_run` events, the action checks the repository access of the actor that started the upstream run (for example, the author of the fork pull request that triggered your CI workflow) in addition to the workflow actor. When the run came from a fork, it also checks the fork's owner, because GitHub credits a\u2026",
+        "title": "Security"
+      },
+      "path": "docs/security.md",
+      "status": "extracted",
+      "summary": "For `workflow_run` events, the action checks the repository access of the actor that started the upstream run (for example, the author of the fork pull request that triggered your CI workflow) in addition to the workflow actor. When the run came from a fork, it also checks the fork's owner, because GitHub credits a\u2026",
+      "title": "Security"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "8ff2d0812c7142675a65b1def02424d6c65c6ef10fee41d2bd777d1deb97dd7a",
+      "id": "res-4ca53116333428d7d34e",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "1. Install the Claude GitHub app to your repository: https://github.com/apps/claude 2. Add authentication to your repository secrets ([Learn how to use secrets in GitHub Actions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions)): - Either\u2026",
+        "title": "Setup Guide"
+      },
+      "path": "docs/setup.md",
+      "status": "extracted",
+      "summary": "1. Install the Claude GitHub app to your repository: https://github.com/apps/claude 2. Add authentication to your repository secrets ([Learn how to use secrets in GitHub Actions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions)): - Either\u2026",
+      "title": "Setup Guide"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "0de4e3767f1fe297501dc0ad622a3908e9232bf4b20516df6e4a757877fc51e5",
+      "id": "res-30342f56b15297eebb79",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide provides complete, ready-to-use solutions for common automation scenarios with Claude Code Action. Each solution includes working examples, configuration details, and expected outcomes.",
+        "title": "Solutions & Use Cases"
+      },
+      "path": "docs/solutions.md",
+      "status": "extracted",
+      "summary": "This guide provides complete, ready-to-use solutions for common automation scenarios with Claude Code Action. Each solution includes working examples, configuration details, and expected outcomes.",
+      "title": "Solutions & Use Cases"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "42005887926b446862239227c9e0b2cd1fec16602907c0bc35a8cd2a36447439",
+      "id": "res-72376d0b487d7231cf31",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Add a workflow file to your repository (e.g., `.github/workflows/claude.yml`):",
+        "title": "Usage"
+      },
+      "path": "docs/usage.md",
+      "status": "extracted",
+      "summary": "Add a workflow file to your repository (e.g., `.github/workflows/claude.yml`):",
+      "title": "Usage"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "3d7681cbcadc3d3c22237e175facedf0e3940d95875b5b20a965ed47cab1ca25",
+      "id": "res-3650c13500b60d891db9",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/entrypoints/cleanup-ssh-signing.ts",
+      "status": "review",
+      "summary": "",
+      "title": "cleanup-ssh-signing.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "ff7af05c1cfc55bd9c5823c89f31ad786ecc85586b026a5f58bf46445a3084aa",
+      "id": "res-6868cfd22daa894761db",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/entrypoints/collect-inputs.ts",
+      "status": "review",
+      "summary": "",
+      "title": "collect-inputs.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "9c07933549e5f9cfa477a133312f45f4cc696adbfcfc1d6f58c40081bce13c04",
+      "id": "res-c60674a688416bcecdbe",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/entrypoints/format-turns.ts",
+      "status": "review",
+      "summary": "",
+      "title": "format-turns.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "cb43e6de3e3c8a34a46ee46f1d9a93fc96cbcedb3a808dc7aed4815b8a5a8f37",
+      "id": "res-00e588630addfd0517fa",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/entrypoints/post-buffered-inline-comments.ts",
+      "status": "review",
+      "summary": "",
+      "title": "post-buffered-inline-comments.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "bdf49c9f8bba9719dd186f79906bd5137757915a164dbe63835e20f8a69744b1",
+      "id": "res-46e5d33ce5d2c9d88420",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/entrypoints/run.ts",
+      "status": "review",
+      "summary": "",
+      "title": "run.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "ab68f4346b7db80157bc611b25ea668a41f0fd5920e8d6841d37a5ac70563c9e",
+      "id": "res-10b3eca8879bd5579bc9",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/entrypoints/update-comment-link.ts",
+      "status": "review",
+      "summary": "",
+      "title": "update-comment-link.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "f7ad6b80c3435cce7eff0ff8fcf66208d61e0bb05af030df873d4b48057aa90f",
+      "id": "res-941cfcbe40ae807ce0b6",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/modes/detector.ts",
+      "status": "review",
+      "summary": "",
+      "title": "detector.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "a1d0e718034a4dc803dd5c5bc7b3f526d67e3579d42c02e30a117d9f8d97bd89",
+      "id": "res-678916219672a3134eba",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "src/modes/permission-mode.ts",
+      "status": "review",
+      "summary": "",
+      "title": "permission-mode.ts"
+    }
+  ],
+  "snapshots": {},
+  "source": {
+    "commit": "525223019186d1e5e7b6f919eb1422090bb7cca8",
+    "tree": "6245729819a70e0dd1828b15f59d6eca6b94e390"
+  },
+  "version": 1
+}

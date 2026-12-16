@@ -1,0 +1,570 @@
+[
+  {
+    "collection": null,
+    "id": "res-51cedb27135b774351c6",
+    "path": "src/permissions/effects.ts",
+    "status": "review",
+    "summary": "",
+    "title": "effects.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-93c27b6b323c608f68af",
+    "path": "src/permissions/modes.ts",
+    "status": "review",
+    "summary": "",
+    "title": "modes.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-dcc3214fee1a7cbc800b",
+    "path": "src/permissions/normalization.ts",
+    "status": "review",
+    "summary": "",
+    "title": "normalization.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-32adb70778048a481a80",
+    "path": "src/permissions/options.ts",
+    "status": "review",
+    "summary": "",
+    "title": "options.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-5fcf069f1f74d3f70797",
+    "path": "src/permissions/presentation.ts",
+    "status": "review",
+    "summary": "",
+    "title": "presentation.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-f7e581d3bcf8fb203a00",
+    "path": "src/permissions/response.ts",
+    "status": "review",
+    "summary": "",
+    "title": "response.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-21f2140e43468a9601e1",
+    "path": "src/session-index/activity.ts",
+    "status": "review",
+    "summary": "",
+    "title": "activity.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-562b18994db2acc51d2e",
+    "path": "src/session-index/archive-title.ts",
+    "status": "review",
+    "summary": "",
+    "title": "archive-title.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-fd1e0783543e103f0363",
+    "path": "src/session-index/background-tasks.ts",
+    "status": "review",
+    "summary": "",
+    "title": "background-tasks.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-24b03aa2e344eab15187",
+    "path": "src/session-index/connection.ts",
+    "status": "review",
+    "summary": "",
+    "title": "connection.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-01433860bc8d24aceaef",
+    "path": "src/session-index/dir-listing.ts",
+    "status": "review",
+    "summary": "",
+    "title": "dir-listing.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-4d20f4583fa2e0df98cb",
+    "path": "src/session-index/explicit-title.ts",
+    "status": "review",
+    "summary": "",
+    "title": "explicit-title.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-a9d165767fba9ee59129",
+    "path": "src/session-index/first-prompt.ts",
+    "status": "review",
+    "summary": "",
+    "title": "first-prompt.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-f26bb1d19e96c9f7c4d2",
+    "path": "src/session-index/list-subscriptions.ts",
+    "status": "review",
+    "summary": "",
+    "title": "list-subscriptions.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-c03e7f4fa0a1ae4c95b4",
+    "path": "src/session-index/live-registry.ts",
+    "status": "review",
+    "summary": "",
+    "title": "live-registry.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-6f0969d2383b44fae02f",
+    "path": "src/session-index/project-dirs.ts",
+    "status": "review",
+    "summary": "",
+    "title": "project-dirs.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-c9c5bbe17a38e7451eab",
+    "path": "src/session-index/rename.ts",
+    "status": "review",
+    "summary": "",
+    "title": "rename.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-0697209409eef94af249",
+    "path": "src/session-index/service.ts",
+    "status": "review",
+    "summary": "",
+    "title": "service.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-e787fee638f0c65aea76",
+    "path": "src/session-index/session-index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "session-index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-403ebb8e644018780236",
+    "path": "src/session-index/session-info.ts",
+    "status": "review",
+    "summary": "",
+    "title": "session-info.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-9c43483092b1004112d8",
+    "path": "src/session-index/transcript-scan.ts",
+    "status": "review",
+    "summary": "",
+    "title": "transcript-scan.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-2da592c77e4c2d73e542",
+    "path": "src/session-index/transcript-text.ts",
+    "status": "review",
+    "summary": "",
+    "title": "transcript-text.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-e781f70d9d14df3f6924",
+    "path": "src/session-index/worktrees.ts",
+    "status": "review",
+    "summary": "",
+    "title": "worktrees.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-81f35d95cd01dca1dee3",
+    "path": "src/v1/acp-agent.ts",
+    "status": "review",
+    "summary": "",
+    "title": "acp-agent.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-240fda3ed65fea949f4f",
+    "path": "src/v1/adapter-commands.ts",
+    "status": "review",
+    "summary": "",
+    "title": "adapter-commands.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-c7eb673a5d3255916162",
+    "path": "src/v1/async-task-stop.ts",
+    "status": "review",
+    "summary": "",
+    "title": "async-task-stop.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-af86458538054ffc5860",
+    "path": "src/v1/background-work.ts",
+    "status": "review",
+    "summary": "",
+    "title": "background-work.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-ec654fac2f98fe9de0c8",
+    "path": "src/v1/client-connection.ts",
+    "status": "review",
+    "summary": "",
+    "title": "client-connection.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-8748d94e634ff212046f",
+    "path": "src/v1/goal-extension.ts",
+    "status": "review",
+    "summary": "",
+    "title": "goal-extension.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-a1668e9bcf46c26c957e",
+    "path": "src/v1/model-list-refresh.ts",
+    "status": "review",
+    "summary": "",
+    "title": "model-list-refresh.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-64908aec9dd7a74e765c",
+    "path": "src/v1/remote-control.ts",
+    "status": "review",
+    "summary": "",
+    "title": "remote-control.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-8d9d1e862afe2daa81a3",
+    "path": "src/v1/session-fingerprint.ts",
+    "status": "review",
+    "summary": "",
+    "title": "session-fingerprint.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-9fe02eed8617d3e82ff0",
+    "path": "src/v1/session-index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "session-index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-377cdf28087e2af81669",
+    "path": "src/v1/session-read.ts",
+    "status": "review",
+    "summary": "",
+    "title": "session-read.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-8f81b4d48ea1aae300e2",
+    "path": "src/v1/session-writers.ts",
+    "status": "review",
+    "summary": "",
+    "title": "session-writers.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-7245b1d8c1bae2ae32d0",
+    "path": "src/v1/steering.ts",
+    "status": "review",
+    "summary": "",
+    "title": "steering.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-d5f7111a846cffc17213",
+    "path": "src/v1/turn-events.ts",
+    "status": "review",
+    "summary": "",
+    "title": "turn-events.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-3b501ec11e02b6f494e8",
+    "path": "src/v2/adapter-commands.ts",
+    "status": "review",
+    "summary": "",
+    "title": "adapter-commands.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-6a026ffe76212aa4bdeb",
+    "path": "src/v2/agent.ts",
+    "status": "review",
+    "summary": "",
+    "title": "agent.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-eec2c2633bca3e8b014e",
+    "path": "src/v2/air.ts",
+    "status": "review",
+    "summary": "",
+    "title": "air.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-e457fba8269f4306f503",
+    "path": "src/v2/auth.ts",
+    "status": "review",
+    "summary": "",
+    "title": "auth.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-ae0c95b2c188e1e0d33c",
+    "path": "src/v2/background.ts",
+    "status": "review",
+    "summary": "",
+    "title": "background.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-a472938c7152cafe339e",
+    "path": "src/v2/child-config.ts",
+    "status": "review",
+    "summary": "",
+    "title": "child-config.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-b11048fe862798423001",
+    "path": "src/v2/commands.ts",
+    "status": "review",
+    "summary": "",
+    "title": "commands.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-be94db5ddeb1ff9a36d9",
+    "path": "src/v2/config.ts",
+    "status": "review",
+    "summary": "",
+    "title": "config.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-c7f9896785c1eabca31c",
+    "path": "src/v2/elicitation.ts",
+    "status": "review",
+    "summary": "",
+    "title": "elicitation.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-fdd1e0e593e68b5e1028",
+    "path": "src/v2/file-changes.ts",
+    "status": "review",
+    "summary": "",
+    "title": "file-changes.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-f7aacfa06a9f1cdc05a1",
+    "path": "src/v2/file-preview.ts",
+    "status": "review",
+    "summary": "",
+    "title": "file-preview.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-57fab3de6aeef6820704",
+    "path": "src/v2/initialize.ts",
+    "status": "review",
+    "summary": "",
+    "title": "initialize.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-d48a4645849122e0ec2a",
+    "path": "src/v2/outcome.ts",
+    "status": "review",
+    "summary": "",
+    "title": "outcome.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-42af4a1830a03ca6e50e",
+    "path": "src/v2/permissions.ts",
+    "status": "review",
+    "summary": "",
+    "title": "permissions.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-f66139abe39c5fbad2f9",
+    "path": "src/v2/prompt-keys.ts",
+    "status": "review",
+    "summary": "",
+    "title": "prompt-keys.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-69b2f1a21da8a2eee6fc",
+    "path": "src/v2/prompt.ts",
+    "status": "review",
+    "summary": "",
+    "title": "prompt.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-43562a486d8f9e38b6c5",
+    "path": "src/v2/replay-hold.ts",
+    "status": "review",
+    "summary": "",
+    "title": "replay-hold.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-fed74d36426c5fcbe20a",
+    "path": "src/v2/reports.ts",
+    "status": "review",
+    "summary": "",
+    "title": "reports.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-354e1ba10766a5fc0e5a",
+    "path": "src/v2/restarts.ts",
+    "status": "review",
+    "summary": "",
+    "title": "restarts.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-23120e21083d868b07c7",
+    "path": "src/v2/session-index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "session-index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-0773d87cea638f809218",
+    "path": "src/v2/session-read.ts",
+    "status": "review",
+    "summary": "",
+    "title": "session-read.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-fae1b1f2036bfd19f1d2",
+    "path": "src/v2/session-requests.ts",
+    "status": "review",
+    "summary": "",
+    "title": "session-requests.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-9fa92e17dfe66d09993f",
+    "path": "src/v2/session-update.ts",
+    "status": "review",
+    "summary": "",
+    "title": "session-update.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-17dddf9dbd666ae58c8e",
+    "path": "src/v2/session.ts",
+    "status": "review",
+    "summary": "",
+    "title": "session.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-0b5a41ad922ba6190085",
+    "path": "src/v2/setup.ts",
+    "status": "review",
+    "summary": "",
+    "title": "setup.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-8bbded1a60ebb558e4db",
+    "path": "src/v2/stopped-work.ts",
+    "status": "review",
+    "summary": "",
+    "title": "stopped-work.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-84739835cff01d22f99c",
+    "path": "src/v2/stream.ts",
+    "status": "review",
+    "summary": "",
+    "title": "stream.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-c1fbc699c5b8c615094d",
+    "path": "src/v2/subagent-replay.ts",
+    "status": "review",
+    "summary": "",
+    "title": "subagent-replay.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-675990d7b87cff20bd12",
+    "path": "src/v2/subscription-guard.ts",
+    "status": "review",
+    "summary": "",
+    "title": "subscription-guard.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-28cbfa0cda43bb72e4d7",
+    "path": "src/v2/tasks.ts",
+    "status": "review",
+    "summary": "",
+    "title": "tasks.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-7dba7bdf1c4bb04b47bf",
+    "path": "src/v2/terminal.ts",
+    "status": "review",
+    "summary": "",
+    "title": "terminal.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-9fbd36b1e93dd8ca3910",
+    "path": "src/v2/tool-call-meta.ts",
+    "status": "review",
+    "summary": "",
+    "title": "tool-call-meta.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-3ca883a03c7fd69ac6d7",
+    "path": "src/v2/tool-call.ts",
+    "status": "review",
+    "summary": "",
+    "title": "tool-call.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-284aed07684ea809b660",
+    "path": "src/v2/update-translator.ts",
+    "status": "review",
+    "summary": "",
+    "title": "update-translator.ts"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "cache_version": 2,
+  "files": {
+    "CATALOG.md": "9dfa273f06885525b4bf331831107f8839813793bc7096bfa02191b026496332",
+    "COLLECTIONS.md": "5d9546b2f6ff378217fab7fd8cd984cb5ae14c567284753683186313421ee613",
+    "INVENTORY.md": "89c3aeda56b0f7038adce48ddec5664ee7e7e903e157153b830f825fc37dfd7d",
+    "REVIEW.md": "c341e3a7c5c9f5f38915a822567bd9519e88e6cce9dc3d7a18d5d9d0b496e6a5",
+    "START.md": "4a40356783e94f8c0521157f865c021856e7de39531237bea08a662f7ff796fe",
+    "VERIFICATION.md": "1aa175b6b49641f1d20a02422dae7a41096d41196bc867978e7e5ed4dbdfd46a",
+    "categories/document-43cc23fa.json": "a1124e828e50d360a5a5f52d52d0ab547d1af3050921588bd7a2462b02a5608d",
+    "categories/document-43cc23fa.md": "767ab89f1eaf31e2336bc9d8702c32ecb505b2c742a719647ae2e7f66fd91378",
+    "categories/external-3c462384.json": "697bd2c5a1bfaa981af97c711dd9f4b1187135652dace3683e665a47b5f8718e",
+    "categories/external-3c462384.md": "3370ff6574d6caf2f465fe3096b8ad8152bc607e924582e0beb09640f44cade5",
+    "categories/guide-83ca68be.json": "7c48ffec8a92b325e986ab522b4e0d93d6e70f34518109b4154e4d67d605b7e9",
+    "categories/guide-83ca68be.md": "ec7a4d6c6eee584c7d9d82ba758ee8f2d172ca5863d8e3befa5873a13c9a7c60",
+    "duplicates.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "enrichment.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "index.json": "c6b104a461dd06676d519263039845f0787cbee2a129efcfb5d2df05cae172d5",
+    "inventory.json": "7db1ba15127bcdee5816803e23e1b8401955ab6f996848677eebaa6f2dabbbf4",
+    "registry.json": "8be3e5301d36bdfcf10a84fa5c74ab2ea591ab1f0998d3cc5d48f123382f2b7a",
+    "registry.yaml": "3186319267c74760781836087625b2dbd6938a8c5285f26d70d3893e3508b438",
+    "review.json": "a04071561e933ec894b3674fc6384878743f39ebb4dd0d0b7ffd18c06d4d4833",
+    "verification.json": "0f366795dd9902f4e0fe3d9436bb193c7500a76603406a6487f582d69f2d0db6"
+  },
+  "generator": "repository-compiler",
+  "source": "b039e741ce9c8431fb9a8cdb66bb98f57eb07620"
+}

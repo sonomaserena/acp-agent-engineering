@@ -1,0 +1,17 @@
+{
+  "code": {
+    "count": 1,
+    "guide": "categories/code-5694d08a.md",
+    "records": "categories/code-5694d08a.json"
+  },
+  "external": {
+    "count": 1,
+    "guide": "categories/external-3c462384.md",
+    "records": "categories/external-3c462384.json"
+  },
+  "guide": {
+    "count": 5,
+    "guide": "categories/guide-83ca68be.md",
+    "records": "categories/guide-83ca68be.json"
+  }
+}

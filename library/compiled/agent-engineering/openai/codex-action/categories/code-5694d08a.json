@@ -1,0 +1,66 @@
+[
+  {
+    "collection": null,
+    "id": "res-083e19f5fd54830e4b70",
+    "path": "src/checkActorPermissions.ts",
+    "status": "review",
+    "summary": "",
+    "title": "checkActorPermissions.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-a4eeec4a616f5f6d4aa1",
+    "path": "src/checkOutput.ts",
+    "status": "review",
+    "summary": "",
+    "title": "checkOutput.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-cf0401cd11abb450b614",
+    "path": "src/dropSudo.ts",
+    "status": "review",
+    "summary": "",
+    "title": "dropSudo.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-3751c387700a8726e8ba",
+    "path": "src/linuxCredentials.ts",
+    "status": "review",
+    "summary": "",
+    "title": "linuxCredentials.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-4fab5baaca5c14d2de62",
+    "path": "src/main.ts",
+    "status": "review",
+    "summary": "",
+    "title": "main.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-6644cfc3f10e1861362d",
+    "path": "src/readServerInfo.ts",
+    "status": "review",
+    "summary": "",
+    "title": "readServerInfo.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-eba3c5606adff50cd529",
+    "path": "src/runCodexExec.ts",
+    "status": "review",
+    "summary": "",
+    "title": "runCodexExec.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-cf0505e0fe0109d0cc9b",
+    "path": "src/writeProxyConfig.ts",
+    "status": "review",
+    "summary": "",
+    "title": "writeProxyConfig.ts"
+  }
+]

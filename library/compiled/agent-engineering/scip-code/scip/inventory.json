@@ -1,0 +1,157 @@
+{
+  "directories": {
+    "bindings": "09701d00ed0c1ebfc1b2cfdfd3af304ce09e79ca",
+    "bindings/dotnet": "a3a9d2f2d28b9010369452d0f3cb0d924adc0b9f",
+    "bindings/go": "b5a9b761fbbb4aaf1efe1cd7f70cd51c55f1a474",
+    "bindings/go/scip": "5ff039a5dde58452564f38339c09426b64009b9d",
+    "bindings/haskell": "c37aecafb05ec1941440869913ef777e09102484",
+    "bindings/typescript": "a71c7a61c0ce813c0b64f8806d242c4eaa40437b",
+    "docs": "cf414b155640f00235d54af0a7c232141c691beb"
+  },
+  "entries": [
+    {
+      "bytes": 11357,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3176,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "SCIP (pronunciation: \"skip\") is a language-agnostic protocol for indexing source code, which can be used to power code navigation functionality such as Go to definition, Find references, and Find implementations.",
+        "references": [
+          "https://github.com/Workiva/scip-dart",
+          "https://github.com/davidrjenni/scip-php",
+          "https://github.com/jelmer/debian-lsp",
+          "https://github.com/rust-lang/rust-analyzer",
+          "https://github.com/sourcegraph/scip-clang",
+          "https://github.com/sourcegraph/scip-dotnet",
+          "https://github.com/sourcegraph/scip-java",
+          "https://github.com/sourcegraph/scip-python",
+          "https://github.com/sourcegraph/scip-ruby",
+          "https://github.com/sourcegraph/scip-typescript",
+          "https://github.com/sourcegraph/src-cli"
+        ],
+        "title": "SCIP Code Intelligence Protocol"
+      },
+      "mode": "100644",
+      "oid": "760ea9912f9de9ef0f79b7e16f285736cac04d05",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1233,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Generated .NET bindings for the [SCIP Code Intelligence Protocol].",
+        "title": "`Scip`"
+      },
+      "mode": "100644",
+      "oid": "ada938ef217e8f1f577503dfbb2e49f174aed178",
+      "path": "bindings/dotnet/README.md",
+      "resource_id": "res-f15eba292fef7a78566e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2357,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cc06f41c60fdce9317f01ca5caf5acc6303f91e9",
+      "path": "bindings/go/scip/symbol.go",
+      "resource_id": "res-60391b8e2c349a3f1b4c",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 925,
+      "kind": "guide",
+      "metadata": {
+        "title": "scip --- Haskell bindings for SCIP"
+      },
+      "mode": "100644",
+      "oid": "c3a162bd8f4bb052a71cb9fe351c7756f968402e",
+      "path": "bindings/haskell/README.md",
+      "resource_id": "res-8bcca02f44752535a434",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 842,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Generated TypeScript definitions for the [SCIP Code Intelligence Protocol].",
+        "title": "`@scip-code/scip`"
+      },
+      "mode": "100644",
+      "oid": "cf8016cf5d14f21419aabf3fe30a6412525126ae",
+      "path": "bindings/typescript/README.md",
+      "resource_id": "res-14458b7adf4ddff28c9c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5068,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "USAGE: scip [global options] [command [command options]]",
+        "title": "SCIP CLI Reference"
+      },
+      "mode": "100644",
+      "oid": "4e81ff91ac63b680078bef18c9ae53e3f517c4f7",
+      "path": "docs/CLI.md",
+      "resource_id": "res-7340b8a6d2c5b52c935f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6002,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Sourcegraph supports viewing and navigating code for many different programming languages. This is similar to an IDE, except for the actual \"editor\" part.",
+        "title": "Design rationale for SCIP"
+      },
+      "mode": "100644",
+      "oid": "698e0690addadb8f4194b76eb97d35b6fcece94c",
+      "path": "docs/DESIGN.md",
+      "resource_id": "res-27a16279e23cd453bac6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6557,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "1. Regenerating definitions after changing the schema in [scip.proto](./scip.proto).",
+        "title": "Developing SCIP"
+      },
+      "mode": "100644",
+      "oid": "b80fa45beef9c982fef116f3a596e4667c03631a",
+      "path": "docs/Development.md",
+      "resource_id": "res-e5f76c8aa735529b3dd3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 35781,
+      "kind": "unknown",
+      "mode": "100644",
+      "oid": "9ae8c9633492d34f9fe4894b414c606c150fcbfc",
+      "path": "scip.proto",
+      "resource_id": "res-1560f8e662487c02eec7",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "5f63cce454cf6646958b2df43c0fde30875a8670",
+    "tree": "cf58c30d234e53fd7d9052c56aacd41e1922e33d"
+  }
+}

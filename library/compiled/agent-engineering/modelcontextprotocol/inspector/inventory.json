@@ -1,0 +1,143 @@
+{
+  "directories": {
+    "clients": "f210424f5414635230242cb592bce398ac43a006",
+    "clients/cli": "0dcefc60228d077e5eb9358d0f8469bf84d8623c",
+    "clients/tui": "315d36ead3cd45acfdc6e048d3154f842234fbc7",
+    "clients/web": "6a9c930815dc93dc11a61cd94dfe9b9355b4df02",
+    "core": "678b704612e79044d849f1f0c834db0d4c43183e",
+    "core/mcp": "b168a8ec6a28cad8705b0e1dcbcfdee967c1fa8e",
+    "specification": "7961534008b46fe8f8e9a19639e359f406ca1e6a"
+  },
+  "entries": [
+    {
+      "bytes": 12227,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "4a93985763241755401a10678395303de4e720ba",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11846,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A developer tool for inspecting [Model Context Protocol](https://modelcontextprotocol.io) (MCP) servers. It ships as a single package, `@modelcontextprotocol/inspector`, that provides four ways to inspect a server:",
+        "references": [
+          "https://github.com/vadimdemedes/ink"
+        ],
+        "title": "MCP Inspector"
+      },
+      "mode": "100644",
+      "oid": "e99d9b5b98167ef9c76d3099cbbf94f065a30cd7",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 119542,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "CLI for the Inspector: connect, run a `--method`, disconnect. Invoked as `mcp-inspector --cli`.",
+        "title": "MCP Inspector CLI Client"
+      },
+      "mode": "100644",
+      "oid": "fa90a03301bfc4b8909127e8da66a6cd39a72ae7",
+      "path": "clients/cli/README.md",
+      "resource_id": "res-1741b6a18f7df5d49301",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 25706,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "The Terminal User Interface (TUI) client brings the interactive exploration capabilities of the Web Client directly to your terminal. It is built using [Ink](https://github.com/vadimdemedes/ink) to provide a rich, React-like component experience in a command-line environment.",
+        "references": [
+          "https://github.com/vadimdemedes/ink"
+        ],
+        "title": "MCP Inspector TUI Client"
+      },
+      "mode": "100644",
+      "oid": "7066448b18ab2baaf03c03e30bb4ca5aa8e3523f",
+      "path": "clients/tui/README.md",
+      "resource_id": "res-feb3fa2b4f429b0203ba",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 80769,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "The browser incarnation of the Inspector: a **Vite + React + [Mantine](https://mantine.dev)** single-page app backed by a small **Node (Hono)** server. The SPA is presentational \u2014 it renders data and fires callbacks; all MCP state comes from the shared `@inspector/core` hooks. The backend proxies MCP connections,\u2026",
+        "title": "MCP Inspector Web Client"
+      },
+      "mode": "100644",
+      "oid": "2d4d269137a3650537e45177c98f2ee8d2aefe2d",
+      "path": "clients/web/README.md",
+      "resource_id": "res-b5eed40c1aeadf0c6ed4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11310,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "064decb46f31550dc69f36daa7d1b436b9f0055a",
+      "path": "core/mcp/connectionDiagnostics.ts",
+      "resource_id": "res-81ee925eae903a1702d0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12263,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fd508be4c2ba3b71cf9c6c8adbc34b0cbea86759",
+      "path": "core/mcp/inspectorClientProtocol.ts",
+      "resource_id": "res-81ee925eae903a1702d0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 18641,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "053b465b487de9515ac3d3496661ce0f9443f2f1",
+      "path": "core/mcp/listSalvage.ts",
+      "resource_id": "res-81ee925eae903a1702d0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8976,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9482475e673df5b8e7e489badc320f4b0c46dbfa",
+      "path": "core/mcp/messageTrackingTransport.ts",
+      "resource_id": "res-81ee925eae903a1702d0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1653,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "The existing Inspector is hard to maintain for a number of reasons. We decided to create a more maintainable Inspector from the ground up, that retains the deterministic boundary of operation, but exposes a plugin architecture.",
+        "title": "Inspector V2 Brief"
+      },
+      "mode": "100644",
+      "oid": "307f42914f8d66c6a1f7ce795e98377c0d0999f8",
+      "path": "specification/README.md",
+      "resource_id": "res-38ba88a56addaab91f66",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "1f0e883c231b34b88829adf9c1a0e760e9c736ba",
+    "tree": "835f7e94f05374ac909580fc470a9be172353006"
+  }
+}

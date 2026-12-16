@@ -1,0 +1,118 @@
+{
+  "directories": {
+    "docs": "7a8e3f93d916650453323d8d60d0953974170971"
+  },
+  "entries": [
+    {
+      "bytes": 8861,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Terminal-Bench welcomes community contributions. This guide describes how Terminal-Bench manages issues and PRs and how to contribute in a way that is likely to be accepted.",
+        "title": "Contributing"
+      },
+      "mode": "100644",
+      "oid": "689eb1c9b4e9f9078d9fc63e73f8e39886e79b0d",
+      "path": "CONTRIBUTING.md",
+      "resource_id": "res-eca12c0a30e25b4b4652",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11357,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16151,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Terminal-Bench is a [continuous benchmark](https://x.com/ryan_marten/status/2080321791361527843), with [tagged releases](https://github.com/harbor-framework/terminal-bench/releases) published [on the Harbor Hub](https://hub.harborframework.com/datasets/terminal-bench/terminal-bench). Open an issue to report any\u2026",
+        "title": "Terminal-Bench"
+      },
+      "mode": "100644",
+      "oid": "85b4ed4d261ccea4a253306601a437927f6a5fc0",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1997,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A release publishes the tasks on `main` as a new dataset version, such as `4.2.0`.",
+        "title": "Releasing Terminal-Bench"
+      },
+      "mode": "100644",
+      "oid": "04fa3e1d48a8ebecb5dedda05e6f43d4c6a8b354",
+      "path": "docs/RELEASING.md",
+      "resource_id": "res-8936340d2e7844f9c8b7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9627,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide describes how to review task PRs. Every task must pass automated checks and receive maintainer approval before merge.",
+        "title": "Reviewing Tasks for Terminal Bench 3"
+      },
+      "mode": "100644",
+      "oid": "38c50803e23b60659e58bcb506d299dafc0651a3",
+      "path": "docs/REVIEWING.md",
+      "resource_id": "res-92630b3c8b002ca491a0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10313,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide describes how to convert a Terminal-Bench task from Harbor's shared verifier mode, where the verifier runs in the agent container after the agent finishes, to separate verifier mode, where the verifier runs in a fresh container and sees only declared artifacts plus any verifier-owned files.",
+        "title": "Separate Verifier Conversion Guide"
+      },
+      "mode": "100644",
+      "oid": "b099f00224e4c2d5311c116da91e8c87ac6dd028",
+      "path": "docs/SEPARATE_VERIFIER_CONVERSION.md",
+      "resource_id": "res-4ad8553386fd02bc8d43",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 49555,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "PRs that add or modify tasks go through automated checks on push and on-demand checks triggered by maintainers. Maintainers discuss feedback on the PR throughout the process, using check and trial results to guide the conversation. Results are posted as PR comments; lint findings appear as annotations on the PR's\u2026",
+        "title": "Task Review Automation"
+      },
+      "mode": "100644",
+      "oid": "33e65eaf26e234761173a69331f22fad64020c04",
+      "path": "docs/TASK_REVIEW_AUTOMATION.md",
+      "resource_id": "res-c5e9053937045eb78b29",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9967,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "1. Verifiable: the task must be checkable with a program that is all-but-guaranteed to detect errors and all-but-guaranteed to return \"valid\" for correct solutions. 2. Well specified: The problem description completely describes what the verification algorithm will look for. Nothing is left up to guessing. 3.\u2026"
+      },
+      "mode": "100644",
+      "oid": "c8ad8550f5f73349ef1158df664f5db11cd5e335",
+      "path": "docs/task-guidelines.md",
+      "resource_id": "res-9045c8117cf3199599d4",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "6de8a6e8fbff8758649ef3f17f0dddd63a5795e9",
+    "tree": "06898847860245e26f6e0dc9362e191a1cfa6a93"
+  }
+}

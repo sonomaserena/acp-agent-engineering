@@ -1,0 +1,38 @@
+[
+  {
+    "fingerprint": "02b0259d22a5e500fec7ea2a629a18587081793c600ad65a3347d821c92adf64",
+    "id": "res-4b0ed4fd36b0064d333d",
+    "issues": [
+      "needs description"
+    ],
+    "path": "common/",
+    "title": "common"
+  },
+  {
+    "fingerprint": "1eca5848524e1cd7c94923d971392247972719119be9a547c1612c525bd3a711",
+    "id": "ref-0ef690b14d5675ef9e45",
+    "issues": [
+      "external reference not inspected"
+    ],
+    "path": "https://github.com/temporalio/proposals",
+    "title": "https://github.com/temporalio/proposals"
+  },
+  {
+    "fingerprint": "a831c66bbe4fef39a725f14bbfdb965b7597f515b61f02d3b7e0246ea6bbbabc",
+    "id": "ref-10bbe9248364d151f1a5",
+    "issues": [
+      "external reference not inspected"
+    ],
+    "path": "https://github.com/temporalio/samples-go",
+    "title": "https://github.com/temporalio/samples-go"
+  },
+  {
+    "fingerprint": "0f3a6e2bb6484b2bc49757c3ae7a63e0e80a72137e595c0e7984edf40ad965d8",
+    "id": "ref-fea17e93d282dd334c98",
+    "issues": [
+      "external reference not inspected"
+    ],
+    "path": "https://github.com/temporalio/samples-java",
+    "title": "https://github.com/temporalio/samples-java"
+  }
+]

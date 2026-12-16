@@ -1,0 +1,90 @@
+[
+  {
+    "collection": null,
+    "id": "res-363c38e222b6214cd9de",
+    "path": "docs/capabilities-and-limitations.md",
+    "status": "extracted",
+    "summary": "The action doesn't give Claude tools for these. In [auto mode](./usage.md#permission-mode), the default, a tool call outside your allow rules can still run if the safety review passes it. For a strict list, use `--permission-mode acceptEdits`.",
+    "title": "Capabilities and Limitations"
+  },
+  {
+    "collection": null,
+    "id": "res-7a0177596674a836c523",
+    "path": "docs/cloud-providers.md",
+    "status": "extracted",
+    "summary": "You can authenticate with Claude using any of these four methods:",
+    "title": "Cloud Providers"
+  },
+  {
+    "collection": null,
+    "id": "res-17ed18489a956f326ec0",
+    "path": "docs/configuration.md",
+    "status": "extracted",
+    "summary": "You can add custom MCP (Model Context Protocol) servers to extend Claude's capabilities using the `--mcp-config` flag in `claude_args`. These servers merge with the built-in GitHub MCP servers.",
+    "title": "Advanced Configuration"
+  },
+  {
+    "collection": null,
+    "id": "res-d7f82babe4e17de6fefb",
+    "path": "docs/custom-automations.md",
+    "status": "extracted",
+    "summary": "These examples show how to configure Claude to act automatically based on GitHub events. When you provide a `prompt` input, the action automatically runs in agent mode without requiring manual @mentions. Without a `prompt`, it runs in interactive mode, responding to @claude mentions.",
+    "title": "Custom Automations"
+  },
+  {
+    "collection": null,
+    "id": "res-d3c796caa8b45cf8dc1f",
+    "path": "docs/experimental.md",
+    "status": "extracted",
+    "summary": "The action intelligently detects the appropriate execution mode based on your workflow context, eliminating the need for manual mode configuration.",
+    "title": "Experimental Features"
+  },
+  {
+    "collection": null,
+    "id": "res-57cdcc6b6701a7ce3b3a",
+    "path": "docs/faq.md",
+    "status": "extracted",
+    "summary": "This FAQ addresses common questions and gotchas when using the Claude Code GitHub Action.",
+    "title": "Frequently Asked Questions (FAQ)"
+  },
+  {
+    "collection": null,
+    "id": "res-c27572d4a0b169a6124b",
+    "path": "docs/migration-guide.md",
+    "status": "extracted",
+    "summary": "This guide helps you migrate from Claude Code Action v0.x to v1.0. The new version introduces intelligent mode detection and simplified configuration while maintaining backward compatibility for most use cases.",
+    "title": "Migration Guide: v0.x to v1.0"
+  },
+  {
+    "collection": null,
+    "id": "res-2c506cc756a5333f8fb5",
+    "path": "docs/security.md",
+    "status": "extracted",
+    "summary": "For `workflow_run` events, the action checks the repository access of the actor that started the upstream run (for example, the author of the fork pull request that triggered your CI workflow) in addition to the workflow actor. When the run came from a fork, it also checks the fork's owner, because GitHub credits a\u2026",
+    "title": "Security"
+  },
+  {
+    "collection": null,
+    "id": "res-4ca53116333428d7d34e",
+    "path": "docs/setup.md",
+    "status": "extracted",
+    "summary": "1. Install the Claude GitHub app to your repository: https://github.com/apps/claude 2. Add authentication to your repository secrets ([Learn how to use secrets in GitHub Actions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions)): - Either\u2026",
+    "title": "Setup Guide"
+  },
+  {
+    "collection": null,
+    "id": "res-30342f56b15297eebb79",
+    "path": "docs/solutions.md",
+    "status": "extracted",
+    "summary": "This guide provides complete, ready-to-use solutions for common automation scenarios with Claude Code Action. Each solution includes working examples, configuration details, and expected outcomes.",
+    "title": "Solutions & Use Cases"
+  },
+  {
+    "collection": null,
+    "id": "res-72376d0b487d7231cf31",
+    "path": "docs/usage.md",
+    "status": "extracted",
+    "summary": "Add a workflow file to your repository (e.g., `.github/workflows/claude.yml`):",
+    "title": "Usage"
+  }
+]

@@ -1,0 +1,165 @@
+{
+  "directories": {
+    "docs": "9e29532fa26341852b6b6959a656f2a76da547b1",
+    "src": "a9895a7a097dd09ea5655203084ff1901fea07e2"
+  },
+  "entries": [
+    {
+      "bytes": 10926,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "4606e72e042564097e8780d66c1d4dcb611869bd",
+      "path": "LICENSE",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 543,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "13d5f039c6630cf278fb46b94aa0221a02f01f75",
+      "path": "NOTICE",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 20641,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Run [Codex](https://github.com/openai/codex#codex-exec) from a GitHub Actions workflow while keeping tight control over the privileges available to Codex. This action handles installing the Codex CLI and configuring it with a secure proxy to the [Responses API](https://platform.openai.com/docs/api-reference/responses).",
+        "title": "Codex GitHub Action"
+      },
+      "mode": "100644",
+      "oid": "639e7ee9e3fe282ef87df86a77d2fd76025a47bf",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 22312,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "7508b94895621f3f5d06cc3073a7b290667d9100",
+      "path": "action.yml",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8810,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Running Codex as part of a GitHub workflow can be a powerful tool, but it is important to take precautions to ensure your use of Codex does not become an attack vector for malicious users.",
+        "title": "Security"
+      },
+      "mode": "100644",
+      "oid": "7273e78c355e6fabd40f448f3abad38365bb2163",
+      "path": "docs/security.md",
+      "resource_id": "res-2c506cc756a5333f8fb5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 911,
+      "kind": "package",
+      "metadata": {
+        "description": "GitHub Action to run codex exec via the Codex CLI with accompanying helper steps",
+        "name": "@openai/codex-action",
+        "version": "0.0.0"
+      },
+      "mode": "100644",
+      "oid": "f9fa5b1a4bf2aa3aa531a72183fa406aecf131ee",
+      "path": "package.json",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6545,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "11e83a403f01487980469d682f7f8bdee79756ff",
+      "path": "src/checkActorPermissions.ts",
+      "resource_id": "res-083e19f5fd54830e4b70",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 657,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "463a4cd96797abc6237df018e190c3ef9f484a53",
+      "path": "src/checkOutput.ts",
+      "resource_id": "res-a4eeec4a616f5f6d4aa1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21072,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "eb22ec36f7202f9618459bcf821cf6d69e82cdbb",
+      "path": "src/dropSudo.ts",
+      "resource_id": "res-cf0401cd11abb450b614",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2291,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "99f9116bdf2aebbadde36a61498812b01550af96",
+      "path": "src/linuxCredentials.ts",
+      "resource_id": "res-3751c387700a8726e8ba",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 14739,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e4374a1e46b4436ae951bb93502a53b91d2e4366",
+      "path": "src/main.ts",
+      "resource_id": "res-4fab5baaca5c14d2de62",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 910,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "68ca6b93a76ff6b7e406afb5cc84f866224d8465",
+      "path": "src/readServerInfo.ts",
+      "resource_id": "res-6644cfc3f10e1861362d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21618,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4d4aaca961295221667ae2a8bbd5060e8c70012f",
+      "path": "src/runCodexExec.ts",
+      "resource_id": "res-eba3c5606adff50cd529",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1607,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "56cbff4bcd32b6a402bb5882d77b924a872950bd",
+      "path": "src/writeProxyConfig.ts",
+      "resource_id": "res-cf0505e0fe0109d0cc9b",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "d033e0e5a873a4b71bb178e43f7af5087cc6e415",
+    "tree": "bfc70e4f784d9e151c85d9e5a4a41581a6a28335"
+  }
+}

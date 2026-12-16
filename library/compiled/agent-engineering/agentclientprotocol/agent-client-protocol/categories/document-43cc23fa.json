@@ -1,0 +1,426 @@
+[
+  {
+    "collection": null,
+    "id": "res-e8b082f2a081b764776a",
+    "path": "docs/get-started/_registry_agents.mdx",
+    "status": "extracted",
+    "summary": "The easiest way to find and install ACP-compatible agents.",
+    "title": "ACP Registry"
+  },
+  {
+    "collection": null,
+    "id": "res-345afe3eefd795ff1b3f",
+    "path": "docs/get-started/agents.mdx",
+    "status": "extracted",
+    "summary": "Find a coding Agent and connect it to your ACP Client.",
+    "title": "Agents"
+  },
+  {
+    "collection": null,
+    "id": "res-73d3be76cd7256463e35",
+    "path": "docs/get-started/architecture.mdx",
+    "status": "extracted",
+    "summary": "Overview of the Agent Client Protocol architecture.",
+    "title": "Architecture"
+  },
+  {
+    "collection": null,
+    "id": "res-687d16c11a5609d4f196",
+    "path": "docs/get-started/clients.mdx",
+    "status": "extracted",
+    "summary": "Find an editor, app, or chat service for working with an ACP Agent.",
+    "title": "Clients"
+  },
+  {
+    "collection": null,
+    "id": "res-168f7c7a2edcb3d7f6ff",
+    "path": "docs/get-started/introduction.mdx",
+    "status": "extracted",
+    "summary": "Get started with the Agent Client Protocol.",
+    "title": "Introduction"
+  },
+  {
+    "collection": null,
+    "id": "res-22e69d17c5c789320fe8",
+    "path": "docs/get-started/registry.mdx",
+    "status": "extracted",
+    "summary": "The easiest way to find and install ACP-compatible agents.",
+    "title": "ACP Registry"
+  },
+  {
+    "collection": null,
+    "id": "res-f5a7d86097c0cb9c1e9e",
+    "path": "docs/get-started/related-protocols.mdx",
+    "status": "extracted",
+    "summary": "How the Agent Client Protocol relates to MCP, A2A, the Agent Communication Protocol, and LSP.",
+    "title": "ACP and other protocols"
+  },
+  {
+    "collection": null,
+    "id": "res-b38fda95237e543beb21",
+    "path": "docs/protocol/v1/agent-plan.mdx",
+    "status": "extracted",
+    "summary": "How Agents communicate their execution plans",
+    "title": "Agent Plan"
+  },
+  {
+    "collection": null,
+    "id": "res-e51192c020b4c7793442",
+    "path": "docs/protocol/v1/authentication.mdx",
+    "status": "extracted",
+    "summary": "Authenticating with agents and logging out",
+    "title": "Authentication"
+  },
+  {
+    "collection": null,
+    "id": "res-1f418fb8d819b044b562",
+    "path": "docs/protocol/v1/cancellation.mdx",
+    "status": "extracted",
+    "summary": "Mechanisms for request cancellation",
+    "title": "Request Cancellation"
+  },
+  {
+    "collection": null,
+    "id": "res-2898740f7d4f6533e6bb",
+    "path": "docs/protocol/v1/content.mdx",
+    "status": "extracted",
+    "summary": "Understanding content blocks in the Agent Client Protocol",
+    "title": "Content"
+  },
+  {
+    "collection": null,
+    "id": "res-d5096856d49470f2c00e",
+    "path": "docs/protocol/v1/elicitation.mdx",
+    "status": "extracted",
+    "summary": "Requesting structured information from users",
+    "title": "Elicitation"
+  },
+  {
+    "collection": null,
+    "id": "res-bc4b47e0c36edcb58753",
+    "path": "docs/protocol/v1/error.mdx",
+    "status": "extracted",
+    "summary": "Error handling in the Agent Client Protocol",
+    "title": "Errors"
+  },
+  {
+    "collection": null,
+    "id": "res-5b5be693a1fe29edc666",
+    "path": "docs/protocol/v1/extensibility.mdx",
+    "status": "extracted",
+    "summary": "Adding custom data and capabilities",
+    "title": "Extensibility"
+  },
+  {
+    "collection": null,
+    "id": "res-24bfb29367674181bb6e",
+    "path": "docs/protocol/v1/file-system.mdx",
+    "status": "extracted",
+    "summary": "Client filesystem access methods",
+    "title": "File System"
+  },
+  {
+    "collection": null,
+    "id": "res-d6b7e3e473b364dfd5b5",
+    "path": "docs/protocol/v1/initialization.mdx",
+    "status": "extracted",
+    "summary": "How all Agent Client Protocol connections begin",
+    "title": "Initialization"
+  },
+  {
+    "collection": null,
+    "id": "res-082bde3fd7bd31033b7a",
+    "path": "docs/protocol/v1/overview.mdx",
+    "status": "extracted",
+    "summary": "How the Agent Client Protocol works",
+    "title": "Overview"
+  },
+  {
+    "collection": null,
+    "id": "res-a8b566962a145e9a5fa4",
+    "path": "docs/protocol/v1/prompt-turn.mdx",
+    "status": "extracted",
+    "summary": "Understanding the core conversation flow",
+    "title": "Prompt Turn"
+  },
+  {
+    "collection": null,
+    "id": "res-7e6e6b5097b57bc35e7c",
+    "path": "docs/protocol/v1/schema.mdx",
+    "status": "extracted",
+    "summary": "Schema definitions for the Agent Client Protocol",
+    "title": "Schema"
+  },
+  {
+    "collection": null,
+    "id": "res-253c9d20c2adad8c571c",
+    "path": "docs/protocol/v1/security.mdx",
+    "status": "extracted",
+    "summary": "Trust model and security guidance for Agents and Clients",
+    "title": "Security Considerations"
+  },
+  {
+    "collection": null,
+    "id": "res-61ff4dcd39b61bb69d21",
+    "path": "docs/protocol/v1/session-config-options.mdx",
+    "status": "extracted",
+    "summary": "Flexible configuration selectors for agent sessions",
+    "title": "Session Config Options"
+  },
+  {
+    "collection": null,
+    "id": "res-056fe51b6c70681389b5",
+    "path": "docs/protocol/v1/session-delete.mdx",
+    "status": "extracted",
+    "summary": "Removing sessions from session history",
+    "title": "Session Delete"
+  },
+  {
+    "collection": null,
+    "id": "res-ce4ad907a7e85bdfd60d",
+    "path": "docs/protocol/v1/session-list.mdx",
+    "status": "extracted",
+    "summary": "Discovering existing sessions",
+    "title": "Session List"
+  },
+  {
+    "collection": null,
+    "id": "res-c77e0d86e8a8cb62367e",
+    "path": "docs/protocol/v1/session-modes.mdx",
+    "status": "extracted",
+    "summary": "Switch between different agent operating modes",
+    "title": "Session Modes"
+  },
+  {
+    "collection": null,
+    "id": "res-3b76d11de1a1e93df921",
+    "path": "docs/protocol/v1/session-setup.mdx",
+    "status": "extracted",
+    "summary": "Creating and loading sessions",
+    "title": "Session Setup"
+  },
+  {
+    "collection": null,
+    "id": "res-571c18fb5b7439b35663",
+    "path": "docs/protocol/v1/session-titles.mdx",
+    "status": "extracted",
+    "summary": "Renaming sessions from the Client",
+    "title": "Session Titles"
+  },
+  {
+    "collection": null,
+    "id": "res-b1fbf8dc027d59fe562c",
+    "path": "docs/protocol/v1/slash-commands.mdx",
+    "status": "extracted",
+    "summary": "Advertise available slash commands to clients",
+    "title": "Slash Commands"
+  },
+  {
+    "collection": null,
+    "id": "res-5d5ffd3f69a4ff5afbf0",
+    "path": "docs/protocol/v1/subagents.mdx",
+    "status": "extracted",
+    "summary": "How Agents expose the child sessions they delegate work to",
+    "title": "Subagents"
+  },
+  {
+    "collection": null,
+    "id": "res-d5002705f8943c1f4dcd",
+    "path": "docs/protocol/v1/terminals.mdx",
+    "status": "extracted",
+    "summary": "Executing and managing terminal commands",
+    "title": "Terminals"
+  },
+  {
+    "collection": null,
+    "id": "res-5c80a342f683cd5ed804",
+    "path": "docs/protocol/v1/tool-calls.mdx",
+    "status": "extracted",
+    "summary": "How Agents report tool call execution",
+    "title": "Tool Calls"
+  },
+  {
+    "collection": null,
+    "id": "res-ce9cc52f636d6ecfcdcf",
+    "path": "docs/protocol/v1/transports.mdx",
+    "status": "extracted",
+    "summary": "Mechanisms for agents and clients to communicate with each other",
+    "title": "Transports"
+  },
+  {
+    "collection": null,
+    "id": "res-54accfd22dadb1255c0f",
+    "path": "docs/protocol/v2/agent-plan.mdx",
+    "status": "extracted",
+    "summary": "How Agents communicate their execution plans",
+    "title": "Agent Plan"
+  },
+  {
+    "collection": null,
+    "id": "res-e86e7668e233b6dc62eb",
+    "path": "docs/protocol/v2/authentication.mdx",
+    "status": "extracted",
+    "summary": "Authenticating with agents and logging out",
+    "title": "Authentication"
+  },
+  {
+    "collection": null,
+    "id": "res-00fd1119b894a06ee904",
+    "path": "docs/protocol/v2/cancellation.mdx",
+    "status": "extracted",
+    "summary": "Mechanisms for request cancellation",
+    "title": "Request Cancellation"
+  },
+  {
+    "collection": null,
+    "id": "res-c583d5a7a071a435a465",
+    "path": "docs/protocol/v2/content.mdx",
+    "status": "extracted",
+    "summary": "Understanding content blocks in the Agent Client Protocol",
+    "title": "Content"
+  },
+  {
+    "collection": null,
+    "id": "res-18b51c291aebe17667ea",
+    "path": "docs/protocol/v2/elicitation.mdx",
+    "status": "extracted",
+    "summary": "Requesting structured information from users",
+    "title": "Elicitation"
+  },
+  {
+    "collection": null,
+    "id": "res-93b7ab36174ed5fb009b",
+    "path": "docs/protocol/v2/error.mdx",
+    "status": "extracted",
+    "summary": "Error handling in the Agent Client Protocol",
+    "title": "Errors"
+  },
+  {
+    "collection": null,
+    "id": "res-a4b0d623540b6f68c46c",
+    "path": "docs/protocol/v2/extensibility.mdx",
+    "status": "extracted",
+    "summary": "Adding custom data and capabilities",
+    "title": "Extensibility"
+  },
+  {
+    "collection": null,
+    "id": "res-a31ae36895f83a9ee784",
+    "path": "docs/protocol/v2/initialization.mdx",
+    "status": "extracted",
+    "summary": "How all Agent Client Protocol connections begin",
+    "title": "Initialization"
+  },
+  {
+    "collection": null,
+    "id": "res-8a6c9d0e147442f419f3",
+    "path": "docs/protocol/v2/migration.mdx",
+    "status": "extracted",
+    "summary": "A complete guide to ACP v2 for implementers familiar with v1: breaking changes, new features, and step-by-step migration",
+    "title": "Migrating from v1"
+  },
+  {
+    "collection": null,
+    "id": "res-1209c1ffccad36708db5",
+    "path": "docs/protocol/v2/overview.mdx",
+    "status": "extracted",
+    "summary": "How the Agent Client Protocol works",
+    "title": "Overview"
+  },
+  {
+    "collection": null,
+    "id": "res-3d0ae540af74a02c3e70",
+    "path": "docs/protocol/v2/prompt-lifecycle.mdx",
+    "status": "extracted",
+    "summary": "How prompts, state updates, and completion fit together",
+    "title": "Prompt Lifecycle"
+  },
+  {
+    "collection": null,
+    "id": "res-5c3803dffe7e4edddf17",
+    "path": "docs/protocol/v2/schema.mdx",
+    "status": "extracted",
+    "summary": "Schema definitions for the Agent Client Protocol",
+    "title": "Schema"
+  },
+  {
+    "collection": null,
+    "id": "res-5abc27ffd7540495730b",
+    "path": "docs/protocol/v2/security.mdx",
+    "status": "extracted",
+    "summary": "Trust model and security guidance for Agents and Clients",
+    "title": "Security Considerations"
+  },
+  {
+    "collection": null,
+    "id": "res-dd8cb4f1f27f599fe27c",
+    "path": "docs/protocol/v2/session-config-options.mdx",
+    "status": "extracted",
+    "summary": "Configuration selectors for Agent sessions",
+    "title": "Session Config Options"
+  },
+  {
+    "collection": null,
+    "id": "res-9cae03ef6fab897e6b91",
+    "path": "docs/protocol/v2/session-delete.mdx",
+    "status": "extracted",
+    "summary": "Removing sessions from session history",
+    "title": "Session Delete"
+  },
+  {
+    "collection": null,
+    "id": "res-1796b22ddd21ef0c6640",
+    "path": "docs/protocol/v2/session-list.mdx",
+    "status": "extracted",
+    "summary": "Discovering existing sessions",
+    "title": "Session List"
+  },
+  {
+    "collection": null,
+    "id": "res-951365c435b465e8a7d1",
+    "path": "docs/protocol/v2/session-setup.mdx",
+    "status": "extracted",
+    "summary": "Creating and resuming sessions",
+    "title": "Session Setup"
+  },
+  {
+    "collection": null,
+    "id": "res-f0000203430a8aae26d6",
+    "path": "docs/protocol/v2/session-titles.mdx",
+    "status": "extracted",
+    "summary": "Renaming sessions from the Client",
+    "title": "Session Titles"
+  },
+  {
+    "collection": null,
+    "id": "res-9a4919ed4eeecdb83301",
+    "path": "docs/protocol/v2/slash-commands.mdx",
+    "status": "extracted",
+    "summary": "Advertise available slash commands to clients",
+    "title": "Slash Commands"
+  },
+  {
+    "collection": null,
+    "id": "res-2dccc240e15478dbc45e",
+    "path": "docs/protocol/v2/subagents.mdx",
+    "status": "extracted",
+    "summary": "How Agents expose the child sessions they delegate work to",
+    "title": "Subagents"
+  },
+  {
+    "collection": null,
+    "id": "res-68355c4ab044ac229410",
+    "path": "docs/protocol/v2/tool-calls.mdx",
+    "status": "extracted",
+    "summary": "How Agents report tool call execution",
+    "title": "Tool Calls"
+  },
+  {
+    "collection": null,
+    "id": "res-27399da8c15e7116e2d4",
+    "path": "docs/protocol/v2/transports.mdx",
+    "status": "extracted",
+    "summary": "Mechanisms for Agents and Clients to communicate with each other",
+    "title": "Transports"
+  }
+]

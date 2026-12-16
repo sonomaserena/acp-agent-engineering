@@ -1,0 +1,338 @@
+{
+  "directories": {
+    "docs": "ccbd5e4dea75999f18dda3f9a9536d8b24345e63",
+    "docs/architecture": "52020bc5178738493249b4f7ac76f1431c7bde99",
+    "site": "bb4f0eaaa16ff74adededa5005a4fd43ed1bbfef",
+    "site/docs": "8ee03a3f07b5751487763dd616d883caa5f2d889",
+    "site/docs/configuration": "2cd67dfa93eb43e48f1f5329ceb033e461981e3b",
+    "src": "3d47479b1d9cf5a975484ab202f5e311f27b175f",
+    "src/assertions": "12a04a5fc2842f49f95f2d73b55c23a792cbcbe9"
+  },
+  "entries": [
+    {
+      "bytes": 1053,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "af3fa111d9303b3041d225fb851534e50a4bbec2",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4599,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Also available via `brew install promptfoo` and `pip install promptfoo`. Or use `npx promptfoo@latest` to run any command without installing.",
+        "title": "Promptfoo: LLM evals & red teaming"
+      },
+      "mode": "100644",
+      "oid": "2a56017c2609e3a92d7d5539147c9c7e620a3420",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3617,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The evaluator separates row execution, suite orchestration, and runtime composition.",
+        "title": "Evaluator runtime composition"
+      },
+      "mode": "100644",
+      "oid": "ea0b7f347e8a0d50f329241a1642900f482f64d8",
+      "path": "docs/architecture/evaluator-runtime.md",
+      "resource_id": "res-6b674fec31678b606748",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8394,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Source reach, tarball bytes, installed dependencies, downloaded assets, and startup latency answer different questions. Use the install-profile tool to measure an **already-built tarball** in fresh consumers outside the repository. The existing `test:package-artifact` harness remains the artifact acceptance gate.",
+        "title": "Installed consumer profiles"
+      },
+      "mode": "100644",
+      "oid": "d797d02bbcad92e07f5b1eff6f86bcf3cf560d5e",
+      "path": "docs/architecture/install-profiles.md",
+      "resource_id": "res-42bdc44349ae9f58f9c3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11174,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Promptfoo still publishes one package today, but the repository is beginning to model the internal boundaries that would support a future multi-package split.",
+        "title": "Internal Package Boundaries"
+      },
+      "mode": "100644",
+      "oid": "993a67c546f0acc9a195c12120c2b29b396c1500",
+      "path": "docs/architecture/packages.md",
+      "resource_id": "res-ceca1ae5e2d92354ffc2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4673,
+      "kind": "document",
+      "metadata": {
+        "description": "Configure caching for faster LLM evaluations. Learn cache strategies, storage options, and performance optimization for prompt testing workflows.",
+        "excerpt": "promptfoo caches the results of API calls to LLM providers to help save time and cost.",
+        "title": "Caching Configuration - Performance Optimization"
+      },
+      "mode": "100644",
+      "oid": "b342ca0e6587cc792af397a47a79d6ae856e2f78",
+      "path": "site/docs/configuration/caching.md",
+      "resource_id": "res-74102bac3be828dbf1fe",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10549,
+      "kind": "document",
+      "metadata": {
+        "description": "Configure chat conversations and multi-turn threads for LLM evaluation. Learn conversation history, multi-shot prompts, and chat flow testing.",
+        "excerpt": "The [prompt file](/docs/configuration/prompts#file-based-prompts) supports a message in OpenAI's JSON prompt format. This allows you to set multiple messages including the system prompt. For example:",
+        "title": "Chat Conversations and Multi-Turn Threads"
+      },
+      "mode": "100644",
+      "oid": "c400955559e86f5756b2741ed560af4a106bf9b0",
+      "path": "site/docs/configuration/chat.md",
+      "resource_id": "res-30c469120e61f47f16e5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6039,
+      "kind": "document",
+      "metadata": {
+        "description": "Generate test cases from prompts or extend datasets with promptfoo generate dataset. Configure personas and review generated cases before running evals.",
+        "excerpt": "Choose test cases that represent real inputs to your application. Use `promptfoo generate dataset` to generate additional cases from your prompts or extend an existing dataset.",
+        "title": "Dataset Generation - Automated Test Data Creation"
+      },
+      "mode": "100644",
+      "oid": "0565cfb1925eec359e5731166101b73f144d5baf",
+      "path": "site/docs/configuration/datasets.md",
+      "resource_id": "res-24a6de8cbcb62f0110a3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 25537,
+      "kind": "document",
+      "metadata": {
+        "description": "Complete guide to configuring promptfoo for LLM evaluation. Learn prompts, providers, test cases, assertions, and advanced features with examples.",
+        "excerpt": "The YAML configuration format runs each prompt through a series of example inputs (aka \"test case\") and checks if they meet requirements (aka \"assertions\").",
+        "title": "Configuration Overview - Getting Started with Promptfoo"
+      },
+      "mode": "100644",
+      "oid": "be4da7ab33a3eca9aeeef3523a556a19a91e437e",
+      "path": "site/docs/configuration/guide.md",
+      "resource_id": "res-49382d680b963c8a8376",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5638,
+      "kind": "document",
+      "metadata": {
+        "description": "Load HuggingFace datasets directly for LLM evaluation with automatic splits, filtering, and format conversion capabilities",
+        "excerpt": "Promptfoo can import test cases directly from [HuggingFace datasets](https://huggingface.co/docs/datasets) using the `huggingface://datasets/` prefix.",
+        "title": "Loading Test Cases from HuggingFace Datasets"
+      },
+      "mode": "100644",
+      "oid": "6e0c72b731305907039ab3542d5655ce704c4d61",
+      "path": "site/docs/configuration/huggingface-datasets.md",
+      "resource_id": "res-e289158b528a4b58be3d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9982,
+      "kind": "document",
+      "metadata": {
+        "description": "Learn how to structure, organize, and modularize large promptfoo configurations for better maintainability and reusability.",
+        "excerpt": "Split large eval configurations into files and reuse shared prompts, providers, and test cases.",
+        "title": "Managing Large Promptfoo Configurations"
+      },
+      "mode": "100644",
+      "oid": "8bc3ad10e08cec4382bc2cc101f7fa1a94dfd9b8",
+      "path": "site/docs/configuration/modular-configs.md",
+      "resource_id": "res-704b4519698ef54d9925",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12586,
+      "kind": "document",
+      "metadata": {
+        "description": "Configure output formats for LLM evaluation results. Export to HTML, JSON, CSV, and YAML formats for analysis, reporting, and data processing.",
+        "excerpt": "Save and analyze your evaluation results in various formats.",
+        "title": "Output Formats - Results Export and Analysis"
+      },
+      "mode": "100644",
+      "oid": "7d0eea8dc39f53b6899e3becb34cc4eee8677bfb",
+      "path": "site/docs/configuration/outputs.md",
+      "resource_id": "res-52e7d45ffe5fbe43c7f8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5913,
+      "kind": "document",
+      "metadata": {
+        "description": "Quick overview of promptfoo's core configuration concepts including prompts, test cases, outputs, and common patterns for LLM evaluation.",
+        "excerpt": "Configure how promptfoo evaluates your LLM applications.",
+        "title": "Configuration Overview - Prompts, Tests, and Outputs"
+      },
+      "mode": "100644",
+      "oid": "eae08de60b9473abde41d93b53d54d1fe42dac87",
+      "path": "site/docs/configuration/parameters.md",
+      "resource_id": "res-acfe00bd2c4cd5fb0422",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12591,
+      "kind": "document",
+      "metadata": {
+        "description": "Configure prompts for LLM evaluation including text prompts, chat conversations, file-based prompts, and dynamic prompt generation with variables.",
+        "excerpt": "Define what you send to your LLMs - from simple strings to complex multi-turn conversations.",
+        "title": "Prompt Configuration - Text, Chat, and Dynamic Prompts"
+      },
+      "mode": "100644",
+      "oid": "ebdbec833c912a871116c48bfb8edf39e616f19a",
+      "path": "site/docs/configuration/prompts.md",
+      "resource_id": "res-b735eace4d55abc79255",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7836,
+      "kind": "document",
+      "metadata": {
+        "description": "Configure automatic rate limit handling with exponential backoff, header-aware delays, and adaptive concurrency for LLM provider APIs.",
+        "excerpt": "Promptfoo automatically handles rate limits from LLM providers. When a provider returns HTTP 429 or similar rate limit errors, requests are automatically retried with exponential backoff.",
+        "title": "Rate Limits"
+      },
+      "mode": "100644",
+      "oid": "64cdbc9e445a6e17173b6647b6547135b6548591",
+      "path": "site/docs/configuration/rate-limits.md",
+      "resource_id": "res-b5e558df1f94f5ec7086",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 83575,
+      "kind": "document",
+      "metadata": {
+        "description": "Look up Promptfoo configuration fields for prompts, providers, tests, assertions, transforms, hooks, and eval options. See types and examples for each field.",
+        "excerpt": "Here is the main structure of the promptfoo configuration file:",
+        "title": "Configuration Reference - Complete API Documentation"
+      },
+      "mode": "100644",
+      "oid": "d15788756ea0f029a3dc19f432e5fd3b66895fc9",
+      "path": "site/docs/configuration/reference.md",
+      "resource_id": "res-e56305a32e55804c903f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5118,
+      "kind": "document",
+      "metadata": {
+        "description": "Configure scenarios to group test data with evaluation tests. Learn how to organize and run multiple test combinations efficiently in promptfoo.",
+        "excerpt": "The `scenarios` configuration lets you group a set of data along with a set of tests that should be run on that data. This is useful for when you want to test a wide range of inputs with the same set of tests.",
+        "title": "Scenario Configuration - Grouping Tests and Data"
+      },
+      "mode": "100644",
+      "oid": "eecb3b7f1335bbf7480eb2cbaf101ee8100a5161",
+      "path": "site/docs/configuration/scenarios.md",
+      "resource_id": "res-e67462abef7919f75ee4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1502,
+      "kind": "document",
+      "metadata": {
+        "description": "Configure telemetry and analytics for promptfoo usage monitoring. Learn data collection settings, privacy controls, and usage tracking options.",
+        "excerpt": "Telemetry events include package version and whether the command is running in CI. When account information is present in the local promptfoo config, hosted telemetry also includes the promptfoo user ID, email address, cloud login status, and authentication method.",
+        "title": "Telemetry Configuration - Usage Analytics and Monitoring"
+      },
+      "mode": "100644",
+      "oid": "e06bd785757e388b2e3d05af59261e2e8fb6a4c7",
+      "path": "site/docs/configuration/telemetry.md",
+      "resource_id": "res-61a01edc2375177ed9d3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 26518,
+      "kind": "document",
+      "metadata": {
+        "description": "Configure test cases for LLM evaluation with variables, assertions, CSV data, and dynamic generation. Learn inline tests, external files, and media support.",
+        "excerpt": "Define evaluation scenarios with variables, assertions, and test data.",
+        "title": "Test Case Configuration - Variables, Assertions, and Data"
+      },
+      "mode": "100644",
+      "oid": "faef0e16f9c6bcf083df4791af88b7a2332c4c78",
+      "path": "site/docs/configuration/test-cases.md",
+      "resource_id": "res-acb5374f9d176bc78c67",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16186,
+      "kind": "document",
+      "metadata": {
+        "description": "Configure tool definitions that work across OpenAI, Anthropic, AWS Bedrock, Google, and other LLM providers",
+        "excerpt": "Tool calling (also known as function calling) allows LLMs to invoke functions that you define, rather than only generating text responses.",
+        "title": "Tool Calling"
+      },
+      "mode": "100644",
+      "oid": "aee7c8419fb92d74f8c3d6148a264410c2a346b5",
+      "path": "site/docs/configuration/tools.md",
+      "resource_id": "res-5aa3019a87f7c5ce06c2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1278,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "259491c419cc77e3682e43c130866ebe9e8d6970",
+      "path": "src/assertions/equals.ts",
+      "resource_id": "res-63160f9f2d9d2348de8f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 33071,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0a9df58b739e1059fd103cbda1b1dd53997d99ff",
+      "path": "src/assertions/index.ts",
+      "resource_id": "res-c62f32f8582a9f759dc1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 935,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b7a9daf266b8bd6dc0389ff1cbffd62de8219023",
+      "path": "src/assertions/regex.ts",
+      "resource_id": "res-8a67408c80c7608297ee",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "1c481c91e892f5e7ef432468676d66e675acb83f",
+    "tree": "cdfd2a86fe623d6b407f8103f6512a4b39f4a5e8"
+  }
+}

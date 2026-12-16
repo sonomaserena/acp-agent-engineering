@@ -1,0 +1,789 @@
+{
+  "imported": [
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "oid": "c24b053560354d8261d5132edaa3d30b2d1cb1f3"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "oid": "ff12ccf7648aefe1ce64c135398a398f0cf87ef5"
+    },
+    {
+      "path": "docs/RELEASES.md",
+      "mode": "100644",
+      "oid": "0d7c2fbecfd7c96eb0c38a97ee9b8939d4c25fed"
+    },
+    {
+      "path": "docs/air-extensions.md",
+      "mode": "100644",
+      "oid": "a48dcd93a21de3e1876b7075dc81801c6ee956dd"
+    },
+    {
+      "path": "docs/model-configuration.md",
+      "mode": "100644",
+      "oid": "74ad1ad9c69bcbe63f1d3428fb26075222af62c0"
+    },
+    {
+      "path": "docs/session-read.md",
+      "mode": "100644",
+      "oid": "8a18581b56c61bbbb5534392e56d029de540d22e"
+    },
+    {
+      "path": "docs/session-rewind.md",
+      "mode": "100644",
+      "oid": "9625f18b8aae2c548e43064f5828f4852ae414f9"
+    },
+    {
+      "path": "docs/subagent-sessions.md",
+      "mode": "100644",
+      "oid": "35dbbdf8d131215d339f2069bdb67454b9050bfc"
+    },
+    {
+      "path": "src/permissions/effects.ts",
+      "mode": "100644",
+      "oid": "08fb623cb5ad58f27d466f41627b1cbc208d69fa"
+    },
+    {
+      "path": "src/permissions/modes.ts",
+      "mode": "100644",
+      "oid": "d8a67a7b4c151a97a221c657b1e412df29cc54bf"
+    },
+    {
+      "path": "src/permissions/normalization.ts",
+      "mode": "100644",
+      "oid": "a320ec03bde636fa5ebba2178659942970239503"
+    },
+    {
+      "path": "src/permissions/options.ts",
+      "mode": "100644",
+      "oid": "382e3e9c9194eed86514de60a420649ecb96009d"
+    },
+    {
+      "path": "src/permissions/presentation.ts",
+      "mode": "100644",
+      "oid": "d9bec2634c94189068cc3d4db6593b129d5b9901"
+    },
+    {
+      "path": "src/permissions/response.ts",
+      "mode": "100644",
+      "oid": "2805f2904a01f1e75c621019fb9e32184454d9e7"
+    },
+    {
+      "path": "src/session-index/activity.ts",
+      "mode": "100644",
+      "oid": "0bf01fc2cdc7d282c4a44f940b6b8468268c0e54"
+    },
+    {
+      "path": "src/session-index/archive-title.ts",
+      "mode": "100644",
+      "oid": "7748a6f7438037270e475643a67db09a5a90f778"
+    },
+    {
+      "path": "src/session-index/background-tasks.ts",
+      "mode": "100644",
+      "oid": "a0e14999357cdc7945595a1f412c2da5fcd8847f"
+    },
+    {
+      "path": "src/session-index/connection.ts",
+      "mode": "100644",
+      "oid": "c53618bc3543e0b6a6c7c0539d6bc66c5dedd4a4"
+    },
+    {
+      "path": "src/session-index/dir-listing.ts",
+      "mode": "100644",
+      "oid": "3719b58a8230f6bd002f99c8e0d7545781452a42"
+    },
+    {
+      "path": "src/session-index/explicit-title.ts",
+      "mode": "100644",
+      "oid": "00f1652187c2e6591014a4b4394cc33888541e87"
+    },
+    {
+      "path": "src/session-index/first-prompt.ts",
+      "mode": "100644",
+      "oid": "fcf2bdfaa7d2d2f91a25e0bd038354d5b2b5edf1"
+    },
+    {
+      "path": "src/session-index/list-subscriptions.ts",
+      "mode": "100644",
+      "oid": "9abc6f45126672697022dc360fac4cb7e2b4dd20"
+    },
+    {
+      "path": "src/session-index/live-registry.ts",
+      "mode": "100644",
+      "oid": "940fd89fc0184378e364bf62741844bab371a5e1"
+    },
+    {
+      "path": "src/session-index/project-dirs.ts",
+      "mode": "100644",
+      "oid": "25cbe207ceb5df4c6c7d787e59ca5ebf14e145d9"
+    },
+    {
+      "path": "src/session-index/rename.ts",
+      "mode": "100644",
+      "oid": "975b55aba55473b9950a5870ee4c31acd9c2b810"
+    },
+    {
+      "path": "src/session-index/service.ts",
+      "mode": "100644",
+      "oid": "691efe5921ab363b742aae57fa02b6aadd008cb4"
+    },
+    {
+      "path": "src/session-index/session-index.ts",
+      "mode": "100644",
+      "oid": "45798cb1ac7b21b2bdaf3075fa4c72e7224e4c00"
+    },
+    {
+      "path": "src/session-index/session-info.ts",
+      "mode": "100644",
+      "oid": "901816ed6cb862c6f0065dc69a6cd753baa5c803"
+    },
+    {
+      "path": "src/session-index/transcript-scan.ts",
+      "mode": "100644",
+      "oid": "d0f8eff8786bb1d5f45319bb3fdd7f6028442940"
+    },
+    {
+      "path": "src/session-index/transcript-text.ts",
+      "mode": "100644",
+      "oid": "081cf271bc33f564d82af437e1bc55625ec1f9d6"
+    },
+    {
+      "path": "src/session-index/worktrees.ts",
+      "mode": "100644",
+      "oid": "4a994d588fdbce7c8cce1679441af0d0f52923da"
+    },
+    {
+      "path": "src/v1/acp-agent.ts",
+      "mode": "100644",
+      "oid": "f01e3193fa744ffdd0ea554c71c692e82822a89c"
+    },
+    {
+      "path": "src/v1/adapter-commands.ts",
+      "mode": "100644",
+      "oid": "733d7712a9109bd7916b71432f4b74c2b9777211"
+    },
+    {
+      "path": "src/v1/async-task-stop.ts",
+      "mode": "100644",
+      "oid": "3b28fa468e39b8b35797589cbba17bfc1fb53bca"
+    },
+    {
+      "path": "src/v1/background-work.ts",
+      "mode": "100644",
+      "oid": "e2ed315dab6d1413f3ad7167b8aef5dee546ae55"
+    },
+    {
+      "path": "src/v1/client-connection.ts",
+      "mode": "100644",
+      "oid": "e7fd907870eb076106166e4a79a6eacc49addb92"
+    },
+    {
+      "path": "src/v1/goal-extension.ts",
+      "mode": "100644",
+      "oid": "5c3077a83108b9a9738bff5a298f9dfc55eb1b01"
+    },
+    {
+      "path": "src/v1/model-list-refresh.ts",
+      "mode": "100644",
+      "oid": "71c0e403ad575f8f88ce4e25d6c8fc023b196719"
+    },
+    {
+      "path": "src/v1/remote-control.ts",
+      "mode": "100644",
+      "oid": "ac4e6ef79d7cd60af1e29ef4621a238061237758"
+    },
+    {
+      "path": "src/v1/session-fingerprint.ts",
+      "mode": "100644",
+      "oid": "57aab27dfaba2efde8df8317866aa41bcfd9cf18"
+    },
+    {
+      "path": "src/v1/session-index.ts",
+      "mode": "100644",
+      "oid": "f4e8c27170d19ac9f61aeca603763621325c0173"
+    },
+    {
+      "path": "src/v1/session-read.ts",
+      "mode": "100644",
+      "oid": "f701315e125822ff0775b00b0594295a9fb37f18"
+    },
+    {
+      "path": "src/v1/session-writers.ts",
+      "mode": "100644",
+      "oid": "c1e692407359b2d8d7d59b2033b9bb9093112126"
+    },
+    {
+      "path": "src/v1/steering.ts",
+      "mode": "100644",
+      "oid": "36b1c9fb51d8d052ba9631045c26d130edd7c169"
+    },
+    {
+      "path": "src/v1/turn-events.ts",
+      "mode": "100644",
+      "oid": "b2db3a4f179800063bc1d4da66ed9bee838351a7"
+    },
+    {
+      "path": "src/v2/adapter-commands.ts",
+      "mode": "100644",
+      "oid": "5d2b4ffb37c1b2b37ddd6b834a4e1966370750f3"
+    },
+    {
+      "path": "src/v2/agent.ts",
+      "mode": "100644",
+      "oid": "caec0e9fd590bac94ddcc39fc0365dbb6cbbab3a"
+    },
+    {
+      "path": "src/v2/air.ts",
+      "mode": "100644",
+      "oid": "73d5aad0dc974f6aa21af46329a4912acba78cce"
+    },
+    {
+      "path": "src/v2/auth.ts",
+      "mode": "100644",
+      "oid": "22a5169a8f1572b44bf8198000e63569c5326d62"
+    },
+    {
+      "path": "src/v2/background.ts",
+      "mode": "100644",
+      "oid": "4311453caaf1d2314f67e93bc3035e0d22992f62"
+    },
+    {
+      "path": "src/v2/child-config.ts",
+      "mode": "100644",
+      "oid": "6e3d73451c9372296f6e70cd30eea47cf14b2863"
+    },
+    {
+      "path": "src/v2/commands.ts",
+      "mode": "100644",
+      "oid": "4c1d07a3a6dcc36bac65646d21e10ccbbfa4c2cf"
+    },
+    {
+      "path": "src/v2/config.ts",
+      "mode": "100644",
+      "oid": "c1fa77675a1384ae01db408afbb82a243338f781"
+    },
+    {
+      "path": "src/v2/elicitation.ts",
+      "mode": "100644",
+      "oid": "6baa312fbbb74f7f5f6d8484a8eb9654f62688e7"
+    },
+    {
+      "path": "src/v2/file-changes.ts",
+      "mode": "100644",
+      "oid": "e76ea440450a60a321909d6ae05a76e01ce14133"
+    },
+    {
+      "path": "src/v2/file-preview.ts",
+      "mode": "100644",
+      "oid": "66fd9dc4546eb18c2e0da6be49e516512a6d0447"
+    },
+    {
+      "path": "src/v2/initialize.ts",
+      "mode": "100644",
+      "oid": "269343dc2444727bbba62f11d45dacf5b8d0d1a7"
+    },
+    {
+      "path": "src/v2/outcome.ts",
+      "mode": "100644",
+      "oid": "49d1d6d57a2da3fc300c4fd305e96cd596d2dcbd"
+    },
+    {
+      "path": "src/v2/permissions.ts",
+      "mode": "100644",
+      "oid": "8090fc33f43b95e4e31c8f92ada1c59f54a7c63c"
+    },
+    {
+      "path": "src/v2/prompt-keys.ts",
+      "mode": "100644",
+      "oid": "01bcbce3c683873b372a0819d2981ffe430a7cc8"
+    },
+    {
+      "path": "src/v2/prompt.ts",
+      "mode": "100644",
+      "oid": "47ed34a8dcea7ff9de0a820006fab337220e4894"
+    },
+    {
+      "path": "src/v2/replay-hold.ts",
+      "mode": "100644",
+      "oid": "83129f747fe6686c2645fa338901c804b16c04a1"
+    },
+    {
+      "path": "src/v2/reports.ts",
+      "mode": "100644",
+      "oid": "c7d6937d2c9ad3fa7308cbd661268f9c642a7352"
+    },
+    {
+      "path": "src/v2/restarts.ts",
+      "mode": "100644",
+      "oid": "0318317a24d46ada2b816e2af0edf37e2c4eea6d"
+    },
+    {
+      "path": "src/v2/session-index.ts",
+      "mode": "100644",
+      "oid": "275ed880ebc67161b198578da3b5e3f1e46e951a"
+    },
+    {
+      "path": "src/v2/session-read.ts",
+      "mode": "100644",
+      "oid": "8f443873faf8819f0b3edc8eda3cf085c6422fd6"
+    },
+    {
+      "path": "src/v2/session-requests.ts",
+      "mode": "100644",
+      "oid": "60984a10b13cfd3514e90eeb9a7cf44eb39b48c4"
+    },
+    {
+      "path": "src/v2/session-update.ts",
+      "mode": "100644",
+      "oid": "921eb55e1aa2c41eaa7f780c1c20e3ff3b41e30c"
+    },
+    {
+      "path": "src/v2/session.ts",
+      "mode": "100644",
+      "oid": "72c3ea3904f7b8f9ffb4197bd20998300635030f"
+    },
+    {
+      "path": "src/v2/setup.ts",
+      "mode": "100644",
+      "oid": "ec0aa3c155bb93f6d103469d9773c70447e39a92"
+    },
+    {
+      "path": "src/v2/stopped-work.ts",
+      "mode": "100644",
+      "oid": "fc8ca1437541b3d88da64ef4e15a95f4e74d1551"
+    },
+    {
+      "path": "src/v2/stream.ts",
+      "mode": "100644",
+      "oid": "f155c9dca07b3548093ac34fa7161f6e292de319"
+    },
+    {
+      "path": "src/v2/subagent-replay.ts",
+      "mode": "100644",
+      "oid": "784b1c8df3c52359af8f936d5fab84f58253c96d"
+    },
+    {
+      "path": "src/v2/subscription-guard.ts",
+      "mode": "100644",
+      "oid": "a91d09bd66bfbdb23ed81e2cefcc66a79980a123"
+    },
+    {
+      "path": "src/v2/tasks.ts",
+      "mode": "100644",
+      "oid": "d53f5c1137114cacbbe172edd2d045a9a0b303d0"
+    },
+    {
+      "path": "src/v2/terminal.ts",
+      "mode": "100644",
+      "oid": "7886791e84447e3d3e9f592d793571394da1a64d"
+    },
+    {
+      "path": "src/v2/tool-call-meta.ts",
+      "mode": "100644",
+      "oid": "f9b2aec47ada67ccd566171a023a005e18853a80"
+    },
+    {
+      "path": "src/v2/tool-call.ts",
+      "mode": "100644",
+      "oid": "8959b670b035acb5e30f32a4011f3c9939783233"
+    },
+    {
+      "path": "src/v2/update-translator.ts",
+      "mode": "100644",
+      "oid": "7cd828b42261fd53222adfba9bb710a8057aa278"
+    }
+  ],
+  "omitted": {
+    ".gitattributes": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/dependabot.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/binaries.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/ci.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/conventional-prs.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/npm-build.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/publish.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/retry-binaries.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".gitignore": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".prettierignore": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".prettierrc.json": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".release-please-manifest.json": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "AGENTS.md": "Not in the reviewed research scope; use pinned upstream link",
+    "CHANGELOG.md": "Not in the reviewed research scope; use pinned upstream link",
+    "CLAUDE.md": "Git link or nonregular entry; not dereferenced",
+    "eslint.config.js": "Not in the reviewed research scope; use pinned upstream link",
+    "examples/simple-client.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "examples/steering.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "package-lock.json": "Not in the reviewed research scope; use pinned upstream link",
+    "package.json": "Not in the reviewed research scope; use pinned upstream link",
+    "release-please-config.json": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/build-binary.mjs": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/missing-release-archives.sh": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/next-preview-version.mjs": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/next-preview-version.test.mjs": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/release-preflight.sh": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/smoke-binary.mjs": "Not in the reviewed research scope; use pinned upstream link",
+    "src/acp-client.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/acp-subagents.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/adapter-command.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/agent-command.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/air-extension.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/async-tasks.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/auth-methods.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/auth-status-reporter.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/auth-status.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/background-output.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/binary-entry.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/blob-resources.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/claude-cli.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/claude-code-commands.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/client-system-prompt.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/context-compaction-meta.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/context-compaction.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/context-window.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/diff.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/elicitation.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/exit-plan.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/file-change-audit.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/fork-session.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/gateway-models.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/hide-claude-auth.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/idle-compaction.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/index.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/initial-config-options.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/known-models.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/lib.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/logger.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/managed-policy.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp-command.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp-oauth.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp-servers.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/message-filters.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/model-list-refresh.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/model-list.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/native-subagents.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/new-session-meta.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/paths.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/permissions/options/filesystem.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/permissions/options/shared.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/permissions/options/shell.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/permissions/options/tools.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/plans.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/plugin-command.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/prompt-suggestions.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/prompt-to-claude.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/providers.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/query-settings.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/quota-status.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/remote-control.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/result-end.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/resumed-session.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/sdk-to-acp.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/serve.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-config-ids.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-config-options.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-cursors.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-effort.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-env.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-failure-extension.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-fast-mode.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-mode.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-model.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-notices.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-read.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-rewind.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-status.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-timing.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-titles.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-ultracode.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/session-usage.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/settings.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/slash-commands.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/startup-failure.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/steering-priority.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/streamed-text.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/subagent-configuration.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/subagent-history.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/subagent-replay.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/subagent-status.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/task-notifications.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tests/.claude/commands/quick-math.md": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/.claude/commands/say-hello.md": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios-compare.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/ask-user-question.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/async-task-ends-before-tool-id.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/async-task-held-until-tool-id.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/async-task-released-at-turn-end.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/bash-background.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/bash-error.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/bash-foreground.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/compaction-failed-legacy.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/compaction-legacy.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/compaction-update.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/edit-rejected.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/edit-with-permission.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/exit-plan-approve.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/exit-plan-reject.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/goal.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/grep-and-glob.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/mcp-tool.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/memory-recall.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/network-permission.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/notebook-edit.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/permission-denied.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/rate-limit-and-origin.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/read.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/session-load-replay.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/session-setup.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/skill.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/subagent-agent-async.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/subagent-late-child-update.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/subagent-native-sessions.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/subagent-nested.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/subagent-task-legacy.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/subagent-tasks.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/subagent-transcript-extension.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/task-create-update.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/task-output-and-stop.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/text-and-thinking.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/todo-write.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/tool-progress.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/web-fetch-and-search.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/write-existing.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/air/write-new.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/ask-user-question.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/async-task-ends-before-tool-id.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/async-task-held-until-tool-id.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/async-task-released-at-turn-end.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/bash-background.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/bash-error.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/bash-foreground.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/compaction-failed-legacy.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/compaction-legacy.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/compaction-update.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/edit-rejected.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/edit-with-permission.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/exit-plan-approve.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/exit-plan-reject.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/goal.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/grep-and-glob.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/mcp-tool.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/memory-recall.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/network-permission.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/notebook-edit.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/permission-denied.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/rate-limit-and-origin.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/read.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/session-load-replay.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/session-setup.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/skill.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/subagent-agent-async.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/subagent-late-child-update.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/subagent-native-sessions.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/subagent-nested.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/subagent-task-legacy.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/subagent-tasks.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/subagent-transcript-extension.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/task-create-update.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/task-output-and-stop.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/text-and-thinking.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/todo-write.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/tool-progress.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/web-fetch-and-search.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/write-existing.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/__snapshots__/v2/write-new.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/compare.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/harness.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/ask-user-question.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/async-task-ends-before-tool-id.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/async-task-held-until-tool-id.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/async-task-released-at-turn-end.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/bash-background.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/bash-error.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/bash-foreground.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/compaction-failed-legacy.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/compaction-legacy.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/compaction-update.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/edit-rejected.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/edit-with-permission.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/exit-plan-approve.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/exit-plan-reject.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/goal.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/grep-and-glob.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/mcp-tool.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/memory-recall.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/network-permission.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/notebook-edit.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/permission-denied.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/rate-limit-and-origin.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/read.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/session-load-replay.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/session-setup.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/skill.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/subagent-agent-async.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/subagent-late-child-update.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/subagent-native-sessions.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/subagent-nested.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/subagent-task-legacy.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/subagent-tasks.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/subagent-transcript-extension.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/task-create-update.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/task-output-and-stop.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/text-and-thinking.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/todo-write.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/tool-progress.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/web-fetch-and-search.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/write-existing.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/plain/write-new.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/zed/bash-background.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/zed/bash-error.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/zed/bash-foreground.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/zed/permission-denied.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/zed/session-load-replay.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/zed/session-setup.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/zed/subagent-native-sessions.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/zed/subagent-task-legacy.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/origin-main/zed/tool-progress.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/scenarios.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-scenarios/schema.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/acp-subagents.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/adapter-command.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/agent-command.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/agent-discovery.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/async-tasks.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/auth-status-reporter.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/background-output.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/claude-cli.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/context-compaction.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/diff-memo.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/diff-patch.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/elicitation.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/field-tracker.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/file-change-audit.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/fixtures/usage-limit-session.jsonl": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/gateway-models.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/helpers.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/idle-compaction.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/interrupt-queued-prompt-integration.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/known-models.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/managed-policy.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/mcp-servers-integration.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/mcp-servers.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/model-list.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/model-presentation.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/model-resolution.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/model-selection-settings.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/module-exports.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/native-subagents.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/permission-effects.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/permission-normalization.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/permission-options.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/permission-presentation.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/plugin-command-integration.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/plugin-command.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/query-settings.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/quota-status.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/recommended-config-values.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/remote-control.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/resolve-permission-mode.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/result-end.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/resumed-session.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/retracted-tool-calls.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/scripted-model.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/server-tool-calls.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/session-effort.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/session-failure-extension.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/session-index-units.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/session-mode.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/session-notices.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/session-read-subagents.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/session-read.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/session-rewind.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/session-timing.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/settings-api-key-helper.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/settings.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/setup-isolated-config.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/setup-no-network.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/skill-manifest-read-errors.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/slash-commands.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/subagent-history.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/tool-render.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/tools.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/transcript-branches.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/acp-agent-settings.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/acp-agent.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/acp-scenarios.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/additional-roots.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/async-task-stop.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/auth-status.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/authorization.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/autonomous-turn-stop-integration.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/background-tasks.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/create-session-options.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/event-loop-yield.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/fast-mode-config.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/file-change-audit-integration.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/folded-prompt-scenario.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/folded-steer.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/fork-session.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/idle-compaction-agent.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/incomplete-tools.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/live-capability-events-audit.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/live-capability-session-audit.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/mcp-command.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/plugin-command.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/prompt-suggestions.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/provider-models.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/provider-session-configuration.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/providers.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/remote-control.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/remote-user-messages.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/session-config-options.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/session-cursors.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/session-doubles.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/session-hooks.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/session-index.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/session-load.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/session-permission.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/session-read.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/session-rewind-integration.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/session-rewind.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/session-titles.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/session-writers.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/tool-call-contract.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/turn-events.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v1/ultracode-config.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v2/acp-scenarios-v2.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v2/acp-v2.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v2/v2-integration.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/v2/v2.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tests/workflow-progress.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "src/tool-calls/background.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/client-capabilities.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/content.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/facts.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/field-tracker.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/renderer.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/reporters/agent.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/reporters/bash.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/reporters/compaction.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/reporters/file-edit.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/reporters/index.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/reporters/interaction.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/reporters/read.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/reporters/search.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/reporters/web.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/retracted.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-calls/server-tool-calls.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tool-result-meta.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/tools.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/transcript-branches.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/usage-markdown.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/utils.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/v1/tool-calls/changed-meta-filter.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/workflow-progress.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "tsconfig.json": "Not in the reviewed research scope; use pinned upstream link",
+    "vitest.config.ts": "Not in the reviewed research scope; use pinned upstream link"
+  }
+}

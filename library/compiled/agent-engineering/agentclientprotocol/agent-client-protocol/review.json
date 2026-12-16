@@ -1,0 +1,38 @@
+[
+  {
+    "fingerprint": "df8345857c601b203a0601b55a7b5a178e5630e47dc0f7f18095be957c7258f4",
+    "id": "res-081af5474f301a88b042",
+    "issues": [
+      "needs description"
+    ],
+    "path": "schema/",
+    "title": "schema"
+  },
+  {
+    "fingerprint": "7624ae01e39c44b823c1bf5f62ee8ae2c8385a2d58398a9b18c978d07604be05",
+    "id": "ref-8753727d08089f9c0a6f",
+    "issues": [
+      "external reference not inspected"
+    ],
+    "path": "https://github.com/agentclientprotocol/java-sdk",
+    "title": "https://github.com/agentclientprotocol/java-sdk"
+  },
+  {
+    "fingerprint": "1ccf26e2e74139a14900ab78aba4d9d4d6b596d340ad7bfa2861eb7776346198",
+    "id": "ref-e89a22ddb0ee8e3da1c8",
+    "issues": [
+      "external reference not inspected"
+    ],
+    "path": "https://github.com/agentclientprotocol/kotlin-sdk",
+    "title": "https://github.com/agentclientprotocol/kotlin-sdk"
+  },
+  {
+    "fingerprint": "85082583b85667d136f0e64e8c705bc61c616f208ea43eccbde5f6f2a0739950",
+    "id": "ref-a93f3e40146aeefe98a9",
+    "issues": [
+      "external reference not inspected"
+    ],
+    "path": "https://github.com/agentclientprotocol/python-sdk",
+    "title": "https://github.com/agentclientprotocol/python-sdk"
+  }
+]

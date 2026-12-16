@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+.idea/
+.vscode/
+.claude/
+.jj/
+*.tsbuildinfo
+*.tgz
+dist/
+schema/**/generated/
+.vitepress/cache
+.vitepress/dist

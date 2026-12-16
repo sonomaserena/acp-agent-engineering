@@ -1,0 +1,58 @@
+{
+  "directories": {
+    "aider": "e973e7f7d79d948981f3fe756610142259cfca7c"
+  },
+  "entries": [
+    {
+      "bytes": 11358,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "path": "LICENSE.txt",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12406,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "See the [installation instructions](https://aider.chat/docs/install.html) and [usage documentation](https://aider.chat/docs/usage.html) for more details.",
+        "references": [
+          "https://github.com/Aider-AI/aider"
+        ],
+        "title": "Change directory into your codebase"
+      },
+      "mode": "100644",
+      "oid": "816c876cb67021fa9f8d37267c8e57923eabdb07",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 653,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2c8bf31c2d80eafc6de73910cbf4e16e362dafd3",
+      "path": "aider/dump.py",
+      "resource_id": "res-76f8f07d9c62418fa2fe",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 27306,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "541bba6ef4a5385b8cf032201ec6e3f3e32a6ea6",
+      "path": "aider/repomap.py",
+      "resource_id": "res-76f8f07d9c62418fa2fe",
+      "role": "support",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "ea2b4390ca588eb64503a4f0346ecc1f0bd2235a",
+    "tree": "b05ed4c074bcee1f091e90510f43d145047739a3"
+  }
+}

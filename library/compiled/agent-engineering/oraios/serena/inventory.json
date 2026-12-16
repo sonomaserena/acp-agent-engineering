@@ -1,0 +1,171 @@
+{
+  "directories": {
+    "LICENSES": "a19fabe6146d89f445827de518cfde2b3f66eba3",
+    "src": "f47bec73d4b37fc14eeaab47681269486aa7387e",
+    "src/solidlsp": "f05bb62b19dbc12a94a3efe06f73814ae5e8a1df"
+  },
+  "entries": [
+    {
+      "bytes": 3470,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "c738366dedbd850de1fc01a0d4d2777b23370e84",
+      "path": "LICENSE",
+      "resource_id": "res-c14cecec97312ad116ef",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 35149,
+      "kind": "document",
+      "mode": "100644",
+      "oid": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "path": "LICENSES/GPL-3.0-or-later.txt",
+      "resource_id": "res-8cc8efcd03db8ed66867",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1066,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\u2026"
+      },
+      "mode": "100644",
+      "oid": "d27bba648a59b23cadf39b9e74fd0684ea2e15dd",
+      "path": "LICENSES/MIT.txt",
+      "resource_id": "res-8cc8efcd03db8ed66867",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 85,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9d1640cb085414a2bcd7847c34b26aa8be507655",
+      "path": "src/solidlsp/__init__.py",
+      "resource_id": "res-8d331dfe85aeca585697",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 18708,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "07ec0aa51a84af1299d0251718a5360f89582e43",
+      "path": "src/solidlsp/dependency_provider.py",
+      "resource_id": "res-418971dadeeac2f6d46b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4265,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "87fd36d3e604fa9145006d573154ab602ac686d4",
+      "path": "src/solidlsp/initialize_params.py",
+      "resource_id": "res-011f89abfcba517dc495",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 167293,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2d5e3fda433d2387487c03556a069a595ddf58dc",
+      "path": "src/solidlsp/ls.py",
+      "resource_id": "res-7db72b09b78805bc7c55",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 59573,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Configuration objects for language servers"
+      },
+      "mode": "100644",
+      "oid": "5db18bc7a5878c4e2c05cb465bda6727ceddbcf2",
+      "path": "src/solidlsp/ls_config.py",
+      "resource_id": "res-c7390765c5446184b64f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3153,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "This module contains the exceptions raised by the framework."
+      },
+      "mode": "100644",
+      "oid": "23e483b42505603412c1897268215685176d4fb4",
+      "path": "src/solidlsp/ls_exceptions.py",
+      "resource_id": "res-d4e4a9b19147ba930e5d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 35933,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d957a095a7c13b7cd0e91e00984da464c64dc3ef",
+      "path": "src/solidlsp/ls_process.py",
+      "resource_id": "res-559ca67d45d94ba22f52",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 20359,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b12226db5d70db73cd1f818690c55724ec468e7e",
+      "path": "src/solidlsp/ls_request.py",
+      "resource_id": "res-de23e19da108412e245f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15082,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Defines wrapper objects around the types returned by LSP to ensure decoupling between LSP versions and SolidLSP"
+      },
+      "mode": "100644",
+      "oid": "0960ea49afcf6bef58c8dff311cd3641c09d332f",
+      "path": "src/solidlsp/ls_types.py",
+      "resource_id": "res-045882d9aa7d703e160c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 37425,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "This file contains various utility functions like I/O operations, handling paths, etc."
+      },
+      "mode": "100644",
+      "oid": "a74b01f834fdccba3e78be88649e6b979cce7c50",
+      "path": "src/solidlsp/ls_utils.py",
+      "resource_id": "res-588e8e2392fd379b13dc",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3842,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Defines settings for Solid-LSP"
+      },
+      "mode": "100644",
+      "oid": "ab8eb5d503db1a607a0257fad19a37cbc3ca0581",
+      "path": "src/solidlsp/settings.py",
+      "resource_id": "res-6b3527f736d5f3b422b5",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "fb49796a6878be33f9539aef7338a2c5283394ab",
+    "tree": "89d2fb539192bbc30533f4431fd9260b04a94038"
+  }
+}

@@ -1,0 +1,209 @@
+collections: []
+resources:
+- basis: structure only
+  category: support-set
+  collection: null
+  file_kinds:
+    rights: 1
+  files: 1
+  fingerprint: ebe0bdaef39e8ca4ee07cb6ec534eaf494626e1f346136ed6486ff39269680f9
+  id: res-c14cecec97312ad116ef
+  issues:
+  - needs description
+  kind: support-set
+  path: ./
+  status: review
+  summary: ''
+  title: Repository support
+- basis: structure only
+  category: support-set
+  collection: null
+  file_kinds:
+    document: 2
+  files: 2
+  fingerprint: 06222e0e70a0b82b3cbb42e5d419f233f37fbfd177afc114d289adffb64c3432
+  id: res-8cc8efcd03db8ed66867
+  issues:
+  - needs description
+  kind: support-set
+  path: LICENSES/
+  status: review
+  summary: ''
+  title: LICENSES
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 57cb86ecd2a38d90f831ea7d3a89c71f658ece464e1a3052871720c31dab1514
+  id: res-8d331dfe85aeca585697
+  issues:
+  - needs description
+  kind: code
+  path: src/solidlsp/__init__.py
+  status: review
+  summary: ''
+  title: __init__.py
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 86dade5a2df162fd11dc1355a32a70641215a431dd93d74d15c7a825632ed53e
+  id: res-418971dadeeac2f6d46b
+  issues:
+  - needs description
+  kind: code
+  path: src/solidlsp/dependency_provider.py
+  status: review
+  summary: ''
+  title: dependency_provider.py
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: e52498f54793bc3e7671f1a540cd61685b75b043da700c4ace10a19551e3cf69
+  id: res-011f89abfcba517dc495
+  issues:
+  - needs description
+  kind: code
+  path: src/solidlsp/initialize_params.py
+  status: review
+  summary: ''
+  title: initialize_params.py
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 7d3a808c43161787df6f071a78c050fc0e775937d5790862fd31cb3b90ce12a8
+  id: res-7db72b09b78805bc7c55
+  issues:
+  - needs description
+  kind: code
+  path: src/solidlsp/ls.py
+  status: review
+  summary: ''
+  title: ls.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 09c415cfb23ea0f44889538fd3e72f4fbb96f0aac37f576ca141929c1777cb6b
+  id: res-c7390765c5446184b64f
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Configuration objects for language servers
+  path: src/solidlsp/ls_config.py
+  status: extracted
+  summary: Configuration objects for language servers
+  title: ls_config.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 8f7e4e1bbc8ed40cff3d6f8fd28ca50b41fe48e09b27fe9c2ab37219b822aa4a
+  id: res-d4e4a9b19147ba930e5d
+  issues: []
+  kind: code
+  metadata:
+    excerpt: This module contains the exceptions raised by the framework.
+  path: src/solidlsp/ls_exceptions.py
+  status: extracted
+  summary: This module contains the exceptions raised by the framework.
+  title: ls_exceptions.py
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 722764bcc2ab4ee66c3131e26157811d60dc4671541e1a3f9d67b7621eba0615
+  id: res-559ca67d45d94ba22f52
+  issues:
+  - needs description
+  kind: code
+  path: src/solidlsp/ls_process.py
+  status: review
+  summary: ''
+  title: ls_process.py
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 62de1066c246674fee3b96e862206f7cb15fca4506cff13560668ac39c77268f
+  id: res-de23e19da108412e245f
+  issues:
+  - needs description
+  kind: code
+  path: src/solidlsp/ls_request.py
+  status: review
+  summary: ''
+  title: ls_request.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 52d55509f175881c84a98154627f509c1f17e3ee7a6e385725a3619cd85352fd
+  id: res-045882d9aa7d703e160c
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Defines wrapper objects around the types returned by LSP to ensure decoupling between LSP
+      versions and SolidLSP
+  path: src/solidlsp/ls_types.py
+  status: extracted
+  summary: Defines wrapper objects around the types returned by LSP to ensure decoupling between LSP versions
+    and SolidLSP
+  title: ls_types.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: c0923d9e6b2e919bc72666bcdc616fb292e6f9f9cc44e0dd40f3723599c5fb61
+  id: res-588e8e2392fd379b13dc
+  issues: []
+  kind: code
+  metadata:
+    excerpt: This file contains various utility functions like I/O operations, handling paths, etc.
+  path: src/solidlsp/ls_utils.py
+  status: extracted
+  summary: This file contains various utility functions like I/O operations, handling paths, etc.
+  title: ls_utils.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 207f275078cd49e5e2bacc284e21923270b10cd57cefb5f3b619374ad2da45b0
+  id: res-6b3527f736d5f3b422b5
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Defines settings for Solid-LSP
+  path: src/solidlsp/settings.py
+  status: extracted
+  summary: Defines settings for Solid-LSP
+  title: settings.py
+snapshots: {}
+source:
+  commit: fb49796a6878be33f9539aef7338a2c5283394ab
+  tree: 89d2fb539192bbc30533f4431fd9260b04a94038
+version: 1

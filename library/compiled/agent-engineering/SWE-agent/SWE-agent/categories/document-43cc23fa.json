@@ -1,0 +1,162 @@
+[
+  {
+    "collection": null,
+    "id": "res-bcc8bf4beca3fddb4f9e",
+    "path": "docs/config/config.md",
+    "status": "extracted",
+    "summary": "This page contains details describing how to write your own configurations to control how agents can interact with the `SWEEnv` environment.",
+    "title": "Configuration"
+  },
+  {
+    "collection": null,
+    "id": "res-39c17d5569ca052cceca",
+    "path": "docs/config/demonstrations.md",
+    "status": "extracted",
+    "summary": "An important way to show LMs how to use commands and interact with the environment is through providing a demonstration - which is basically a completed [trajectory](../usage/trajectories.md) that the LM can learn from.",
+    "title": "Changing the demonstrations"
+  },
+  {
+    "collection": null,
+    "id": "res-e69092ad44d0379e6b7d",
+    "path": "docs/config/env.md",
+    "status": "extracted",
+    "summary": "This page details all environment variables that are currently in use by SWE-agent.",
+    "title": "Environment variables"
+  },
+  {
+    "collection": null,
+    "id": "res-18f540b2cafa9690bc40",
+    "path": "docs/config/environments.md",
+    "status": "extracted",
+    "summary": "SWE-agent runs on docker images (`python:3.11` by default). If you are running on SWE-Bench, every instance has a docker image that we pull from dockerhub.",
+    "title": "Environments"
+  },
+  {
+    "collection": null,
+    "id": "res-45d63f825803095445fc",
+    "path": "docs/config/models.md",
+    "status": "extracted",
+    "summary": "See [the model section](../installation/keys.md) in the installation guide. Remember to unset spending limits and configure the action parser if you cannot support function calling.",
+    "title": "Models"
+  },
+  {
+    "collection": null,
+    "id": "res-e67e46b107127fc14c0a",
+    "path": "docs/config/templates.md",
+    "status": "extracted",
+    "summary": "The following diagram illustrates where each template is shown within a single episode of solving one task instance.",
+    "title": "templates.md"
+  },
+  {
+    "collection": null,
+    "id": "res-af4cc2dc8a72335a0900",
+    "path": "docs/config/tools.md",
+    "status": "extracted",
+    "summary": "Tools are one one of the ways to configure and extend the agent.",
+    "title": "Configuring tools"
+  },
+  {
+    "collection": null,
+    "id": "res-ad0a5e5791d324b34f3f",
+    "path": "docs/usage/adding_custom_tools.md",
+    "status": "extracted",
+    "summary": "Every SWE-agent tool is organized as a \"bundle\" - a directory containing:",
+    "title": "Adding Custom Tools"
+  },
+  {
+    "collection": null,
+    "id": "res-10d63eb98e257b0fec02",
+    "path": "docs/usage/batch_mode.md",
+    "status": "extracted",
+    "summary": "So you've decided to run SWE-agent on a lot of issues in parallel. Great, the `run-batch` command is exactly here for that. Let's run on three [SWE-bench](https://www.swebench.com/) issues which will be downloaded automatically.",
+    "title": "Batch mode"
+  },
+  {
+    "collection": null,
+    "id": "res-6d53f871acf223cd3bd9",
+    "path": "docs/usage/cl_tutorial.md",
+    "status": "extracted",
+    "summary": "Before we start with a more structured explanation of the command line options, here are a few examples that you might find immediately useful:",
+    "title": "Command line basics"
+  },
+  {
+    "collection": null,
+    "id": "res-663fe42f952ce882f90c",
+    "path": "docs/usage/cli.md",
+    "status": "extracted",
+    "summary": "All functionality of SWE-agent is available via the command line interface via the `sweagent` command.",
+    "title": "SWE-agent command line interface"
+  },
+  {
+    "collection": null,
+    "id": "res-356249844eb7af4e4802",
+    "path": "docs/usage/coding_challenges.md",
+    "status": "extracted",
+    "summary": "Let's start with a new problem statement. For this, put the problem you want to solve in a markdown file `problem.md`, for example:",
+    "title": "Using SWE-agent for coding challenges"
+  },
+  {
+    "collection": null,
+    "id": "res-c48e33f652ca87740dfd",
+    "path": "docs/usage/competitive_runs.md",
+    "status": "extracted",
+    "summary": "Examples of configurations for SWE-bench submissions:",
+    "title": "Competitive runs"
+  },
+  {
+    "collection": null,
+    "id": "res-b841e7c3453dd8e1986f",
+    "path": "docs/usage/hello_world.md",
+    "status": "extracted",
+    "summary": "After installing SWE-agent, you have the `sweagent` command available. Run `sweagent --help` to see the list of subcommands. The most important ones are",
+    "title": "Hello world"
+  },
+  {
+    "collection": null,
+    "id": "res-15c410571e14efe10767",
+    "path": "docs/usage/index.md",
+    "status": "extracted",
+    "summary": "This part of the documentation covers more details about configuring and developing SWE-agent. Just want to run it? See [getting started](../index.md) instead!",
+    "title": "User guides"
+  },
+  {
+    "collection": null,
+    "id": "res-65e0a4057481c8eec1db",
+    "path": "docs/usage/inspector.md",
+    "status": "extracted",
+    "summary": "You should see a folder called `trajectories` in your working directory. Let's go to one of the *experiment directories*:",
+    "title": "Inspecting trajectories"
+  },
+  {
+    "collection": null,
+    "id": "res-4eff511637cd9fe89f40",
+    "path": "docs/usage/leetcode_example.md",
+    "status": "extracted",
+    "summary": "Given an unsorted integer array nums. Return the smallest positive integer that is not present in nums.",
+    "title": "leetcode_example.md"
+  },
+  {
+    "collection": null,
+    "id": "res-e863837e816ea934abaa",
+    "path": "docs/usage/multimodal.md",
+    "status": "extracted",
+    "summary": "SWE-agent supports multimodal AI models that can process both text and images. This enables the agent to work with visual context from GitHub issues, such as screenshots, diagrams, and UI mockups.",
+    "title": "Multimodal Support"
+  },
+  {
+    "collection": null,
+    "id": "res-41d4d570606dc21e67c6",
+    "path": "docs/usage/trajectories.md",
+    "status": "extracted",
+    "summary": "The [`trajectories/`](https://github.com/SWE-agent/SWE-agent/tree/main/trajectories) folder is the default location that experiment results (for example invocations of [`sweagent run`](cl_tutorial.md)) will be written to.",
+    "title": "Output files"
+  },
+  {
+    "collection": null,
+    "id": "res-b5d6d57d0404fc31b6d4",
+    "path": "docs/usage/whats_next.md",
+    "status": "extracted",
+    "summary": "Congratulations, this is currently the last tutorial!",
+    "title": "What's next?"
+  }
+]

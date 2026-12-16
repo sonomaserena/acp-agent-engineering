@@ -1,0 +1,10 @@
+[
+  {
+    "collection": null,
+    "id": "res-cd31c4b6093cd28ba306",
+    "path": "packages/sandbox/README.md",
+    "status": "extracted",
+    "summary": "Run untrusted or generated code in a Linux sandbox that belongs to one user, task, or session. Your Worker decides who gets a sandbox, which hosts it can reach, and which credentials stay out of it.",
+    "title": "Cloudflare Sandbox SDK"
+  }
+]

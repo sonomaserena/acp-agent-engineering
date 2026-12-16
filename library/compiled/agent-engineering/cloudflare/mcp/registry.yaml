@@ -1,0 +1,489 @@
+collections: []
+resources:
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: 61333ef0d68ac3a5f73f2cb25293124df22176bcaf4c34111e3994898eb95673
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'MCP URL: `https://mcp.cloudflare.com/mcp`'
+    references:
+    - https://github.com/cloudflare/api-schemas
+    - https://github.com/cloudflare/forge
+    - https://github.com/cloudflare/mcp-server-cloudflare
+    - https://github.com/cloudflare/skills
+    title: Cloudflare MCP Server
+  path: README.md
+  status: extracted
+  summary: 'MCP URL: `https://mcp.cloudflare.com/mcp`'
+  title: Cloudflare MCP Server
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 01d8a66fb05074bdb499506eb281bfa85fd7edb4d5bfcc911ce464b9cf4fcbf4
+  id: res-4527c02c831a72a99931
+  issues: []
+  kind: document
+  metadata:
+    excerpt: An MCP App is a tool whose result an [MCP Apps](https://github.com/modelcontextprotocol/ext-apps)
+      host (ChatGPT, Claude) renders with a static HTML resource. Clients without Apps read the same result
+      as JSON text and `structuredContent`, so an App never hides information from the model.
+    title: MCP Apps
+  path: docs/mcp-apps.md
+  status: extracted
+  summary: An MCP App is a tool whose result an [MCP Apps](https://github.com/modelcontextprotocol/ext-apps)
+    host (ChatGPT, Claude) renders with a static HTML resource. Clients without Apps read the same result
+    as JSON text and `structuredContent`, so an App never hides information from the model.
+  title: MCP Apps
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 82a10c498faed75f24dae46687d3a652083e4b8334a293f8bd08c35cc5a8327c
+  id: res-9a63f14371b172088b52
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "The authenticated `/mcp` endpoint implements webhook delivery from the [MCP Events extension](https://github.com/modelcontextprotocol/ext-events/blob/main/specification/beta/events/events.mdx)
+      (`io.modelcontextprotocol/events`): `events/list`, `events/subscribe` and `events/unsubscribe`.
+      It declares the extension\u2026"
+    title: MCP Events for real-time issues
+  path: docs/mcp-events.md
+  status: extracted
+  summary: "The authenticated `/mcp` endpoint implements webhook delivery from the [MCP Events extension](https://github.com/modelcontextprotocol/ext-events/blob/main/specification/beta/events/events.mdx)
+    (`io.modelcontextprotocol/events`): `events/list`, `events/subscribe` and `events/unsubscribe`. It
+    declares the extension\u2026"
+  title: MCP Events for real-time issues
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: c58c59c4a2b066f14b39c19c101ef87a18047a690e5cec02783c7cc9976ec253
+  id: res-e7407a1ccaaf62341b16
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Given an exact Worker name (and optionally its account), the collector makes a bounded scan
+      (at most 48 fixed GET reads, each retried up to 3 times on a short 429, and 45 seconds for the whole
+      call, finding the account included) of the Worker's configured one-hop relationships: incoming and
+      outgoing service\u2026"
+    title: Worker diagram App
+  path: docs/worker-diagram.md
+  status: extracted
+  summary: "Given an exact Worker name (and optionally its account), the collector makes a bounded scan
+    (at most 48 fixed GET reads, each retried up to 3 times on a short 429, and 45 seconds for the whole
+    call, finding the account included) of the Worker's configured one-hop relationships: incoming and
+    outgoing service\u2026"
+  title: Worker diagram App
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: ba93a79c8d0b503e9ab7a07fc5b7b191f5f4a6e03101a6c659be3726805ffd01
+  id: res-ba5dea79fe8446f1a946
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Builds MCP servers for Cloudflare Workers from tools, resources and prompts: your own, or
+      ones a source provides.'
+    title: '@cloudflare/mcp'
+  path: packages/mcp/README.md
+  status: extracted
+  summary: 'Builds MCP servers for Cloudflare Workers from tools, resources and prompts: your own, or
+    ones a source provides.'
+  title: '@cloudflare/mcp'
+- basis: source metadata
+  category: package
+  collection: null
+  file_kinds:
+    package: 1
+  files: 1
+  fingerprint: 53b7f61d4ba33a435d7071d5ba33be190c03267e8a250ae42a3fc2a316437ba1
+  id: res-adc96623016293ce329a
+  issues: []
+  kind: package
+  metadata:
+    description: A library to build MCP servers on Cloudflare workers.
+    name: '@cloudflare/mcp'
+    version: 0.0.0
+  path: packages/mcp/package.json
+  status: extracted
+  summary: A library to build MCP servers on Cloudflare workers.
+  title: '@cloudflare/mcp'
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 4f253b5a8ab507d8fd9ff184ca4d221e4ad6ea5a9a6ce6783aba3127b36696db
+  id: res-ea3da29dbd6c55b5496e
+  issues:
+  - needs description
+  kind: code
+  path: packages/mcp/src/context.ts
+  status: review
+  summary: ''
+  title: context.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 99761b2a6b8dd1a0325fb47a0536a48fefbe5d9858ec419efba78437d7415d5d
+  id: res-5deaef31cdabad1ece97
+  issues:
+  - needs description
+  kind: code
+  path: packages/mcp/src/index.ts
+  status: review
+  summary: ''
+  title: index.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 20d818d4c7b006c1b6675234e89e0dfd906dead351aa68f776b527dfe55cc8d9
+  id: res-f9c92e8669ca77a725ee
+  issues:
+  - needs description
+  kind: code
+  path: packages/mcp/src/prompt.ts
+  status: review
+  summary: ''
+  title: prompt.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: d4fc8fbf168e8d6ae8693c1720bbb67f7ccf7d9d37540067ccdddfe8b15a432d
+  id: res-1f6021ccca0fdc664ce0
+  issues:
+  - needs description
+  kind: code
+  path: packages/mcp/src/resource.ts
+  status: review
+  summary: ''
+  title: resource.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: d5f02acd8cba00a2af4b3ceb746d779309c1896ecddf9317698fde443bd44055
+  id: res-87b2d8449d145a124d73
+  issues:
+  - needs description
+  kind: code
+  path: packages/mcp/src/schema.ts
+  status: review
+  summary: ''
+  title: schema.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 34ca0360ab791a885f3aaec4c6f6be19d027bc1cdb9759170c064adca4e7e4b4
+  id: res-6712a8dfb545cac462bf
+  issues:
+  - needs description
+  kind: code
+  path: packages/mcp/src/server.ts
+  status: review
+  summary: ''
+  title: server.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 8fb01eb83d68c5282b635b2efb54a3df09636125d6c50c5d9d824209336a513d
+  id: res-7b7da9670d3dc51ce373
+  issues:
+  - needs description
+  kind: code
+  path: packages/mcp/src/source.ts
+  status: review
+  summary: ''
+  title: source.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: e0718e10407ef54d8dcf8a5481ba2ed929a9e95740c1f27c84ea0985c37ae6ed
+  id: res-6715dc6c28a3bee0192d
+  issues:
+  - needs description
+  kind: code
+  path: packages/mcp/src/tool.ts
+  status: review
+  summary: ''
+  title: tool.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 38e12a9834a690cae19368f99baf559db11f579b4c3bbdaa9348a6f8a9328450
+  id: res-ffa8c3c4205ca5772666
+  issues:
+  - needs description
+  kind: code
+  path: src/tools/api-call-result.ts
+  status: review
+  summary: ''
+  title: api-call-result.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: d92f42578481aba0211488be3b99b54fdc16feb79de18743ba2bc753bacbe0db
+  id: res-192f5b0e7bf8b31abf88
+  issues:
+  - needs description
+  kind: code
+  path: src/tools/docs-search.ts
+  status: review
+  summary: ''
+  title: docs-search.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: da68c06c4676d88ae160e31b6f2cfd41aabf1d6b8b976541f0dfa23dc4d8097d
+  id: res-05d3ebdfce6c78b8b929
+  issues:
+  - needs description
+  kind: code
+  path: src/tools/execute.ts
+  status: review
+  summary: ''
+  title: execute.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 3f209acb4713d73d6532b012c1b0e00f32685492c4fc76cfe90e8e15859f9cf7
+  id: res-8bd750f2543b0f47a2f1
+  issues:
+  - needs description
+  kind: code
+  path: src/tools/forge-tools.ts
+  status: review
+  summary: ''
+  title: forge-tools.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 1de0bc0cf943c41637d4c24700bc7968eaeac13056f5167f59a641add4c497e0
+  id: res-e2e9f2d9f7315b22a8d0
+  issues:
+  - needs description
+  kind: code
+  path: src/tools/network-retry.ts
+  status: review
+  summary: ''
+  title: network-retry.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 0aaf81a575888a7c17cce103662bb588e5c413d425aaad12dc130ad9196eeefc
+  id: res-f5f26c1827322a8db759
+  issues:
+  - needs description
+  kind: code
+  path: src/tools/response-body.ts
+  status: review
+  summary: ''
+  title: response-body.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: dd2711fd24aaba1c80590e8cbb7eb17ad036b37610afef269cc7e367445a5505
+  id: res-aa3360856c18601915d6
+  issues:
+  - needs description
+  kind: code
+  path: src/tools/search.ts
+  status: review
+  summary: ''
+  title: search.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: ffc44a032a0e4d1171e0d3229fc21594da605d56481f225fe802b7828e28b3be
+  id: res-909c0c18701c9b6988a0
+  issues:
+  - needs description
+  kind: code
+  path: src/tools/submit-feedback.ts
+  status: review
+  summary: ''
+  title: submit-feedback.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: c25261dacee63006de504eeb5d7e03b74249fe599326ea9b127314a644f6652e
+  id: res-b5196980e805041efe76
+  issues:
+  - needs description
+  kind: code
+  path: src/tools/tool-error.ts
+  status: review
+  summary: ''
+  title: tool-error.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 3186b3da009740217b749bb45ff8c62798e1e14f8a05c39722cedc76dc4e6b00
+  id: res-56f826950cd4fe7f171f
+  issues:
+  - needs description
+  kind: code
+  path: src/tools/tool-list-response.ts
+  status: review
+  summary: ''
+  title: tool-list-response.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 4fc3e6f892fb3eabbb16f90fa0b15e669beaa545ef4fb2cf869494fb2891c89d
+  id: res-0cb363d42810a141d29a
+  issues:
+  - needs description
+  kind: code
+  path: src/tools/whoami.ts
+  status: review
+  summary: ''
+  title: whoami.ts
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 8cbf9bc9a4e68896eb47912afdf6e08c3bd3e8c5a3afb43dd8807c4aec0773e0
+  id: ref-d7748c24f5c1a806894d
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/cloudflare/api-schemas
+  provenance:
+    repository: https://github.com/cloudflare/api-schemas
+    source: README.md
+    status: linked
+    upstream: https://github.com/cloudflare/api-schemas
+  status: review
+  summary: ''
+  title: https://github.com/cloudflare/api-schemas
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 1e48424b9e48ac11064107be73d819c02ca2992aee672f2fd96340fa04b34746
+  id: ref-a70a60d47808f7f03037
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/cloudflare/forge
+  provenance:
+    repository: https://github.com/cloudflare/forge
+    source: README.md
+    status: linked
+    upstream: https://github.com/cloudflare/forge
+  status: review
+  summary: ''
+  title: https://github.com/cloudflare/forge
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 5d213392a5fb4c15d47ae2bd10d91851f56fdd6cf08b42fc6c2936936b5a8155
+  id: ref-57ccfa678b7f085f94d9
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/cloudflare/mcp-server-cloudflare
+  provenance:
+    repository: https://github.com/cloudflare/mcp-server-cloudflare
+    source: README.md
+    status: linked
+    upstream: https://github.com/cloudflare/mcp-server-cloudflare
+  status: review
+  summary: ''
+  title: https://github.com/cloudflare/mcp-server-cloudflare
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 16411faf6e27bae441dceb134faade1536c0ba8ba8b284a1e112029f63053e92
+  id: ref-914476e6ab8fd08cf301
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/cloudflare/skills
+  provenance:
+    repository: https://github.com/cloudflare/skills
+    source: README.md
+    status: linked
+    upstream: https://github.com/cloudflare/skills
+  status: review
+  summary: ''
+  title: https://github.com/cloudflare/skills
+snapshots: {}
+source:
+  commit: d27457aecc5f0e93f5fda9e6c6eeb023a1032731
+  tree: 895ff7cedbf00464e09eca9067314d33c9b87b6f
+version: 1

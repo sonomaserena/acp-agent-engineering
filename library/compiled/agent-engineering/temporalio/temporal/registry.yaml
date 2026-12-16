@@ -1,0 +1,470 @@
+collections: []
+resources:
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: a3041b8163ac81a3147dceb41baf0488d98c1cf982205d7032c6f7b96f0a35a8
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Temporal is a durable execution platform that enables developers to build scalable applications
+      without sacrificing productivity or reliability. The Temporal server executes units of application
+      logic called Workflows in a resilient manner that automatically handles intermittent failures, and
+      retries failed operations.
+    references:
+    - https://github.com/temporalio/proposals
+    - https://github.com/temporalio/samples-go
+    - https://github.com/temporalio/samples-java
+    title: "Temporal\u2014durable execution platform"
+  path: README.md
+  status: extracted
+  summary: Temporal is a durable execution platform that enables developers to build scalable applications
+    without sacrificing productivity or reliability. The Temporal server executes units of application
+    logic called Workflows in a resilient manner that automatically handles intermittent failures, and
+    retries failed operations.
+  title: "Temporal\u2014durable execution platform"
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 36
+  files: 36
+  fingerprint: 02b0259d22a5e500fec7ea2a629a18587081793c600ad65a3347d821c92adf64
+  id: res-4b0ed4fd36b0064d333d
+  issues:
+  - needs description
+  kind: support-set
+  path: common/
+  status: review
+  summary: ''
+  title: common
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: cbc495354dcdbe98ee877167851c152c7e54df84707b0803465ea0c19d84456f
+  id: res-0b5ca119d2be595aa307
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This folder contains docs for those working closely with the Temporal server. If you are
+      more interested in just authoring workflows, see our [Getting Started Guide](../README.md#getting-started).
+    title: Temporal Server Documentation
+  path: docs/README.md
+  status: extracted
+  summary: This folder contains docs for those working closely with the Temporal server. If you are more
+    interested in just authoring workflows, see our [Getting Started Guide](../README.md#getting-started).
+  title: Temporal Server Documentation
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 8a16b8e7972683c7653857455c58ede05bb579baf5b990e47904da59f6d7f801
+  id: res-92691389bf6252f22260
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: These pages contain an introduction to Temporal's system architecture and internal implementation.
+  path: docs/architecture/README.md
+  status: extracted
+  summary: These pages contain an introduction to Temporal's system architecture and internal implementation.
+  title: README.md
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 8282432280e6b4e3cd116f1c15d93dd22b5d51fc976d2d8b9191de6eb53a7521
+  id: res-f1f628bd794c432b4aa5
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This document is a step-by-step introduction to the core architecture and domain entities
+      of the CHASM framework.
+    title: 'CHASM: Coordinated Heterogeneous Application State Machines'
+  path: docs/architecture/chasm.md
+  status: extracted
+  summary: This document is a step-by-step introduction to the core architecture and domain entities of
+    the CHASM framework.
+  title: 'CHASM: Coordinated Heterogeneous Application State Machines'
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: c916acfd70414923e751308a88c08cad1d95d1ea60d2dfbd128b9246bd909e8d
+  id: res-1f873e8e0fd87a06fbfd
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Most work in Temporal's history service drives workflows forward internally. But some tasks
+      make *outbound* calls to systems outside the server. The main example is [Nexus](./nexus.md): invoking
+      a Nexus operation makes the server issue an HTTP request to a Nexus endpoint (which may be another
+      Temporal namespace or\u2026"
+    title: Outbound Queue Circuit Breaker
+  path: docs/architecture/circuit-breaker.md
+  status: extracted
+  summary: "Most work in Temporal's history service drives workflows forward internally. But some tasks
+    make *outbound* calls to systems outside the server. The main example is [Nexus](./nexus.md): invoking
+    a Nexus operation makes the server issue an HTTP request to a Nexus endpoint (which may be another
+    Temporal namespace or\u2026"
+  title: Outbound Queue Circuit Breaker
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 318450ef84b38d7c95205b70d095cb4903959c8ac804891b00bd9aec603bd06c
+  id: res-f596eb5d6a74b3798ee1
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Unblocking the caller immediately after processing the worker's Update result in `RespondWorkflowTaskCompleted`
+      would introduce a poor design by tightly coupling these two separate concerns.
+    title: '`effect` package'
+  path: docs/architecture/effect-package.md
+  status: extracted
+  summary: Unblocking the caller immediately after processing the worker's Update result in `RespondWorkflowTaskCompleted`
+    would introduce a poor design by tightly coupling these two separate concerns.
+  title: '`effect` package'
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 6ecd10169ddf60b3ac6bfe759cc4b16b401ada76a4dce2c9a4e5dfd7dd7bce4e
+  id: res-9df9af443d6ac8b4ff9e
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This page is an introduction to the History Service architecture and internal implementation.
+      See [Temporal overview](./README.md) for a system architecture overview placing this in context.
+    title: History Service
+  path: docs/architecture/history-service.md
+  status: extracted
+  summary: This page is an introduction to the History Service architecture and internal implementation.
+    See [Temporal overview](./README.md) for a system architecture overview placing this in context.
+  title: History Service
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d92c06bb2ff227bafd378ce575e4eb553e0f36adedddbd95dd0f6aaf33fe2fa2
+  id: res-298bdbcff3b75022f54e
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "This queue is similar to the normal persisted timer queue, but it exists only in memory,
+      i.e. it never gets persisted. It is created by a generic `MemoryScheduledQueueFactory`, but currently
+      serves only [speculative Workflow Task](./speculative-workflow-task.md) timeouts. Therefore, the
+      only queue this factory\u2026"
+    title: In-memory Timer Queue
+  path: docs/architecture/in-memory-queue.md
+  status: extracted
+  summary: "This queue is similar to the normal persisted timer queue, but it exists only in memory, i.e.
+    it never gets persisted. It is created by a generic `MemoryScheduledQueueFactory`, but currently serves
+    only [speculative Workflow Task](./speculative-workflow-task.md) timeouts. Therefore, the only queue
+    this factory\u2026"
+  title: In-memory Timer Queue
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 55ac24472fc90002ea6d2192bf80067e08637873dfd342f539cd55a91e631d2d
+  id: res-4bb11bfaa860e9ecb24b
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "When throughput of tasks is low or polling by workers is rare, a polling worker can be \"forwarded\"
+      from an empty partition to its parent partition. This is also true for a task on a partition which
+      is not being polled, the task can be \"forwarded\" to a parent partition, hoping to find a poller.
+      For small numbers of\u2026"
+    title: Matching Service
+  path: docs/architecture/matching-service.md
+  status: extracted
+  summary: "When throughput of tasks is low or polling by workers is rare, a polling worker can be \"forwarded\"
+    from an empty partition to its parent partition. This is also true for a task on a partition which
+    is not being polled, the task can be \"forwarded\" to a parent partition, hoping to find a poller.
+    For small numbers of\u2026"
+  title: Matching Service
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: fe5c15ee13cdb95c2e1c6c7be72739e0b629576892ebb31fbdf090b111df7022
+  id: res-8487590608e3c6436293
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Unfortunately, this protocol didn't work for Workflow Update. The server cannot use events
+      to ship Update request to the worker because in case the Update is rejected, it must completely
+      disappear. But because the history is immutable, the server cannot delete any events from it. The
+      initial implementation was\u2026"
+    title: Message Protocol
+  path: docs/architecture/message-protocol.md
+  status: extracted
+  summary: "Unfortunately, this protocol didn't work for Workflow Update. The server cannot use events
+    to ship Update request to the worker because in case the Update is rejected, it must completely disappear.
+    But because the history is immutable, the server cannot delete any events from it. The initial implementation
+    was\u2026"
+  title: Message Protocol
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: e61ecf6794c4018ad4d30a690d6c2b5fa015d95860683f5ff2c067689a201fe1
+  id: res-1456c0e5ba0f79c144dd
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Nexus RPC is an open-source service framework for arbitrary-length operations whose lifetime
+      may extend beyond a traditional RPC. It is an underpinning connecting durable executions within
+      and across namespaces, clusters and regions \u2013 with an API contract designed with multi-team
+      collaboration in mind. A service\u2026"
+    title: Background
+  path: docs/architecture/nexus.md
+  status: extracted
+  summary: "Nexus RPC is an open-source service framework for arbitrary-length operations whose lifetime
+    may extend beyond a traditional RPC. It is an underpinning connecting durable executions within and
+    across namespaces, clusters and regions \u2013 with an API contract designed with multi-team collaboration
+    in mind. A service\u2026"
+  title: Background
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 3f247e16d4e2dc075788c420debb9ea6ae091300d993b9920778d471755198b4
+  id: res-30366cc2df88df6e9745
+  issues: []
+  kind: document
+  metadata:
+    excerpt: The `go.temporal.io/server/common/backoff` package contains the retry primitives used across
+      Temporal.
+    title: Retry
+  path: docs/architecture/retry.md
+  status: extracted
+  summary: The `go.temporal.io/server/common/backoff` package contains the retry primitives used across
+    Temporal.
+  title: Retry
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 1ef7a4de708a1169682cdc8d47684e3163fba9f7e4b0d8052c1228cfe75192e7
+  id: res-accb488e2d32aaeb490d
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "This page documents the internal architecture behind Temporal's [Schedules feature](https://docs.temporal.io/schedule).
+      The target audience are server developers who are maintaining or operating the Scheduler implementation.
+      Readers should already have an understanding of the feature's functional capabilities and\u2026"
+  path: docs/architecture/schedules.md
+  status: extracted
+  summary: "This page documents the internal architecture behind Temporal's [Schedules feature](https://docs.temporal.io/schedule).
+    The target audience are server developers who are maintaining or operating the Scheduler implementation.
+    Readers should already have an understanding of the feature's functional capabilities and\u2026"
+  title: schedules.md
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 02ddb50b245ce178bdd0eaeaf9b092f9eaf0b20cf8a83de1bdeb3aa7fd8c2f30
+  id: res-20bd2b24629f9e6a2074
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Every Workflow Task ships history events to the worker. It must always contain the two events
+      `WorkflowTaskScheduled` and `WorkflowTaskStarted` (must be last!). There might be some events in-between
+      them if they came in after the Workflow Task was scheduled but not yet started (e.g. when the Workflow
+      worker was\u2026"
+    title: Speculative Workflow Task
+  path: docs/architecture/speculative-workflow-task.md
+  status: extracted
+  summary: "Every Workflow Task ships history events to the worker. It must always contain the two events
+    `WorkflowTaskScheduled` and `WorkflowTaskStarted` (must be last!). There might be some events in-between
+    them if they came in after the Workflow Task was scheduled but not yet started (e.g. when the Workflow
+    worker was\u2026"
+  title: Speculative Workflow Task
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 6a2cec87c91540ae350168c156f8abefe15f70bc6f03898537da7fa86314f744
+  id: res-53cff01af57538b28852
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Worker commands are server-initiated commands sent to workers via Nexus. Each worker process
+      has a dedicated task queue that it polls via Nexus RPC. This dedicated queue serves one or more
+      workers running within the same process. This enables the server to push commands to workers without
+      relying on activity\u2026"
+    title: Worker Commands
+  path: docs/architecture/worker-commands.md
+  status: extracted
+  summary: "Worker commands are server-initiated commands sent to workers via Nexus. Each worker process
+    has a dedicated task queue that it polls via Nexus RPC. This dedicated queue serves one or more workers
+    running within the same process. This enables the server to push commands to workers without relying
+    on activity\u2026"
+  title: Worker Commands
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 40b36150abcee39ea676c7361316c15da711989f15ec8f726e9c84fe21bdb093
+  id: res-10b472ecbb89842a1f0e
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'Below we follow a typical sequence of events in the execution of the following very simple
+      workflow pseudocode:'
+    title: Workflow lifecycle
+  path: docs/architecture/workflow-lifecycle.md
+  status: extracted
+  summary: 'Below we follow a typical sequence of events in the execution of the following very simple
+    workflow pseudocode:'
+  title: Workflow lifecycle
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 947c6524275b63b49c6cd022b32b4420c18e1f30c735e61ca8f0ed5953ac8a50
+  id: res-9288c3e020565b4bacf5
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Both have limitations. A Signal cannot be rejected and always records at least one event
+      in the Workflow history. Also, there is no way for an API caller to know if a Signal was successfully
+      processed by the Workflow - it is a fire-and-forget mechanism. Conversely, a Query cannot modify
+      the Workflow state, i.e., it\u2026"
+    title: Workflow Update
+  path: docs/architecture/workflow-update.md
+  status: extracted
+  summary: "Both have limitations. A Signal cannot be rejected and always records at least one event in
+    the Workflow history. Also, there is no way for an API caller to know if a Signal was successfully
+    processed by the Workflow - it is a fire-and-forget mechanism. Conversely, a Query cannot modify the
+    Workflow state, i.e., it\u2026"
+  title: Workflow Update
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: b77277c183485c816ed900618362a7b7e13696a2fffbbce37f60da31c3a3815c
+  id: res-3d88b114b969aafe1015
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: See [docs/history-service.md](../../docs/architecture/history-service.md).
+  path: service/history/README.md
+  status: extracted
+  summary: See [docs/history-service.md](../../docs/architecture/history-service.md).
+  title: README.md
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: df28d3a29577f0eb5d29956581d1e5a6720a40c040bca1d5971c3c67600d08a6
+  id: res-f9e40d7cb1dec967c09c
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: See [docs/architecture/matching-service.md](../../docs/architecture/matching-service.md).
+  path: service/matching/README.md
+  status: extracted
+  summary: See [docs/architecture/matching-service.md](../../docs/architecture/matching-service.md).
+  title: README.md
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 1eca5848524e1cd7c94923d971392247972719119be9a547c1612c525bd3a711
+  id: ref-0ef690b14d5675ef9e45
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/temporalio/proposals
+  provenance:
+    repository: https://github.com/temporalio/proposals
+    source: README.md
+    status: linked
+    upstream: https://github.com/temporalio/proposals
+  status: review
+  summary: ''
+  title: https://github.com/temporalio/proposals
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: a831c66bbe4fef39a725f14bbfdb965b7597f515b61f02d3b7e0246ea6bbbabc
+  id: ref-10bbe9248364d151f1a5
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/temporalio/samples-go
+  provenance:
+    repository: https://github.com/temporalio/samples-go
+    source: README.md
+    status: linked
+    upstream: https://github.com/temporalio/samples-go
+  status: review
+  summary: ''
+  title: https://github.com/temporalio/samples-go
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 0f3a6e2bb6484b2bc49757c3ae7a63e0e80a72137e595c0e7984edf40ad965d8
+  id: ref-fea17e93d282dd334c98
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/temporalio/samples-java
+  provenance:
+    repository: https://github.com/temporalio/samples-java
+    source: README.md
+    status: linked
+    upstream: https://github.com/temporalio/samples-java
+  status: review
+  summary: ''
+  title: https://github.com/temporalio/samples-java
+snapshots: {}
+source:
+  commit: afaf848629885b532c4a0047bfc1ff03b8f473dc
+  tree: d4e85365ca123bb62f31a6e529fdd1ece5b8f4bc
+version: 1

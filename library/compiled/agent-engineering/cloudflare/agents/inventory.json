@@ -1,0 +1,971 @@
+{
+  "directories": {
+    "docs": "63aa0a0079cb269b7a1f52ec6d23ca6a2f11d3bf",
+    "docs/agents": "7726405865d16893493645bac6e8f2dcacc3f8fb",
+    "licenses": "689a60fd548f7975893f59c79a451fddc65c553b",
+    "packages": "b316b33ed309c4be811cfac6c081b60d0cb7f20b",
+    "packages/agents": "4ae06a42e34d9a6a9526adf861f3f25172325465",
+    "packages/agents/src": "d92353913493bd25fbdd27bed8b42c1e73268be0"
+  },
+  "entries": [
+    {
+      "bytes": 1103,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "61cc9d46253c84da017eb24752d0264b433d8d7a",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1436,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "2ca470d9c855c4bc1c88cc94b04e330b899a3e6b",
+      "path": "NOTICE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 13264,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Agents are persistent, stateful execution environments for agentic workloads, powered by Cloudflare [Durable Objects](https://developers.cloudflare.com/durable-objects/). Each agent has its own state, storage, and lifecycle \u2014 with built-in support for real-time communication, scheduling, AI model calls, MCP,\u2026",
+        "title": "Cloudflare Agents"
+      },
+      "mode": "100644",
+      "oid": "cbcf303bdaad5bcaf71e891a825a65529322f06b",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13867,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This project incorporates code from the following open-source projects.",
+        "title": "Third-Party Licenses"
+      },
+      "mode": "100644",
+      "oid": "011d52ff4a73967a21b39b3a24dc7665b4759954",
+      "path": "THIRD_PARTY_LICENSES.md",
+      "resource_id": "res-7c5dc06e19ff89ead6e5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10164,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide shows how to add agents to an existing Cloudflare Workers project. If you're starting fresh, see [Getting Started](./getting-started.md) instead.",
+        "title": "Adding Agents to an Existing Project"
+      },
+      "mode": "100644",
+      "oid": "2076ccbc0de86abb74fd45a83de6418a4d53f141",
+      "path": "docs/agents/adding-to-existing-project.md",
+      "resource_id": "res-0e48c5667afb0441dd0d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21200,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The core of the `agents` library is the exported `Agent` class. Following the pattern from [Durable Objects](https://developers.cloudflare.com/durable-objects/api/), the main API for developers is to extend the `Agent` so those classes inherit all the built-in features. While this effectively is a supercharged\u2026",
+        "title": "Demystifying the Agent class"
+      },
+      "mode": "100644",
+      "oid": "94769b97d8712b040a6e2fd770454adbb5451e5f",
+      "path": "docs/agents/agent-class.md",
+      "resource_id": "res-48e17d81e1ff9f54ec2d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 31186,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Agent tools let one chat agent dispatch another chat-capable sub-agent as part of its work \u2014 per-run, parent-supervised delegation is the flagship use case for facet-backed dynamic agents. The child is a real sub-agent with its own Durable Object storage, messages, tools, resumable stream, and drill-in URL. The\u2026",
+        "title": "Agent Tools"
+      },
+      "mode": "100644",
+      "oid": "6430c23b625e8f9d519b88b86dfa7ec11d7c68c3",
+      "path": "docs/agents/agent-tools.md",
+      "resource_id": "res-af0ac17f048f2f008c54",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 36723,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Browser tools give your agents the full Chrome DevTools Protocol (CDP). Instead of a fixed set of actions (click, screenshot, navigate), the model writes code that sends CDP commands to a live browser, so it can use every domain, command, and event in the protocol.",
+        "title": "Browse the Web"
+      },
+      "mode": "100644",
+      "oid": "1921bd1a37726195b5d0500980f9b3e27ce546ee",
+      "path": "docs/agents/browse-the-web.md",
+      "resource_id": "res-3d94f7d637d60c7673d7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 17402,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Callable methods let clients invoke agent methods over WebSocket using RPC (Remote Procedure Call). Mark methods with `@callable()` to expose them to external clients like browsers, mobile apps, or other services.",
+        "title": "Callable Methods"
+      },
+      "mode": "100644",
+      "oid": "a49852f04196f7fa962c467bd12464ec948683c3",
+      "path": "docs/agents/callable-methods.md",
+      "resource_id": "res-bfd516b15bc283108424",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 115338,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Build AI-powered chat interfaces with `AIChatAgent` and `useAgentChat`. Messages are automatically persisted to SQLite, streams resume on disconnect, and tool calls work across server and client.",
+        "title": "Chat Agents"
+      },
+      "mode": "100644",
+      "oid": "032f68dd7b3b33a5b14418c75cfb549985c5f5ac",
+      "path": "docs/agents/chat-agents.md",
+      "resource_id": "res-a9eb3af242252bb52a37",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6001,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Use `agents/chat-sdk` when you run the [Chat SDK](https://chat-sdk.dev/) inside an Agent and want the Chat SDK `StateAdapter` to use Agents sub-agents for durable state.",
+        "title": "Chat SDK state"
+      },
+      "mode": "100644",
+      "oid": "04e873a1bf2cda3668d953ba9149af68d6e2a754",
+      "path": "docs/agents/chat-sdk.md",
+      "resource_id": "res-33489e0520c8048e3d8d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16214,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Connect to agents from any JavaScript runtime \u2014 browsers, Node.js, Deno, Bun, or edge functions \u2014 using WebSockets or HTTP. The SDK provides real-time state synchronization, RPC method calls, and streaming responses.",
+        "title": "Client SDK"
+      },
+      "mode": "100644",
+      "oid": "1623a2150a77036903462f534f1c8aafd877d5a2",
+      "path": "docs/agents/client-sdk.md",
+      "resource_id": "res-f5f3527b0fc45d7464c0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12836,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Tools in `AIChatAgent` can be divided into two categories:",
+        "title": "Client-Side Tools and Auto-Continuation"
+      },
+      "mode": "100644",
+      "oid": "600d69093d412b5d5f4b618fa09b2b567c89e2fa",
+      "path": "docs/agents/client-tools-continuation.md",
+      "resource_id": "res-e4941aa87deda4ddce67",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15535,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Codemode lets LLMs write and execute code that orchestrates your tools, instead of calling them one at a time. Inspired by [CodeAct](https://machinelearning.apple.com/research/codeact), it works because LLMs are better at writing code than making individual tool calls \u2014 they have seen millions of lines of\u2026",
+        "title": "Codemode (Experimental)"
+      },
+      "mode": "100644",
+      "oid": "62da45046ebf33fdf5da56f7b67565400654a946",
+      "path": "docs/agents/codemode.md",
+      "resource_id": "res-c4ba9d80540465feae38",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16999,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide covers everything you need to configure agents for local development and production deployment, including wrangler.jsonc setup, type generation, environment variables, and the Cloudflare dashboard.",
+        "title": "Configuration"
+      },
+      "mode": "100644",
+      "oid": "3228c5f29b8083b0d2233b3be4b0d11eaa530023",
+      "path": "docs/agents/configuration.md",
+      "resource_id": "res-eff717a007d8bd614046",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3805,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "When your Agents are deployed, to keep things secure, send a token from the client, then verify it on the server. This mirrors the shape used in PartyKit\u2019s auth guide.",
+        "title": "Cross-Domain Authentication"
+      },
+      "mode": "100644",
+      "oid": "69bca90e36de48487980d9d1867c2a49be49bad2",
+      "path": "docs/agents/cross-domain-authentication.md",
+      "resource_id": "res-12ce38d6833148b961bc",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 22878,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Run work that survives Durable Object eviction. `runFiber()` registers a task in SQLite, keeps the agent alive during execution, lets you checkpoint intermediate state with `stash()`, and calls `onFiberRecovered()` on the next activation if the agent was evicted mid-task.",
+        "title": "Durable Execution"
+      },
+      "mode": "100644",
+      "oid": "6bf8e4bf959ee26e8cdcca6b95565969cd71d72a",
+      "path": "docs/agents/durable-execution.md",
+      "resource_id": "res-c3b04999aed0d267f486",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 22401,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Agents can send and receive email with Cloudflare's [Email Service](https://developers.cloudflare.com/email-service/). This guide shows how to send outbound email with the Workers binding, route inbound mail into Agents, and handle follow-up replies securely.",
+        "title": "Email Service"
+      },
+      "mode": "100644",
+      "oid": "7c97bb477822ec1912aea1658725f05f12837fe6",
+      "path": "docs/agents/email.md",
+      "resource_id": "res-d7eda9e5d906916b0e9e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21076,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The host decides which URLs can be fetched, how much is read, and how long a fetch may take. The model only chooses the URL, where to continue reading, and whether to get the body converted or raw.",
+        "title": "Fetch the Web (Beta)"
+      },
+      "mode": "100644",
+      "oid": "87dad42601671f83cb4114bb465f37c9295fec05",
+      "path": "docs/agents/fetch-the-web.md",
+      "resource_id": "res-968b7cde4001dd0022c6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5490,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The framework detects and wraps custom Agent methods during initialization so `getCurrentAgent()` can resolve the active agent inside them and the functions they call.",
+        "title": "`getCurrentAgent()`"
+      },
+      "mode": "100644",
+      "oid": "dfc3e715cd68888d5719f7d98473507c80615d26",
+      "path": "docs/agents/get-current-agent.md",
+      "resource_id": "res-1e677aed07c594b709b2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7320,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Start with a Worker that already answers a message. You will send one turn to the Cloudflare dashboard and check which model and tools ran. If you need an agent first, [build a Think agent](https://github.com/cloudflare/agents/blob/main/docs/think/getting-started.md) with `@cloudflare/think`.",
+        "title": "Trace your first agent turn"
+      },
+      "mode": "100644",
+      "oid": "841b650630bb4d0ca7d55e46b093f080593d33b8",
+      "path": "docs/agents/getting-started-with-tracing.md",
+      "resource_id": "res-ee61271b390c9c236ec6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8264,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Build AI agents that persist, think, and act. Agents run on Cloudflare's global network, maintain state across requests, and connect to clients in real-time via WebSockets.",
+        "title": "Getting Started"
+      },
+      "mode": "100644",
+      "oid": "0831764d151fa41c62e4b8300c6e0e36ef91827b",
+      "path": "docs/agents/getting-started.md",
+      "resource_id": "res-3399cdbe95c7ea966b79",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 22485,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Agents handle both HTTP requests and WebSocket connections, giving you flexibility to build REST APIs, real-time applications, or hybrid architectures.",
+        "title": "HTTP & WebSockets"
+      },
+      "mode": "100644",
+      "oid": "4e25ede10e6d53bb860580ff4b0c0d0b36d0da80",
+      "path": "docs/agents/http-websockets.md",
+      "resource_id": "res-0475f2026a666bc50d4d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 24869,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Human-in-the-loop (HITL) patterns allow agents to pause execution and wait for human approval, confirmation, or input before proceeding. This is essential for compliance, safety, and oversight in agentic systems.",
+        "title": "Human in the Loop"
+      },
+      "mode": "100644",
+      "oid": "f844a95bbcc1cf9c11683e9bfebbc4e175a8729c",
+      "path": "docs/agents/human-in-the-loop.md",
+      "resource_id": "res-03dfebfb4b6a166f59a1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13981,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Build stateful AI agents on Cloudflare Workers. An agent is a Durable Object: an addressable actor with its own SQLite database, alarms, and WebSockets. You can run one durable agent per user, account, task, or conversation, and pay close to nothing while it is idle.",
+        "title": "Agents Documentation"
+      },
+      "mode": "100644",
+      "oid": "1536586730ed4a5e9b3ba788cd9c79c217c0fcaa",
+      "path": "docs/agents/index.md",
+      "resource_id": "res-769038fe43eef76817f5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 23967,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "export class MyObject extends DurableObject<Env> { readonly lifecycle = Lifecycle.install(this);",
+        "title": "Durable Object lifecycle"
+      },
+      "mode": "100644",
+      "oid": "af2f602965674c1532f9fa5364841aaf8043a73a",
+      "path": "docs/agents/lifecycle.md",
+      "resource_id": "res-7203799b4806b917841d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 37144,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Build agents that persist for days, weeks, or months \u2014 surviving restarts, waking on demand, and managing work that spans far longer than any single request.",
+        "title": "Long-Running Agents"
+      },
+      "mode": "100644",
+      "oid": "2b8d4a3654d77144a3219fa7e1c14b91ddd44496",
+      "path": "docs/agents/long-running-agents.md",
+      "resource_id": "res-5f163a2c6a13ead9dc17",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 34708,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Connect your agent to external MCP (Model Context Protocol) servers to use their tools, resources, and prompts. This enables your agent to interact with GitHub, Slack, databases, and other services through a standardized protocol.",
+        "title": "Connecting to MCP Servers"
+      },
+      "mode": "100644",
+      "oid": "fa15ddbf88510777341a174b29734e5469089d5d",
+      "path": "docs/agents/mcp-client.md",
+      "resource_id": "res-59fef8139f756d292076",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12549,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Build an MCP server on Workers with `createMcpHandler` from `agents/mcp/server` and an MCP SDK v2 `McpServer`. The handler is stateless: every request gets a fresh server from your factory, so there is no Durable Object, session, or WebSocket to manage. It serves draft MCP `2026-07-28` and stateless 2025-era\u2026",
+        "title": "Creating MCP Servers"
+      },
+      "mode": "100644",
+      "oid": "4daab1013c241e159e52f110666da3ff4f7e18be",
+      "path": "docs/agents/mcp-servers.md",
+      "resource_id": "res-c79e344ca8f740649ef1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2567,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page covers the transport your MCP server uses and the transports an Agent can use to connect to other MCP servers.",
+        "title": "MCP Transports"
+      },
+      "mode": "100644",
+      "oid": "41bf514b05e1b72c93c4a143897c380cc9da8378",
+      "path": "docs/agents/mcp-transports.md",
+      "resource_id": "res-31b43cedb0d70ed71bb5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3038,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide covers the changes needed when upgrading from AI SDK v4 to v5 with `@cloudflare/ai-chat`.",
+        "title": "Migrating from AI SDK v4 to v5"
+      },
+      "mode": "100644",
+      "oid": "61c1e504639a28dd638fcc65b026e181aa0a9b7e",
+      "path": "docs/agents/migration-to-ai-sdk-v5.md",
+      "resource_id": "res-d0e2355a439efbf7b748",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5348,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide covers the changes needed when upgrading from AI SDK v5 to v6 with `@cloudflare/ai-chat`.",
+        "title": "Migrating from AI SDK v5 to v6"
+      },
+      "mode": "100644",
+      "oid": "62c5a680c354314c9072194477aaf1f63ab8cb25",
+      "path": "docs/agents/migration-to-ai-sdk-v6.md",
+      "resource_id": "res-683d33213389e8ebd49a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2054,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "If you previously relied on Workers tracing, set an explicit exporter on the agent for the turn span. To include model and tool spans, also pass the same configuration object to `wrapAISDK` inside the agent. Move a module-level wrapper into the agent so it can use the agent's configuration.",
+        "title": "Migrate AIChatAgent tracing to OTLP"
+      },
+      "mode": "100644",
+      "oid": "a301772ea5e7e4a7c82691100b611b0e5fe394c4",
+      "path": "docs/agents/migration-to-otlp-tracing-ai-chat.md",
+      "resource_id": "res-80fa5560942adcf3dc88",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3113,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "If you already use `wrapAISDK(ai)`, pass a tracing configuration with an explicit exporter. Without it, the wrapper continues to write Workers custom spans, which do not reach the agent traces view.",
+        "title": "Migrate AI SDK v6 and v7 tracing to OTLP"
+      },
+      "mode": "100644",
+      "oid": "6d9aa7dc6a91b6717f177eede29c4274e0524ebc",
+      "path": "docs/agents/migration-to-otlp-tracing-ai-sdk.md",
+      "resource_id": "res-54735e68928db9eb846a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1178,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "For a harness you open yourself, use `piTracing({ exporter: env.OTLP, content: false })`. To exclude only error text from the default recording, use `errors: false` instead of `content: false`.",
+        "title": "Review PiHarness and pi-durable tracing defaults"
+      },
+      "mode": "100644",
+      "oid": "1eb01691d73a7485fd6995d3dea316aa2f87d4b9",
+      "path": "docs/agents/migration-to-otlp-tracing-pi.md",
+      "resource_id": "res-986f4011461ae0514e04",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1748,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "If your Think agent relied on Workers tracing alone, add an explicit exporter to send GenAI spans to the agent traces view. The SDK does not discover a binding. Here the Worker has an OTLP binding named `OTLP`.",
+        "title": "Migrate Think tracing to OTLP"
+      },
+      "mode": "100644",
+      "oid": "6032d1943a20d881d66dc075cb6a16254276cc50",
+      "path": "docs/agents/migration-to-otlp-tracing-think.md",
+      "resource_id": "res-0576c216c12b4e88aa70",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4846,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "New to tracing? [Trace your first agent turn](./getting-started-with-tracing.md) walks through setup from the Worker binding to the dashboard.",
+        "title": "Migrating AI SDK tracing to the OTLP binding"
+      },
+      "mode": "100644",
+      "oid": "dca7c419376f3142634e25b82c94790b8cc6fe62",
+      "path": "docs/agents/migration-to-otlp-tracing.md",
+      "resource_id": "res-2d89821389f83ae86a82",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21961,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "const ai = createAI({ binding: env.AI, id: \"prod\", cacheTtl: 60 });",
+        "title": "Models for pi-ai"
+      },
+      "mode": "100644",
+      "oid": "9f2915aab5cc0a867615a0104d06a8e5f2bbc100",
+      "path": "docs/agents/models-pi-ai.md",
+      "resource_id": "res-233bcf95b1bf1ab2fa4c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 28695,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A string needs no vendor package and no vendor key: AI Gateway's catalog names the model, picks the provider, converts the request, and bills through Unified Billing or a key stored on the gateway. A model object keeps the vendor's own request and parser, so every vendor feature its package supports works.",
+        "title": "Models"
+      },
+      "mode": "100644",
+      "oid": "911259dfe4a626c6ac471d803f3b192187792b3d",
+      "path": "docs/agents/models.md",
+      "resource_id": "res-424e44b6966e9aa17098",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 61074,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Agents emit structured events for every significant operation \u2014 RPC calls, state changes, schedule execution, workflow transitions, MCP connections, and more. These events are published to [diagnostics channels](https://developers.cloudflare.com/workers/runtime-apis/nodejs/diagnostics-channel/) and are silent by\u2026",
+        "title": "Observability"
+      },
+      "mode": "100644",
+      "oid": "d727afbdbfd7bd3d5fc634d6c878b1d93eb67026",
+      "path": "docs/agents/observability.md",
+      "resource_id": "res-e7042c8b8fc51a57c766",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11372,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Send browser push notifications from your agent \u2014 even when the user has closed the tab. By combining the agent's persistent state (for storing push subscriptions), scheduling (for timed delivery), and the [Web Push API](https://developer.mozilla.org/en-US/docs/Web/API/Push_API), you can reach users who are\u2026",
+        "title": "Push Notifications"
+      },
+      "mode": "100644",
+      "oid": "cc9769a2e74f95c2f24abfb1320d2c99c915d898",
+      "path": "docs/agents/push-notifications.md",
+      "resource_id": "res-039b176890c24b83f4de",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9845,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Durable background work for an Agent or any Lifecycle Object. A queued item persists a callback name and a payload, runs from the Durable Object's alarm loop one item at a time in push order, retries when the callback throws, and survives the object leaving memory.",
+        "title": "Queue"
+      },
+      "mode": "100644",
+      "oid": "43e2462a54e2089d66948cbf7e49b839a2f4e7e4",
+      "path": "docs/agents/queue.md",
+      "resource_id": "res-491f08b6cbf830e352cb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11985,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Readonly connections restrict certain WebSocket clients from modifying agent state while still letting them receive state updates and call non-mutating RPC methods.",
+        "title": "Readonly Connections"
+      },
+      "mode": "100644",
+      "oid": "06728a99594c95ce096f7a8ca4a1adaddfdd7159",
+      "path": "docs/agents/readonly-connections.md",
+      "resource_id": "res-64cbb0fbff996f440269",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5803,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The `AIChatAgent` class provides **automatic resumable streaming** out of the box. When a client disconnects and reconnects during an active stream, the response automatically resumes from where it left off.",
+        "title": "Resumable Streaming"
+      },
+      "mode": "100644",
+      "oid": "3c261759e6d228821e8f4979f47e6b27b5b0cf3f",
+      "path": "docs/agents/resumable-streaming.md",
+      "resource_id": "res-2e4a3272a0ab672ff0d8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13780,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Retry failed operations with exponential backoff and jitter. The Agents SDK provides built-in retry support for scheduled tasks, queued tasks, and a general-purpose `this.retry()` method for your own code.",
+        "title": "Retries"
+      },
+      "mode": "100644",
+      "oid": "e210faa5fd08ea040626d0b5d1fd3818a276f952",
+      "path": "docs/agents/retries.md",
+      "resource_id": "res-f23818f0c3c5d04fb3e4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 32521,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide explains how requests are routed to agents, how naming works, and patterns for organizing your agents.",
+        "title": "Routing"
+      },
+      "mode": "100644",
+      "oid": "86636cd70d76d464af91f9a99f3a3f089d2fab47",
+      "path": "docs/agents/routing.md",
+      "resource_id": "res-4cd4ca3be71677b9aa27",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 34177,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Schedule tasks to run in the future \u2014 whether that's seconds from now, at a specific date/time, or on a recurring cron schedule. Scheduled tasks survive agent restarts and are persisted to SQLite.",
+        "title": "Scheduling"
+      },
+      "mode": "100644",
+      "oid": "af508d6491b24247619371e53bccd930a9bdb6da",
+      "path": "docs/agents/scheduling.md",
+      "resource_id": "res-6c1742608594db124ae1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9206,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page covers what the SDK adds on top of the API. For the binding, the providers, pricing, payment, and the error codes, see the [Web Search API docs](https://developers.cloudflare.com/web-search/).",
+        "title": "Search the Web (Beta)"
+      },
+      "mode": "100644",
+      "oid": "cf4d12b928dada5d5de1454f849d81f9b9713b88",
+      "path": "docs/agents/search-the-web.md",
+      "resource_id": "res-fdcb1ab367fb0857e2c3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10802,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "MCP servers, like any web application, need to be secured so they can be used by trusted users without abuse. The MCP specification uses OAuth 2.1 for authorization between MCP clients and servers.",
+        "title": "Securing MCP Servers"
+      },
+      "mode": "100644",
+      "oid": "037837dea5c1452c626473edc561c012a73b19ff",
+      "path": "docs/agents/securing-mcp-servers.md",
+      "resource_id": "res-051ea2129d9033b80938",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 22685,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Send messages and trigger LLM responses from the server without a human action. Use this for scheduled follow-ups, queue processing, email-triggered responses, and autonomous agent workflows.",
+        "title": "Trigger patterns"
+      },
+      "mode": "100644",
+      "oid": "868f60c736d761675bedebab1ae492fc6cdbc46f",
+      "path": "docs/agents/server-driven-messages.md",
+      "resource_id": "res-1203fc601187fbec41e2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 24966,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Think's [context](https://github.com/cloudflare/agents/blob/main/docs/think/context.md) arranges the system prompt beside a session; it never changes a message.",
+        "title": "Sessions"
+      },
+      "mode": "100644",
+      "oid": "cc2569f57bc1d3334d3474552c4f26d56c2eaab8",
+      "path": "docs/agents/sessions.md",
+      "resource_id": "res-5bdd682b50f9c61671ed",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15197,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Agents provide built-in state management with automatic persistence and real-time synchronization across all connected clients.",
+        "title": "State Management"
+      },
+      "mode": "100644",
+      "oid": "068cf075aa27a7125379fc2fe7bafad576ab1772",
+      "path": "docs/agents/state.md",
+      "resource_id": "res-68004d71ccbedccd718d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9458,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "export class ReportObject extends DurableObject<Env> { readonly streams = new Streams(); readonly lifecycle = Lifecycle.install(this).use(this.streams); } ```",
+        "title": "Streams"
+      },
+      "mode": "100644",
+      "oid": "426a2e7140bc17c9f3321649c879e5d1c9e53526",
+      "path": "docs/agents/streams.md",
+      "resource_id": "res-4aef5861dd5a328ba164",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 32105,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Dynamic agents are child Durable Objects **colocated under and supervised by** a parent agent, built on the runtime's facet primitive. Each child runs in its **own isolate** with its **own SQLite database**, but lives inside the parent's Durable Object: the parent spawns it, can abort or delete it, and is the only\u2026",
+        "title": "Dynamic agents (facets)"
+      },
+      "mode": "100644",
+      "oid": "6fa4a5a7f2484547484a003a5497ff297bc89e40",
+      "path": "docs/agents/sub-agents.md",
+      "resource_id": "res-7aab170fd5dd03b9dbbd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12680,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The capability never touches the Durable Object's physical alarm. Every non-terminal run's deadline is mirrored as one job in the Lifecycle work queue (a retime is a same-id replace), and Lifecycle derives the single physical alarm from queue state \u2014 so Tasks, the [Scheduler](./scheduling.md), and other\u2026",
+        "title": "Tasks"
+      },
+      "mode": "100644",
+      "oid": "1b814fba85001938cbdc2bfa7e96cee2e6a8af5e",
+      "path": "docs/agents/tasks.md",
+      "resource_id": "res-932bfa3002ac063bcea4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 29448,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Build real-time voice agents with speech-to-text, text-to-speech, and conversation persistence. Audio streams over WebSocket \u2014 no SFU or meeting infrastructure required.",
+        "title": "Voice Agents"
+      },
+      "mode": "100644",
+      "oid": "4f8acceef33121d5b6cc8b346561ef4203fe5f52",
+      "path": "docs/agents/voice.md",
+      "resource_id": "res-daa4f0235def3e908a2c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 20497,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Receive webhook events from external services and route them to dedicated agent instances. Each webhook source (repository, customer, device) can have its own agent with isolated state, persistent storage, and real-time client connections.",
+        "title": "Webhooks"
+      },
+      "mode": "100644",
+      "oid": "0881e589cb2b6b044711184b3f8c2c85590eb873",
+      "path": "docs/agents/webhooks.md",
+      "resource_id": "res-6717bdf418dfe1eb5e0f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 28721,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Integrate [Cloudflare Workflows](https://developers.cloudflare.com/workflows/) with Agents for durable, multi-step background processing while Agents handle real-time communication.",
+        "title": "Workflows Integration"
+      },
+      "mode": "100644",
+      "oid": "a11390e1dce072f71d668bc3a5ded1b283ae6dbb",
+      "path": "docs/agents/workflows.md",
+      "resource_id": "res-61e84765cc436184e24e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 990,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "This directory contains the full license texts for third-party dependencies.",
+        "title": "License Files"
+      },
+      "mode": "100644",
+      "oid": "9f0ec2d869a3b2391dd58831ea4e7e47eeb1f1e7",
+      "path": "licenses/README.md",
+      "resource_id": "res-1db9c8a5caccbf381cb8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11129,
+      "kind": "document",
+      "mode": "100644",
+      "oid": "af6cf5690502b6eec0de2efaad4c61c9b6de97e1",
+      "path": "licenses/apache-2.0-coinbase-x402.txt",
+      "resource_id": "res-1db9c8a5caccbf381cb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9142,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION"
+      },
+      "mode": "100644",
+      "oid": "edc24fd6e14090696ed6e30031e2ab346733e898",
+      "path": "licenses/apache-2.0-typescript.txt",
+      "resource_id": "res-1db9c8a5caccbf381cb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11129,
+      "duplicate_of": "licenses/apache-2.0-coinbase-x402.txt",
+      "kind": "document",
+      "mode": "100644",
+      "oid": "af6cf5690502b6eec0de2efaad4c61c9b6de97e1",
+      "path": "licenses/apache-2.0-vercel-ai-sdk.txt",
+      "resource_id": "res-1db9c8a5caccbf381cb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 758,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies."
+      },
+      "mode": "100644",
+      "oid": "1739a600d6f318144ce20cd8594a5d47b20eb4b2",
+      "path": "licenses/isc-partyserver.txt",
+      "resource_id": "res-1db9c8a5caccbf381cb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1070,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\u2026"
+      },
+      "mode": "100644",
+      "oid": "136059a2b9f88f6b999f6cec3d945d6656f56474",
+      "path": "licenses/mit-anthropic-mcp-ts-sdk.txt",
+      "resource_id": "res-1db9c8a5caccbf381cb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1063,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\u2026"
+      },
+      "mode": "100644",
+      "oid": "463ee1f30fb6726e4128b4c27a7a2a789c2a582c",
+      "path": "licenses/mit-ethanniser-x402-mcp.txt",
+      "resource_id": "res-1db9c8a5caccbf381cb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1090,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The MIT License (MIT) Copyright (c) Microsoft Corporation"
+      },
+      "mode": "100644",
+      "oid": "b17b032a43088ac7f3d2f3e34a2431c778a95e6f",
+      "path": "licenses/mit-typescript-vfs.txt",
+      "resource_id": "res-1db9c8a5caccbf381cb8",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 16835,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Persistent AI agents on Cloudflare's global network. They remember context, reason through problems, schedule their own work, and take action\u2014all without you managing servers.",
+        "title": "agents"
+      },
+      "mode": "100644",
+      "oid": "2a5212b1364ba7bfb3e0614a19afba622987860b",
+      "path": "packages/agents/README.md",
+      "resource_id": "res-0c3d7309e51353300f92",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21506,
+      "kind": "package",
+      "metadata": {
+        "author": "Cloudflare Inc.",
+        "description": "A home for your AI agents",
+        "license": "MIT",
+        "name": "agents",
+        "version": "0.37.0"
+      },
+      "mode": "100644",
+      "oid": "f275b50fd79478a5ddf687a812f5a66ef563b797",
+      "path": "packages/agents/package.json",
+      "resource_id": "res-0b2ee78feb201d3caa49",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 150159,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7bf3c8020bb7fbcce100377195e701247f67c600",
+      "path": "packages/agents/src/index.ts",
+      "resource_id": "res-75013b5dc015c5b00a1b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1347,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1e23f74524afd971612b8c8913f85158e7da131d",
+      "path": "packages/agents/src/schedule.ts",
+      "resource_id": "res-9426d3aeed060dd634f6",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "2ae14f28f06e9d15fe93cd154d95a1d128827862",
+    "tree": "33ea85556454d9c9143653e15b405d41fcc8bd81"
+  }
+}

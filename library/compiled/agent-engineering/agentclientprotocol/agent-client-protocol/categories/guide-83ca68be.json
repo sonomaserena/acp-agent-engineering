@@ -1,0 +1,10 @@
+[
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "extracted",
+    "summary": "The Agent Client Protocol (ACP) standardizes communication between _code editors_ (interactive programs for viewing and editing source code) and _coding agents_ (programs that use generative AI to autonomously modify code).",
+    "title": "Agent Client Protocol"
+  }
+]

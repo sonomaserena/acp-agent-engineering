@@ -1,0 +1,1227 @@
+collections: []
+resources:
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 2
+  files: 3
+  fingerprint: 43c990b861e68cf2ea0b2535aaf5565827306f0d1dbd0d53171d0a8411dfd4c6
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "Agents are persistent, stateful execution environments for agentic workloads, powered by
+      Cloudflare [Durable Objects](https://developers.cloudflare.com/durable-objects/). Each agent has
+      its own state, storage, and lifecycle \u2014 with built-in support for real-time communication,
+      scheduling, AI model calls, MCP,\u2026"
+    title: Cloudflare Agents
+  path: README.md
+  status: extracted
+  summary: "Agents are persistent, stateful execution environments for agentic workloads, powered by Cloudflare
+    [Durable Objects](https://developers.cloudflare.com/durable-objects/). Each agent has its own state,
+    storage, and lifecycle \u2014 with built-in support for real-time communication, scheduling, AI model
+    calls, MCP,\u2026"
+  title: Cloudflare Agents
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 79ab2a1b19edd136a3da87d54575d5af8ce43331126b139a04fd1c26105a1750
+  id: res-7c5dc06e19ff89ead6e5
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This project incorporates code from the following open-source projects.
+    title: Third-Party Licenses
+  path: THIRD_PARTY_LICENSES.md
+  status: extracted
+  summary: This project incorporates code from the following open-source projects.
+  title: Third-Party Licenses
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: bbae9ebda2a3d0d19bad68cf4a413bac7a2516fec4fba09adf7ec5242e1773d0
+  id: res-0e48c5667afb0441dd0d
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This guide shows how to add agents to an existing Cloudflare Workers project. If you're starting
+      fresh, see [Getting Started](./getting-started.md) instead.
+    title: Adding Agents to an Existing Project
+  path: docs/agents/adding-to-existing-project.md
+  status: extracted
+  summary: This guide shows how to add agents to an existing Cloudflare Workers project. If you're starting
+    fresh, see [Getting Started](./getting-started.md) instead.
+  title: Adding Agents to an Existing Project
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 461c92c89a72d6cbdeec7a84ee3a81317a2d4869ecd511b494bcb9d23a1852e2
+  id: res-48e17d81e1ff9f54ec2d
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "The core of the `agents` library is the exported `Agent` class. Following the pattern from
+      [Durable Objects](https://developers.cloudflare.com/durable-objects/api/), the main API for developers
+      is to extend the `Agent` so those classes inherit all the built-in features. While this effectively
+      is a supercharged\u2026"
+    title: Demystifying the Agent class
+  path: docs/agents/agent-class.md
+  status: extracted
+  summary: "The core of the `agents` library is the exported `Agent` class. Following the pattern from
+    [Durable Objects](https://developers.cloudflare.com/durable-objects/api/), the main API for developers
+    is to extend the `Agent` so those classes inherit all the built-in features. While this effectively
+    is a supercharged\u2026"
+  title: Demystifying the Agent class
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 8b0d1bd96d89efac6dafae855fa7872f452f663824b173222849d7686538c367
+  id: res-af0ac17f048f2f008c54
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Agent tools let one chat agent dispatch another chat-capable sub-agent as part of its work
+      \u2014 per-run, parent-supervised delegation is the flagship use case for facet-backed dynamic agents.
+      The child is a real sub-agent with its own Durable Object storage, messages, tools, resumable stream,
+      and drill-in URL. The\u2026"
+    title: Agent Tools
+  path: docs/agents/agent-tools.md
+  status: extracted
+  summary: "Agent tools let one chat agent dispatch another chat-capable sub-agent as part of its work
+    \u2014 per-run, parent-supervised delegation is the flagship use case for facet-backed dynamic agents.
+    The child is a real sub-agent with its own Durable Object storage, messages, tools, resumable stream,
+    and drill-in URL. The\u2026"
+  title: Agent Tools
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 2a110fb89d4157df676fea5c5194e225d334f78a34709be31ebdebf23e7609b0
+  id: res-3d94f7d637d60c7673d7
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Browser tools give your agents the full Chrome DevTools Protocol (CDP). Instead of a fixed
+      set of actions (click, screenshot, navigate), the model writes code that sends CDP commands to a
+      live browser, so it can use every domain, command, and event in the protocol.
+    title: Browse the Web
+  path: docs/agents/browse-the-web.md
+  status: extracted
+  summary: Browser tools give your agents the full Chrome DevTools Protocol (CDP). Instead of a fixed
+    set of actions (click, screenshot, navigate), the model writes code that sends CDP commands to a live
+    browser, so it can use every domain, command, and event in the protocol.
+  title: Browse the Web
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 7832578c201ddea184988b7473a5000edcd85fc8cc3d384e022aff0f8ab8d5b4
+  id: res-bfd516b15bc283108424
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Callable methods let clients invoke agent methods over WebSocket using RPC (Remote Procedure
+      Call). Mark methods with `@callable()` to expose them to external clients like browsers, mobile
+      apps, or other services.
+    title: Callable Methods
+  path: docs/agents/callable-methods.md
+  status: extracted
+  summary: Callable methods let clients invoke agent methods over WebSocket using RPC (Remote Procedure
+    Call). Mark methods with `@callable()` to expose them to external clients like browsers, mobile apps,
+    or other services.
+  title: Callable Methods
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 5391836748489ea697f0fdf7097d8d5af90fdd5a6e174052b2ea9c6dad4bcbc2
+  id: res-a9eb3af242252bb52a37
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Build AI-powered chat interfaces with `AIChatAgent` and `useAgentChat`. Messages are automatically
+      persisted to SQLite, streams resume on disconnect, and tool calls work across server and client.
+    title: Chat Agents
+  path: docs/agents/chat-agents.md
+  status: extracted
+  summary: Build AI-powered chat interfaces with `AIChatAgent` and `useAgentChat`. Messages are automatically
+    persisted to SQLite, streams resume on disconnect, and tool calls work across server and client.
+  title: Chat Agents
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: fe6e155380c60f754285020d39df1123f83d3240ec1d281c16e58572cdba5634
+  id: res-33489e0520c8048e3d8d
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Use `agents/chat-sdk` when you run the [Chat SDK](https://chat-sdk.dev/) inside an Agent
+      and want the Chat SDK `StateAdapter` to use Agents sub-agents for durable state.
+    title: Chat SDK state
+  path: docs/agents/chat-sdk.md
+  status: extracted
+  summary: Use `agents/chat-sdk` when you run the [Chat SDK](https://chat-sdk.dev/) inside an Agent and
+    want the Chat SDK `StateAdapter` to use Agents sub-agents for durable state.
+  title: Chat SDK state
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 108b43bb5cc8ae4bf758b35bc31d3ec0b20174db85f517d26c6e94d1dcd271a1
+  id: res-f5f3527b0fc45d7464c0
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Connect to agents from any JavaScript runtime \u2014 browsers, Node.js, Deno, Bun, or edge
+      functions \u2014 using WebSockets or HTTP. The SDK provides real-time state synchronization, RPC
+      method calls, and streaming responses."
+    title: Client SDK
+  path: docs/agents/client-sdk.md
+  status: extracted
+  summary: "Connect to agents from any JavaScript runtime \u2014 browsers, Node.js, Deno, Bun, or edge
+    functions \u2014 using WebSockets or HTTP. The SDK provides real-time state synchronization, RPC method
+    calls, and streaming responses."
+  title: Client SDK
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: f6d5359c6c36cd53b12dde2ccee852fc16e017fb0ab51c280bf92883662cce5f
+  id: res-e4941aa87deda4ddce67
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'Tools in `AIChatAgent` can be divided into two categories:'
+    title: Client-Side Tools and Auto-Continuation
+  path: docs/agents/client-tools-continuation.md
+  status: extracted
+  summary: 'Tools in `AIChatAgent` can be divided into two categories:'
+  title: Client-Side Tools and Auto-Continuation
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 9fb83d6343d16c54fbe55100e7664ff97077ea633b0db2886517ff26462aeacf
+  id: res-c4ba9d80540465feae38
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Codemode lets LLMs write and execute code that orchestrates your tools, instead of calling
+      them one at a time. Inspired by [CodeAct](https://machinelearning.apple.com/research/codeact), it
+      works because LLMs are better at writing code than making individual tool calls \u2014 they have
+      seen millions of lines of\u2026"
+    title: Codemode (Experimental)
+  path: docs/agents/codemode.md
+  status: extracted
+  summary: "Codemode lets LLMs write and execute code that orchestrates your tools, instead of calling
+    them one at a time. Inspired by [CodeAct](https://machinelearning.apple.com/research/codeact), it
+    works because LLMs are better at writing code than making individual tool calls \u2014 they have seen
+    millions of lines of\u2026"
+  title: Codemode (Experimental)
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 41f5bd4201f4bffa8d57c2e9c7372489bdeb16f85629624254c7fb46744df572
+  id: res-eff717a007d8bd614046
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This guide covers everything you need to configure agents for local development and production
+      deployment, including wrangler.jsonc setup, type generation, environment variables, and the Cloudflare
+      dashboard.
+    title: Configuration
+  path: docs/agents/configuration.md
+  status: extracted
+  summary: This guide covers everything you need to configure agents for local development and production
+    deployment, including wrangler.jsonc setup, type generation, environment variables, and the Cloudflare
+    dashboard.
+  title: Configuration
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: f8ff8b5e9c0a4d23e023e4dc9e8c8a6a582c7510781f04f5b1e7c10e456065e1
+  id: res-12ce38d6833148b961bc
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "When your Agents are deployed, to keep things secure, send a token from the client, then
+      verify it on the server. This mirrors the shape used in PartyKit\u2019s auth guide."
+    title: Cross-Domain Authentication
+  path: docs/agents/cross-domain-authentication.md
+  status: extracted
+  summary: "When your Agents are deployed, to keep things secure, send a token from the client, then verify
+    it on the server. This mirrors the shape used in PartyKit\u2019s auth guide."
+  title: Cross-Domain Authentication
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 3a93e114e17b88eec16d9424f0159fac138ce53683cc2a07cb5ec810a1d30f39
+  id: res-c3b04999aed0d267f486
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Run work that survives Durable Object eviction. `runFiber()` registers a task in SQLite,
+      keeps the agent alive during execution, lets you checkpoint intermediate state with `stash()`, and
+      calls `onFiberRecovered()` on the next activation if the agent was evicted mid-task.
+    title: Durable Execution
+  path: docs/agents/durable-execution.md
+  status: extracted
+  summary: Run work that survives Durable Object eviction. `runFiber()` registers a task in SQLite, keeps
+    the agent alive during execution, lets you checkpoint intermediate state with `stash()`, and calls
+    `onFiberRecovered()` on the next activation if the agent was evicted mid-task.
+  title: Durable Execution
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 9e90c0a8cff05184bd05be4328b0312e87f645904a4b8cc9dbeef7c4e97794f8
+  id: res-d7eda9e5d906916b0e9e
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Agents can send and receive email with Cloudflare's [Email Service](https://developers.cloudflare.com/email-service/).
+      This guide shows how to send outbound email with the Workers binding, route inbound mail into Agents,
+      and handle follow-up replies securely.
+    title: Email Service
+  path: docs/agents/email.md
+  status: extracted
+  summary: Agents can send and receive email with Cloudflare's [Email Service](https://developers.cloudflare.com/email-service/).
+    This guide shows how to send outbound email with the Workers binding, route inbound mail into Agents,
+    and handle follow-up replies securely.
+  title: Email Service
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: a15306375ab6567fcefa5db6698f5bd31e8b04036f97ec15c87bfdb993017502
+  id: res-968b7cde4001dd0022c6
+  issues: []
+  kind: document
+  metadata:
+    excerpt: The host decides which URLs can be fetched, how much is read, and how long a fetch may take.
+      The model only chooses the URL, where to continue reading, and whether to get the body converted
+      or raw.
+    title: Fetch the Web (Beta)
+  path: docs/agents/fetch-the-web.md
+  status: extracted
+  summary: The host decides which URLs can be fetched, how much is read, and how long a fetch may take.
+    The model only chooses the URL, where to continue reading, and whether to get the body converted or
+    raw.
+  title: Fetch the Web (Beta)
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: a41239d3a83d0562c1697f97f23951b621f77bb6ab6511c2c20e1d59aabfdc3d
+  id: res-1e677aed07c594b709b2
+  issues: []
+  kind: document
+  metadata:
+    excerpt: The framework detects and wraps custom Agent methods during initialization so `getCurrentAgent()`
+      can resolve the active agent inside them and the functions they call.
+    title: '`getCurrentAgent()`'
+  path: docs/agents/get-current-agent.md
+  status: extracted
+  summary: The framework detects and wraps custom Agent methods during initialization so `getCurrentAgent()`
+    can resolve the active agent inside them and the functions they call.
+  title: '`getCurrentAgent()`'
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 7f35e00bacf7629181714738ede101b7b61699c6a5a4393525c48fcf7fee31a2
+  id: res-ee61271b390c9c236ec6
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Start with a Worker that already answers a message. You will send one turn to the Cloudflare
+      dashboard and check which model and tools ran. If you need an agent first, [build a Think agent](https://github.com/cloudflare/agents/blob/main/docs/think/getting-started.md)
+      with `@cloudflare/think`.
+    title: Trace your first agent turn
+  path: docs/agents/getting-started-with-tracing.md
+  status: extracted
+  summary: Start with a Worker that already answers a message. You will send one turn to the Cloudflare
+    dashboard and check which model and tools ran. If you need an agent first, [build a Think agent](https://github.com/cloudflare/agents/blob/main/docs/think/getting-started.md)
+    with `@cloudflare/think`.
+  title: Trace your first agent turn
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 3f15bc0ef846e30c9e279eabeba50b9416f7bd6158f8be4d73ad59dfeea2cc4c
+  id: res-3399cdbe95c7ea966b79
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Build AI agents that persist, think, and act. Agents run on Cloudflare's global network,
+      maintain state across requests, and connect to clients in real-time via WebSockets.
+    title: Getting Started
+  path: docs/agents/getting-started.md
+  status: extracted
+  summary: Build AI agents that persist, think, and act. Agents run on Cloudflare's global network, maintain
+    state across requests, and connect to clients in real-time via WebSockets.
+  title: Getting Started
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: cef4c9f220088cae21f99d3269508aee07d4fe93d9b5719129cc48ceca5fecbb
+  id: res-0475f2026a666bc50d4d
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Agents handle both HTTP requests and WebSocket connections, giving you flexibility to build
+      REST APIs, real-time applications, or hybrid architectures.
+    title: HTTP & WebSockets
+  path: docs/agents/http-websockets.md
+  status: extracted
+  summary: Agents handle both HTTP requests and WebSocket connections, giving you flexibility to build
+    REST APIs, real-time applications, or hybrid architectures.
+  title: HTTP & WebSockets
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 4ca5cd41ecc4922087cba10cce740893791640ea87aa63dc8912fb97457b680c
+  id: res-03dfebfb4b6a166f59a1
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Human-in-the-loop (HITL) patterns allow agents to pause execution and wait for human approval,
+      confirmation, or input before proceeding. This is essential for compliance, safety, and oversight
+      in agentic systems.
+    title: Human in the Loop
+  path: docs/agents/human-in-the-loop.md
+  status: extracted
+  summary: Human-in-the-loop (HITL) patterns allow agents to pause execution and wait for human approval,
+    confirmation, or input before proceeding. This is essential for compliance, safety, and oversight
+    in agentic systems.
+  title: Human in the Loop
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: ff6b3b164862f9408579906445341cfac70cfffee36a9f1cc713b82a045690ff
+  id: res-769038fe43eef76817f5
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'Build stateful AI agents on Cloudflare Workers. An agent is a Durable Object: an addressable
+      actor with its own SQLite database, alarms, and WebSockets. You can run one durable agent per user,
+      account, task, or conversation, and pay close to nothing while it is idle.'
+    title: Agents Documentation
+  path: docs/agents/index.md
+  status: extracted
+  summary: 'Build stateful AI agents on Cloudflare Workers. An agent is a Durable Object: an addressable
+    actor with its own SQLite database, alarms, and WebSockets. You can run one durable agent per user,
+    account, task, or conversation, and pay close to nothing while it is idle.'
+  title: Agents Documentation
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: e4ff228df54b0ac07eb3a1864d3a83643ece9827921247448a9d856856f66dd6
+  id: res-7203799b4806b917841d
+  issues: []
+  kind: document
+  metadata:
+    excerpt: export class MyObject extends DurableObject<Env> { readonly lifecycle = Lifecycle.install(this);
+    title: Durable Object lifecycle
+  path: docs/agents/lifecycle.md
+  status: extracted
+  summary: export class MyObject extends DurableObject<Env> { readonly lifecycle = Lifecycle.install(this);
+  title: Durable Object lifecycle
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 2d44c070ccf4405e6724edc0bb7589acdab0b529b99c61e45407390e3c4793fa
+  id: res-5f163a2c6a13ead9dc17
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Build agents that persist for days, weeks, or months \u2014 surviving restarts, waking on
+      demand, and managing work that spans far longer than any single request."
+    title: Long-Running Agents
+  path: docs/agents/long-running-agents.md
+  status: extracted
+  summary: "Build agents that persist for days, weeks, or months \u2014 surviving restarts, waking on
+    demand, and managing work that spans far longer than any single request."
+  title: Long-Running Agents
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 13b2dc661430b99b9ea95342bb4965c5776ba47568c53f2c810302f0fd54c46b
+  id: res-59fef8139f756d292076
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Connect your agent to external MCP (Model Context Protocol) servers to use their tools, resources,
+      and prompts. This enables your agent to interact with GitHub, Slack, databases, and other services
+      through a standardized protocol.
+    title: Connecting to MCP Servers
+  path: docs/agents/mcp-client.md
+  status: extracted
+  summary: Connect your agent to external MCP (Model Context Protocol) servers to use their tools, resources,
+    and prompts. This enables your agent to interact with GitHub, Slack, databases, and other services
+    through a standardized protocol.
+  title: Connecting to MCP Servers
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 4ca7d3d29bea817bfcbdb63808de9ad58eb35e628f7fa39f70848b22d1ff3edd
+  id: res-c79e344ca8f740649ef1
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Build an MCP server on Workers with `createMcpHandler` from `agents/mcp/server` and an MCP
+      SDK v2 `McpServer`. The handler is stateless: every request gets a fresh server from your factory,
+      so there is no Durable Object, session, or WebSocket to manage. It serves draft MCP `2026-07-28`
+      and stateless 2025-era\u2026"
+    title: Creating MCP Servers
+  path: docs/agents/mcp-servers.md
+  status: extracted
+  summary: "Build an MCP server on Workers with `createMcpHandler` from `agents/mcp/server` and an MCP
+    SDK v2 `McpServer`. The handler is stateless: every request gets a fresh server from your factory,
+    so there is no Durable Object, session, or WebSocket to manage. It serves draft MCP `2026-07-28` and
+    stateless 2025-era\u2026"
+  title: Creating MCP Servers
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 7bb54105b2d885c5b8bf204f4055075556f26f290dc2a7766edd0da3447dbacc
+  id: res-31b43cedb0d70ed71bb5
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This page covers the transport your MCP server uses and the transports an Agent can use to
+      connect to other MCP servers.
+    title: MCP Transports
+  path: docs/agents/mcp-transports.md
+  status: extracted
+  summary: This page covers the transport your MCP server uses and the transports an Agent can use to
+    connect to other MCP servers.
+  title: MCP Transports
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: cc63bdbd7d813aa54130663bed618a467faa72c65c509efb5670d50d25ea4a33
+  id: res-d0e2355a439efbf7b748
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This guide covers the changes needed when upgrading from AI SDK v4 to v5 with `@cloudflare/ai-chat`.
+    title: Migrating from AI SDK v4 to v5
+  path: docs/agents/migration-to-ai-sdk-v5.md
+  status: extracted
+  summary: This guide covers the changes needed when upgrading from AI SDK v4 to v5 with `@cloudflare/ai-chat`.
+  title: Migrating from AI SDK v4 to v5
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: ab062edecbdf73d421a17c02593cbc23fb23e705f374ebe7260a43702c41e090
+  id: res-683d33213389e8ebd49a
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This guide covers the changes needed when upgrading from AI SDK v5 to v6 with `@cloudflare/ai-chat`.
+    title: Migrating from AI SDK v5 to v6
+  path: docs/agents/migration-to-ai-sdk-v6.md
+  status: extracted
+  summary: This guide covers the changes needed when upgrading from AI SDK v5 to v6 with `@cloudflare/ai-chat`.
+  title: Migrating from AI SDK v5 to v6
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: b553bfa3d600c5d1cc5bd8e58521047dae791b7eeb6f985f8c2f2f5ed465b62d
+  id: res-80fa5560942adcf3dc88
+  issues: []
+  kind: document
+  metadata:
+    excerpt: If you previously relied on Workers tracing, set an explicit exporter on the agent for the
+      turn span. To include model and tool spans, also pass the same configuration object to `wrapAISDK`
+      inside the agent. Move a module-level wrapper into the agent so it can use the agent's configuration.
+    title: Migrate AIChatAgent tracing to OTLP
+  path: docs/agents/migration-to-otlp-tracing-ai-chat.md
+  status: extracted
+  summary: If you previously relied on Workers tracing, set an explicit exporter on the agent for the
+    turn span. To include model and tool spans, also pass the same configuration object to `wrapAISDK`
+    inside the agent. Move a module-level wrapper into the agent so it can use the agent's configuration.
+  title: Migrate AIChatAgent tracing to OTLP
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: b8d411d83bf0cd442bcbaee839c96ace85acfe2baae97900d52b833d6c08d60f
+  id: res-54735e68928db9eb846a
+  issues: []
+  kind: document
+  metadata:
+    excerpt: If you already use `wrapAISDK(ai)`, pass a tracing configuration with an explicit exporter.
+      Without it, the wrapper continues to write Workers custom spans, which do not reach the agent traces
+      view.
+    title: Migrate AI SDK v6 and v7 tracing to OTLP
+  path: docs/agents/migration-to-otlp-tracing-ai-sdk.md
+  status: extracted
+  summary: If you already use `wrapAISDK(ai)`, pass a tracing configuration with an explicit exporter.
+    Without it, the wrapper continues to write Workers custom spans, which do not reach the agent traces
+    view.
+  title: Migrate AI SDK v6 and v7 tracing to OTLP
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 17e0e246f0e0667f1bcdb6965dc8eb0616d064a7678e92a19447a2b46a6eddc5
+  id: res-986f4011461ae0514e04
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'For a harness you open yourself, use `piTracing({ exporter: env.OTLP, content: false })`.
+      To exclude only error text from the default recording, use `errors: false` instead of `content:
+      false`.'
+    title: Review PiHarness and pi-durable tracing defaults
+  path: docs/agents/migration-to-otlp-tracing-pi.md
+  status: extracted
+  summary: 'For a harness you open yourself, use `piTracing({ exporter: env.OTLP, content: false })`.
+    To exclude only error text from the default recording, use `errors: false` instead of `content: false`.'
+  title: Review PiHarness and pi-durable tracing defaults
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: be896a5ae3a26fbb5f06ab6327bbc932310ee055c091f741e95ca40b5049944c
+  id: res-0576c216c12b4e88aa70
+  issues: []
+  kind: document
+  metadata:
+    excerpt: If your Think agent relied on Workers tracing alone, add an explicit exporter to send GenAI
+      spans to the agent traces view. The SDK does not discover a binding. Here the Worker has an OTLP
+      binding named `OTLP`.
+    title: Migrate Think tracing to OTLP
+  path: docs/agents/migration-to-otlp-tracing-think.md
+  status: extracted
+  summary: If your Think agent relied on Workers tracing alone, add an explicit exporter to send GenAI
+    spans to the agent traces view. The SDK does not discover a binding. Here the Worker has an OTLP binding
+    named `OTLP`.
+  title: Migrate Think tracing to OTLP
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 7c3cea8153a94c492d147158e51bce83178775c30f90cb0c85a63c98bf608d4e
+  id: res-2d89821389f83ae86a82
+  issues: []
+  kind: document
+  metadata:
+    excerpt: New to tracing? [Trace your first agent turn](./getting-started-with-tracing.md) walks through
+      setup from the Worker binding to the dashboard.
+    title: Migrating AI SDK tracing to the OTLP binding
+  path: docs/agents/migration-to-otlp-tracing.md
+  status: extracted
+  summary: New to tracing? [Trace your first agent turn](./getting-started-with-tracing.md) walks through
+    setup from the Worker binding to the dashboard.
+  title: Migrating AI SDK tracing to the OTLP binding
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: fd67ffc4817b0565527f4971c6a2e195496fa9b518b33ebe2b1e50a4fbfd1c33
+  id: res-233bcf95b1bf1ab2fa4c
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'const ai = createAI({ binding: env.AI, id: "prod", cacheTtl: 60 });'
+    title: Models for pi-ai
+  path: docs/agents/models-pi-ai.md
+  status: extracted
+  summary: 'const ai = createAI({ binding: env.AI, id: "prod", cacheTtl: 60 });'
+  title: Models for pi-ai
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 1e0852322d7305a448de11d3f346b0f292812c6fd19c8325fb466075575ed216
+  id: res-424e44b6966e9aa17098
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'A string needs no vendor package and no vendor key: AI Gateway''s catalog names the model,
+      picks the provider, converts the request, and bills through Unified Billing or a key stored on the
+      gateway. A model object keeps the vendor''s own request and parser, so every vendor feature its
+      package supports works.'
+    title: Models
+  path: docs/agents/models.md
+  status: extracted
+  summary: 'A string needs no vendor package and no vendor key: AI Gateway''s catalog names the model,
+    picks the provider, converts the request, and bills through Unified Billing or a key stored on the
+    gateway. A model object keeps the vendor''s own request and parser, so every vendor feature its package
+    supports works.'
+  title: Models
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d5a5f61a90c9670b7015d195bc36035acf6e05641fb1c1dace15ad0b2898e0bd
+  id: res-e7042c8b8fc51a57c766
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Agents emit structured events for every significant operation \u2014 RPC calls, state changes,
+      schedule execution, workflow transitions, MCP connections, and more. These events are published
+      to [diagnostics channels](https://developers.cloudflare.com/workers/runtime-apis/nodejs/diagnostics-channel/)
+      and are silent by\u2026"
+    title: Observability
+  path: docs/agents/observability.md
+  status: extracted
+  summary: "Agents emit structured events for every significant operation \u2014 RPC calls, state changes,
+    schedule execution, workflow transitions, MCP connections, and more. These events are published to
+    [diagnostics channels](https://developers.cloudflare.com/workers/runtime-apis/nodejs/diagnostics-channel/)
+    and are silent by\u2026"
+  title: Observability
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 6597fe9cbaeca8bd90fe3c63223e3180b9bf8b5e06b17a0d74271fa65a64c5ba
+  id: res-039b176890c24b83f4de
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Send browser push notifications from your agent \u2014 even when the user has closed the
+      tab. By combining the agent's persistent state (for storing push subscriptions), scheduling (for
+      timed delivery), and the [Web Push API](https://developer.mozilla.org/en-US/docs/Web/API/Push_API),
+      you can reach users who are\u2026"
+    title: Push Notifications
+  path: docs/agents/push-notifications.md
+  status: extracted
+  summary: "Send browser push notifications from your agent \u2014 even when the user has closed the tab.
+    By combining the agent's persistent state (for storing push subscriptions), scheduling (for timed
+    delivery), and the [Web Push API](https://developer.mozilla.org/en-US/docs/Web/API/Push_API), you
+    can reach users who are\u2026"
+  title: Push Notifications
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: b4e8d3aca60e52409a3ff74d350bf7ee59e65a2665e002c38d18ce94c5003d60
+  id: res-491f08b6cbf830e352cb
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Durable background work for an Agent or any Lifecycle Object. A queued item persists a callback
+      name and a payload, runs from the Durable Object's alarm loop one item at a time in push order,
+      retries when the callback throws, and survives the object leaving memory.
+    title: Queue
+  path: docs/agents/queue.md
+  status: extracted
+  summary: Durable background work for an Agent or any Lifecycle Object. A queued item persists a callback
+    name and a payload, runs from the Durable Object's alarm loop one item at a time in push order, retries
+    when the callback throws, and survives the object leaving memory.
+  title: Queue
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: e4fe63c940ac7f7ad5cf4f3e3ec887e2921f69fa48ee9ba35981fe530afafe05
+  id: res-64cbb0fbff996f440269
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Readonly connections restrict certain WebSocket clients from modifying agent state while
+      still letting them receive state updates and call non-mutating RPC methods.
+    title: Readonly Connections
+  path: docs/agents/readonly-connections.md
+  status: extracted
+  summary: Readonly connections restrict certain WebSocket clients from modifying agent state while still
+    letting them receive state updates and call non-mutating RPC methods.
+  title: Readonly Connections
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: c6a9f5a07a3d658702d5da98452c00fff063d913bebdf2131525e4d6bf40dfad
+  id: res-2e4a3272a0ab672ff0d8
+  issues: []
+  kind: document
+  metadata:
+    excerpt: The `AIChatAgent` class provides **automatic resumable streaming** out of the box. When a
+      client disconnects and reconnects during an active stream, the response automatically resumes from
+      where it left off.
+    title: Resumable Streaming
+  path: docs/agents/resumable-streaming.md
+  status: extracted
+  summary: The `AIChatAgent` class provides **automatic resumable streaming** out of the box. When a client
+    disconnects and reconnects during an active stream, the response automatically resumes from where
+    it left off.
+  title: Resumable Streaming
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 84785aa7cdae7d549256bbffe8af8109dcbef1217f3cfaa0132a122007924707
+  id: res-f23818f0c3c5d04fb3e4
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Retry failed operations with exponential backoff and jitter. The Agents SDK provides built-in
+      retry support for scheduled tasks, queued tasks, and a general-purpose `this.retry()` method for
+      your own code.
+    title: Retries
+  path: docs/agents/retries.md
+  status: extracted
+  summary: Retry failed operations with exponential backoff and jitter. The Agents SDK provides built-in
+    retry support for scheduled tasks, queued tasks, and a general-purpose `this.retry()` method for your
+    own code.
+  title: Retries
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 85157db5d1804d34b92051478efe8b0bcb2a67b7aaaec3e5f15ecc0968d0d91d
+  id: res-4cd4ca3be71677b9aa27
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This guide explains how requests are routed to agents, how naming works, and patterns for
+      organizing your agents.
+    title: Routing
+  path: docs/agents/routing.md
+  status: extracted
+  summary: This guide explains how requests are routed to agents, how naming works, and patterns for organizing
+    your agents.
+  title: Routing
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: c419e1d5e62e99f6c76a3c4b63020251b20d021a01368ce9502ad1f7341d066b
+  id: res-6c1742608594db124ae1
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Schedule tasks to run in the future \u2014 whether that's seconds from now, at a specific
+      date/time, or on a recurring cron schedule. Scheduled tasks survive agent restarts and are persisted
+      to SQLite."
+    title: Scheduling
+  path: docs/agents/scheduling.md
+  status: extracted
+  summary: "Schedule tasks to run in the future \u2014 whether that's seconds from now, at a specific
+    date/time, or on a recurring cron schedule. Scheduled tasks survive agent restarts and are persisted
+    to SQLite."
+  title: Scheduling
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: cbac78aa01dc95564c2fc4dfbbb52f968bf8c98c7d0a5f44a91e2b0a270bc1c0
+  id: res-fdcb1ab367fb0857e2c3
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This page covers what the SDK adds on top of the API. For the binding, the providers, pricing,
+      payment, and the error codes, see the [Web Search API docs](https://developers.cloudflare.com/web-search/).
+    title: Search the Web (Beta)
+  path: docs/agents/search-the-web.md
+  status: extracted
+  summary: This page covers what the SDK adds on top of the API. For the binding, the providers, pricing,
+    payment, and the error codes, see the [Web Search API docs](https://developers.cloudflare.com/web-search/).
+  title: Search the Web (Beta)
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 66e7f4117a4b21724bd47a5ebcdaa4c806f81efd7caf51dca0ff8cf4d96e5f89
+  id: res-051ea2129d9033b80938
+  issues: []
+  kind: document
+  metadata:
+    excerpt: MCP servers, like any web application, need to be secured so they can be used by trusted
+      users without abuse. The MCP specification uses OAuth 2.1 for authorization between MCP clients
+      and servers.
+    title: Securing MCP Servers
+  path: docs/agents/securing-mcp-servers.md
+  status: extracted
+  summary: MCP servers, like any web application, need to be secured so they can be used by trusted users
+    without abuse. The MCP specification uses OAuth 2.1 for authorization between MCP clients and servers.
+  title: Securing MCP Servers
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 4c622356496ec460cf286f5b89788afa0f22d87f25b73822a62c36e2fe9a1636
+  id: res-1203fc601187fbec41e2
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Send messages and trigger LLM responses from the server without a human action. Use this
+      for scheduled follow-ups, queue processing, email-triggered responses, and autonomous agent workflows.
+    title: Trigger patterns
+  path: docs/agents/server-driven-messages.md
+  status: extracted
+  summary: Send messages and trigger LLM responses from the server without a human action. Use this for
+    scheduled follow-ups, queue processing, email-triggered responses, and autonomous agent workflows.
+  title: Trigger patterns
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 4a312d1dce284d6666ef2622de754d4a0ea89dba1389646079db152a22ad2858
+  id: res-5bdd682b50f9c61671ed
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Think's [context](https://github.com/cloudflare/agents/blob/main/docs/think/context.md) arranges
+      the system prompt beside a session; it never changes a message.
+    title: Sessions
+  path: docs/agents/sessions.md
+  status: extracted
+  summary: Think's [context](https://github.com/cloudflare/agents/blob/main/docs/think/context.md) arranges
+    the system prompt beside a session; it never changes a message.
+  title: Sessions
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 989f7b2b48977e6473feb9084607403b54db3acbf6ef2c2737ab52571243a392
+  id: res-68004d71ccbedccd718d
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Agents provide built-in state management with automatic persistence and real-time synchronization
+      across all connected clients.
+    title: State Management
+  path: docs/agents/state.md
+  status: extracted
+  summary: Agents provide built-in state management with automatic persistence and real-time synchronization
+    across all connected clients.
+  title: State Management
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d7897804dbb774009527581aa701c095b16a053bdef6001bbe5fe6e08b44f2b5
+  id: res-4aef5861dd5a328ba164
+  issues: []
+  kind: document
+  metadata:
+    excerpt: export class ReportObject extends DurableObject<Env> { readonly streams = new Streams();
+      readonly lifecycle = Lifecycle.install(this).use(this.streams); } ```
+    title: Streams
+  path: docs/agents/streams.md
+  status: extracted
+  summary: export class ReportObject extends DurableObject<Env> { readonly streams = new Streams(); readonly
+    lifecycle = Lifecycle.install(this).use(this.streams); } ```
+  title: Streams
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 2b530870d28c3da67e3c03840d10073bd7fdda19fc1ddea981196e2442122090
+  id: res-7aab170fd5dd03b9dbbd
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Dynamic agents are child Durable Objects **colocated under and supervised by** a parent
+      agent, built on the runtime's facet primitive. Each child runs in its **own isolate** with its **own
+      SQLite database**, but lives inside the parent's Durable Object: the parent spawns it, can abort
+      or delete it, and is the only\u2026"
+    title: Dynamic agents (facets)
+  path: docs/agents/sub-agents.md
+  status: extracted
+  summary: "Dynamic agents are child Durable Objects **colocated under and supervised by** a parent agent,
+    built on the runtime's facet primitive. Each child runs in its **own isolate** with its **own SQLite
+    database**, but lives inside the parent's Durable Object: the parent spawns it, can abort or delete
+    it, and is the only\u2026"
+  title: Dynamic agents (facets)
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: db799d9260479a4154fc0ea2f7bd795b11be14071967b362af594b415dbb9e1f
+  id: res-932bfa3002ac063bcea4
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "The capability never touches the Durable Object's physical alarm. Every non-terminal run's
+      deadline is mirrored as one job in the Lifecycle work queue (a retime is a same-id replace), and
+      Lifecycle derives the single physical alarm from queue state \u2014 so Tasks, the [Scheduler](./scheduling.md),
+      and other\u2026"
+    title: Tasks
+  path: docs/agents/tasks.md
+  status: extracted
+  summary: "The capability never touches the Durable Object's physical alarm. Every non-terminal run's
+    deadline is mirrored as one job in the Lifecycle work queue (a retime is a same-id replace), and Lifecycle
+    derives the single physical alarm from queue state \u2014 so Tasks, the [Scheduler](./scheduling.md),
+    and other\u2026"
+  title: Tasks
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 01c01124ed476cebdd5c8513178ec79d06913d2b35a56113431c8d719ef66dc4
+  id: res-daa4f0235def3e908a2c
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Build real-time voice agents with speech-to-text, text-to-speech, and conversation persistence.
+      Audio streams over WebSocket \u2014 no SFU or meeting infrastructure required."
+    title: Voice Agents
+  path: docs/agents/voice.md
+  status: extracted
+  summary: "Build real-time voice agents with speech-to-text, text-to-speech, and conversation persistence.
+    Audio streams over WebSocket \u2014 no SFU or meeting infrastructure required."
+  title: Voice Agents
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 5e8397e01813f990e09be15f4c0bd224fe7a3da557170487fc000a0119f97a03
+  id: res-6717bdf418dfe1eb5e0f
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Receive webhook events from external services and route them to dedicated agent instances.
+      Each webhook source (repository, customer, device) can have its own agent with isolated state, persistent
+      storage, and real-time client connections.
+    title: Webhooks
+  path: docs/agents/webhooks.md
+  status: extracted
+  summary: Receive webhook events from external services and route them to dedicated agent instances.
+    Each webhook source (repository, customer, device) can have its own agent with isolated state, persistent
+    storage, and real-time client connections.
+  title: Webhooks
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 10751a5b1a3999866fe92c2b651c3f93b1683db5210609f85ea591b90e2e1649
+  id: res-61e84765cc436184e24e
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Integrate [Cloudflare Workflows](https://developers.cloudflare.com/workflows/) with Agents
+      for durable, multi-step background processing while Agents handle real-time communication.
+    title: Workflows Integration
+  path: docs/agents/workflows.md
+  status: extracted
+  summary: Integrate [Cloudflare Workflows](https://developers.cloudflare.com/workflows/) with Agents
+    for durable, multi-step background processing while Agents handle real-time communication.
+  title: Workflows Integration
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    document: 7
+    guide: 1
+  files: 8
+  fingerprint: 45d5a58d97444663290508921ba5bb161cfb927ae7118e356def4efd9d42932b
+  id: res-1db9c8a5caccbf381cb8
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This directory contains the full license texts for third-party dependencies.
+    title: License Files
+  path: licenses/README.md
+  status: extracted
+  summary: This directory contains the full license texts for third-party dependencies.
+  title: License Files
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 5c22ff923b1753fee81d0c5102d87cedfe29c5035f8a2a02b8cf19e6d1fb2722
+  id: res-0c3d7309e51353300f92
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "Persistent AI agents on Cloudflare's global network. They remember context, reason through
+      problems, schedule their own work, and take action\u2014all without you managing servers."
+    title: agents
+  path: packages/agents/README.md
+  status: extracted
+  summary: "Persistent AI agents on Cloudflare's global network. They remember context, reason through
+    problems, schedule their own work, and take action\u2014all without you managing servers."
+  title: agents
+- basis: source metadata
+  category: package
+  collection: null
+  file_kinds:
+    package: 1
+  files: 1
+  fingerprint: dea9a03eadee18f92cbd2f86a099b4e2da67bfa13482aaae6e2396ee40cd29e2
+  id: res-0b2ee78feb201d3caa49
+  issues: []
+  kind: package
+  metadata:
+    author: Cloudflare Inc.
+    description: A home for your AI agents
+    license: MIT
+    name: agents
+    version: 0.37.0
+  path: packages/agents/package.json
+  status: extracted
+  summary: A home for your AI agents
+  title: agents
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 85223cdd8a9ccbb71afe6dee189c9ac08582323492e83d3bc97dccd9b883b695
+  id: res-75013b5dc015c5b00a1b
+  issues:
+  - needs description
+  kind: code
+  path: packages/agents/src/index.ts
+  status: review
+  summary: ''
+  title: index.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: f6b33e4e1a70032a744df565c88c3bc4f8101b5c62a571e42282dc705ce79840
+  id: res-9426d3aeed060dd634f6
+  issues:
+  - needs description
+  kind: code
+  path: packages/agents/src/schedule.ts
+  status: review
+  summary: ''
+  title: schedule.ts
+snapshots: {}
+source:
+  commit: 2ae14f28f06e9d15fe93cd154d95a1d128827862
+  tree: 33ea85556454d9c9143653e15b405d41fcc8bd81
+version: 1

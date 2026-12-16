@@ -1,0 +1,443 @@
+collections: []
+resources:
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: ea71788c2da552c8432125d8476c53c11fa865454b7b7ad4baa171de354a2020
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Also available via `brew install promptfoo` and `pip install promptfoo`. Or use `npx promptfoo@latest`
+      to run any command without installing.
+    title: 'Promptfoo: LLM evals & red teaming'
+  path: README.md
+  status: extracted
+  summary: Also available via `brew install promptfoo` and `pip install promptfoo`. Or use `npx promptfoo@latest`
+    to run any command without installing.
+  title: 'Promptfoo: LLM evals & red teaming'
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: a96e7add574ae703f2a89527f759e70bfc78d44fe0df56039583c6a830170f48
+  id: res-6b674fec31678b606748
+  issues: []
+  kind: document
+  metadata:
+    excerpt: The evaluator separates row execution, suite orchestration, and runtime composition.
+    title: Evaluator runtime composition
+  path: docs/architecture/evaluator-runtime.md
+  status: extracted
+  summary: The evaluator separates row execution, suite orchestration, and runtime composition.
+  title: Evaluator runtime composition
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: dd442ca27037a25c3321d6db65aae49a7ab76bacf4f7c650b314538e6b36f035
+  id: res-42bdc44349ae9f58f9c3
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Source reach, tarball bytes, installed dependencies, downloaded assets, and startup latency
+      answer different questions. Use the install-profile tool to measure an **already-built tarball**
+      in fresh consumers outside the repository. The existing `test:package-artifact` harness remains
+      the artifact acceptance gate.
+    title: Installed consumer profiles
+  path: docs/architecture/install-profiles.md
+  status: extracted
+  summary: Source reach, tarball bytes, installed dependencies, downloaded assets, and startup latency
+    answer different questions. Use the install-profile tool to measure an **already-built tarball** in
+    fresh consumers outside the repository. The existing `test:package-artifact` harness remains the artifact
+    acceptance gate.
+  title: Installed consumer profiles
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: a89b3688a53e525b6c7bda160c7155ada77053ede972de8331b98d0ed24fcf7f
+  id: res-ceca1ae5e2d92354ffc2
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Promptfoo still publishes one package today, but the repository is beginning to model the
+      internal boundaries that would support a future multi-package split.
+    title: Internal Package Boundaries
+  path: docs/architecture/packages.md
+  status: extracted
+  summary: Promptfoo still publishes one package today, but the repository is beginning to model the internal
+    boundaries that would support a future multi-package split.
+  title: Internal Package Boundaries
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 063458ef990430f3711239c05b1edfa2df13312c794b16e1fbe48b08ed431bce
+  id: res-74102bac3be828dbf1fe
+  issues: []
+  kind: document
+  metadata:
+    description: Configure caching for faster LLM evaluations. Learn cache strategies, storage options,
+      and performance optimization for prompt testing workflows.
+    excerpt: promptfoo caches the results of API calls to LLM providers to help save time and cost.
+    title: Caching Configuration - Performance Optimization
+  path: site/docs/configuration/caching.md
+  status: extracted
+  summary: Configure caching for faster LLM evaluations. Learn cache strategies, storage options, and
+    performance optimization for prompt testing workflows.
+  title: Caching Configuration - Performance Optimization
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: edbda91bf5ee11c90063a247b181d9ef448929c512a071483f52e68d600af724
+  id: res-30c469120e61f47f16e5
+  issues: []
+  kind: document
+  metadata:
+    description: Configure chat conversations and multi-turn threads for LLM evaluation. Learn conversation
+      history, multi-shot prompts, and chat flow testing.
+    excerpt: 'The [prompt file](/docs/configuration/prompts#file-based-prompts) supports a message in
+      OpenAI''s JSON prompt format. This allows you to set multiple messages including the system prompt.
+      For example:'
+    title: Chat Conversations and Multi-Turn Threads
+  path: site/docs/configuration/chat.md
+  status: extracted
+  summary: Configure chat conversations and multi-turn threads for LLM evaluation. Learn conversation
+    history, multi-shot prompts, and chat flow testing.
+  title: Chat Conversations and Multi-Turn Threads
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: ee08a4ef3fc5d416484b2abc06429cd071df333288057dfddc0b9b01eeb24d99
+  id: res-24a6de8cbcb62f0110a3
+  issues: []
+  kind: document
+  metadata:
+    description: Generate test cases from prompts or extend datasets with promptfoo generate dataset.
+      Configure personas and review generated cases before running evals.
+    excerpt: Choose test cases that represent real inputs to your application. Use `promptfoo generate
+      dataset` to generate additional cases from your prompts or extend an existing dataset.
+    title: Dataset Generation - Automated Test Data Creation
+  path: site/docs/configuration/datasets.md
+  status: extracted
+  summary: Generate test cases from prompts or extend datasets with promptfoo generate dataset. Configure
+    personas and review generated cases before running evals.
+  title: Dataset Generation - Automated Test Data Creation
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d0c6edc3fe63512ec12afa74a37705c13d648a7331ed9e2c7651e37fa7bdaf4c
+  id: res-49382d680b963c8a8376
+  issues: []
+  kind: document
+  metadata:
+    description: Complete guide to configuring promptfoo for LLM evaluation. Learn prompts, providers,
+      test cases, assertions, and advanced features with examples.
+    excerpt: The YAML configuration format runs each prompt through a series of example inputs (aka "test
+      case") and checks if they meet requirements (aka "assertions").
+    title: Configuration Overview - Getting Started with Promptfoo
+  path: site/docs/configuration/guide.md
+  status: extracted
+  summary: Complete guide to configuring promptfoo for LLM evaluation. Learn prompts, providers, test
+    cases, assertions, and advanced features with examples.
+  title: Configuration Overview - Getting Started with Promptfoo
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 851ef7395fbee854a9a2c58ae25719fb3ecf25005638f0870a542e0e9823b9c0
+  id: res-e289158b528a4b58be3d
+  issues: []
+  kind: document
+  metadata:
+    description: Load HuggingFace datasets directly for LLM evaluation with automatic splits, filtering,
+      and format conversion capabilities
+    excerpt: Promptfoo can import test cases directly from [HuggingFace datasets](https://huggingface.co/docs/datasets)
+      using the `huggingface://datasets/` prefix.
+    title: Loading Test Cases from HuggingFace Datasets
+  path: site/docs/configuration/huggingface-datasets.md
+  status: extracted
+  summary: Load HuggingFace datasets directly for LLM evaluation with automatic splits, filtering, and
+    format conversion capabilities
+  title: Loading Test Cases from HuggingFace Datasets
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: e4dbbab64cc36c8f1ca27db533cee8c7dc1bc7ab8a69af1b8983e5e2f7bf67a4
+  id: res-704b4519698ef54d9925
+  issues: []
+  kind: document
+  metadata:
+    description: Learn how to structure, organize, and modularize large promptfoo configurations for better
+      maintainability and reusability.
+    excerpt: Split large eval configurations into files and reuse shared prompts, providers, and test
+      cases.
+    title: Managing Large Promptfoo Configurations
+  path: site/docs/configuration/modular-configs.md
+  status: extracted
+  summary: Learn how to structure, organize, and modularize large promptfoo configurations for better
+    maintainability and reusability.
+  title: Managing Large Promptfoo Configurations
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 8c6122c84c5df2f102bc9bf3773d4f80054b98964ec583482313e395950ec5bc
+  id: res-52e7d45ffe5fbe43c7f8
+  issues: []
+  kind: document
+  metadata:
+    description: Configure output formats for LLM evaluation results. Export to HTML, JSON, CSV, and YAML
+      formats for analysis, reporting, and data processing.
+    excerpt: Save and analyze your evaluation results in various formats.
+    title: Output Formats - Results Export and Analysis
+  path: site/docs/configuration/outputs.md
+  status: extracted
+  summary: Configure output formats for LLM evaluation results. Export to HTML, JSON, CSV, and YAML formats
+    for analysis, reporting, and data processing.
+  title: Output Formats - Results Export and Analysis
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 07b3560736a2fe98a956893f3f38ef3eaeed144148bd93201ee69794d00ff8a3
+  id: res-acfe00bd2c4cd5fb0422
+  issues: []
+  kind: document
+  metadata:
+    description: Quick overview of promptfoo's core configuration concepts including prompts, test cases,
+      outputs, and common patterns for LLM evaluation.
+    excerpt: Configure how promptfoo evaluates your LLM applications.
+    title: Configuration Overview - Prompts, Tests, and Outputs
+  path: site/docs/configuration/parameters.md
+  status: extracted
+  summary: Quick overview of promptfoo's core configuration concepts including prompts, test cases, outputs,
+    and common patterns for LLM evaluation.
+  title: Configuration Overview - Prompts, Tests, and Outputs
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 3801456c7d0c8d77806fd51e9440138b1726413ee016201433c56a0373a95117
+  id: res-b735eace4d55abc79255
+  issues: []
+  kind: document
+  metadata:
+    description: Configure prompts for LLM evaluation including text prompts, chat conversations, file-based
+      prompts, and dynamic prompt generation with variables.
+    excerpt: Define what you send to your LLMs - from simple strings to complex multi-turn conversations.
+    title: Prompt Configuration - Text, Chat, and Dynamic Prompts
+  path: site/docs/configuration/prompts.md
+  status: extracted
+  summary: Configure prompts for LLM evaluation including text prompts, chat conversations, file-based
+    prompts, and dynamic prompt generation with variables.
+  title: Prompt Configuration - Text, Chat, and Dynamic Prompts
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 39b7b5060efa80ac54c7c31662ad8eb4ec0f8fc94610a8d9f7fa675b937b68ca
+  id: res-b5e558df1f94f5ec7086
+  issues: []
+  kind: document
+  metadata:
+    description: Configure automatic rate limit handling with exponential backoff, header-aware delays,
+      and adaptive concurrency for LLM provider APIs.
+    excerpt: Promptfoo automatically handles rate limits from LLM providers. When a provider returns HTTP
+      429 or similar rate limit errors, requests are automatically retried with exponential backoff.
+    title: Rate Limits
+  path: site/docs/configuration/rate-limits.md
+  status: extracted
+  summary: Configure automatic rate limit handling with exponential backoff, header-aware delays, and
+    adaptive concurrency for LLM provider APIs.
+  title: Rate Limits
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 0b1baf1e0ab9858e1467bd8b9b859b4f3271712f734370ff57e372f9ab6e9320
+  id: res-e56305a32e55804c903f
+  issues: []
+  kind: document
+  metadata:
+    description: Look up Promptfoo configuration fields for prompts, providers, tests, assertions, transforms,
+      hooks, and eval options. See types and examples for each field.
+    excerpt: 'Here is the main structure of the promptfoo configuration file:'
+    title: Configuration Reference - Complete API Documentation
+  path: site/docs/configuration/reference.md
+  status: extracted
+  summary: Look up Promptfoo configuration fields for prompts, providers, tests, assertions, transforms,
+    hooks, and eval options. See types and examples for each field.
+  title: Configuration Reference - Complete API Documentation
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: bc09f27ae82edc13635a3a48a5a0af688622334c115ef140d0976fc475f98624
+  id: res-e67462abef7919f75ee4
+  issues: []
+  kind: document
+  metadata:
+    description: Configure scenarios to group test data with evaluation tests. Learn how to organize and
+      run multiple test combinations efficiently in promptfoo.
+    excerpt: The `scenarios` configuration lets you group a set of data along with a set of tests that
+      should be run on that data. This is useful for when you want to test a wide range of inputs with
+      the same set of tests.
+    title: Scenario Configuration - Grouping Tests and Data
+  path: site/docs/configuration/scenarios.md
+  status: extracted
+  summary: Configure scenarios to group test data with evaluation tests. Learn how to organize and run
+    multiple test combinations efficiently in promptfoo.
+  title: Scenario Configuration - Grouping Tests and Data
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: b440802381632b9f9e7117769e99f0227aa1bc987c8e318f07f41843c8aa6587
+  id: res-61a01edc2375177ed9d3
+  issues: []
+  kind: document
+  metadata:
+    description: Configure telemetry and analytics for promptfoo usage monitoring. Learn data collection
+      settings, privacy controls, and usage tracking options.
+    excerpt: Telemetry events include package version and whether the command is running in CI. When account
+      information is present in the local promptfoo config, hosted telemetry also includes the promptfoo
+      user ID, email address, cloud login status, and authentication method.
+    title: Telemetry Configuration - Usage Analytics and Monitoring
+  path: site/docs/configuration/telemetry.md
+  status: extracted
+  summary: Configure telemetry and analytics for promptfoo usage monitoring. Learn data collection settings,
+    privacy controls, and usage tracking options.
+  title: Telemetry Configuration - Usage Analytics and Monitoring
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 5db5af57990168bbcea9890aa4f98ba4b7cc6bdf371ab437c3cc6d3c34d5a925
+  id: res-acb5374f9d176bc78c67
+  issues: []
+  kind: document
+  metadata:
+    description: Configure test cases for LLM evaluation with variables, assertions, CSV data, and dynamic
+      generation. Learn inline tests, external files, and media support.
+    excerpt: Define evaluation scenarios with variables, assertions, and test data.
+    title: Test Case Configuration - Variables, Assertions, and Data
+  path: site/docs/configuration/test-cases.md
+  status: extracted
+  summary: Configure test cases for LLM evaluation with variables, assertions, CSV data, and dynamic generation.
+    Learn inline tests, external files, and media support.
+  title: Test Case Configuration - Variables, Assertions, and Data
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 3685c9dbc139e3cb7c1b2042722cf449b40a72186c9de2b7c6cf90c33291c221
+  id: res-5aa3019a87f7c5ce06c2
+  issues: []
+  kind: document
+  metadata:
+    description: Configure tool definitions that work across OpenAI, Anthropic, AWS Bedrock, Google, and
+      other LLM providers
+    excerpt: Tool calling (also known as function calling) allows LLMs to invoke functions that you define,
+      rather than only generating text responses.
+    title: Tool Calling
+  path: site/docs/configuration/tools.md
+  status: extracted
+  summary: Configure tool definitions that work across OpenAI, Anthropic, AWS Bedrock, Google, and other
+    LLM providers
+  title: Tool Calling
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: b211198c6b6564b7f9e84aa31b1c97f51b1c62b36e2c790e145930aacfe16953
+  id: res-63160f9f2d9d2348de8f
+  issues:
+  - needs description
+  kind: code
+  path: src/assertions/equals.ts
+  status: review
+  summary: ''
+  title: equals.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 5a8234fc5d1cff94fd3cc45f65a22a72370886cf93eb4061a1278ecd37f07018
+  id: res-c62f32f8582a9f759dc1
+  issues:
+  - needs description
+  kind: code
+  path: src/assertions/index.ts
+  status: review
+  summary: ''
+  title: index.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 4b1a8a87c29aa60dee84911f3803f640a87f09664f195d506c35f9b56609ac59
+  id: res-8a67408c80c7608297ee
+  issues:
+  - needs description
+  kind: code
+  path: src/assertions/regex.ts
+  status: review
+  summary: ''
+  title: regex.ts
+snapshots: {}
+source:
+  commit: 1c481c91e892f5e7ef432468676d66e675acb83f
+  tree: cdfd2a86fe623d6b407f8103f6512a4b39f4a5e8
+version: 1

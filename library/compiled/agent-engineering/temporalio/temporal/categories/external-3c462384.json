@@ -1,0 +1,26 @@
+[
+  {
+    "collection": null,
+    "id": "ref-0ef690b14d5675ef9e45",
+    "path": "https://github.com/temporalio/proposals",
+    "status": "review",
+    "summary": "",
+    "title": "https://github.com/temporalio/proposals"
+  },
+  {
+    "collection": null,
+    "id": "ref-10bbe9248364d151f1a5",
+    "path": "https://github.com/temporalio/samples-go",
+    "status": "review",
+    "summary": "",
+    "title": "https://github.com/temporalio/samples-go"
+  },
+  {
+    "collection": null,
+    "id": "ref-fea17e93d282dd334c98",
+    "path": "https://github.com/temporalio/samples-java",
+    "status": "review",
+    "summary": "",
+    "title": "https://github.com/temporalio/samples-java"
+  }
+]

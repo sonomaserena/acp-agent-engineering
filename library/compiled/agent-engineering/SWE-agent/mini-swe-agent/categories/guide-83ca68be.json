@@ -1,0 +1,26 @@
+[
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "extracted",
+    "summary": "In 2024, we built [SWE-bench](https://github.com/swe-bench/SWE-bench) & [SWE-agent](https://github.com/swe-agent/swe-agent) and helped kickstart the coding agent revolution.",
+    "title": "The minimal AI software engineering agent"
+  },
+  {
+    "collection": null,
+    "id": "res-13e64fdc1021ca6f4623",
+    "path": "src/minisweagent/agents/README.md",
+    "status": "review",
+    "summary": "",
+    "title": "Agent implementations"
+  },
+  {
+    "collection": null,
+    "id": "res-c79ce2bb78be5e4c1ab0",
+    "path": "src/minisweagent/environments/README.md",
+    "status": "review",
+    "summary": "",
+    "title": "Environments"
+  }
+]

@@ -1,0 +1,575 @@
+{
+  "directories": {
+    "docs": "1db53b54dd6f9b7409b4b28dd34df4a761e16839",
+    "src": "63e3fa97708e4cba84f8c1ea4035f7881336a436",
+    "src/agent-message-text": "2138b57329f295d8c5a644c63565edd6c8765d25",
+    "src/app-server-recovery": "f7abf1d67e79b8b75d495b9a712de617830ed55b",
+    "src/async-tasks": "92c4ebd2eb9de4b1858850435a50670242d6ae0b",
+    "src/permissions": "aeb0cfbca45d614fed61d1c928e34c6c3ed6f0cc"
+  },
+  "entries": [
+    {
+      "bytes": 10760,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "e4cb53bab52706dee36dc2de34e202e8a917a2a5",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 7555,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Use [OpenAI Codex](https://github.com/openai/codex) from [Agent Client Protocol](https://agentclientprotocol.com/) clients.",
+        "references": [
+          "https://github.com/openai/codex"
+        ],
+        "title": "ACP adapter for Codex CLI"
+      },
+      "mode": "100644",
+      "oid": "41cec76b9045558132b6ddb11a13fc86eb21404c",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 14207,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Releases are automated by [release-please](https://github.com/googleapis/release-please) in [`.github/workflows/publish.yml`](../.github/workflows/publish.yml). Every push to `main` re-computes the next version from the conventional commit messages and keeps a single release PR open, titled `chore(main): release\u2026",
+        "title": "Releases"
+      },
+      "mode": "100644",
+      "oid": "e11eccd82c2cf7849d7af24eb3f7b004d374a89e",
+      "path": "docs/RELEASES.md",
+      "resource_id": "res-94fd84d8893cd91cd0c7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3025,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The adapter advertises `quota: {}` in v1 `agentCapabilities` and v2 `capabilities`. After initialization a client can call `quota/status` with `{}`, even before opening a session. The response is a full snapshot of the account allowances Codex reports. For example, a plan with one five-hour window can return the\u2026",
+        "title": "Account quota"
+      },
+      "mode": "100644",
+      "oid": "9bada7a328abce3beda154934171757197ea0494",
+      "path": "docs/account-quota.md",
+      "resource_id": "res-f0ac53f5a6636983592e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2495,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A session can use the skills stored in its additional directories. Each session gets only the skills of its own directories, even when several sessions run in one codex-acp process. ACP v1 and v2 behave the same.",
+        "title": "Skills of additional directories"
+      },
+      "mode": "100644",
+      "oid": "bf7febb30def6699cf5c3dbd6b9cb20c60c58841",
+      "path": "docs/additional-directory-skills.md",
+      "resource_id": "res-a07a677d9a6e96835e4f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 103472,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This document is the wire contract of the JetBrains AIR extensions that `codex-acp` implements. It describes only this adapter.",
+        "title": "AIR extensions in codex-acp"
+      },
+      "mode": "100644",
+      "oid": "c077efcfb130f552f24ab0280c97ebba45a684cd",
+      "path": "docs/air-extensions.md",
+      "resource_id": "res-42ebdbf9a033893f8c04",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3198,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Codex's `request_user_input_async` tool lets the agent ask the user questions without waiting for an answer. Unlike the blocking `request_user_input` of Plan mode, it is not an app-server request: Codex emits an `agentMessage` item with `delivery: \"async\"` and `questions`, tells the model that the questions were\u2026",
+        "title": "Async questions"
+      },
+      "mode": "100644",
+      "oid": "95c9235e5a18470debf671675139ddcfc84d1738",
+      "path": "docs/async-questions.md",
+      "resource_id": "res-bc4aed02960337d8d688",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1777,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "After `initialize`, check for `auth.status: {}` in the agent's capabilities (`agentCapabilities` in v1, `capabilities` in v2). Send `auth/status` with `{}` to check the agent's default configuration before opening a session. The query also works after a session is open. See the [ACP v1 authentication\u2026",
+        "title": "Authentication status"
+      },
+      "mode": "100644",
+      "oid": "967113cb774ec723c055a548f80e6408f2ee7a3a",
+      "path": "docs/auth-status.md",
+      "resource_id": "res-431797aa977d79283b06",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2794,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The adapter advertises its login methods in the `initialize` response (`authMethods`). The client signs in with `authenticate` (v1) or `auth/login` (v2). Both take the same params and behave the same way. See the [ACP v1 authentication guide](https://agentclientprotocol.com/protocol/v1/authentication) and the [ACP\u2026",
+        "title": "Authentication"
+      },
+      "mode": "100644",
+      "oid": "95ac9d7298b6fa6b365955480f89793918280367",
+      "path": "docs/authentication.md",
+      "resource_id": "res-d668c4928a76a6aa5881",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2675,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "On ACP v2, every live `state_update` includes a `background` snapshot. An empty list means nothing is running independently. The adapter sends `null` while synchronizing a resume or when it cannot tell which terminals are detached. It sends the verified list when available. The final resume snapshot follows any\u2026",
+        "title": "Background work"
+      },
+      "mode": "100644",
+      "oid": "75706420ca8b14ea2ffcdef284670453e4b3ea61",
+      "path": "docs/background-work.md",
+      "resource_id": "res-9b630b97d286ff3787f6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3928,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "AIR offers the known models of each agent as the `behavesAs` choices of its model list. AIR asks the agent for these models with the extension request `_providers/models`. The adapter answers from the running Codex app-server.",
+        "title": "Known models"
+      },
+      "mode": "100644",
+      "oid": "56fc1b487d0b7025afa111b5b89175f4f5b74d12",
+      "path": "docs/known-models.md",
+      "resource_id": "res-afb2dcc9b65a1119becb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5048,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A client can serve MCP tools over its existing ACP connection. Check `agentCapabilities.mcpCapabilities.acp: true` on ACP v1 or `capabilities.session.mcp.acp: {}` on v2. Register the server on that connection **before** sending a session setup request: Codex can discover tools before the request returns.",
+        "title": "MCP-over-ACP"
+      },
+      "mode": "100644",
+      "oid": "09cdd0ceab42e3d6d63fce77e02fb44e9de743fc",
+      "path": "docs/mcp-over-acp.md",
+      "resource_id": "res-97891f588e9608fbb739",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4696,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "There is no built-in default timeout: an omitted field means do not wait",
+        "title": "MCP startup await timeout"
+      },
+      "mode": "100644",
+      "oid": "63f4c8d081e4066bdd9898381a31a7ab08a630a8",
+      "path": "docs/mcp-startup-await-timeout.md",
+      "resource_id": "res-313a20df369286326dcc",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11674,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "AIR keeps one model list for each API key source. With a model list, the adapter offers the models of the list in the model picker, and runs each one with the settings of a Codex model. Without one, the adapter narrows the Codex models to the listed ones, as [Models of a `providers/set`\u2026",
+        "title": "Model list of a `providers/set` gateway"
+      },
+      "mode": "100644",
+      "oid": "4dfa4a38b4cf715e1693eb880557a675bfb4e116",
+      "path": "docs/model-list.md",
+      "resource_id": "res-4183a4a48ef1682f5fda",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4628,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Codex permission profiles appear alongside the adapter's existing modes. Session setup reads every page of `permissionProfile/list` for the session's `cwd`. Only allowed, user-defined profiles are offered; built-in IDs starting with `:` and disallowed profiles are omitted.",
+        "title": "Permission profiles"
+      },
+      "mode": "100644",
+      "oid": "d22362f651de66534c47b146f5611e38367c3f42",
+      "path": "docs/permission-profiles.md",
+      "resource_id": "res-7949636f10d565d6c221",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2428,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The adapter follows the [ACP plan operations](https://agentclientprotocol.com/protocol/v1/agent-plan). On v1, a client opts in to `plan_update` with `clientCapabilities.plan: {}`. On v2, every client gets `plan_update`, and no capability is needed.",
+        "title": "Plans"
+      },
+      "mode": "100644",
+      "oid": "39b519b538aec3f57179c46eccc236ab72184ee5",
+      "path": "docs/plans.md",
+      "resource_id": "res-2c5042a13b5ed6cc466d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2551,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The adapter reports [session compaction](https://agentclientprotocol.com/protocol/v2/prompt-lifecycle#session-compaction) to every v2 client. V1 clients opt in during initialization:",
+        "title": "Session compaction"
+      },
+      "mode": "100644",
+      "oid": "1590f7f9a85b27e4a087b6964815cfcf2291ecfa",
+      "path": "docs/session-compaction.md",
+      "resource_id": "res-2df107e65311ada5ac97",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4756,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A session cursor is a position of a session that a method can act at, as the unstable ACP session cursors RFD defines. The adapter announces them with `cursor_update` and accepts them in `session/fork`, in [`session/rewind`](session-rewind.md) and, for AIR, in [`_session/rewind`](air-extensions.md#session-rewind).",
+        "title": "Session cursors"
+      },
+      "mode": "100644",
+      "oid": "dce2fe2935d4a3e67dbf83a65b34fa7106d8136b",
+      "path": "docs/session-cursors.md",
+      "resource_id": "res-d9b67bd72fb4d95979fc",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2208,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A Codex chat stays on the model provider it was created with. Codex does not move a saved thread to another provider, and it needs that provider configured to continue the thread.",
+        "title": "Session model provider"
+      },
+      "mode": "100644",
+      "oid": "08a2628590570d9a95792da791ca6e92a1350573",
+      "path": "docs/session-model-provider.md",
+      "resource_id": "res-226877715ae0daa3bd02",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6916,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Use `session/options` to populate a settings picker before opening a session. Check the capability in the initialize response before calling the method or sending initial values. The adapter omits the capability for JetBrains 2026.1 clients, which have session config options disabled.",
+        "title": "Session options"
+      },
+      "mode": "100644",
+      "oid": "7f50aeb42b64ca9799fcbb54bdc566b1f93d8db2",
+      "path": "docs/session-options.md",
+      "resource_id": "res-064fd7c9c90112dd163f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7764,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Clients can use `_session/read` to preview a session that is currently open in another Codex client (such as the Codex desktop app, CLI, or another IDE), where `session/load` and `session/resume` fail with `thread_active_writer`, or to inspect stored/archived sessions without taking ownership.",
+        "title": "Read-only session history"
+      },
+      "mode": "100644",
+      "oid": "cbd901e67fe0417f0a0cffea1b922ca1900ba16f",
+      "path": "docs/session-read.md",
+      "resource_id": "res-e883addbe61abe2b5016",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6707,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "AIR clients can still call the older [`_session/rewind`](air-extensions.md#session-rewind) extension, which refuses where this method stops work.",
+        "title": "Session rewind"
+      },
+      "mode": "100644",
+      "oid": "febacc020ab7042585c782b9a47cab39c58f2c8c",
+      "path": "docs/session-rewind.md",
+      "resource_id": "res-d4e4b6de48251cb21824",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2036,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The adapter supports the standard ACP `session/set_title` method on v1 and v2. It advertises `agentCapabilities.sessionCapabilities.title: {}` on v1 and `capabilities.session.title: {}` on v2. No Client capability or AIR extension is required.",
+        "title": "Client-set session titles"
+      },
+      "mode": "100644",
+      "oid": "23382e3014b5f290931ba3cde751e9473fc588fa",
+      "path": "docs/session-title.md",
+      "resource_id": "res-4d362e56fa0d0e64328a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3736,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Steering delivers a message into a running Codex turn, so a client can adjust the agent mid-task instead of queueing until the turn ends or cancelling it. The method is `_session/steering`, a pre-standard ACP extension also shipped by claude-agent-acp; the standardization proposal is [agent-client-protocol PR\u2026",
+        "title": "Session steering"
+      },
+      "mode": "100644",
+      "oid": "b02894b153bc75108b44bf5bd2c1b71db3be40e6",
+      "path": "docs/steering.md",
+      "resource_id": "res-7368d526f239438873fb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9959,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "ACP v2 always uses the standard contract, including for Air clients.",
+        "title": "Native subagent sessions"
+      },
+      "mode": "100644",
+      "oid": "071f7db11d92ac42a743f77c3195f010821a3808",
+      "path": "docs/subagent-sessions.md",
+      "resource_id": "res-93a6510fc99e472c13bf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1998,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d53285d2685abd4f5dcf50c79b45102dca35d723",
+      "path": "src/agent-message-text/AgentMessageText.ts",
+      "resource_id": "res-394059c43993a34ec7a8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8786,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a58357a0b84c085cd82ed040cf092fafd720fd19",
+      "path": "src/agent-message-text/CodexFileCitations.ts",
+      "resource_id": "res-4f392f10542a189531c1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6414,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4770554acc1b1d7e6077e005f281d310cb2e8240",
+      "path": "src/agent-message-text/CodexHeartbeat.ts",
+      "resource_id": "res-432e8bd695cf39083fc9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5288,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "bb25aa9b6cb54fb70722bfb5f994906f25c398a3",
+      "path": "src/app-server-recovery/AppServerExit.ts",
+      "resource_id": "res-fa3be8bebcd929423f6c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 39706,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d7afa34c1933c0234b605c6aeea0559027b30706",
+      "path": "src/app-server-recovery/AppServerRecovery.ts",
+      "resource_id": "res-d7f29b74c29e8843540a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16610,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "85d759af54af5ecb7c9abc0c7c6059846845d782",
+      "path": "src/app-server-recovery/CodexAppServerSupervisor.ts",
+      "resource_id": "res-10b09567e2ca7127cca5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1835,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "89349b23f85e25b9870a6d170778f02e5f0c93e9",
+      "path": "src/app-server-recovery/ConnectionLoss.ts",
+      "resource_id": "res-cbb6a54dd945fd24e310",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1762,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7e841bff540a16ddfd80eacf81f9b0a6fe781627",
+      "path": "src/app-server-recovery/CrashLoopGuard.ts",
+      "resource_id": "res-b8f44a39ce68acd0dcf0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2203,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "969ca2a6289b50d19cc62c33d3c98e835a85197d",
+      "path": "src/app-server-recovery/LossAwareConnection.ts",
+      "resource_id": "res-d93e4b32aef4c73b2b4a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1150,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e658912ae05426153dc82c7cd1507591d61f5537",
+      "path": "src/async-tasks/AcpAsyncTasks.ts",
+      "resource_id": "res-0d34173fab1b8c693aad",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 410,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "dafedeae5ed8ab6d93381a85394a3189e3446ddd",
+      "path": "src/async-tasks/AsyncTaskExtension.ts",
+      "resource_id": "res-554630c74ca238bbd445",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 908,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0754a67e1c92c8d691c2b08c11bb44c39e8aeeca",
+      "path": "src/async-tasks/BackgroundTerminalApi.ts",
+      "resource_id": "res-92662734610317bf1f33",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 24306,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "600efb6c484bc82ad21f478ce2761b3ea779f8e3",
+      "path": "src/async-tasks/CodexBackgroundTasks.ts",
+      "resource_id": "res-8fe9007bdb349c550e27",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8073,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a124d5f8c61f25d334b914c56da3d28f4d0f843c",
+      "path": "src/permissions/CodexApprovalHandler.ts",
+      "resource_id": "res-ed34abc3b610da3bfda2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4474,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "302ba4cc42eaebf2004795381e89f77ef8c7a4ab",
+      "path": "src/permissions/command-decision-contract.ts",
+      "resource_id": "res-40d2cbccd70f6d14820c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1298,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "67a480e51354b6d87d8952c0cc118bd98139ad5a",
+      "path": "src/permissions/json.ts",
+      "resource_id": "res-fc318c0df424df8f4959",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5964,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f106113363939b95767ac881f5ae8d370ef29d22",
+      "path": "src/permissions/lifecycle.ts",
+      "resource_id": "res-ee32c1262abaacd04900",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6837,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "638cac49a7c79103355f676c6abcb0f365cd9cab",
+      "path": "src/permissions/mcp.ts",
+      "resource_id": "res-17a343e603702552aa37",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3056,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0489a025bcfe56f15a370427692d02f65b8d50ce",
+      "path": "src/permissions/metadata.ts",
+      "resource_id": "res-53ab132da3471119e0b9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 929,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4fc684cdc33cab7d5aa3d4e32d09391a4dc473f6",
+      "path": "src/permissions/option-ids.ts",
+      "resource_id": "res-c98ebc59aa0558066be1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8873,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8eeafde14776b5030ace33ddb4dc3e22ebf65b54",
+      "path": "src/permissions/options.ts",
+      "resource_id": "res-32adb70778048a481a80",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "338fd877f0c814e227f4c6d60b56b353bb715241",
+    "tree": "49e7838033cc6dfad909b9e60863a110180c6426"
+  }
+}

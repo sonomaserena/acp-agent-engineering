@@ -1,0 +1,154 @@
+collections: []
+resources:
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: c4cda57117c443cff6e7fa16dd0a8fb95abffd64940293c4ab133aa6497ad856
+  id: res-eca12c0a30e25b4b4652
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Terminal-Bench welcomes community contributions. This guide describes how Terminal-Bench
+      manages issues and PRs and how to contribute in a way that is likely to be accepted.
+    title: Contributing
+  path: CONTRIBUTING.md
+  status: extracted
+  summary: Terminal-Bench welcomes community contributions. This guide describes how Terminal-Bench manages
+    issues and PRs and how to contribute in a way that is likely to be accepted.
+  title: Contributing
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: 467c88bf505995a1862d3efca78a75bfb967a2034b749651dc978a6dd4fd0f48
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "Terminal-Bench is a [continuous benchmark](https://x.com/ryan_marten/status/2080321791361527843),
+      with [tagged releases](https://github.com/harbor-framework/terminal-bench/releases) published [on
+      the Harbor Hub](https://hub.harborframework.com/datasets/terminal-bench/terminal-bench). Open an
+      issue to report any\u2026"
+    title: Terminal-Bench
+  path: README.md
+  status: extracted
+  summary: "Terminal-Bench is a [continuous benchmark](https://x.com/ryan_marten/status/2080321791361527843),
+    with [tagged releases](https://github.com/harbor-framework/terminal-bench/releases) published [on
+    the Harbor Hub](https://hub.harborframework.com/datasets/terminal-bench/terminal-bench). Open an issue
+    to report any\u2026"
+  title: Terminal-Bench
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: aa1f380777a3ea8eaaec92430cc95a69dbcb6a7d3e8d942a60db3f5439bd905b
+  id: res-8936340d2e7844f9c8b7
+  issues: []
+  kind: document
+  metadata:
+    excerpt: A release publishes the tasks on `main` as a new dataset version, such as `4.2.0`.
+    title: Releasing Terminal-Bench
+  path: docs/RELEASING.md
+  status: extracted
+  summary: A release publishes the tasks on `main` as a new dataset version, such as `4.2.0`.
+  title: Releasing Terminal-Bench
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 128e546441719ff75c1e72b80c6153f6fe04cd3877ab88e32b54e73b1b6d49dc
+  id: res-92630b3c8b002ca491a0
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This guide describes how to review task PRs. Every task must pass automated checks and receive
+      maintainer approval before merge.
+    title: Reviewing Tasks for Terminal Bench 3
+  path: docs/REVIEWING.md
+  status: extracted
+  summary: This guide describes how to review task PRs. Every task must pass automated checks and receive
+    maintainer approval before merge.
+  title: Reviewing Tasks for Terminal Bench 3
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d5588ab24563b289752b8d47823b838cd05fda1bb9a8168c402943fb245762b2
+  id: res-4ad8553386fd02bc8d43
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This guide describes how to convert a Terminal-Bench task from Harbor's shared verifier mode,
+      where the verifier runs in the agent container after the agent finishes, to separate verifier mode,
+      where the verifier runs in a fresh container and sees only declared artifacts plus any verifier-owned
+      files.
+    title: Separate Verifier Conversion Guide
+  path: docs/SEPARATE_VERIFIER_CONVERSION.md
+  status: extracted
+  summary: This guide describes how to convert a Terminal-Bench task from Harbor's shared verifier mode,
+    where the verifier runs in the agent container after the agent finishes, to separate verifier mode,
+    where the verifier runs in a fresh container and sees only declared artifacts plus any verifier-owned
+    files.
+  title: Separate Verifier Conversion Guide
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 1028b099b3e81d5f2b40b5caefcd53168d032db29bbdad18682865aa4ed7f80b
+  id: res-c5e9053937045eb78b29
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "PRs that add or modify tasks go through automated checks on push and on-demand checks triggered
+      by maintainers. Maintainers discuss feedback on the PR throughout the process, using check and trial
+      results to guide the conversation. Results are posted as PR comments; lint findings appear as annotations
+      on the PR's\u2026"
+    title: Task Review Automation
+  path: docs/TASK_REVIEW_AUTOMATION.md
+  status: extracted
+  summary: "PRs that add or modify tasks go through automated checks on push and on-demand checks triggered
+    by maintainers. Maintainers discuss feedback on the PR throughout the process, using check and trial
+    results to guide the conversation. Results are posted as PR comments; lint findings appear as annotations
+    on the PR's\u2026"
+  title: Task Review Automation
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 69e5c99e378e83e431642b8276d567a62e24c9d226b51271d4f7b62ca747607d
+  id: res-9045c8117cf3199599d4
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "1. Verifiable: the task must be checkable with a program that is all-but-guaranteed to detect
+      errors and all-but-guaranteed to return \"valid\" for correct solutions. 2. Well specified: The
+      problem description completely describes what the verification algorithm will look for. Nothing
+      is left up to guessing. 3.\u2026"
+  path: docs/task-guidelines.md
+  status: extracted
+  summary: "1. Verifiable: the task must be checkable with a program that is all-but-guaranteed to detect
+    errors and all-but-guaranteed to return \"valid\" for correct solutions. 2. Well specified: The problem
+    description completely describes what the verification algorithm will look for. Nothing is left up
+    to guessing. 3.\u2026"
+  title: task-guidelines.md
+snapshots: {}
+source:
+  commit: 6de8a6e8fbff8758649ef3f17f0dddd63a5795e9
+  tree: 06898847860245e26f6e0dc9362e191a1cfa6a93
+version: 1

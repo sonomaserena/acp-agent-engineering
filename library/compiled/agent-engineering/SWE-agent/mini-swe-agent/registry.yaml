@@ -1,0 +1,421 @@
+collections: []
+resources:
+- basis: source metadata
+  category: package
+  collection: null
+  file_kinds:
+    package: 1
+    rights: 1
+  files: 2
+  fingerprint: 05477856da2e9b345a3ef9f2b2b0227571fb4609a53ce3e3336faf75b36938eb
+  id: res-50c86b7ed8ac2cf95bd4
+  issues: []
+  kind: package
+  metadata:
+    description: Mini SWE Agent - A simple AI software engineering agent
+    name: mini-swe-agent
+  path: pyproject.toml
+  status: extracted
+  summary: Mini SWE Agent - A simple AI software engineering agent
+  title: mini-swe-agent
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 38b1a0352565243f8f272b4b5de39362b1c98e0e3089338353578079731d5cdc
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: In 2024, we built [SWE-bench](https://github.com/swe-bench/SWE-bench) & [SWE-agent](https://github.com/swe-agent/swe-agent)
+      and helped kickstart the coding agent revolution.
+    references:
+    - https://github.com/swe-agent/swe-agent
+    - https://github.com/swe-bench/SWE-bench
+    title: The minimal AI software engineering agent
+  path: README.md
+  status: extracted
+  summary: In 2024, we built [SWE-bench](https://github.com/swe-bench/SWE-bench) & [SWE-agent](https://github.com/swe-agent/swe-agent)
+    and helped kickstart the coding agent revolution.
+  title: The minimal AI software engineering agent
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: ea320e0127a2f02e0d6b7e9add42512e2600f651eff6a1b35c2781f8d15fc4db
+  id: res-1a2a7f6d90890bb1ebf1
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Interactive setup wizard that helps you configure your default model and API keys.
+    title: '`mini-extra config`'
+  path: docs/usage/config.md
+  status: extracted
+  summary: Interactive setup wizard that helps you configure your default model and API keys.
+  title: '`mini-extra config`'
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: bda2c548509afa4e606270d931cdbf0aafce6e9926bad3b24e23dcf3a181f675
+  id: res-65e0a4057481c8eec1db
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Hold down the `Alt`/`Option` key and use the mouse to select the text.
+    title: 'Inspector: Browse agent trajectories'
+  path: docs/usage/inspector.md
+  status: extracted
+  summary: Hold down the `Alt`/`Option` key and use the mouse to select the text.
+  title: 'Inspector: Browse agent trajectories'
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: a868279617e71458e3af0ee1915b168d7be239bce3eb2afaf5d17cb9f63e3986
+  id: res-afbb5862511225ae283d
+  issues: []
+  kind: document
+  metadata:
+    excerpt: You can switch between the modes with the `/c`, `/y`, and `/u` commands that you can enter
+      any time the agent is waiting for input. You can also press `Ctrl+C` to interrupt the agent at any
+      time, allowing you to switch between modes.
+    title: '`mini`'
+  path: docs/usage/mini.md
+  status: extracted
+  summary: You can switch between the modes with the `/c`, `/y`, and `/u` commands that you can enter
+    any time the agent is waiting for input. You can also press `Ctrl+C` to interrupt the agent at any
+    time, allowing you to switch between modes.
+  title: '`mini`'
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 3b578b34d7f124f9c00e633e90a4fb0130287f7e354ac77e3283e3c6aabf626c
+  id: res-bdde298eb3a435e428ce
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Trajectory files contain the full history of an agent run, including all messages, configuration,
+      and metadata.
+    title: Output files
+  path: docs/usage/output_files.md
+  status: extracted
+  summary: Trajectory files contain the full history of an agent run, including all messages, configuration,
+    and metadata.
+  title: Output files
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: e9279c53bc98c5baef20527772301dc2f3721a518ac5e9d58ec82225c2506d09
+  id: res-e3214d4c29088b2d9e7c
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "See the [SWE-bench FAQ](swebench.md#faq) \u2014 most entries (cost limits, KeyboardInterrupt
+      behavior, docker troubleshooting, singularity backend) apply equally to ProgramBench."
+    title: ProgramBench
+  path: docs/usage/programbench.md
+  status: extracted
+  summary: "See the [SWE-bench FAQ](swebench.md#faq) \u2014 most entries (cost limits, KeyboardInterrupt
+    behavior, docker troubleshooting, singularity backend) apply equally to ProgramBench."
+  title: ProgramBench
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: fb1be6a9cb6dc8ef6ccc969a09055fae3720e8812563b69f3b8bd0f3af78673d
+  id: res-50797544e443d9a4482a
+  issues: []
+  kind: document
+  metadata:
+    excerpt: from minisweagent.agents.default import DefaultAgent from minisweagent.models import get_model
+      from minisweagent.environments.local import LocalEnvironment
+    title: Python bindings
+  path: docs/usage/python_bindings.md
+  status: extracted
+  summary: from minisweagent.agents.default import DefaultAgent from minisweagent.models import get_model
+    from minisweagent.environments.local import LocalEnvironment
+  title: Python bindings
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 4c9a07244026e4cc993c5ecff63c8b2477295b282332afbf38f833973dfcc2c9
+  id: res-13d40c4876cccfac2e06
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Yes, you can set global cost limits with the `MSWEA_GLOBAL_CALL_LIMIT` and `MSWEA_GLOBAL_COST_LIMIT`
+      environment variables/global config. See [global configuration](../advanced/global_configuration.md)
+      for more details.
+    title: SWE-bench
+  path: docs/usage/swebench.md
+  status: extracted
+  summary: Yes, you can set global cost limits with the `MSWEA_GLOBAL_CALL_LIMIT` and `MSWEA_GLOBAL_COST_LIMIT`
+    environment variables/global config. See [global configuration](../advanced/global_configuration.md)
+    for more details.
+  title: SWE-bench
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: c9fcba8f2a0eebd1b4c5de892e54f9f4afed37e36dcdf75ed764aa90d5374e1d
+  id: res-9cdaab22fde4e844fd20
+  issues: []
+  kind: code
+  metadata:
+    excerpt: 'This file provides: - Path settings for global config file & relative directories - Version
+      numbering - Protocols for the core components of mini-swe-agent. By the magic of protocols & duck
+      typing, you can pretty much ignore them, unless you want the static type checking.'
+  path: src/minisweagent/__init__.py
+  status: extracted
+  summary: 'This file provides: - Path settings for global config file & relative directories - Version
+    numbering - Protocols for the core components of mini-swe-agent. By the magic of protocols & duck
+    typing, you can pretty much ignore them, unless you want the static type checking.'
+  title: __init__.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: d1c9ce4a8f5068fc0fc93284aba37fa9bbfe8b3f03fc1c756fd3e50bdf305ec2
+  id: res-f43794b1a08662684d27
+  issues: []
+  kind: code
+  metadata:
+    excerpt: This is what happens when you do `python -m minisweagent` or `pipx run mini-swe-agent`.
+  path: src/minisweagent/__main__.py
+  status: extracted
+  summary: This is what happens when you do `python -m minisweagent` or `pipx run mini-swe-agent`.
+  title: __main__.py
+- basis: structure only
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 8e0e4589f396afd59d69597fb3a5c5faf20bc2044dbfd5e58322cf9880b468b2
+  id: res-13e64fdc1021ca6f4623
+  issues:
+  - needs description
+  kind: guide
+  metadata:
+    title: Agent implementations
+  path: src/minisweagent/agents/README.md
+  status: review
+  summary: ''
+  title: Agent implementations
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 8b289c529f09a0de69a95f2f0dc8b6a2d0b10b733cd013cb75ec893e18817c38
+  id: res-59295ccfe2df367c4f6f
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Agent implementations for mini-SWE-agent.
+  path: src/minisweagent/agents/__init__.py
+  status: extracted
+  summary: Agent implementations for mini-SWE-agent.
+  title: __init__.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 4a03937e38311f5839b4cc9e6418c1fd8135eeed98a994c39086ec0cb224dfbc
+  id: res-3c9983f83ab79ac8d1ef
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Basic agent class. See https://mini-swe-agent.com/latest/advanced/control_flow/ for visual
+      explanation or https://minimal-agent.com for a tutorial on the basic building principles.
+  path: src/minisweagent/agents/default.py
+  status: extracted
+  summary: Basic agent class. See https://mini-swe-agent.com/latest/advanced/control_flow/ for visual
+    explanation or https://minimal-agent.com for a tutorial on the basic building principles.
+  title: default.py
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 77d083dd5c065f31d5aa17c793a72664d189d9ef253d6b83aeb080cc2cebb9b1
+  id: res-cf70027ea1e645b246c6
+  issues: []
+  kind: code
+  metadata:
+    excerpt: 'A small generalization of the default agent that puts the user in the loop. There are three
+      modes: - human: commands issued by the user are executed immediately - confirm: commands issued
+      by the LM but not whitelisted are confirmed by the user - yolo: commands issued by the LM are executed
+      immediately without confirmat'
+  path: src/minisweagent/agents/interactive.py
+  status: extracted
+  summary: 'A small generalization of the default agent that puts the user in the loop. There are three
+    modes: - human: commands issued by the user are executed immediately - confirm: commands issued by
+    the LM but not whitelisted are confirmed by the user - yolo: commands issued by the LM are executed
+    immediately without confirmat'
+  title: interactive.py
+- basis: structure only
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: fc901585cbbc305c71348c8773e08d35c3dd9fdf3e6019cd60c4c53b09cbd5e3
+  id: res-c79ce2bb78be5e4c1ab0
+  issues:
+  - needs description
+  kind: guide
+  metadata:
+    references:
+    - https://github.com/containers/bubblewrap
+    - https://github.com/swe-agent/swe-rex
+    title: Environments
+  path: src/minisweagent/environments/README.md
+  status: review
+  summary: ''
+  title: Environments
+- basis: source excerpt
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 87d19b297645c59f730f940fe7b436d28add4e991d3f035d2ae33c7d6ab62e25
+  id: res-7dc687d797edd13a3404
+  issues: []
+  kind: code
+  metadata:
+    excerpt: Environment implementations for mini-SWE-agent.
+  path: src/minisweagent/environments/__init__.py
+  status: extracted
+  summary: Environment implementations for mini-SWE-agent.
+  title: __init__.py
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: a62b496e59cfd74382da21d8856ffe50f7851a79af36a05483471c85ea447db4
+  id: res-14925b0b5d5fb28a2086
+  issues:
+  - needs description
+  kind: code
+  path: src/minisweagent/environments/docker.py
+  status: review
+  summary: ''
+  title: docker.py
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: a2200c62f7ef46e4c8a710934f4003955129e73163bb19f683f2512dc6c4a89d
+  id: res-501aee04b6fcdb7945d9
+  issues:
+  - needs description
+  kind: code
+  path: src/minisweagent/environments/local.py
+  status: review
+  summary: ''
+  title: local.py
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 253ba504f844b8794b8138bb738bb7474eb9a4fd801e317d34a23ed729992c6a
+  id: res-578be93cfca54c65a701
+  issues:
+  - needs description
+  kind: code
+  path: src/minisweagent/environments/singularity.py
+  status: review
+  summary: ''
+  title: singularity.py
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: d26c86b6dab0a177dbbe779c17dab8417b129916f9ae0815eea78c778d554d4b
+  id: res-b83adfdfac0ca75aac8c
+  issues:
+  - needs description
+  kind: code
+  path: src/minisweagent/exceptions.py
+  status: review
+  summary: ''
+  title: exceptions.py
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: ef2fe5506347b874302f949437d798d7836e48bd982b501e3959c34b485e5b2a
+  id: ref-d6d0d00eea768d32e3e6
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/swe-agent/swe-agent
+  provenance:
+    repository: https://github.com/swe-agent/swe-agent
+    source: README.md
+    status: linked
+    upstream: https://github.com/swe-agent/swe-agent
+  status: review
+  summary: ''
+  title: https://github.com/swe-agent/swe-agent
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 76d1306168e7244b5b76e89207d974a4b85c268a020601a3f20eabf00ae52e00
+  id: ref-3941fa1a018a795a8589
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/swe-bench/SWE-bench
+  provenance:
+    repository: https://github.com/swe-bench/SWE-bench
+    source: README.md
+    status: linked
+    upstream: https://github.com/swe-bench/SWE-bench
+  status: review
+  summary: ''
+  title: https://github.com/swe-bench/SWE-bench
+snapshots: {}
+source:
+  commit: 3be1959ccd92f18450ef09c590546d0aa3fce528
+  tree: 92582377acadec833626bf5703f2b70c0a366b76
+version: 1

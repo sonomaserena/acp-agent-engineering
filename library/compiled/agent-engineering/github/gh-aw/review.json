@@ -1,0 +1,20 @@
+[
+  {
+    "fingerprint": "b166a8fa24aaf5fea330599c2380c8b2e91b4df582268bba44c26b9dbc6cec7f",
+    "id": "res-739332f425d4f78c8ab2",
+    "issues": [
+      "needs description"
+    ],
+    "path": "schemas/",
+    "title": "schemas"
+  },
+  {
+    "fingerprint": "126c71f1ea725cb1f32eecedc4f6aa88d7788a588e1b690ea723378068c65546",
+    "id": "ref-cc68763d09aa39199696",
+    "issues": [
+      "external reference not inspected"
+    ],
+    "path": "https://github.com/githubnext/gh-aw-workshop",
+    "title": "https://github.com/githubnext/gh-aw-workshop"
+  }
+]

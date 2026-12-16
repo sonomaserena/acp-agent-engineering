@@ -1,0 +1,10 @@
+[
+  {
+    "collection": null,
+    "id": "res-50c86b7ed8ac2cf95bd4",
+    "path": "pyproject.toml",
+    "status": "extracted",
+    "summary": "Mini SWE Agent - A simple AI software engineering agent",
+    "title": "mini-swe-agent"
+  }
+]

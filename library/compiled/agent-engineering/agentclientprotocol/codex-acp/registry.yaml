@@ -1,0 +1,841 @@
+collections: []
+resources:
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: 926645f704d7ba1592d6fcdae7433a91da8154071a8a94e7ad22044ed16935ce
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Use [OpenAI Codex](https://github.com/openai/codex) from [Agent Client Protocol](https://agentclientprotocol.com/)
+      clients.
+    references:
+    - https://github.com/openai/codex
+    title: ACP adapter for Codex CLI
+  path: README.md
+  status: extracted
+  summary: Use [OpenAI Codex](https://github.com/openai/codex) from [Agent Client Protocol](https://agentclientprotocol.com/)
+    clients.
+  title: ACP adapter for Codex CLI
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 296a08c0d8478360bdf7fa6849aa17301b77297d8c9593d77b8f78138de254f1
+  id: res-94fd84d8893cd91cd0c7
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Releases are automated by [release-please](https://github.com/googleapis/release-please)
+      in [`.github/workflows/publish.yml`](../.github/workflows/publish.yml). Every push to `main` re-computes
+      the next version from the conventional commit messages and keeps a single release PR open, titled
+      `chore(main): release\u2026"
+    title: Releases
+  path: docs/RELEASES.md
+  status: extracted
+  summary: "Releases are automated by [release-please](https://github.com/googleapis/release-please) in
+    [`.github/workflows/publish.yml`](../.github/workflows/publish.yml). Every push to `main` re-computes
+    the next version from the conventional commit messages and keeps a single release PR open, titled
+    `chore(main): release\u2026"
+  title: Releases
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: f78ef5ba283eb936a8f1d84b38029aa49a8598ae61a7cac0f3b73261635aee17
+  id: res-f0ac53f5a6636983592e
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "The adapter advertises `quota: {}` in v1 `agentCapabilities` and v2 `capabilities`. After
+      initialization a client can call `quota/status` with `{}`, even before opening a session. The response
+      is a full snapshot of the account allowances Codex reports. For example, a plan with one five-hour
+      window can return the\u2026"
+    title: Account quota
+  path: docs/account-quota.md
+  status: extracted
+  summary: "The adapter advertises `quota: {}` in v1 `agentCapabilities` and v2 `capabilities`. After
+    initialization a client can call `quota/status` with `{}`, even before opening a session. The response
+    is a full snapshot of the account allowances Codex reports. For example, a plan with one five-hour
+    window can return the\u2026"
+  title: Account quota
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 7341f568072aecccde3a967f661c5bd6602ec0adae718da91d7710bb86e92a6b
+  id: res-a07a677d9a6e96835e4f
+  issues: []
+  kind: document
+  metadata:
+    excerpt: A session can use the skills stored in its additional directories. Each session gets only
+      the skills of its own directories, even when several sessions run in one codex-acp process. ACP
+      v1 and v2 behave the same.
+    title: Skills of additional directories
+  path: docs/additional-directory-skills.md
+  status: extracted
+  summary: A session can use the skills stored in its additional directories. Each session gets only the
+    skills of its own directories, even when several sessions run in one codex-acp process. ACP v1 and
+    v2 behave the same.
+  title: Skills of additional directories
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 8114cad5347848172f6020ad72a8e908ffc350fd8405de4ca8ec1d6b7eb92906
+  id: res-42ebdbf9a033893f8c04
+  issues: []
+  kind: document
+  metadata:
+    excerpt: This document is the wire contract of the JetBrains AIR extensions that `codex-acp` implements.
+      It describes only this adapter.
+    title: AIR extensions in codex-acp
+  path: docs/air-extensions.md
+  status: extracted
+  summary: This document is the wire contract of the JetBrains AIR extensions that `codex-acp` implements.
+    It describes only this adapter.
+  title: AIR extensions in codex-acp
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d3e9925d0f532e2fbe660ec56fa3455c1df0497376fdd4527389a0e282b3bd72
+  id: res-bc4aed02960337d8d688
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Codex's `request_user_input_async` tool lets the agent ask the user questions without waiting
+      for an answer. Unlike the blocking `request_user_input` of Plan mode, it is not an app-server request:
+      Codex emits an `agentMessage` item with `delivery: \"async\"` and `questions`, tells the model that
+      the questions were\u2026"
+    title: Async questions
+  path: docs/async-questions.md
+  status: extracted
+  summary: "Codex's `request_user_input_async` tool lets the agent ask the user questions without waiting
+    for an answer. Unlike the blocking `request_user_input` of Plan mode, it is not an app-server request:
+    Codex emits an `agentMessage` item with `delivery: \"async\"` and `questions`, tells the model that
+    the questions were\u2026"
+  title: Async questions
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 767229fca819c240d52e8e3235689bfaca83b029b941346eba852c64cfb0a3db
+  id: res-431797aa977d79283b06
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "After `initialize`, check for `auth.status: {}` in the agent's capabilities (`agentCapabilities`
+      in v1, `capabilities` in v2). Send `auth/status` with `{}` to check the agent's default configuration
+      before opening a session. The query also works after a session is open. See the [ACP v1 authentication\u2026"
+    title: Authentication status
+  path: docs/auth-status.md
+  status: extracted
+  summary: "After `initialize`, check for `auth.status: {}` in the agent's capabilities (`agentCapabilities`
+    in v1, `capabilities` in v2). Send `auth/status` with `{}` to check the agent's default configuration
+    before opening a session. The query also works after a session is open. See the [ACP v1 authentication\u2026"
+  title: Authentication status
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 2b98b9a9c5f450eb17efde25dc58a69bce565bdb46c6e5def92825f53d5711a3
+  id: res-d668c4928a76a6aa5881
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "The adapter advertises its login methods in the `initialize` response (`authMethods`). The
+      client signs in with `authenticate` (v1) or `auth/login` (v2). Both take the same params and behave
+      the same way. See the [ACP v1 authentication guide](https://agentclientprotocol.com/protocol/v1/authentication)
+      and the [ACP\u2026"
+    title: Authentication
+  path: docs/authentication.md
+  status: extracted
+  summary: "The adapter advertises its login methods in the `initialize` response (`authMethods`). The
+    client signs in with `authenticate` (v1) or `auth/login` (v2). Both take the same params and behave
+    the same way. See the [ACP v1 authentication guide](https://agentclientprotocol.com/protocol/v1/authentication)
+    and the [ACP\u2026"
+  title: Authentication
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: a85bb3cb363aa925fab108c28f3c87eb59f4c088a54e7cc8455e5d95b94d7a8b
+  id: res-9b630b97d286ff3787f6
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "On ACP v2, every live `state_update` includes a `background` snapshot. An empty list means
+      nothing is running independently. The adapter sends `null` while synchronizing a resume or when
+      it cannot tell which terminals are detached. It sends the verified list when available. The final
+      resume snapshot follows any\u2026"
+    title: Background work
+  path: docs/background-work.md
+  status: extracted
+  summary: "On ACP v2, every live `state_update` includes a `background` snapshot. An empty list means
+    nothing is running independently. The adapter sends `null` while synchronizing a resume or when it
+    cannot tell which terminals are detached. It sends the verified list when available. The final resume
+    snapshot follows any\u2026"
+  title: Background work
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 6513a5b581ea8c9e8ccc9ba3b6d588da76b59dd0b6f1d838b2e647052028d5ff
+  id: res-afb2dcc9b65a1119becb
+  issues: []
+  kind: document
+  metadata:
+    excerpt: AIR offers the known models of each agent as the `behavesAs` choices of its model list. AIR
+      asks the agent for these models with the extension request `_providers/models`. The adapter answers
+      from the running Codex app-server.
+    title: Known models
+  path: docs/known-models.md
+  status: extracted
+  summary: AIR offers the known models of each agent as the `behavesAs` choices of its model list. AIR
+    asks the agent for these models with the extension request `_providers/models`. The adapter answers
+    from the running Codex app-server.
+  title: Known models
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: bf11a73603d07161bd6ca67cb22d5ee2cf2e0df9f890511b7733924f2baee1f3
+  id: res-97891f588e9608fbb739
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'A client can serve MCP tools over its existing ACP connection. Check `agentCapabilities.mcpCapabilities.acp:
+      true` on ACP v1 or `capabilities.session.mcp.acp: {}` on v2. Register the server on that connection
+      **before** sending a session setup request: Codex can discover tools before the request returns.'
+    title: MCP-over-ACP
+  path: docs/mcp-over-acp.md
+  status: extracted
+  summary: 'A client can serve MCP tools over its existing ACP connection. Check `agentCapabilities.mcpCapabilities.acp:
+    true` on ACP v1 or `capabilities.session.mcp.acp: {}` on v2. Register the server on that connection
+    **before** sending a session setup request: Codex can discover tools before the request returns.'
+  title: MCP-over-ACP
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 5e9fc78bfb7ad3834d020b51a8a45785f6db9c9e24f2d3a68ab6c260c5c30259
+  id: res-313a20df369286326dcc
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'There is no built-in default timeout: an omitted field means do not wait'
+    title: MCP startup await timeout
+  path: docs/mcp-startup-await-timeout.md
+  status: extracted
+  summary: 'There is no built-in default timeout: an omitted field means do not wait'
+  title: MCP startup await timeout
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 4c7e89dd64cf392dfd33901a3607b9ebc7fddb8c405419a08f667d928be2fcf9
+  id: res-4183a4a48ef1682f5fda
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "AIR keeps one model list for each API key source. With a model list, the adapter offers
+      the models of the list in the model picker, and runs each one with the settings of a Codex model.
+      Without one, the adapter narrows the Codex models to the listed ones, as [Models of a `providers/set`\u2026"
+    title: Model list of a `providers/set` gateway
+  path: docs/model-list.md
+  status: extracted
+  summary: "AIR keeps one model list for each API key source. With a model list, the adapter offers the
+    models of the list in the model picker, and runs each one with the settings of a Codex model. Without
+    one, the adapter narrows the Codex models to the listed ones, as [Models of a `providers/set`\u2026"
+  title: Model list of a `providers/set` gateway
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: a42faeb74f4fa69bbeb9b81469a5ed69d1f32d0b40981769d9b9619cfd2ad8a6
+  id: res-7949636f10d565d6c221
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Codex permission profiles appear alongside the adapter's existing modes. Session setup reads
+      every page of `permissionProfile/list` for the session's `cwd`. Only allowed, user-defined profiles
+      are offered; built-in IDs starting with `:` and disallowed profiles are omitted.
+    title: Permission profiles
+  path: docs/permission-profiles.md
+  status: extracted
+  summary: Codex permission profiles appear alongside the adapter's existing modes. Session setup reads
+    every page of `permissionProfile/list` for the session's `cwd`. Only allowed, user-defined profiles
+    are offered; built-in IDs starting with `:` and disallowed profiles are omitted.
+  title: Permission profiles
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 81ea8ce43c0737e78ba2bf9a18b54558b94078c87a229e32b6e52d18e9183426
+  id: res-2c5042a13b5ed6cc466d
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'The adapter follows the [ACP plan operations](https://agentclientprotocol.com/protocol/v1/agent-plan).
+      On v1, a client opts in to `plan_update` with `clientCapabilities.plan: {}`. On v2, every client
+      gets `plan_update`, and no capability is needed.'
+    title: Plans
+  path: docs/plans.md
+  status: extracted
+  summary: 'The adapter follows the [ACP plan operations](https://agentclientprotocol.com/protocol/v1/agent-plan).
+    On v1, a client opts in to `plan_update` with `clientCapabilities.plan: {}`. On v2, every client gets
+    `plan_update`, and no capability is needed.'
+  title: Plans
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: fe15bc81b64e15faeb40eb8996bfe7191f1239a5c23c8dfea24f65ab66da04f8
+  id: res-2df107e65311ada5ac97
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'The adapter reports [session compaction](https://agentclientprotocol.com/protocol/v2/prompt-lifecycle#session-compaction)
+      to every v2 client. V1 clients opt in during initialization:'
+    title: Session compaction
+  path: docs/session-compaction.md
+  status: extracted
+  summary: 'The adapter reports [session compaction](https://agentclientprotocol.com/protocol/v2/prompt-lifecycle#session-compaction)
+    to every v2 client. V1 clients opt in during initialization:'
+  title: Session compaction
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d65855df95356b895c8cb8494ed3e8b519a3a65eab7feb3387d1ddcd45663575
+  id: res-d9b67bd72fb4d95979fc
+  issues: []
+  kind: document
+  metadata:
+    excerpt: A session cursor is a position of a session that a method can act at, as the unstable ACP
+      session cursors RFD defines. The adapter announces them with `cursor_update` and accepts them in
+      `session/fork`, in [`session/rewind`](session-rewind.md) and, for AIR, in [`_session/rewind`](air-extensions.md#session-rewind).
+    title: Session cursors
+  path: docs/session-cursors.md
+  status: extracted
+  summary: A session cursor is a position of a session that a method can act at, as the unstable ACP session
+    cursors RFD defines. The adapter announces them with `cursor_update` and accepts them in `session/fork`,
+    in [`session/rewind`](session-rewind.md) and, for AIR, in [`_session/rewind`](air-extensions.md#session-rewind).
+  title: Session cursors
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 3147e359246b98f6431c8b22ef711958110c6d819f109445e5cbc3d9daf59467
+  id: res-226877715ae0daa3bd02
+  issues: []
+  kind: document
+  metadata:
+    excerpt: A Codex chat stays on the model provider it was created with. Codex does not move a saved
+      thread to another provider, and it needs that provider configured to continue the thread.
+    title: Session model provider
+  path: docs/session-model-provider.md
+  status: extracted
+  summary: A Codex chat stays on the model provider it was created with. Codex does not move a saved thread
+    to another provider, and it needs that provider configured to continue the thread.
+  title: Session model provider
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 4ce7279363e9fa4c97f9bea314c1b1cf6d773874296a2a74665da7b17a6cb496
+  id: res-064fd7c9c90112dd163f
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Use `session/options` to populate a settings picker before opening a session. Check the capability
+      in the initialize response before calling the method or sending initial values. The adapter omits
+      the capability for JetBrains 2026.1 clients, which have session config options disabled.
+    title: Session options
+  path: docs/session-options.md
+  status: extracted
+  summary: Use `session/options` to populate a settings picker before opening a session. Check the capability
+    in the initialize response before calling the method or sending initial values. The adapter omits
+    the capability for JetBrains 2026.1 clients, which have session config options disabled.
+  title: Session options
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: aac14f37f653fd48cd699c78ba7965498b028ba3ef9d751f1fbebe2a81e2d9f5
+  id: res-e883addbe61abe2b5016
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Clients can use `_session/read` to preview a session that is currently open in another Codex
+      client (such as the Codex desktop app, CLI, or another IDE), where `session/load` and `session/resume`
+      fail with `thread_active_writer`, or to inspect stored/archived sessions without taking ownership.
+    title: Read-only session history
+  path: docs/session-read.md
+  status: extracted
+  summary: Clients can use `_session/read` to preview a session that is currently open in another Codex
+    client (such as the Codex desktop app, CLI, or another IDE), where `session/load` and `session/resume`
+    fail with `thread_active_writer`, or to inspect stored/archived sessions without taking ownership.
+  title: Read-only session history
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: b28e80bc0528311d2ee20b89d0d5f24bfb2731ef84fb13e739c204b3ac1a3720
+  id: res-d4e4b6de48251cb21824
+  issues: []
+  kind: document
+  metadata:
+    excerpt: AIR clients can still call the older [`_session/rewind`](air-extensions.md#session-rewind)
+      extension, which refuses where this method stops work.
+    title: Session rewind
+  path: docs/session-rewind.md
+  status: extracted
+  summary: AIR clients can still call the older [`_session/rewind`](air-extensions.md#session-rewind)
+    extension, which refuses where this method stops work.
+  title: Session rewind
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 8882d7fdcd9ad7a0cd6551c9975e927323c18db107a0da5c278c7c3ddea11c58
+  id: res-4d362e56fa0d0e64328a
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'The adapter supports the standard ACP `session/set_title` method on v1 and v2. It advertises
+      `agentCapabilities.sessionCapabilities.title: {}` on v1 and `capabilities.session.title: {}` on
+      v2. No Client capability or AIR extension is required.'
+    title: Client-set session titles
+  path: docs/session-title.md
+  status: extracted
+  summary: 'The adapter supports the standard ACP `session/set_title` method on v1 and v2. It advertises
+    `agentCapabilities.sessionCapabilities.title: {}` on v1 and `capabilities.session.title: {}` on v2.
+    No Client capability or AIR extension is required.'
+  title: Client-set session titles
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 7f83ca473ae0f5da1e28e990832c5cd3d06cef53b99f842d41ada8833f6ca571
+  id: res-7368d526f239438873fb
+  issues: []
+  kind: document
+  metadata:
+    excerpt: "Steering delivers a message into a running Codex turn, so a client can adjust the agent
+      mid-task instead of queueing until the turn ends or cancelling it. The method is `_session/steering`,
+      a pre-standard ACP extension also shipped by claude-agent-acp; the standardization proposal is [agent-client-protocol
+      PR\u2026"
+    title: Session steering
+  path: docs/steering.md
+  status: extracted
+  summary: "Steering delivers a message into a running Codex turn, so a client can adjust the agent mid-task
+    instead of queueing until the turn ends or cancelling it. The method is `_session/steering`, a pre-standard
+    ACP extension also shipped by claude-agent-acp; the standardization proposal is [agent-client-protocol
+    PR\u2026"
+  title: Session steering
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 94bdc29217652a91fe8cfe92264860de4f93107106c5387963f5a203d3d3d7f8
+  id: res-93a6510fc99e472c13bf
+  issues: []
+  kind: document
+  metadata:
+    excerpt: ACP v2 always uses the standard contract, including for Air clients.
+    title: Native subagent sessions
+  path: docs/subagent-sessions.md
+  status: extracted
+  summary: ACP v2 always uses the standard contract, including for Air clients.
+  title: Native subagent sessions
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 9932cc8f778da09a350b2719cd552decc682cf3aa56c447ee4fc03008d1c902c
+  id: res-394059c43993a34ec7a8
+  issues:
+  - needs description
+  kind: code
+  path: src/agent-message-text/AgentMessageText.ts
+  status: review
+  summary: ''
+  title: AgentMessageText.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 434c0d27a5fbd2e1e9b92ecd185636d58375bdb245f9072c03b6733726b7da3a
+  id: res-4f392f10542a189531c1
+  issues:
+  - needs description
+  kind: code
+  path: src/agent-message-text/CodexFileCitations.ts
+  status: review
+  summary: ''
+  title: CodexFileCitations.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 3d4d0b177b080f4bc3a501e04fa96ce7e6d2222cae2bf6f4376bbda15faeefc4
+  id: res-432e8bd695cf39083fc9
+  issues:
+  - needs description
+  kind: code
+  path: src/agent-message-text/CodexHeartbeat.ts
+  status: review
+  summary: ''
+  title: CodexHeartbeat.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: e6a10aa2c9863ea1f2a07e711c6071f2617263823863cf45e12f96a59272e5b2
+  id: res-fa3be8bebcd929423f6c
+  issues:
+  - needs description
+  kind: code
+  path: src/app-server-recovery/AppServerExit.ts
+  status: review
+  summary: ''
+  title: AppServerExit.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 0bcff9e4086ce20c1ed378bc276bb0bf32241fa59dd47a0a369f3c41bb0edb21
+  id: res-d7f29b74c29e8843540a
+  issues:
+  - needs description
+  kind: code
+  path: src/app-server-recovery/AppServerRecovery.ts
+  status: review
+  summary: ''
+  title: AppServerRecovery.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 2f22d203484466b0092c9d5bddea72df05ff6d1f6d719beee70a23cb261a735a
+  id: res-10b09567e2ca7127cca5
+  issues:
+  - needs description
+  kind: code
+  path: src/app-server-recovery/CodexAppServerSupervisor.ts
+  status: review
+  summary: ''
+  title: CodexAppServerSupervisor.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 5ab0de8ed6a4cd12694f689f78bda9d1951a781b6755f66e6b092595b82a3b56
+  id: res-cbb6a54dd945fd24e310
+  issues:
+  - needs description
+  kind: code
+  path: src/app-server-recovery/ConnectionLoss.ts
+  status: review
+  summary: ''
+  title: ConnectionLoss.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 9a5b8f63e3d65495a5aacefbe7d6c370ef723fe2e63d71904ff6ceecff666723
+  id: res-b8f44a39ce68acd0dcf0
+  issues:
+  - needs description
+  kind: code
+  path: src/app-server-recovery/CrashLoopGuard.ts
+  status: review
+  summary: ''
+  title: CrashLoopGuard.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 98b9d4e86cf8a0b530b076801d3c624a4a0880bc5a9ebc7a11cc2bac0edc538c
+  id: res-d93e4b32aef4c73b2b4a
+  issues:
+  - needs description
+  kind: code
+  path: src/app-server-recovery/LossAwareConnection.ts
+  status: review
+  summary: ''
+  title: LossAwareConnection.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 44df86bba1b7b2cf1a2403e3a26aa1ffbfdcf5a9f7f6a05ccf33f23b0792d956
+  id: res-0d34173fab1b8c693aad
+  issues:
+  - needs description
+  kind: code
+  path: src/async-tasks/AcpAsyncTasks.ts
+  status: review
+  summary: ''
+  title: AcpAsyncTasks.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 4915c9f3da68f70bc72a42e27a67e6bc8b264275f5dae869c3a40cad0acf620b
+  id: res-554630c74ca238bbd445
+  issues:
+  - needs description
+  kind: code
+  path: src/async-tasks/AsyncTaskExtension.ts
+  status: review
+  summary: ''
+  title: AsyncTaskExtension.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: ab5f4ee17bef52de9fe17b9beb037c1e0a081dd41c1cf446a0cecfc0e794dec6
+  id: res-92662734610317bf1f33
+  issues:
+  - needs description
+  kind: code
+  path: src/async-tasks/BackgroundTerminalApi.ts
+  status: review
+  summary: ''
+  title: BackgroundTerminalApi.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 7193ea6ea76f697a47244513fdd96ab785c597dc4e8dc64ad3537a1454b76903
+  id: res-8fe9007bdb349c550e27
+  issues:
+  - needs description
+  kind: code
+  path: src/async-tasks/CodexBackgroundTasks.ts
+  status: review
+  summary: ''
+  title: CodexBackgroundTasks.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 40194080e028f0f14fb7429c06085149c9ab50266e9d42ca83cf746d737238a5
+  id: res-ed34abc3b610da3bfda2
+  issues:
+  - needs description
+  kind: code
+  path: src/permissions/CodexApprovalHandler.ts
+  status: review
+  summary: ''
+  title: CodexApprovalHandler.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 05857bb0d2d88677dfe4a1e41ad481f80aee3b71a40368ff0fa05e1bebfa3ca6
+  id: res-40d2cbccd70f6d14820c
+  issues:
+  - needs description
+  kind: code
+  path: src/permissions/command-decision-contract.ts
+  status: review
+  summary: ''
+  title: command-decision-contract.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 21180ba40691af85ba680405b28320b15da533c57e12897a62a198470cea3103
+  id: res-fc318c0df424df8f4959
+  issues:
+  - needs description
+  kind: code
+  path: src/permissions/json.ts
+  status: review
+  summary: ''
+  title: json.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 7e089817f7c9749727f0842f1bd0c2bcb49c46a76ec95450ccae411834cd0a6c
+  id: res-ee32c1262abaacd04900
+  issues:
+  - needs description
+  kind: code
+  path: src/permissions/lifecycle.ts
+  status: review
+  summary: ''
+  title: lifecycle.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: c52b429c810dae398b40bf503490356911b18ded65a4eac6dd9032f21d2253ae
+  id: res-17a343e603702552aa37
+  issues:
+  - needs description
+  kind: code
+  path: src/permissions/mcp.ts
+  status: review
+  summary: ''
+  title: mcp.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 025dde38a638634d9cf18ca55988d59a4c0de2058da28663dd03ca6407ed4dcb
+  id: res-53ab132da3471119e0b9
+  issues:
+  - needs description
+  kind: code
+  path: src/permissions/metadata.ts
+  status: review
+  summary: ''
+  title: metadata.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 8026bd26fdebadae43873da1861cee43efba43bfb2b2828cb489dd809f4de4fa
+  id: res-c98ebc59aa0558066be1
+  issues:
+  - needs description
+  kind: code
+  path: src/permissions/option-ids.ts
+  status: review
+  summary: ''
+  title: option-ids.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 273626a90f3418bdfd9fb7082de1ed48a4de0efc84bb38101d5741bee7a78550
+  id: res-32adb70778048a481a80
+  issues:
+  - needs description
+  kind: code
+  path: src/permissions/options.ts
+  status: review
+  summary: ''
+  title: options.ts
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: a168a4a201dd2da76c6a4a47a9c32bc5e3f2b019890c9413a1f725a7fd545199
+  id: ref-8c3dc2a0187cafccea2a
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/openai/codex
+  provenance:
+    repository: https://github.com/openai/codex
+    source: README.md
+    status: linked
+    upstream: https://github.com/openai/codex
+  status: review
+  summary: ''
+  title: https://github.com/openai/codex
+snapshots: {}
+source:
+  commit: 338fd877f0c814e227f4c6d60b56b353bb715241
+  tree: 49e7838033cc6dfad909b9e60863a110180c6426
+version: 1

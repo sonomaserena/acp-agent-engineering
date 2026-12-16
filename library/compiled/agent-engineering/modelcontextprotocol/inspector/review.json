@@ -1,0 +1,20 @@
+[
+  {
+    "fingerprint": "afa67888e6febef2cc3542f04c63739acbe742988940e20b0888a7a2570f23e6",
+    "id": "res-81ee925eae903a1702d0",
+    "issues": [
+      "needs description"
+    ],
+    "path": "core/",
+    "title": "core"
+  },
+  {
+    "fingerprint": "52e86ac8b5dce8112942e474f93993a010a6c27f5723cf790e875c72dc135739",
+    "id": "ref-72d897f262273c2f4ae5",
+    "issues": [
+      "external reference not inspected"
+    ],
+    "path": "https://github.com/vadimdemedes/ink",
+    "title": "https://github.com/vadimdemedes/ink"
+  }
+]

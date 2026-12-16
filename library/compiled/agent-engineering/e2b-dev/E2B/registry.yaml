@@ -1,0 +1,161 @@
+collections: []
+resources:
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: 8bddd41c5894a473c4c90f10713847abf93478d0eb77f5741c475d792d718070
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: JavaScript / TypeScript ``` npm i e2b ```
+    references:
+    - https://github.com/e2b-dev/runtime
+  path: README.md
+  status: extracted
+  summary: JavaScript / TypeScript ``` npm i e2b ```
+  title: README.md
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: 59d8b655f02326c292b89fee5126859d075d3488960b753ee013111d0c8a0f29
+  id: res-e3cf6a976644ac0d4c24
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Source: [packages/code-interpreter-js](https://github.com/e2b-dev/E2B/tree/main/packages/code-interpreter-js)'
+  path: packages/code-interpreter-js/README.md
+  status: extracted
+  summary: 'Source: [packages/code-interpreter-js](https://github.com/e2b-dev/E2B/tree/main/packages/code-interpreter-js)'
+  title: README.md
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: 7fcdf29c6603866671d73e7930c27e661d1e2e90d5ee0e8ac7170e92295e30f6
+  id: res-7d281f78a80476ee79e6
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'Source: [packages/code-interpreter-python](https://github.com/e2b-dev/E2B/tree/main/packages/code-interpreter-python)'
+    title: The async variant is exposed as well.
+  path: packages/code-interpreter-python/README.md
+  status: extracted
+  summary: 'Source: [packages/code-interpreter-python](https://github.com/e2b-dev/E2B/tree/main/packages/code-interpreter-python)'
+  title: The async variant is exposed as well.
+- basis: structure only
+  category: support-set
+  collection: null
+  file_kinds:
+    rights: 4
+  files: 4
+  fingerprint: 9963be3dca48c3c4e3b7b97772fe41d716286410c050af5d637c51cffebe625d
+  id: res-1eeecc17c2556ac4d39f
+  issues:
+  - needs description
+  kind: support-set
+  path: packages/
+  status: review
+  summary: ''
+  title: packages
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: 1d2c4fcc0f5b67d82bc9ff9737ad92dfde1aa6eb95a60414a3ff5eeff1868a3c
+  id: res-3edc5df2ed4e00b04212
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: const sandbox = await Sandbox.create() const result = await sandbox.commands.run('echo "Hello
+      from E2B!"') console.log(result.stdout) // Hello from E2B! ```
+    references:
+    - https://github.com/e2b-dev/code-interpreter
+  path: packages/js-sdk/README.md
+  status: extracted
+  summary: const sandbox = await Sandbox.create() const result = await sandbox.commands.run('echo "Hello
+    from E2B!"') console.log(result.stdout) // Hello from E2B! ```
+  title: README.md
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: af7641a07788cbe9e0aac3d97cb5f9b5f2bfdbc797136ff5966d1b883049b70a
+  id: res-ca5bf64e0bea3769e843
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'with Sandbox.create() as sandbox: result = sandbox.commands.run(''echo "Hello from E2B!"'')
+      print(result.stdout) # Hello from E2B! ```'
+    references:
+    - https://github.com/e2b-dev/code-interpreter
+    title: The async variants are exposed as well.
+  path: packages/python-sdk/README.md
+  status: extracted
+  summary: 'with Sandbox.create() as sandbox: result = sandbox.commands.run(''echo "Hello from E2B!"'')
+    print(result.stdout) # Hello from E2B! ```'
+  title: The async variants are exposed as well.
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 83f723280b18fe8ec90760aad434b158bd07a3953c2116a68e4e2f7f6dadb91d
+  id: res-4a5c2f67987bb0937e19
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "Most files in this directory are owned by other repositories and are synced here with [Copybara](https://github.com/google/copybara)
+      (config in `../copy.bara.sky`) \u2014 **don't edit them by hand**; change them in their source repository
+      and re-sync:"
+    references:
+    - https://github.com/e2b-dev/runtime
+    - https://github.com/google/copybara
+    title: API specs
+  path: spec/README.md
+  status: extracted
+  summary: "Most files in this directory are owned by other repositories and are synced here with [Copybara](https://github.com/google/copybara)
+    (config in `../copy.bara.sky`) \u2014 **don't edit them by hand**; change them in their source repository
+    and re-sync:"
+  title: API specs
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 28ea63c6821f88b1e50bd11f914949b7f0e9d0b27a8335876714224566099265
+  id: ref-42b17ed466f1ea9c56c8
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/e2b-dev/runtime
+  provenance:
+    repository: https://github.com/e2b-dev/runtime
+    source: README.md
+    status: linked
+    upstream: https://github.com/e2b-dev/runtime
+  status: review
+  summary: ''
+  title: https://github.com/e2b-dev/runtime
+snapshots: {}
+source:
+  commit: 5afb00236b93ac6113859c0fc0edb2ea27ba6232
+  tree: 787b95924c7ed5c97b7b52b63d0ac372389cf3de
+version: 1

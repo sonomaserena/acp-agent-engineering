@@ -1,0 +1,187 @@
+collections: []
+resources:
+- basis: source metadata
+  category: package
+  collection: null
+  file_kinds:
+    configuration: 1
+    package: 1
+    rights: 2
+  files: 4
+  fingerprint: a958e74ea6167ff28986456821779e7973f109607b23f8e8d4004271d4bcdc60
+  id: res-7ae45ad102eab3b6d7e7
+  issues: []
+  kind: package
+  metadata:
+    description: GitHub Action to run codex exec via the Codex CLI with accompanying helper steps
+    name: '@openai/codex-action'
+    version: 0.0.0
+  path: package.json
+  status: extracted
+  summary: GitHub Action to run codex exec via the Codex CLI with accompanying helper steps
+  title: '@openai/codex-action'
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: abd9c07ed5f21ba41a5565d8d57071e00e0e84a221c027c17688c0f73e3f544e
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Run [Codex](https://github.com/openai/codex#codex-exec) from a GitHub Actions workflow while
+      keeping tight control over the privileges available to Codex. This action handles installing the
+      Codex CLI and configuring it with a secure proxy to the [Responses API](https://platform.openai.com/docs/api-reference/responses).
+    title: Codex GitHub Action
+  path: README.md
+  status: extracted
+  summary: Run [Codex](https://github.com/openai/codex#codex-exec) from a GitHub Actions workflow while
+    keeping tight control over the privileges available to Codex. This action handles installing the Codex
+    CLI and configuring it with a secure proxy to the [Responses API](https://platform.openai.com/docs/api-reference/responses).
+  title: Codex GitHub Action
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 443af84234d69e98b03d297b9a180877d74e0b7a8552993b9341eb99da678f1b
+  id: res-2c506cc756a5333f8fb5
+  issues: []
+  kind: document
+  metadata:
+    excerpt: Running Codex as part of a GitHub workflow can be a powerful tool, but it is important to
+      take precautions to ensure your use of Codex does not become an attack vector for malicious users.
+    title: Security
+  path: docs/security.md
+  status: extracted
+  summary: Running Codex as part of a GitHub workflow can be a powerful tool, but it is important to take
+    precautions to ensure your use of Codex does not become an attack vector for malicious users.
+  title: Security
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 3dab6506d311cb7d6ad9e4046b53a34c0d22a88924fedf4f51529db50526a171
+  id: res-083e19f5fd54830e4b70
+  issues:
+  - needs description
+  kind: code
+  path: src/checkActorPermissions.ts
+  status: review
+  summary: ''
+  title: checkActorPermissions.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 9054fecc39ccb8e33b4013c48e086de3602e5976daf539d04173647dfe9f1e93
+  id: res-a4eeec4a616f5f6d4aa1
+  issues:
+  - needs description
+  kind: code
+  path: src/checkOutput.ts
+  status: review
+  summary: ''
+  title: checkOutput.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: c7c4f9421e49b830c2607a5f23f16eb2da39df1525721ff2074f4b3f1be95422
+  id: res-cf0401cd11abb450b614
+  issues:
+  - needs description
+  kind: code
+  path: src/dropSudo.ts
+  status: review
+  summary: ''
+  title: dropSudo.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 54b08928858764b80bc7386cf2fbeaf70d35824cd151bb7ba0b2102104f89bb1
+  id: res-3751c387700a8726e8ba
+  issues:
+  - needs description
+  kind: code
+  path: src/linuxCredentials.ts
+  status: review
+  summary: ''
+  title: linuxCredentials.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 26f96c93aad3f1cf1fc7e3ad817de962a6a8c34d1015b587efa93af33c228d80
+  id: res-4fab5baaca5c14d2de62
+  issues:
+  - needs description
+  kind: code
+  path: src/main.ts
+  status: review
+  summary: ''
+  title: main.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: df66eb81386d7b10d89c9d5669b6f1d9d1dd45d2976eac9956cfc3757544efa2
+  id: res-6644cfc3f10e1861362d
+  issues:
+  - needs description
+  kind: code
+  path: src/readServerInfo.ts
+  status: review
+  summary: ''
+  title: readServerInfo.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 8be7baf3f1cb64aa0175f250d956b3bbbe2499731dc106bc45669ee268cf8f9e
+  id: res-eba3c5606adff50cd529
+  issues:
+  - needs description
+  kind: code
+  path: src/runCodexExec.ts
+  status: review
+  summary: ''
+  title: runCodexExec.ts
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 1
+  files: 1
+  fingerprint: 0ec5fa2cc346ed83bb197f578cceee06c74a02479f1c37ec13bec1b9f2ef3349
+  id: res-cf0505e0fe0109d0cc9b
+  issues:
+  - needs description
+  kind: code
+  path: src/writeProxyConfig.ts
+  status: review
+  summary: ''
+  title: writeProxyConfig.ts
+snapshots: {}
+source:
+  commit: d033e0e5a873a4b71bb178e43f7af5087cc6e415
+  tree: bfc70e4f784d9e151c85d9e5a4a41581a6a28335
+version: 1

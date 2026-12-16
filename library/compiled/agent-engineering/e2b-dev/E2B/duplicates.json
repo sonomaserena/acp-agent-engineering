@@ -1,0 +1,13 @@
+{
+  "LICENSE": [
+    "packages/dockerfile-utils-js/LICENSE",
+    "packages/dockerfile-utils-python/LICENSE"
+  ],
+  "packages/code-interpreter-js/LICENSE": [
+    "packages/code-interpreter-python/LICENSE",
+    "packages/python-sdk/LICENSE"
+  ],
+  "packages/dockerfile-utils-js/NOTICE": [
+    "packages/dockerfile-utils-python/NOTICE"
+  ]
+}

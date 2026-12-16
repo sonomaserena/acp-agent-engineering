@@ -1,0 +1,253 @@
+{
+  "directories": {
+    "embed": "d115f33d5da0da49ff911c747aab38955ba7fc95",
+    "embed/docs": "6e013d76c6f1bf97d4cf5a176b57b21bcdf96a84",
+    "packages": "d68fe18bfe1aa28d4fe63857198d7e2b9d0ea8f1",
+    "packages/envd": "96e8462587a55dd7180d53f0bcce2c5962d0de20",
+    "packages/envd/internal": "4c52dc45befe8f11435d1bf194fb620ee87d1f73",
+    "packages/envd/internal/api": "68aca475b9140d921b9b4afd28e389ba5b9df975",
+    "packages/orchestrator": "48e76b5cefc4695ab11f77b8e3a0c56ec8a82d04",
+    "packages/shared": "9c1a46bb0d2a8e7bf978b463d969511f19f43eb7",
+    "packages/shared/pkg": "492caae65434a3f8ea5991308178541e3878d414",
+    "packages/shared/pkg/apiid": "c05cb6de23661b4afd23b1ba7e6bd02ae99a9cf4",
+    "packages/shared/pkg/sandboxtypes": "4e909eebfe650b2553f54b6113f7d614ef4ad53e"
+  },
+  "entries": [
+    {
+      "bytes": 11803,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "1. Load the NBD (Network Block Device) kernel module: ```bash sudo modprobe nbd nbds_max=64 ``` Verify: `lsmod | grep nbd` should show the module loaded.",
+        "title": "Develop the application locally"
+      },
+      "mode": "100644",
+      "oid": "8f30aac3f3b25559d8c821bfea1766ad700324ce",
+      "path": "DEV-LOCAL.md",
+      "resource_id": "res-235f88cf1e04ae07fcaa",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11347,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "ec47fef19f779f6b0e7d0073035cb727baf73c7a",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9107,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "E2B Runtime is the complete backend that powers [E2B Cloud](https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=runtime): the control-plane API, the per-node orchestrator that drives Firecracker, the agent that runs inside every VM, the edge router for sandbox traffic, and the\u2026",
+        "references": [
+          "https://github.com/e2b-dev/E2B",
+          "https://github.com/e2b-dev/e2b-cookbook"
+        ],
+        "title": "E2B Runtime"
+      },
+      "mode": "100644",
+      "oid": "da8a1e7772f2332e5534bde4436c1802846ea584",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6616,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Choose the setup that fits what you already have.",
+        "references": [
+          "https://github.com/e2b-dev/runtime"
+        ],
+        "title": "E2B Embed"
+      },
+      "mode": "100644",
+      "oid": "b6198e222cd8f35c05b89d1e26ed0aba41000323",
+      "path": "embed/README.md",
+      "resource_id": "res-a8aadf5a78ee7a14f62a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21197,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The [hub README](../README.md) says what E2B Embed is and how to run it. This page holds the rest: what runs where and on which ports, logs and telemetry, the secrets, how images and pins are released, building templates, and the developer tooling. The 5 guides cover what differs on Compose, Terraform and Kubernetes.",
+        "title": "E2B Embed reference"
+      },
+      "mode": "100644",
+      "oid": "83bcd5ab9c742bcef8abae966c1aff9f9702515e",
+      "path": "embed/docs/REFERENCE.md",
+      "resource_id": "res-983e84915748d73d1cb8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1589,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Daemon that runs inside a sandbox that allows interacting with the sandbox via calls from the SDK.",
+        "title": "envd"
+      },
+      "mode": "100644",
+      "oid": "fbf1adc1f04825b2ddf2a260a518ca90efd2a46b",
+      "path": "packages/envd/README.md",
+      "resource_id": "res-81cf58b031a71bffa959",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5551,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7bf3621462d51af5628ccae4c8bf3f5298ca2e48",
+      "path": "packages/envd/internal/api/auth.go",
+      "resource_id": "res-81cf58b031a71bffa959",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 213,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "bb0b11297fcf124fe32e1ec47b15e8429683c351",
+      "path": "packages/envd/internal/api/clock_linux.go",
+      "resource_id": "res-81cf58b031a71bffa959",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9825,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "The dummy orchestrator (`cmd/dummy-orchestrator`) runs the same status machine; `STATE_DIR` gives it the record file (the directory is created when missing) and `MAX_SANDBOXES` its sandbox limit.",
+        "references": [
+          "https://github.com/e2b-dev/fc-kernels"
+        ],
+        "title": "Orchestrator"
+      },
+      "mode": "100644",
+      "oid": "abf86af2c5e36d4fea3069aa631ba38dad2dffe7",
+      "path": "packages/orchestrator/README.md",
+      "resource_id": "res-d64a7f63fa56d9d22a46",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3695,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "The existing `pkg/id` codecs remain unchanged. These structs are HTTP input values; database and domain functions can continue taking `uuid.UUID`.",
+        "title": "Resource IDs at HTTP boundaries"
+      },
+      "mode": "100644",
+      "oid": "0c3e929d40f2f2ead28457ab187ed2dbd2468677",
+      "path": "packages/shared/pkg/apiid/README.md",
+      "resource_id": "res-505a5be92e773a058e74",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2298,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4f5a6788c1b94d751a10c513ccd13bab3ddb414b",
+      "path": "packages/shared/pkg/apiid/gin_test.go",
+      "resource_id": "res-505a5be92e773a058e74",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1321,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4998e90c79ca4d098e6498f3248ab3a4d2c1a2e5",
+      "path": "packages/shared/pkg/apiid/project.go",
+      "resource_id": "res-505a5be92e773a058e74",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2478,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ea03e048a39fdc67e96f298dc7766f2e33a6d472",
+      "path": "packages/shared/pkg/apiid/project_test.go",
+      "resource_id": "res-505a5be92e773a058e74",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1351,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4e7cd919abcaa6b0ac56a71f8a5ef7adf238ab78",
+      "path": "packages/shared/pkg/apiid/workspace.go",
+      "resource_id": "res-505a5be92e773a058e74",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2494,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1ec9149921564509a93bb7ddbda0741f144bfa8f",
+      "path": "packages/shared/pkg/apiid/workspace_test.go",
+      "resource_id": "res-505a5be92e773a058e74",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 553,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "This package owns `RuntimeMetadata`, `SandboxType`, and `EgressClass`, including identity logging and the empty-type fallback to a regular sandbox. It contains no worker resources, network initialization, or VM lifecycle management.",
+        "title": "Shared sandbox types"
+      },
+      "mode": "100644",
+      "oid": "93418f93cd56872f94efd0c1880c98d5e9ebc43e",
+      "path": "packages/shared/pkg/sandboxtypes/README.md",
+      "resource_id": "res-33cedff6008d6171e8e0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 506,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a6074726fcf75028ed8569ae31c9a6c27d354c38",
+      "path": "packages/shared/pkg/sandboxtypes/pause_refusal.go",
+      "resource_id": "res-33cedff6008d6171e8e0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4517,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "11bf823f9fac87ae8907ce04a1cb5578169ac7c0",
+      "path": "packages/shared/pkg/sandboxtypes/runtime.go",
+      "resource_id": "res-33cedff6008d6171e8e0",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6848,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9a4371f44293c69af93aa9cf8aa5ac003ace477d",
+      "path": "packages/shared/pkg/sandboxtypes/runtime_test.go",
+      "resource_id": "res-33cedff6008d6171e8e0",
+      "role": "support",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "b039e741ce9c8431fb9a8cdb66bb98f57eb07620",
+    "tree": "f1896ac674b8267563f0db6704bb188276b7d647"
+  }
+}

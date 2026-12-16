@@ -1,0 +1,834 @@
+{
+  "directories": {
+    "docs": "acd30c7447c102c5f060466321c2fb5cae4f122e",
+    "src": "d86c5f4cec2841750e7d4f18a5627d7bd4bc1b3e",
+    "src/permissions": "fada7e07a71d3c5c6a5dd37020c30da869f63df4",
+    "src/session-index": "624e51cdc6ae4afd0cffbb8bb64930a9ab937977",
+    "src/v1": "f2e47b8ee11f16127b9fe0a0975abd784306067e",
+    "src/v2": "91d486fd24cb561dc9ba333e3b5a6dca390f901f"
+  },
+  "entries": [
+    {
+      "bytes": 10783,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "c24b053560354d8261d5132edaa3d30b2d1cb1f3",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9235,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Use [Claude Agent SDK](https://platform.claude.com/docs/en/agent-sdk/overview#branding-guidelines) from [ACP-compatible](https://agentclientprotocol.com) clients!",
+        "title": "ACP adapter for the Claude Agent SDK"
+      },
+      "mode": "100644",
+      "oid": "ff12ccf7648aefe1ce64c135398a398f0cf87ef5",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15355,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Releases are automated by [release-please](https://github.com/googleapis/release-please) in [`.github/workflows/publish.yml`](../.github/workflows/publish.yml). Every push to `main` re-computes the next version from the conventional commit messages and keeps a single release PR open, titled `chore(main): release\u2026",
+        "title": "Releases"
+      },
+      "mode": "100644",
+      "oid": "0d7c2fbecfd7c96eb0c38a97ee9b8939d4c25fed",
+      "path": "docs/RELEASES.md",
+      "resource_id": "res-94fd84d8893cd91cd0c7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 176179,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This document is the wire contract of the JetBrains AIR extensions that `claude-agent-acp` implements. It describes only this adapter.",
+        "title": "AIR extensions in claude-agent-acp"
+      },
+      "mode": "100644",
+      "oid": "a48dcd93a21de3e1876b7075dc81801c6ee956dd",
+      "path": "docs/air-extensions.md",
+      "resource_id": "res-42ebdbf9a033893f8c04",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6207,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "When using claude-agent-acp with alternative providers (e.g. AWS Bedrock), model IDs differ from the direct Anthropic API. The `CLAUDE_MODEL_CONFIG` environment variable lets you configure model overrides and availability at the deployment level.",
+        "title": "Model Configuration"
+      },
+      "mode": "100644",
+      "oid": "74ad1ad9c69bcbe63f1d3428fb26075222af62c0",
+      "path": "docs/model-configuration.md",
+      "resource_id": "res-770ebe5a06abf39b9539",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16203,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "An ACP v1 or v2 client can poll `_session/read` while a terminal continues a Claude conversation. The adapter reads the transcript and its recorded subagents from disk. Claude Code and MCP servers stay in the writer process. The read sends ordinary `session/update` notifications and ends with a response.",
+        "title": "Read a stored session"
+      },
+      "mode": "100644",
+      "oid": "8a18581b56c61bbbb5534392e56d029de540d22e",
+      "path": "docs/session-read.md",
+      "resource_id": "res-e883addbe61abe2b5016",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7508,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "AIR clients can still call the older [`_session/rewind`](air-extensions.md#session-rewind) extension on ACP v1, which refuses where this method stops work.",
+        "title": "Session rewind"
+      },
+      "mode": "100644",
+      "oid": "9625f18b8aae2c548e43064f5828f4852ae414f9",
+      "path": "docs/session-rewind.md",
+      "resource_id": "res-d4e4b6de48251cb21824",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12130,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "A client that declares `clientCapabilities.subagents`, other than JetBrains AIR, gets each Agent or Task subagent as its own child session, following ACP's [subagents](https://agentclientprotocol.com/protocol/v1/subagents):",
+        "title": "Subagent sessions"
+      },
+      "mode": "100644",
+      "oid": "35dbbdf8d131215d339f2069bdb67454b9050bfc",
+      "path": "docs/subagent-sessions.md",
+      "resource_id": "res-93a6510fc99e472c13bf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6603,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "08fb623cb5ad58f27d466f41627b1cbc208d69fa",
+      "path": "src/permissions/effects.ts",
+      "resource_id": "res-51cedb27135b774351c6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2919,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d8a67a7b4c151a97a221c657b1e412df29cc54bf",
+      "path": "src/permissions/modes.ts",
+      "resource_id": "res-93c27b6b323c608f68af",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4085,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a320ec03bde636fa5ebba2178659942970239503",
+      "path": "src/permissions/normalization.ts",
+      "resource_id": "res-dcc3214fee1a7cbc800b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3350,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "382e3e9c9194eed86514de60a420649ecb96009d",
+      "path": "src/permissions/options.ts",
+      "resource_id": "res-32adb70778048a481a80",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7252,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d9bec2634c94189068cc3d4db6593b129d5b9901",
+      "path": "src/permissions/presentation.ts",
+      "resource_id": "res-5fcf069f1f74d3f70797",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1137,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2805f2904a01f1e75c621019fb9e32184454d9e7",
+      "path": "src/permissions/response.ts",
+      "resource_id": "res-f7e581d3bcf8fb203a00",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7233,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0bf01fc2cdc7d282c4a44f940b6b8468268c0e54",
+      "path": "src/session-index/activity.ts",
+      "resource_id": "res-21f2140e43468a9601e1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4142,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7748a6f7438037270e475643a67db09a5a90f778",
+      "path": "src/session-index/archive-title.ts",
+      "resource_id": "res-562b18994db2acc51d2e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8639,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a0e14999357cdc7945595a1f412c2da5fcd8847f",
+      "path": "src/session-index/background-tasks.ts",
+      "resource_id": "res-fd1e0783543e103f0363",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9996,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c53618bc3543e0b6a6c7c0539d6bc66c5dedd4a4",
+      "path": "src/session-index/connection.ts",
+      "resource_id": "res-24b03aa2e344eab15187",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4439,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3719b58a8230f6bd002f99c8e0d7545781452a42",
+      "path": "src/session-index/dir-listing.ts",
+      "resource_id": "res-01433860bc8d24aceaef",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2301,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "00f1652187c2e6591014a4b4394cc33888541e87",
+      "path": "src/session-index/explicit-title.ts",
+      "resource_id": "res-4d20f4583fa2e0df98cb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6724,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fcf2bdfaa7d2d2f91a25e0bd038354d5b2b5edf1",
+      "path": "src/session-index/first-prompt.ts",
+      "resource_id": "res-a9d165767fba9ee59129",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 51123,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "9abc6f45126672697022dc360fac4cb7e2b4dd20",
+      "path": "src/session-index/list-subscriptions.ts",
+      "resource_id": "res-f26bb1d19e96c9f7c4d2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12666,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "940fd89fc0184378e364bf62741844bab371a5e1",
+      "path": "src/session-index/live-registry.ts",
+      "resource_id": "res-c03e7f4fa0a1ae4c95b4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5027,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "25cbe207ceb5df4c6c7d787e59ca5ebf14e145d9",
+      "path": "src/session-index/project-dirs.ts",
+      "resource_id": "res-6f0969d2383b44fae02f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4381,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "975b55aba55473b9950a5870ee4c31acd9c2b810",
+      "path": "src/session-index/rename.ts",
+      "resource_id": "res-c9c5bbe17a38e7451eab",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 31265,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "691efe5921ab363b742aae57fa02b6aadd008cb4",
+      "path": "src/session-index/service.ts",
+      "resource_id": "res-0697209409eef94af249",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 47985,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "45798cb1ac7b21b2bdaf3075fa4c72e7224e4c00",
+      "path": "src/session-index/session-index.ts",
+      "resource_id": "res-e787fee638f0c65aea76",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2220,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "901816ed6cb862c6f0065dc69a6cd753baa5c803",
+      "path": "src/session-index/session-info.ts",
+      "resource_id": "res-403ebb8e644018780236",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 34860,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d0f8eff8786bb1d5f45319bb3fdd7f6028442940",
+      "path": "src/session-index/transcript-scan.ts",
+      "resource_id": "res-9c43483092b1004112d8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6386,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "081cf271bc33f564d82af437e1bc55625ec1f9d6",
+      "path": "src/session-index/transcript-text.ts",
+      "resource_id": "res-2da592c77e4c2d73e542",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5436,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4a994d588fdbce7c8cce1679441af0d0f52923da",
+      "path": "src/session-index/worktrees.ts",
+      "resource_id": "res-e781f70d9d14df3f6924",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 599573,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f01e3193fa744ffdd0ea554c71c692e82822a89c",
+      "path": "src/v1/acp-agent.ts",
+      "resource_id": "res-81f35d95cd01dca1dee3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7336,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "733d7712a9109bd7916b71432f4b74c2b9777211",
+      "path": "src/v1/adapter-commands.ts",
+      "resource_id": "res-240fda3ed65fea949f4f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3598,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3b28fa468e39b8b35797589cbba17bfc1fb53bca",
+      "path": "src/v1/async-task-stop.ts",
+      "resource_id": "res-c7eb673a5d3255916162",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9027,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e2ed315dab6d1413f3ad7167b8aef5dee546ae55",
+      "path": "src/v1/background-work.ts",
+      "resource_id": "res-af86458538054ffc5860",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5404,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e7fd907870eb076106166e4a79a6eacc49addb92",
+      "path": "src/v1/client-connection.ts",
+      "resource_id": "res-ec654fac2f98fe9de0c8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2777,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5c3077a83108b9a9738bff5a298f9dfc55eb1b01",
+      "path": "src/v1/goal-extension.ts",
+      "resource_id": "res-8748d94e634ff212046f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5488,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "71c0e403ad575f8f88ce4e25d6c8fc023b196719",
+      "path": "src/v1/model-list-refresh.ts",
+      "resource_id": "res-a1668e9bcf46c26c957e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2022,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ac4e6ef79d7cd60af1e29ef4621a238061237758",
+      "path": "src/v1/remote-control.ts",
+      "resource_id": "res-64908aec9dd7a74e765c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5398,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "57aab27dfaba2efde8df8317866aa41bcfd9cf18",
+      "path": "src/v1/session-fingerprint.ts",
+      "resource_id": "res-8d9d1e862afe2daa81a3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9261,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f4e8c27170d19ac9f61aeca603763621325c0173",
+      "path": "src/v1/session-index.ts",
+      "resource_id": "res-9fe02eed8617d3e82ff0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4360,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f701315e125822ff0775b00b0594295a9fb37f18",
+      "path": "src/v1/session-read.ts",
+      "resource_id": "res-377cdf28087e2af81669",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7493,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c1e692407359b2d8d7d59b2033b9bb9093112126",
+      "path": "src/v1/session-writers.ts",
+      "resource_id": "res-8f81b4d48ea1aae300e2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2905,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "36b1c9fb51d8d052ba9631045c26d130edd7c169",
+      "path": "src/v1/steering.ts",
+      "resource_id": "res-7245b1d8c1bae2ae32d0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2220,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b2db3a4f179800063bc1d4da66ed9bee838351a7",
+      "path": "src/v1/turn-events.ts",
+      "resource_id": "res-d5f7111a846cffc17213",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6914,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5d2b4ffb37c1b2b37ddd6b834a4e1966370750f3",
+      "path": "src/v2/adapter-commands.ts",
+      "resource_id": "res-3b501ec11e02b6f494e8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 76172,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "caec0e9fd590bac94ddcc39fc0365dbb6cbbab3a",
+      "path": "src/v2/agent.ts",
+      "resource_id": "res-6a026ffe76212aa4bdeb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2608,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "73d5aad0dc974f6aa21af46329a4912acba78cce",
+      "path": "src/v2/air.ts",
+      "resource_id": "res-eec2c2633bca3e8b014e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13701,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "22a5169a8f1572b44bf8198000e63569c5326d62",
+      "path": "src/v2/auth.ts",
+      "resource_id": "res-e457fba8269f4306f503",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7887,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4311453caaf1d2314f67e93bc3035e0d22992f62",
+      "path": "src/v2/background.ts",
+      "resource_id": "res-ae0c95b2c188e1e0d33c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4937,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6e3d73451c9372296f6e70cd30eea47cf14b2863",
+      "path": "src/v2/child-config.ts",
+      "resource_id": "res-a472938c7152cafe339e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3884,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4c1d07a3a6dcc36bac65646d21e10ccbbfa4c2cf",
+      "path": "src/v2/commands.ts",
+      "resource_id": "res-b11048fe862798423001",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 31784,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c1fa77675a1384ae01db408afbb82a243338f781",
+      "path": "src/v2/config.ts",
+      "resource_id": "res-be94db5ddeb1ff9a36d9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11098,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6baa312fbbb74f7f5f6d8484a8eb9654f62688e7",
+      "path": "src/v2/elicitation.ts",
+      "resource_id": "res-c7f9896785c1eabca31c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5184,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e76ea440450a60a321909d6ae05a76e01ce14133",
+      "path": "src/v2/file-changes.ts",
+      "resource_id": "res-fdd1e0e593e68b5e1028",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2109,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "66fd9dc4546eb18c2e0da6be49e516512a6d0447",
+      "path": "src/v2/file-preview.ts",
+      "resource_id": "res-f7aacfa06a9f1cdc05a1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2231,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "269343dc2444727bbba62f11d45dacf5b8d0d1a7",
+      "path": "src/v2/initialize.ts",
+      "resource_id": "res-57fab3de6aeef6820704",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9966,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "49d1d6d57a2da3fc300c4fd305e96cd596d2dcbd",
+      "path": "src/v2/outcome.ts",
+      "resource_id": "res-d48a4645849122e0ec2a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10000,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8090fc33f43b95e4e31c8f92ada1c59f54a7c63c",
+      "path": "src/v2/permissions.ts",
+      "resource_id": "res-42af4a1830a03ca6e50e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6970,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "01bcbce3c683873b372a0819d2981ffe430a7cc8",
+      "path": "src/v2/prompt-keys.ts",
+      "resource_id": "res-f66139abe39c5fbad2f9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3013,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "47ed34a8dcea7ff9de0a820006fab337220e4894",
+      "path": "src/v2/prompt.ts",
+      "resource_id": "res-69b2f1a21da8a2eee6fc",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2989,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "83129f747fe6686c2645fa338901c804b16c04a1",
+      "path": "src/v2/replay-hold.ts",
+      "resource_id": "res-43562a486d8f9e38b6c5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 26673,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c7d6937d2c9ad3fa7308cbd661268f9c642a7352",
+      "path": "src/v2/reports.ts",
+      "resource_id": "res-fed74d36426c5fcbe20a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 24259,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0318317a24d46ada2b816e2af0edf37e2c4eea6d",
+      "path": "src/v2/restarts.ts",
+      "resource_id": "res-354e1ba10766a5fc0e5a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2252,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "275ed880ebc67161b198578da3b5e3f1e46e951a",
+      "path": "src/v2/session-index.ts",
+      "resource_id": "res-23120e21083d868b07c7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2240,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8f443873faf8819f0b3edc8eda3cf085c6422fd6",
+      "path": "src/v2/session-read.ts",
+      "resource_id": "res-0773d87cea638f809218",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6454,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "60984a10b13cfd3514e90eeb9a7cf44eb39b48c4",
+      "path": "src/v2/session-requests.ts",
+      "resource_id": "res-fae1b1f2036bfd19f1d2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4558,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "921eb55e1aa2c41eaa7f780c1c20e3ff3b41e30c",
+      "path": "src/v2/session-update.ts",
+      "resource_id": "res-9fa92e17dfe66d09993f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 75789,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "72c3ea3904f7b8f9ffb4197bd20998300635030f",
+      "path": "src/v2/session.ts",
+      "resource_id": "res-17dddf9dbd666ae58c8e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5564,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ec0aa3c155bb93f6d103469d9773c70447e39a92",
+      "path": "src/v2/setup.ts",
+      "resource_id": "res-0b5a41ad922ba6190085",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10291,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fc8ca1437541b3d88da64ef4e15a95f4e74d1551",
+      "path": "src/v2/stopped-work.ts",
+      "resource_id": "res-8bbded1a60ebb558e4db",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 31463,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f155c9dca07b3548093ac34fa7161f6e292de319",
+      "path": "src/v2/stream.ts",
+      "resource_id": "res-84739835cff01d22f99c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 23146,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "784b1c8df3c52359af8f936d5fab84f58253c96d",
+      "path": "src/v2/subagent-replay.ts",
+      "resource_id": "res-c1fbc699c5b8c615094d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4899,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a91d09bd66bfbdb23ed81e2cefcc66a79980a123",
+      "path": "src/v2/subscription-guard.ts",
+      "resource_id": "res-675990d7b87cff20bd12",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 102366,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d53f5c1137114cacbbe172edd2d045a9a0b303d0",
+      "path": "src/v2/tasks.ts",
+      "resource_id": "res-28cbfa0cda43bb72e4d7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7209,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7886791e84447e3d3e9f592d793571394da1a64d",
+      "path": "src/v2/terminal.ts",
+      "resource_id": "res-7dba7bdf1c4bb04b47bf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5631,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f9b2aec47ada67ccd566171a023a005e18853a80",
+      "path": "src/v2/tool-call-meta.ts",
+      "resource_id": "res-9fbd36b1e93dd8ca3910",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5086,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8959b670b035acb5e30f32a4011f3c9939783233",
+      "path": "src/v2/tool-call.ts",
+      "resource_id": "res-3ca883a03c7fd69ac6d7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4258,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7cd828b42261fd53222adfba9bb710a8057aa278",
+      "path": "src/v2/update-translator.ts",
+      "resource_id": "res-284aed07684ea809b660",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "47e607cfe8313038d3bec33fd592abe88627bdec",
+    "tree": "71725eeeff13c1434ddb9c4dc9416bc8796be67e"
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "extracted",
+    "summary": "E2B Runtime is the complete backend that powers [E2B Cloud](https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=runtime): the control-plane API, the per-node orchestrator that drives Firecracker, the agent that runs inside every VM, the edge router for sandbox traffic, and the\u2026",
+    "title": "E2B Runtime"
+  },
+  {
+    "collection": null,
+    "id": "res-a8aadf5a78ee7a14f62a",
+    "path": "embed/README.md",
+    "status": "extracted",
+    "summary": "Choose the setup that fits what you already have.",
+    "title": "E2B Embed"
+  },
+  {
+    "collection": null,
+    "id": "res-81cf58b031a71bffa959",
+    "path": "packages/envd/README.md",
+    "status": "extracted",
+    "summary": "Daemon that runs inside a sandbox that allows interacting with the sandbox via calls from the SDK.",
+    "title": "envd"
+  },
+  {
+    "collection": null,
+    "id": "res-d64a7f63fa56d9d22a46",
+    "path": "packages/orchestrator/README.md",
+    "status": "extracted",
+    "summary": "The dummy orchestrator (`cmd/dummy-orchestrator`) runs the same status machine; `STATE_DIR` gives it the record file (the directory is created when missing) and `MAX_SANDBOXES` its sandbox limit.",
+    "title": "Orchestrator"
+  },
+  {
+    "collection": null,
+    "id": "res-505a5be92e773a058e74",
+    "path": "packages/shared/pkg/apiid/README.md",
+    "status": "extracted",
+    "summary": "The existing `pkg/id` codecs remain unchanged. These structs are HTTP input values; database and domain functions can continue taking `uuid.UUID`.",
+    "title": "Resource IDs at HTTP boundaries"
+  },
+  {
+    "collection": null,
+    "id": "res-33cedff6008d6171e8e0",
+    "path": "packages/shared/pkg/sandboxtypes/README.md",
+    "status": "extracted",
+    "summary": "This package owns `RuntimeMetadata`, `SandboxType`, and `EgressClass`, including identity logging and the empty-type fallback to a regular sandbox. It contains no worker resources, network initialization, or VM lifecycle management.",
+    "title": "Shared sandbox types"
+  }
+]

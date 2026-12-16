@@ -1,0 +1,213 @@
+collections: []
+resources:
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 6cc154e996d136935b9cae91b2c976b819755fd3bdf0f519de89a07677d5014c
+  id: res-235f88cf1e04ae07fcaa
+  issues: []
+  kind: document
+  metadata:
+    excerpt: '1. Load the NBD (Network Block Device) kernel module: ```bash sudo modprobe nbd nbds_max=64
+      ``` Verify: `lsmod | grep nbd` should show the module loaded.'
+    title: Develop the application locally
+  path: DEV-LOCAL.md
+  status: extracted
+  summary: '1. Load the NBD (Network Block Device) kernel module: ```bash sudo modprobe nbd nbds_max=64
+    ``` Verify: `lsmod | grep nbd` should show the module loaded.'
+  title: Develop the application locally
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: 6844b537c53547e4409eb157436c8e49e3cd6224d1bb5fa267a39aa9f5b77b15
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "E2B Runtime is the complete backend that powers [E2B Cloud](https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=runtime):
+      the control-plane API, the per-node orchestrator that drives Firecracker, the agent that runs inside
+      every VM, the edge router for sandbox traffic, and the\u2026"
+    references:
+    - https://github.com/e2b-dev/E2B
+    - https://github.com/e2b-dev/e2b-cookbook
+    title: E2B Runtime
+  path: README.md
+  status: extracted
+  summary: "E2B Runtime is the complete backend that powers [E2B Cloud](https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=runtime):
+    the control-plane API, the per-node orchestrator that drives Firecracker, the agent that runs inside
+    every VM, the edge router for sandbox traffic, and the\u2026"
+  title: E2B Runtime
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 9b4df12ad5a731ddcea5e15db34ae179ad7c5a8c84aa6cd7075146b13e0c8a73
+  id: res-a8aadf5a78ee7a14f62a
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Choose the setup that fits what you already have.
+    references:
+    - https://github.com/e2b-dev/runtime
+    title: E2B Embed
+  path: embed/README.md
+  status: extracted
+  summary: Choose the setup that fits what you already have.
+  title: E2B Embed
+- basis: source excerpt
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 2e168dd16d530171555941b5b02e6284375da39e8fc4967811d83e9d5fea84c2
+  id: res-983e84915748d73d1cb8
+  issues: []
+  kind: document
+  metadata:
+    excerpt: 'The [hub README](../README.md) says what E2B Embed is and how to run it. This page holds
+      the rest: what runs where and on which ports, logs and telemetry, the secrets, how images and pins
+      are released, building templates, and the developer tooling. The 5 guides cover what differs on
+      Compose, Terraform and Kubernetes.'
+    title: E2B Embed reference
+  path: embed/docs/REFERENCE.md
+  status: extracted
+  summary: 'The [hub README](../README.md) says what E2B Embed is and how to run it. This page holds the
+    rest: what runs where and on which ports, logs and telemetry, the secrets, how images and pins are
+    released, building templates, and the developer tooling. The 5 guides cover what differs on Compose,
+    Terraform and Kubernetes.'
+  title: E2B Embed reference
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    code: 2
+    guide: 1
+  files: 3
+  fingerprint: f6d034792dc67e8aaf24a7b615076e32bb38c2a1d9008d4d83b7d76045127988
+  id: res-81cf58b031a71bffa959
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Daemon that runs inside a sandbox that allows interacting with the sandbox via calls from
+      the SDK.
+    title: envd
+  path: packages/envd/README.md
+  status: extracted
+  summary: Daemon that runs inside a sandbox that allows interacting with the sandbox via calls from the
+    SDK.
+  title: envd
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 4612623a1e3c24252c2bbc9a788e76b3079d3423dac98bdb3275805c318d79ca
+  id: res-d64a7f63fa56d9d22a46
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The dummy orchestrator (`cmd/dummy-orchestrator`) runs the same status machine; `STATE_DIR`
+      gives it the record file (the directory is created when missing) and `MAX_SANDBOXES` its sandbox
+      limit.
+    references:
+    - https://github.com/e2b-dev/fc-kernels
+    title: Orchestrator
+  path: packages/orchestrator/README.md
+  status: extracted
+  summary: The dummy orchestrator (`cmd/dummy-orchestrator`) runs the same status machine; `STATE_DIR`
+    gives it the record file (the directory is created when missing) and `MAX_SANDBOXES` its sandbox limit.
+  title: Orchestrator
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    code: 5
+    guide: 1
+  files: 6
+  fingerprint: 6f8080656bfde1bb62c20696f09d5674df39e90f2f4e60a587a34414faa12276
+  id: res-505a5be92e773a058e74
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The existing `pkg/id` codecs remain unchanged. These structs are HTTP input values; database
+      and domain functions can continue taking `uuid.UUID`.
+    title: Resource IDs at HTTP boundaries
+  path: packages/shared/pkg/apiid/README.md
+  status: extracted
+  summary: The existing `pkg/id` codecs remain unchanged. These structs are HTTP input values; database
+    and domain functions can continue taking `uuid.UUID`.
+  title: Resource IDs at HTTP boundaries
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    code: 3
+    guide: 1
+  files: 4
+  fingerprint: eb751d87ecdfb10afc0444a970e96e4c2a19a27c2c7bc53d12e51c344bad4d03
+  id: res-33cedff6008d6171e8e0
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: This package owns `RuntimeMetadata`, `SandboxType`, and `EgressClass`, including identity
+      logging and the empty-type fallback to a regular sandbox. It contains no worker resources, network
+      initialization, or VM lifecycle management.
+    title: Shared sandbox types
+  path: packages/shared/pkg/sandboxtypes/README.md
+  status: extracted
+  summary: This package owns `RuntimeMetadata`, `SandboxType`, and `EgressClass`, including identity logging
+    and the empty-type fallback to a regular sandbox. It contains no worker resources, network initialization,
+    or VM lifecycle management.
+  title: Shared sandbox types
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 06c29d12bf965221c5cf06320da587dd76574c41c14f37aa92690bc9df9d7f09
+  id: ref-85cfb8c26b1b5b7524e1
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/e2b-dev/E2B
+  provenance:
+    repository: https://github.com/e2b-dev/E2B
+    source: README.md
+    status: linked
+    upstream: https://github.com/e2b-dev/E2B
+  status: review
+  summary: ''
+  title: https://github.com/e2b-dev/E2B
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: c991bc87ad76655d52abbf37d02dac401037253a1e0829d346efdff9649b3122
+  id: ref-333742262bf0e0c7034d
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/e2b-dev/e2b-cookbook
+  provenance:
+    repository: https://github.com/e2b-dev/e2b-cookbook
+    source: README.md
+    status: linked
+    upstream: https://github.com/e2b-dev/e2b-cookbook
+  status: review
+  summary: ''
+  title: https://github.com/e2b-dev/e2b-cookbook
+snapshots: {}
+source:
+  commit: b039e741ce9c8431fb9a8cdb66bb98f57eb07620
+  tree: f1896ac674b8267563f0db6704bb188276b7d647
+version: 1

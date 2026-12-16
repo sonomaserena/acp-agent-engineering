@@ -1,0 +1,58 @@
+[
+  {
+    "collection": null,
+    "id": "res-1a2a7f6d90890bb1ebf1",
+    "path": "docs/usage/config.md",
+    "status": "extracted",
+    "summary": "Interactive setup wizard that helps you configure your default model and API keys.",
+    "title": "`mini-extra config`"
+  },
+  {
+    "collection": null,
+    "id": "res-65e0a4057481c8eec1db",
+    "path": "docs/usage/inspector.md",
+    "status": "extracted",
+    "summary": "Hold down the `Alt`/`Option` key and use the mouse to select the text.",
+    "title": "Inspector: Browse agent trajectories"
+  },
+  {
+    "collection": null,
+    "id": "res-afbb5862511225ae283d",
+    "path": "docs/usage/mini.md",
+    "status": "extracted",
+    "summary": "You can switch between the modes with the `/c`, `/y`, and `/u` commands that you can enter any time the agent is waiting for input. You can also press `Ctrl+C` to interrupt the agent at any time, allowing you to switch between modes.",
+    "title": "`mini`"
+  },
+  {
+    "collection": null,
+    "id": "res-bdde298eb3a435e428ce",
+    "path": "docs/usage/output_files.md",
+    "status": "extracted",
+    "summary": "Trajectory files contain the full history of an agent run, including all messages, configuration, and metadata.",
+    "title": "Output files"
+  },
+  {
+    "collection": null,
+    "id": "res-e3214d4c29088b2d9e7c",
+    "path": "docs/usage/programbench.md",
+    "status": "extracted",
+    "summary": "See the [SWE-bench FAQ](swebench.md#faq) \u2014 most entries (cost limits, KeyboardInterrupt behavior, docker troubleshooting, singularity backend) apply equally to ProgramBench.",
+    "title": "ProgramBench"
+  },
+  {
+    "collection": null,
+    "id": "res-50797544e443d9a4482a",
+    "path": "docs/usage/python_bindings.md",
+    "status": "extracted",
+    "summary": "from minisweagent.agents.default import DefaultAgent from minisweagent.models import get_model from minisweagent.environments.local import LocalEnvironment",
+    "title": "Python bindings"
+  },
+  {
+    "collection": null,
+    "id": "res-13d40c4876cccfac2e06",
+    "path": "docs/usage/swebench.md",
+    "status": "extracted",
+    "summary": "Yes, you can set global cost limits with the `MSWEA_GLOBAL_CALL_LIMIT` and `MSWEA_GLOBAL_COST_LIMIT` environment variables/global config. See [global configuration](../advanced/global_configuration.md) for more details.",
+    "title": "SWE-bench"
+  }
+]

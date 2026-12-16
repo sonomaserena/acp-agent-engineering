@@ -1,0 +1,90 @@
+[
+  {
+    "collection": null,
+    "id": "res-8d331dfe85aeca585697",
+    "path": "src/solidlsp/__init__.py",
+    "status": "review",
+    "summary": "",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-418971dadeeac2f6d46b",
+    "path": "src/solidlsp/dependency_provider.py",
+    "status": "review",
+    "summary": "",
+    "title": "dependency_provider.py"
+  },
+  {
+    "collection": null,
+    "id": "res-011f89abfcba517dc495",
+    "path": "src/solidlsp/initialize_params.py",
+    "status": "review",
+    "summary": "",
+    "title": "initialize_params.py"
+  },
+  {
+    "collection": null,
+    "id": "res-7db72b09b78805bc7c55",
+    "path": "src/solidlsp/ls.py",
+    "status": "review",
+    "summary": "",
+    "title": "ls.py"
+  },
+  {
+    "collection": null,
+    "id": "res-c7390765c5446184b64f",
+    "path": "src/solidlsp/ls_config.py",
+    "status": "extracted",
+    "summary": "Configuration objects for language servers",
+    "title": "ls_config.py"
+  },
+  {
+    "collection": null,
+    "id": "res-d4e4a9b19147ba930e5d",
+    "path": "src/solidlsp/ls_exceptions.py",
+    "status": "extracted",
+    "summary": "This module contains the exceptions raised by the framework.",
+    "title": "ls_exceptions.py"
+  },
+  {
+    "collection": null,
+    "id": "res-559ca67d45d94ba22f52",
+    "path": "src/solidlsp/ls_process.py",
+    "status": "review",
+    "summary": "",
+    "title": "ls_process.py"
+  },
+  {
+    "collection": null,
+    "id": "res-de23e19da108412e245f",
+    "path": "src/solidlsp/ls_request.py",
+    "status": "review",
+    "summary": "",
+    "title": "ls_request.py"
+  },
+  {
+    "collection": null,
+    "id": "res-045882d9aa7d703e160c",
+    "path": "src/solidlsp/ls_types.py",
+    "status": "extracted",
+    "summary": "Defines wrapper objects around the types returned by LSP to ensure decoupling between LSP versions and SolidLSP",
+    "title": "ls_types.py"
+  },
+  {
+    "collection": null,
+    "id": "res-588e8e2392fd379b13dc",
+    "path": "src/solidlsp/ls_utils.py",
+    "status": "extracted",
+    "summary": "This file contains various utility functions like I/O operations, handling paths, etc.",
+    "title": "ls_utils.py"
+  },
+  {
+    "collection": null,
+    "id": "res-6b3527f736d5f3b422b5",
+    "path": "src/solidlsp/settings.py",
+    "status": "extracted",
+    "summary": "Defines settings for Solid-LSP",
+    "title": "settings.py"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "fingerprint": "ea2a95d67454b2408867461301746adfb52a1e41c0018979c8f5a93bd1243659",
+    "id": "res-5a8eb33fd383539b5366",
+    "issues": [
+      "needs description"
+    ],
+    "path": "sweagent/",
+    "title": "sweagent"
+  },
+  {
+    "fingerprint": "9f13cc020369cfa792e2cd0baa50e9f5e698c622b9d38643b0f0a6e925128513",
+    "id": "ref-38113cce90c0fcf2ce0b",
+    "issues": [
+      "external reference not inspected"
+    ],
+    "path": "https://github.com/SWE-agent/mini-SWE-agent",
+    "title": "https://github.com/SWE-agent/mini-SWE-agent"
+  },
+  {
+    "fingerprint": "6ce16bac8913731102bacd4e1dc7313e8bfbaad2daea7c59797610b52ec14571",
+    "id": "ref-c60d0694dd28298708f3",
+    "issues": [
+      "external reference not inspected"
+    ],
+    "path": "https://github.com/SWE-agent/mini-swe-agent",
+    "title": "https://github.com/SWE-agent/mini-swe-agent"
+  },
+  {
+    "fingerprint": "d9a4d900733555501ade5ae173ca39b6aa790fd6f503c3fca845b88a73fd045b",
+    "id": "ref-b88380c7177d7ee2f31a",
+    "issues": [
+      "external reference not inspected"
+    ],
+    "path": "https://github.com/SWE-bench/SWE-smith",
+    "title": "https://github.com/SWE-bench/SWE-smith"
+  }
+]

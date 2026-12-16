@@ -1,0 +1,82 @@
+[
+  {
+    "collection": null,
+    "id": "res-9cdaab22fde4e844fd20",
+    "path": "src/minisweagent/__init__.py",
+    "status": "extracted",
+    "summary": "This file provides: - Path settings for global config file & relative directories - Version numbering - Protocols for the core components of mini-swe-agent. By the magic of protocols & duck typing, you can pretty much ignore them, unless you want the static type checking.",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-f43794b1a08662684d27",
+    "path": "src/minisweagent/__main__.py",
+    "status": "extracted",
+    "summary": "This is what happens when you do `python -m minisweagent` or `pipx run mini-swe-agent`.",
+    "title": "__main__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-59295ccfe2df367c4f6f",
+    "path": "src/minisweagent/agents/__init__.py",
+    "status": "extracted",
+    "summary": "Agent implementations for mini-SWE-agent.",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-3c9983f83ab79ac8d1ef",
+    "path": "src/minisweagent/agents/default.py",
+    "status": "extracted",
+    "summary": "Basic agent class. See https://mini-swe-agent.com/latest/advanced/control_flow/ for visual explanation or https://minimal-agent.com for a tutorial on the basic building principles.",
+    "title": "default.py"
+  },
+  {
+    "collection": null,
+    "id": "res-cf70027ea1e645b246c6",
+    "path": "src/minisweagent/agents/interactive.py",
+    "status": "extracted",
+    "summary": "A small generalization of the default agent that puts the user in the loop. There are three modes: - human: commands issued by the user are executed immediately - confirm: commands issued by the LM but not whitelisted are confirmed by the user - yolo: commands issued by the LM are executed immediately without confirmat",
+    "title": "interactive.py"
+  },
+  {
+    "collection": null,
+    "id": "res-7dc687d797edd13a3404",
+    "path": "src/minisweagent/environments/__init__.py",
+    "status": "extracted",
+    "summary": "Environment implementations for mini-SWE-agent.",
+    "title": "__init__.py"
+  },
+  {
+    "collection": null,
+    "id": "res-14925b0b5d5fb28a2086",
+    "path": "src/minisweagent/environments/docker.py",
+    "status": "review",
+    "summary": "",
+    "title": "docker.py"
+  },
+  {
+    "collection": null,
+    "id": "res-501aee04b6fcdb7945d9",
+    "path": "src/minisweagent/environments/local.py",
+    "status": "review",
+    "summary": "",
+    "title": "local.py"
+  },
+  {
+    "collection": null,
+    "id": "res-578be93cfca54c65a701",
+    "path": "src/minisweagent/environments/singularity.py",
+    "status": "review",
+    "summary": "",
+    "title": "singularity.py"
+  },
+  {
+    "collection": null,
+    "id": "res-b83adfdfac0ca75aac8c",
+    "path": "src/minisweagent/exceptions.py",
+    "status": "review",
+    "summary": "",
+    "title": "exceptions.py"
+  }
+]

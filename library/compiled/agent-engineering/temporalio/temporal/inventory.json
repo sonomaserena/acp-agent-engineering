@@ -1,0 +1,654 @@
+{
+  "directories": {
+    "common": "d05e43819585e0cf18e8621c572fae840d7ffe3e",
+    "common/quotas": "3858bee38958f01d93bcb3a0351af1f5a9aa8d4e",
+    "docs": "688cdef501a5cbb3da4d317cf35673edc79eca8d",
+    "docs/architecture": "4a3588d417ce6b684e5ccc5421c421e01ed6d123",
+    "service": "4ca284777e3dc8a33246b7de03ecd1fd92a3d059",
+    "service/history": "53adaa440e3922fbe56f9a9b2f5464f40e753fce",
+    "service/matching": "4bf469bd1ba4e4521b87adcf2717b9dba32fc830"
+  },
+  "entries": [
+    {
+      "bytes": 1152,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "3349f76795f4409cba6ae18ea56adf9fbd8346f3",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3888,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Temporal is a durable execution platform that enables developers to build scalable applications without sacrificing productivity or reliability. The Temporal server executes units of application logic called Workflows in a resilient manner that automatically handles intermittent failures, and retries failed operations.",
+        "references": [
+          "https://github.com/temporalio/proposals",
+          "https://github.com/temporalio/samples-go",
+          "https://github.com/temporalio/samples-java"
+        ],
+        "title": "Temporal\u2014durable execution platform"
+      },
+      "mode": "100644",
+      "oid": "d89e30ebb9863ea82c9203e1e696170ea9484af9",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 671,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4f0f9f6fac9330e06ffb5942c69a712bd8d00134",
+      "path": "common/quotas/bench_test.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5942,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a1041d85d8c120fc32112b55c17a483f57c01398",
+      "path": "common/quotas/clocked_rate_limiter.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5356,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4982ef2a5bc0e958bcfd9e779cd6d693e234a1d8",
+      "path": "common/quotas/clocked_rate_limiter_test.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1886,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b422085703bf6e8c3aff192f7f527f57a9fea620",
+      "path": "common/quotas/delayed_request_rate_limiter.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2673,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fc5b7e19a54762357cdf14c7b674b170e4c04817",
+      "path": "common/quotas/delayed_request_rate_limiter_test.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3942,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2b27e838af88e30637d6f848be89cc95931bf749",
+      "path": "common/quotas/dynamic_rate_limiter_impl.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1563,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "455e2f3c494f25d48c7e0ddefbaf7f13a09ba965",
+      "path": "common/quotas/dynamic_rate_limiter_impl_test.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4368,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "792921aac14070fca6ad0a194aa2bf5f5a73e136",
+      "path": "common/quotas/map_request_rate_limiter_impl.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 6388,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b9c1ecdd7a6415d6e9508633739e9b02ce2047f7",
+      "path": "common/quotas/map_request_rate_limiter_impl_test.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8427,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "25ba6fd7e786c3ef66b465e52ecc97e5af986800",
+      "path": "common/quotas/multi_rate_limiter_impl.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9444,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "048a38fff3fdc4aabce53ced7e05c3ead2db6942",
+      "path": "common/quotas/multi_rate_limiter_impl_test.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2514,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0081cccc42ad88ec3458422025a39e0c22073702",
+      "path": "common/quotas/multi_request_rate_limiter_impl.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1936,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fdf2b60e6657f76e10c304df41c1cc85b175d883",
+      "path": "common/quotas/multi_reservation_impl.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2346,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "01a94c3ab3200d0ebe8f897bdd46aac4647247bb",
+      "path": "common/quotas/multi_reservation_impl_test.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 562,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "be90fe265e2b503200e6b374055d4787d07ab789",
+      "path": "common/quotas/noop_request_rate_limiter_impl.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 568,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b5fa0bd03591def09a05eed33a5880882959a9fb",
+      "path": "common/quotas/noop_request_rate_limiter_impl_test.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1285,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "245595136d17ab68704f1a7848d47f8c5f8854d1",
+      "path": "common/quotas/noop_reservation_impl.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 132,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ce2b03d179d727f6adf58761404a457d357ebbf0",
+      "path": "common/quotas/priority.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4299,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cb13fe1365e2d38275557efc1c2d660ac33be9e0",
+      "path": "common/quotas/priority_rate_limiter_impl.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11811,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "72ee5775560b5e871c57fe7ce46190c4b5ba4083",
+      "path": "common/quotas/priority_rate_limiter_impl_test.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1734,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f8b0a95762a8e45af1f567404ac80b811276f7c5",
+      "path": "common/quotas/priority_reservation_impl.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2175,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0b67e4f3fb2295330d239fb67ee023fc01b577b2",
+      "path": "common/quotas/priority_reservation_impl_test.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4369,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ccd8982e8af64522dfaedbbca96911f87f3a29e4",
+      "path": "common/quotas/rate_burst.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1729,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "92ee86f4fc46d3e1f401f47b69d7ed13b6ead900",
+      "path": "common/quotas/rate_limiter.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2549,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "535c6cd73d9be789a62d8499db46007573e1165c",
+      "path": "common/quotas/rate_limiter_impl.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2808,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3c0b02b887ece3ae2a5cfd0b77bde243752af1c3",
+      "path": "common/quotas/rate_limiter_impl_test.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5534,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "199d861650ea3cd997c3904c3e3c16d47da5920f",
+      "path": "common/quotas/rate_limiter_mock.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 496,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "10a50c288504bb37ebecb2b143a0ab4675ff6260",
+      "path": "common/quotas/request.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1022,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d6ca2d0fa187024d4eba389bdb533d6880cb91e0",
+      "path": "common/quotas/request_rate_limiter.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 791,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "bbc0414f654beeed3cf11e5b0813c145d54a1f39",
+      "path": "common/quotas/request_rate_limiter_adapter_impl.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1853,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "59b9c992b2fb4a741f6be0c08e9733fc57c0e7ab",
+      "path": "common/quotas/request_rate_limiter_delegator.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2070,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "64660cf81d96345ef1bc34fb08d21927fb2ce7cf",
+      "path": "common/quotas/request_rate_limiter_delegator_test.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 2734,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5949b04bc9bf076ef67e3ce55bdefa297ec3a427",
+      "path": "common/quotas/request_rate_limiter_mock.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1127,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5d21e3ddb39efea507f75ff41716d5533d0a6200",
+      "path": "common/quotas/reservation.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 3120,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "bb2ac5e02624880af2f80d542d5703364ace7ddf",
+      "path": "common/quotas/reservation_mock.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1450,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "791e56e37b576e41d5348b97be58001c40100e6d",
+      "path": "common/quotas/routing_rate_limiter_impl.go",
+      "resource_id": "res-4b0ed4fd36b0064d333d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1395,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "This folder contains docs for those working closely with the Temporal server. If you are more interested in just authoring workflows, see our [Getting Started Guide](../README.md#getting-started).",
+        "title": "Temporal Server Documentation"
+      },
+      "mode": "100644",
+      "oid": "7a3f52d66527b116330c93c9387156a597d0b5f2",
+      "path": "docs/README.md",
+      "resource_id": "res-0b5ca119d2be595aa307",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5098,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "These pages contain an introduction to Temporal's system architecture and internal implementation."
+      },
+      "mode": "100644",
+      "oid": "fe736fd49b7f9386601b0f9d3f61e49432473782",
+      "path": "docs/architecture/README.md",
+      "resource_id": "res-92691389bf6252f22260",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12370,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This document is a step-by-step introduction to the core architecture and domain entities of the CHASM framework.",
+        "title": "CHASM: Coordinated Heterogeneous Application State Machines"
+      },
+      "mode": "100644",
+      "oid": "a4ffe734c0d81e5baaa3de7a5725b8d377e5528d",
+      "path": "docs/architecture/chasm.md",
+      "resource_id": "res-f1f628bd794c432b4aa5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11212,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Most work in Temporal's history service drives workflows forward internally. But some tasks make *outbound* calls to systems outside the server. The main example is [Nexus](./nexus.md): invoking a Nexus operation makes the server issue an HTTP request to a Nexus endpoint (which may be another Temporal namespace or\u2026",
+        "title": "Outbound Queue Circuit Breaker"
+      },
+      "mode": "100644",
+      "oid": "d2a5752c30d539d18ae76542fafb8c77d8c10df9",
+      "path": "docs/architecture/circuit-breaker.md",
+      "resource_id": "res-1f873e8e0fd87a06fbfd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1849,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Unblocking the caller immediately after processing the worker's Update result in `RespondWorkflowTaskCompleted` would introduce a poor design by tightly coupling these two separate concerns.",
+        "title": "`effect` package"
+      },
+      "mode": "100644",
+      "oid": "da2eb0eeb68e92d6fcc3ad2a54b42cae0481bcbe",
+      "path": "docs/architecture/effect-package.md",
+      "resource_id": "res-f596eb5d6a74b3798ee1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 24481,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page is an introduction to the History Service architecture and internal implementation. See [Temporal overview](./README.md) for a system architecture overview placing this in context.",
+        "title": "History Service"
+      },
+      "mode": "100644",
+      "oid": "89c0961056623d02aa4b67d23e424525482f0946",
+      "path": "docs/architecture/history-service.md",
+      "resource_id": "res-9df9af443d6ac8b4ff9e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1407,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This queue is similar to the normal persisted timer queue, but it exists only in memory, i.e. it never gets persisted. It is created by a generic `MemoryScheduledQueueFactory`, but currently serves only [speculative Workflow Task](./speculative-workflow-task.md) timeouts. Therefore, the only queue this factory\u2026",
+        "title": "In-memory Timer Queue"
+      },
+      "mode": "100644",
+      "oid": "b761544738b9d4fe31882f84b33bc0afc5ca424c",
+      "path": "docs/architecture/in-memory-queue.md",
+      "resource_id": "res-298bdbcff3b75022f54e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1910,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "When throughput of tasks is low or polling by workers is rare, a polling worker can be \"forwarded\" from an empty partition to its parent partition. This is also true for a task on a partition which is not being polled, the task can be \"forwarded\" to a parent partition, hoping to find a poller. For small numbers of\u2026",
+        "title": "Matching Service"
+      },
+      "mode": "100644",
+      "oid": "89558d08a925231bff30fad3aff112bae244e3b9",
+      "path": "docs/architecture/matching-service.md",
+      "resource_id": "res-4bb11bfaa860e9ecb24b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3728,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Unfortunately, this protocol didn't work for Workflow Update. The server cannot use events to ship Update request to the worker because in case the Update is rejected, it must completely disappear. But because the history is immutable, the server cannot delete any events from it. The initial implementation was\u2026",
+        "title": "Message Protocol"
+      },
+      "mode": "100644",
+      "oid": "85ebbe92afa197d489a113f745b3fedd50daaf72",
+      "path": "docs/architecture/message-protocol.md",
+      "resource_id": "res-8487590608e3c6436293",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 20428,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Nexus RPC is an open-source service framework for arbitrary-length operations whose lifetime may extend beyond a traditional RPC. It is an underpinning connecting durable executions within and across namespaces, clusters and regions \u2013 with an API contract designed with multi-team collaboration in mind. A service\u2026",
+        "title": "Background"
+      },
+      "mode": "100644",
+      "oid": "0059e866b0f2561481fd794bca00cc67d1d854c5",
+      "path": "docs/architecture/nexus.md",
+      "resource_id": "res-1456c0e5ba0f79c144dd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2604,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The `go.temporal.io/server/common/backoff` package contains the retry primitives used across Temporal.",
+        "title": "Retry"
+      },
+      "mode": "100644",
+      "oid": "1cb4669d183986157292ac4d299d8ac7cfc898c4",
+      "path": "docs/architecture/retry.md",
+      "resource_id": "res-30366cc2df88df6e9745",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 22134,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page documents the internal architecture behind Temporal's [Schedules feature](https://docs.temporal.io/schedule). The target audience are server developers who are maintaining or operating the Scheduler implementation. Readers should already have an understanding of the feature's functional capabilities and\u2026"
+      },
+      "mode": "100644",
+      "oid": "c65df4647d0958ce20f89a96a7eb49f3d775fbae",
+      "path": "docs/architecture/schedules.md",
+      "resource_id": "res-accb488e2d32aaeb490d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11973,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Every Workflow Task ships history events to the worker. It must always contain the two events `WorkflowTaskScheduled` and `WorkflowTaskStarted` (must be last!). There might be some events in-between them if they came in after the Workflow Task was scheduled but not yet started (e.g. when the Workflow worker was\u2026",
+        "title": "Speculative Workflow Task"
+      },
+      "mode": "100644",
+      "oid": "2aa45ff96f83c693c6bcb0b6c2140371f068bf89",
+      "path": "docs/architecture/speculative-workflow-task.md",
+      "resource_id": "res-20bd2b24629f9e6a2074",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3946,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Worker commands are server-initiated commands sent to workers via Nexus. Each worker process has a dedicated task queue that it polls via Nexus RPC. This dedicated queue serves one or more workers running within the same process. This enables the server to push commands to workers without relying on activity\u2026",
+        "title": "Worker Commands"
+      },
+      "mode": "100644",
+      "oid": "266beb3284bac094e9a45229a173302800e37fa9",
+      "path": "docs/architecture/worker-commands.md",
+      "resource_id": "res-53cff01af57538b28852",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 14124,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Below we follow a typical sequence of events in the execution of the following very simple workflow pseudocode:",
+        "title": "Workflow lifecycle"
+      },
+      "mode": "100644",
+      "oid": "d88e2a78a8de249c4328b7fd58aed1ca0d3bd7b6",
+      "path": "docs/architecture/workflow-lifecycle.md",
+      "resource_id": "res-10b472ecbb89842a1f0e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 31363,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Both have limitations. A Signal cannot be rejected and always records at least one event in the Workflow history. Also, there is no way for an API caller to know if a Signal was successfully processed by the Workflow - it is a fire-and-forget mechanism. Conversely, a Query cannot modify the Workflow state, i.e., it\u2026",
+        "title": "Workflow Update"
+      },
+      "mode": "100644",
+      "oid": "67729975a80ea872357fb68201f2465bb8283843",
+      "path": "docs/architecture/workflow-update.md",
+      "resource_id": "res-9288c3e020565b4bacf5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 75,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "See [docs/history-service.md](../../docs/architecture/history-service.md)."
+      },
+      "mode": "100644",
+      "oid": "82e2e8fc3ed1424337b1adef1128c56b123d60e1",
+      "path": "service/history/README.md",
+      "resource_id": "res-3d88b114b969aafe1015",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 89,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "See [docs/architecture/matching-service.md](../../docs/architecture/matching-service.md)."
+      },
+      "mode": "100644",
+      "oid": "d2a9efe4c95e9e9da671e1d37302ff90aa950f2a",
+      "path": "service/matching/README.md",
+      "resource_id": "res-f9e40d7cb1dec967c09c",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "afaf848629885b532c4a0047bfc1ff03b8f473dc",
+    "tree": "d4e85365ca123bb62f31a6e529fdd1ece5b8f4bc"
+  }
+}

@@ -1,0 +1,319 @@
+collections: []
+resources:
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: 4abb4d5a389551d49d7c67e904a5b127c66c2e81bec2b5ff95b343b19b82dac9
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: Hello fellow agent! Welcome to GitHub Agentic Workflows = Actions + Agent + Safety. Here
+      are some pointers to get you started in using this tool.
+    references:
+    - https://github.com/githubnext/gh-aw-workshop
+    title: GitHub Agentic Workflows
+  path: README.md
+  status: extracted
+  summary: Hello fellow agent! Welcome to GitHub Agentic Workflows = Actions + Agent + Safety. Here are
+    some pointers to get you started in using this tool.
+  title: GitHub Agentic Workflows
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 063dfd7f7686996a2af3fd816155febe6c77ce31b93a4b1452635e58c15da72e
+  id: res-c333dfe8e994f8944c13
+  issues: []
+  kind: document
+  metadata:
+    description: Intended uses, limitations, safeguards, and responsible deployment considerations for
+      GitHub Agentic Workflows.
+    excerpt: "An AI system includes the technology, the people who use or are affected by it, and the
+      environment in which it operates. This note describes the intended uses, behavior, limitations,
+      and responsible deployment considerations for GitHub Agentic Workflows (`gh-aw`). It is about the
+      framework, not a certification of\u2026"
+    title: AI Transparency
+  path: docs/src/content/docs/introduction/ai-transparency.mdx
+  status: extracted
+  summary: Intended uses, limitations, safeguards, and responsible deployment considerations for GitHub
+    Agentic Workflows.
+  title: AI Transparency
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d6c72265aebb98762164227a5f02d9c02477c76b683441911b523a0cd3ae1d7c
+  id: res-5a2fad9fec5b31bcd100
+  issues: []
+  kind: document
+  metadata:
+    description: Security architecture for GitHub Agentic Workflows across hosted runners, ARC with Docker-in-Docker,
+      and Cloud Hypervisor microVM isolation.
+    excerpt: import { Aside } from '@astrojs/starlight/components'; import { Image } from 'astro:assets';
+      import safeOutputsIsolation from '../../../assets/diagrams/architecture-2026-08-29.svg';
+    title: Security Architecture
+  path: docs/src/content/docs/introduction/architecture.mdx
+  status: extracted
+  summary: Security architecture for GitHub Agentic Workflows across hosted runners, ARC with Docker-in-Docker,
+    and Cloud Hypervisor microVM isolation.
+  title: Security Architecture
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 1c5bfea2deec8949b1f6f4606708600ff481ae23b2d614b912bb062e61a649d0
+  id: res-2cd9531fe5227c130f5d
+  issues: []
+  kind: document
+  metadata:
+    description: Learn how GitHub Agentic Workflows (gh-aw) compiles Markdown with YAML frontmatter into
+      GitHub Actions workflows that run AI agents securely.
+    excerpt: "GitHub Agentic Workflows compiles Markdown workflow files into [GitHub Actions](https://docs.github.com/en/actions)
+      workflows that run AI agents for complex, multi-step repository tasks. GitHub Actions supplies the
+      triggers, runners, logs, and job orchestration; `gh-aw` adds the AI engine, natural-language\u2026"
+    title: How Agentic Workflows Work
+  path: docs/src/content/docs/introduction/how-they-work.mdx
+  status: extracted
+  summary: Learn how GitHub Agentic Workflows (gh-aw) compiles Markdown with YAML frontmatter into GitHub
+    Actions workflows that run AI agents securely.
+  title: How Agentic Workflows Work
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: e6d2aaf389fbc6521092614864c307628c252eb24be03099f2d2285d60789d32
+  id: res-93cb249cc123c5a99bd6
+  issues: []
+  kind: document
+  metadata:
+    description: Learn what GitHub Agentic Workflows (gh-aw) is, how agentic workflows use Markdown and
+      YAML frontmatter, and how AI agents run through GitHub Actions.
+    excerpt: import { Image } from 'astro:assets'; import workflowCompileFlow from '../../../assets/diagrams/overview-2026-08-30.svg';
+    title: What are Agentic Workflows?
+  path: docs/src/content/docs/introduction/overview.mdx
+  status: extracted
+  summary: Learn what GitHub Agentic Workflows (gh-aw) is, how agentic workflows use Markdown and YAML
+    frontmatter, and how AI agents run through GitHub Actions.
+  title: What are Agentic Workflows?
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 60f706109ffd53bc70df039da6d997210b39c83c349af03f14154c671ed73adc
+  id: res-ebc00e2dfc46ea31548a
+  issues: []
+  kind: document
+  metadata:
+    description: Choose and configure Docker, Cloud Hypervisor, NVX, or ARC DinD for an agentic workflow.
+    excerpt: Agentic workflows use AWF (Agent Workflow Firewall) to isolate the agent. The supported agent
+      runtime profiles are Docker, privileged Docker with legacy iptables networking, preview Cloud Hypervisor,
+      and preview NVX. ARC DinD is a runner topology, not a value of `sandbox.agent.runtime`.
+    title: Agent Runtime Selection
+  path: docs/src/content/docs/reference/agent-runtimes.md
+  status: extracted
+  summary: Choose and configure Docker, Cloud Hypervisor, NVX, or ARC DinD for an agentic workflow.
+  title: Agent Runtime Selection
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: ccccce06ba352eada415aaa104e8eb882152d195f53627ffc6ce60e17c151e7f
+  id: res-50bb61706612cdae2a6e
+  issues: []
+  kind: document
+  metadata:
+    description: Advanced technical documentation on how GitHub Agentic Workflows compiles markdown files
+      into GitHub Actions YAML, including job orchestration, action pinning, artifacts, and MCP integration.
+    excerpt: This guide documents the internal compilation process that transforms markdown workflow files
+      into executable GitHub Actions YAML. Understanding this process helps when debugging workflows,
+      optimizing performance, or contributing to the project.
+    title: Compilation Process
+  path: docs/src/content/docs/reference/compilation-process.md
+  status: extracted
+  summary: Advanced technical documentation on how GitHub Agentic Workflows compiles markdown files into
+    GitHub Actions YAML, including job orchestration, action pinning, artifacts, and MCP integration.
+  title: Compilation Process
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 1545afc6e1dbbbe812fbe460c7ed75e8c6f1c0f8c19ca69975ede36abbe91d4d
+  id: res-254e99a4e8ecfa33817b
+  issues: []
+  kind: document
+  metadata:
+    description: Complete guide to concurrency control in GitHub Agentic Workflows, including agent job
+      concurrency configuration and engine isolation.
+    excerpt: 'GitHub Agentic Workflows uses dual-level concurrency control to prevent resource exhaustion
+      and ensure predictable execution: - **Per-workflow**: Limits based on workflow name and trigger
+      context (issue, PR, branch) - **Per-engine**: Limits AI execution across all workflows via `engine.concurrency`'
+    title: Concurrency Control
+  path: docs/src/content/docs/reference/concurrency.md
+  status: extracted
+  summary: Complete guide to concurrency control in GitHub Agentic Workflows, including agent job concurrency
+    configuration and engine isolation.
+  title: Concurrency Control
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 00c02e89fe9a8f86c38b7817678f2787ea7502d53ce02b637dee91c46ba437b0
+  id: res-6d478912950527786985
+  issues: []
+  kind: document
+  metadata:
+    description: Complete guide to all available frontmatter configuration options for GitHub Agentic
+      Workflows, including triggers, permissions, AI engines, and workflow settings.
+    excerpt: 'The [frontmatter](/gh-aw/reference/glossary/#frontmatter) (YAML configuration section between
+      `---` markers) of GitHub Agentic Workflows includes the triggers, permissions, AI [engines](/gh-aw/reference/glossary/#engine)
+      (which AI model/provider to use), and workflow settings. For example:'
+    title: Frontmatter
+  path: docs/src/content/docs/reference/frontmatter.md
+  status: extracted
+  summary: Complete guide to all available frontmatter configuration options for GitHub Agentic Workflows,
+    including triggers, permissions, AI engines, and workflow settings.
+  title: Frontmatter
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: f0bd19217ef380b947e2c2f7ca49bfdc88ab4fec36b628b9a0125bbeb0a0de74
+  id: res-bb38672772af1f07de03
+  issues: []
+  kind: document
+  metadata:
+    description: Configure GitHub Actions permissions for agentic workflows
+    excerpt: The `permissions:` section controls what GitHub API operations your workflow can perform.
+      GitHub Agentic Workflows uses read-only permissions by default for security, with write operations
+      handled through [safe outputs](/gh-aw/reference/safe-outputs/).
+    title: GitHub Tools Read Permissions
+  path: docs/src/content/docs/reference/permissions.md
+  status: extracted
+  summary: Configure GitHub Actions permissions for agentic workflows
+  title: GitHub Tools Read Permissions
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: b90d14971ee8349ee0656d82897d1de1848a1a70bbc33ac69724947349782450
+  id: res-b302fee23f676e914148
+  issues: []
+  kind: document
+  metadata:
+    description: Learn about safe output processing features that enable creating GitHub issues, comments,
+      and pull requests without giving workflows write permissions.
+    excerpt: "The [`safe-outputs:`](/gh-aw/reference/glossary/#safe-outputs) (validated GitHub operations)
+      element of your workflow's [frontmatter](/gh-aw/reference/glossary/#frontmatter) declares that your
+      agentic workflow should conclude with optional automated actions based on the agentic workflow's
+      output. This enables your\u2026"
+    title: Safe Outputs
+  path: docs/src/content/docs/reference/safe-outputs.md
+  status: extracted
+  summary: Learn about safe output processing features that enable creating GitHub issues, comments, and
+    pull requests without giving workflows write permissions.
+  title: Safe Outputs
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: cbc46ee9ea2a1f40c1d4116ebb00f27beb50c1be4bf7c060fb77969d94e2de8a
+  id: res-768be6771e694415bbf8
+  issues: []
+  kind: document
+  metadata:
+    description: Configure GitHub API tools, browser automation, and AI capabilities available to your
+      agentic workflows, including GitHub tools and custom MCP servers.
+    excerpt: Some tools are available by default. All tools declared in imported components are merged
+      into the final workflow.
+    title: Tools
+  path: docs/src/content/docs/reference/tools.md
+  status: extracted
+  summary: Configure GitHub API tools, browser automation, and AI capabilities available to your agentic
+    workflows, including GitHub tools and custom MCP servers.
+  title: Tools
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 0864f9c9492c3fa3e2d0c133741fec5fc205159ca62c2db0adf1f60cd96fbd5d
+  id: res-a66a7dcb94e90fa72f65
+  issues: []
+  kind: document
+  metadata:
+    description: Complete guide to all available CLI commands for managing agentic workflows with the
+      GitHub CLI extension, including installation, compilation, and execution.
+    excerpt: The `gh aw` CLI extension enables developers to create, manage, and execute AI-powered workflows
+      directly from the command line. It transforms natural language Markdown files into GitHub Actions.
+    title: CLI Commands
+  path: docs/src/content/docs/setup/cli.md
+  status: extracted
+  summary: Complete guide to all available CLI commands for managing agentic workflows with the GitHub
+    CLI extension, including installation, compilation, and execution.
+  title: CLI Commands
+- basis: structure only
+  category: support-set
+  collection: null
+  file_kinds:
+    data: 4
+  files: 4
+  fingerprint: b166a8fa24aaf5fea330599c2380c8b2e91b4df582268bba44c26b9dbc6cec7f
+  id: res-739332f425d4f78c8ab2
+  issues:
+  - needs description
+  kind: support-set
+  path: schemas/
+  status: review
+  summary: ''
+  title: schemas
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 126c71f1ea725cb1f32eecedc4f6aa88d7788a588e1b690ea723378068c65546
+  id: ref-cc68763d09aa39199696
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/githubnext/gh-aw-workshop
+  provenance:
+    repository: https://github.com/githubnext/gh-aw-workshop
+    source: README.md
+    status: linked
+    upstream: https://github.com/githubnext/gh-aw-workshop
+  status: review
+  summary: ''
+  title: https://github.com/githubnext/gh-aw-workshop
+snapshots: {}
+source:
+  commit: 4d9a141316c13093e78a433b20fcb1720ac85655
+  tree: 5eeb9dca0eb28e4deb2fd90a249f207d2dc04cf2
+version: 1

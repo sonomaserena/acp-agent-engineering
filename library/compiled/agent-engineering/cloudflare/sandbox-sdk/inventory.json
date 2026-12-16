@@ -1,0 +1,463 @@
+{
+  "directories": {
+    "docs": "ea5bf2fbe8bd9e0b034d5fc15c4bcebe869dbf49",
+    "examples": "20b8e04f61023ff3a5dfa4d1c530695b74235f3a",
+    "examples/checkpoint-workspace": "5440009c239486e95e51075e7f96ae488840a501",
+    "examples/minimal": "dfca0ad0264f8d2d5a0a0e814f234a327d6068c7",
+    "packages": "4ac09db90deddc649c6ab5ce2b789353232b3d7e",
+    "packages/sandbox": "713a624acd9799f8f370e1e549094734751e2063",
+    "packages/sandbox/src": "db77d5e66b80814f9c91facf87b060b71cc861d6",
+    "packages/sandbox/src/directory-backup": "ab7999bee7d78acd5adf84bbe91cabd3af30f156",
+    "packages/sandbox/src/files": "fde06509a161ab8d90773165a0a67daeaafff577",
+    "packages/sandbox/src/s3-mount": "74891d61a4d4dcf11a099bdcf5b62fa59b38f589",
+    "packages/sandbox/src/shared": "ccbb8df640042b9d8d211a6dba3d30140a8669d9"
+  },
+  "entries": [
+    {
+      "bytes": 7717,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page explains how the repository is put together and why. It is for people who change the package, the shim, or the examples. To use the package, read the [Sandbox documentation](https://developers.cloudflare.com/sandbox/).",
+        "title": "Architecture"
+      },
+      "mode": "100644",
+      "oid": "2f8af6978f2dff472a8d0f9e0f70c13fef54a347",
+      "path": "docs/architecture.md",
+      "resource_id": "res-140eef3ba41bdcf401d5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8704,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page explains how the examples in `examples/` are written, how to add one, and how to deploy one. Each example is a Worker that someone can deploy and use for one job, such as running a coding agent, previewing a web app, or backing up a directory. The examples are also where application policy lives, which\u2026",
+        "title": "Examples"
+      },
+      "mode": "100644",
+      "oid": "30f963960e8510f815ca242b23bc2cec1f68316d",
+      "path": "docs/examples.md",
+      "resource_id": "res-42c9e8de9b02b38190aa",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7742,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page explains how a change reaches a release of `@cloudflare/sandbox`: how to describe it, how a maintainer publishes it, and what to do when a run fails.",
+        "title": "Releasing"
+      },
+      "mode": "100644",
+      "oid": "f42d6a7c4b273d641a115d8a84157f86c996263e",
+      "path": "docs/releasing.md",
+      "resource_id": "res-c5175610592ce29ea849",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8899,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page explains how `S3Mount` and `S3Gateway` work and why. For how to use them, see [Mount an R2 bucket](https://developers.cloudflare.com/sandbox/files/mount-an-r2-bucket/) and the [S3Mount reference](https://developers.cloudflare.com/sandbox/reference/s3-mounts/). For the wire format between the package and\u2026",
+        "title": "S3 mounts design"
+      },
+      "mode": "100644",
+      "oid": "277cb1b3985cb4adb0d707ab09eba418f2d8a157",
+      "path": "docs/s3-mount-design.md",
+      "resource_id": "res-64ed23fd298275fe0161",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13942,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page describes how `@cloudflare/sandbox` and `sandbox-shim` talk to each other. The package starts the shim with `exec()` as `/usr/local/bin/sandbox-shim <command> <arguments>`, one process per operation. For why the shim exists, see [Architecture](architecture.md).",
+        "title": "Shim protocol"
+      },
+      "mode": "100644",
+      "oid": "e8ce6ed0f372cac8c9714e8680f8b6889758d748",
+      "path": "docs/shim-protocol.md",
+      "resource_id": "res-b0be431c2c48c62d9a8f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10285,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page explains how to check a change before you commit it: what each command runs, what it proves, and what it cannot prove.",
+        "title": "Testing"
+      },
+      "mode": "100644",
+      "oid": "83a57a7f8f9ab865ba5fe12971b4d0b4446517b8",
+      "path": "docs/testing.md",
+      "resource_id": "res-c22885d97fa21ad974a3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1211,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Deploy this Worker to save Container disk and start from that snapshot. For a step-by-step guide, see [Save and restore a sandbox with snapshots](https://developers.cloudflare.com/sandbox/files/save-and-restore-a-workspace/).",
+        "title": "Checkpoint a workspace"
+      },
+      "mode": "100644",
+      "oid": "a80cbd1f512f8453920379b04a278056b15cfb51",
+      "path": "examples/checkpoint-workspace/README.md",
+      "resource_id": "res-088cf743ebaa067113c3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2090,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Start a project with a Worker, a Durable Object, and a Container that already work together. The Worker sends each request to a Durable Object by name. The Durable Object starts its Container, reads and writes files with `Files`, and runs commands with `exec()`.",
+        "title": "Minimal sandbox"
+      },
+      "mode": "100644",
+      "oid": "d86a34ba464901528d18db1615a969334b30b0a5",
+      "path": "examples/minimal/README.md",
+      "resource_id": "res-723786fa4868dc916ba2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9723,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "1b5ec8b78e237b5c3b3d812a7c0a6589d0f7161d",
+      "path": "packages/sandbox/LICENSE",
+      "resource_id": "res-81e41eb394bc8bd1b6b7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8947,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Run untrusted or generated code in a Linux sandbox that belongs to one user, task, or session. Your Worker decides who gets a sandbox, which hosts it can reach, and which credentials stay out of it.",
+        "title": "Cloudflare Sandbox SDK"
+      },
+      "mode": "100644",
+      "oid": "e20552a21e9c189be972d8581874ad1e11365f38",
+      "path": "packages/sandbox/README.md",
+      "resource_id": "res-cd31c4b6093cd28ba306",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 574,
+      "kind": "package",
+      "metadata": {
+        "description": "Structured workspace file operations for Cloudflare sandboxes",
+        "license": "Apache-2.0",
+        "name": "@cloudflare/sandbox",
+        "version": "1.0.3"
+      },
+      "mode": "100644",
+      "oid": "287cbc4d17c2ac15e2036776e971d617a8da4a8b",
+      "path": "packages/sandbox/package.json",
+      "resource_id": "res-81e41eb394bc8bd1b6b7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3625,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7ef89c65d355d1a4a8bc1c0132a20c9a935b950c",
+      "path": "packages/sandbox/src/directory-backup/contracts.ts",
+      "resource_id": "res-447e288a845e4cdee69b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2680,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "575beaecff799fc82301becb3961a149cfd3d108",
+      "path": "packages/sandbox/src/directory-backup/directory-backup-gateway.ts",
+      "resource_id": "res-bf875ed9e38e8964fecc",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10266,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "99ba29681a93d57dadc040970ab2f47dbd270bdb",
+      "path": "packages/sandbox/src/directory-backup/directory-backup.ts",
+      "resource_id": "res-0b8b847c35fedd6ec586",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4172,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "624891a575a73376ca37910c43ed9dd7b83a24bc",
+      "path": "packages/sandbox/src/directory-backup/gateway.ts",
+      "resource_id": "res-9f1419ab9148e1019ee6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5835,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6a281fa695ee3483293552223431ad745b2fb97d",
+      "path": "packages/sandbox/src/directory-backup/protocol.ts",
+      "resource_id": "res-b0648859d217b40a1dd7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3494,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4367ff926f85f155551a259d9d670499242bc681",
+      "path": "packages/sandbox/src/files/command.ts",
+      "resource_id": "res-14d97fb1801c9ebab274",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 900,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a9b7558767cfdb9b1d26456bc645db6d750e36dc",
+      "path": "packages/sandbox/src/files/content.ts",
+      "resource_id": "res-1e86e182f9a4d7fae3db",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 638,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "73330bb296ab9c1f0837b911f9ba5a0c451e8b57",
+      "path": "packages/sandbox/src/files/file-type.ts",
+      "resource_id": "res-c7458618dd80b5c4675b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11057,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a9a8ac114a4eaef9c2946ef5c1fd62eb025f50bd",
+      "path": "packages/sandbox/src/files/files.ts",
+      "resource_id": "res-92d639c013b72e6db666",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2760,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1d997877eefb1bd90ec52f27f8be2d8040e29319",
+      "path": "packages/sandbox/src/files/read-directory.ts",
+      "resource_id": "res-77279acc7dd091d7911d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5711,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "42dd12fec192366480c1de64890b74bfdf89e69d",
+      "path": "packages/sandbox/src/files/read-file.ts",
+      "resource_id": "res-d6342d93bd3ee52c8040",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1798,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0f4e71cdc89e5bd95581be404583531cabbd4947",
+      "path": "packages/sandbox/src/files/stat-file.ts",
+      "resource_id": "res-fd64c6a0b19dd4840c61",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5445,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "f1cbbf7d1ecb07ce463cfb2d0d990bfc26ab1481",
+      "path": "packages/sandbox/src/files/write-file.ts",
+      "resource_id": "res-28a7ec4f77f60fa362ef",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1279,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "74b82e80ead0acce083c4adcb532cd95ac767b71",
+      "path": "packages/sandbox/src/index.ts",
+      "resource_id": "res-e35d6de0cc93f167fe82",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3969,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0d55755e07841fb54a3a5e65e3cd8d669698c325",
+      "path": "packages/sandbox/src/s3-mount/contracts.ts",
+      "resource_id": "res-9d2e37ad377e53e065c5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3176,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c8255ce68c4ace4109857c26e672961df77c4c62",
+      "path": "packages/sandbox/src/s3-mount/credentials.ts",
+      "resource_id": "res-f8a9bb2856fb567c0db3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11785,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "411052ae6131551ff60448a247ec18b4f38012d0",
+      "path": "packages/sandbox/src/s3-mount/gateway-policy.ts",
+      "resource_id": "res-9b27dd8cd4b0970f1e20",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6080,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c5fe7d079fe35a11b423c8d2dfb81c7481afbca7",
+      "path": "packages/sandbox/src/s3-mount/gateway.ts",
+      "resource_id": "res-b967ac9808b71b98dd59",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 13083,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a54cbd63865b363c168ade6ba97f2745309acba6",
+      "path": "packages/sandbox/src/s3-mount/protocol.ts",
+      "resource_id": "res-ba32ba27370eebce4fef",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1344,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a6c42a56a7dc3796c2096542baa205e919ef48ad",
+      "path": "packages/sandbox/src/s3-mount/reconcile.ts",
+      "resource_id": "res-5e5337248e410845bc57",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8002,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "23652a643c6e9468d4f1812ddbd88bbcae54f15f",
+      "path": "packages/sandbox/src/s3-mount/request.ts",
+      "resource_id": "res-63bb3c6f79d34a99b962",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 98,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cd482dc5157738c9c4159ca70d2188db64246d74",
+      "path": "packages/sandbox/src/s3-mount/route.ts",
+      "resource_id": "res-dc294c4c3341a34b3f78",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 362,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "5c9e54f88bb2ed3273dbaac25ad092082cc11d7a",
+      "path": "packages/sandbox/src/s3-mount/s3-gateway.ts",
+      "resource_id": "res-1e6762680b4e3f7c4a58",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4621,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4a76cadea477b3884dc69063fec40d6a5072e072",
+      "path": "packages/sandbox/src/s3-mount/s3-mount.ts",
+      "resource_id": "res-a98124b4f1e9ae9899f7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 989,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c837483c67b8ee80e0a8f22a4dccd1b833cae09a",
+      "path": "packages/sandbox/src/shared/bounded-body.ts",
+      "resource_id": "res-f4b6164e5cfcf6996eda",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9753,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d80c1eb140ca7a7ac42643cf823a3fda14a737b8",
+      "path": "packages/sandbox/src/shared/errors.ts",
+      "resource_id": "res-e2d8fc30fbfd82199263",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 116,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "23057ce190df57eac73d175452f485479a7926cf",
+      "path": "packages/sandbox/src/shared/node-os.d.ts",
+      "resource_id": "res-c3432eb860854baac0fe",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1113,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ef12a04b1e6fc52c822c45f496ddfc4cc06c39d0",
+      "path": "packages/sandbox/src/shared/options.ts",
+      "resource_id": "res-4bcce3ba0ba1a25d990e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9493,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "199e045d13134364d36906b847471a16b1f6c56a",
+      "path": "packages/sandbox/src/shared/shim.ts",
+      "resource_id": "res-7d5b56a6c81727f788af",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "20a9a051cf18699dbcb621da55ebf269f28cdcb3",
+    "tree": "fe0b8851f6a777c57a2de6a1cdc89c09c6ea2bb4"
+  }
+}

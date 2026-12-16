@@ -1,0 +1,50 @@
+[
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "extracted",
+    "summary": "JavaScript / TypeScript ``` npm i e2b ```",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-e3cf6a976644ac0d4c24",
+    "path": "packages/code-interpreter-js/README.md",
+    "status": "extracted",
+    "summary": "Source: [packages/code-interpreter-js](https://github.com/e2b-dev/E2B/tree/main/packages/code-interpreter-js)",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-7d281f78a80476ee79e6",
+    "path": "packages/code-interpreter-python/README.md",
+    "status": "extracted",
+    "summary": "Source: [packages/code-interpreter-python](https://github.com/e2b-dev/E2B/tree/main/packages/code-interpreter-python)",
+    "title": "The async variant is exposed as well."
+  },
+  {
+    "collection": null,
+    "id": "res-3edc5df2ed4e00b04212",
+    "path": "packages/js-sdk/README.md",
+    "status": "extracted",
+    "summary": "const sandbox = await Sandbox.create() const result = await sandbox.commands.run('echo \"Hello from E2B!\"') console.log(result.stdout) // Hello from E2B! ```",
+    "title": "README.md"
+  },
+  {
+    "collection": null,
+    "id": "res-ca5bf64e0bea3769e843",
+    "path": "packages/python-sdk/README.md",
+    "status": "extracted",
+    "summary": "with Sandbox.create() as sandbox: result = sandbox.commands.run('echo \"Hello from E2B!\"') print(result.stdout) # Hello from E2B! ```",
+    "title": "The async variants are exposed as well."
+  },
+  {
+    "collection": null,
+    "id": "res-4a5c2f67987bb0937e19",
+    "path": "spec/README.md",
+    "status": "extracted",
+    "summary": "Most files in this directory are owned by other repositories and are synced here with [Copybara](https://github.com/google/copybara) (config in `../copy.bara.sky`) \u2014 **don't edit them by hand**; change them in their source repository and re-sync:",
+    "title": "API specs"
+  }
+]

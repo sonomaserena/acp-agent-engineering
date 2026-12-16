@@ -1,0 +1,34 @@
+[
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "extracted",
+    "summary": "SCIP (pronunciation: \"skip\") is a language-agnostic protocol for indexing source code, which can be used to power code navigation functionality such as Go to definition, Find references, and Find implementations.",
+    "title": "SCIP Code Intelligence Protocol"
+  },
+  {
+    "collection": null,
+    "id": "res-f15eba292fef7a78566e",
+    "path": "bindings/dotnet/README.md",
+    "status": "extracted",
+    "summary": "Generated .NET bindings for the [SCIP Code Intelligence Protocol].",
+    "title": "`Scip`"
+  },
+  {
+    "collection": null,
+    "id": "res-8bcca02f44752535a434",
+    "path": "bindings/haskell/README.md",
+    "status": "review",
+    "summary": "",
+    "title": "scip --- Haskell bindings for SCIP"
+  },
+  {
+    "collection": null,
+    "id": "res-14458b7adf4ddff28c9c",
+    "path": "bindings/typescript/README.md",
+    "status": "extracted",
+    "summary": "Generated TypeScript definitions for the [SCIP Code Intelligence Protocol].",
+    "title": "`@scip-code/scip`"
+  }
+]

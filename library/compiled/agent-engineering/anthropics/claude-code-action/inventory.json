@@ -1,0 +1,485 @@
+{
+  "directories": {
+    "base-action": "b24081600a73c044a522efba5bdf03793d9385c9",
+    "base-action/src": "35b12931bba0cabf13edfd7d4208a58c548cde92",
+    "docs": "d4cf2de92019273b94e63b89dafd3ed72f6491be",
+    "src": "e514fe802181804eb68ad714079c244918735c9a",
+    "src/entrypoints": "681f0779a2cf955493d04c28d8d37b41de756bab",
+    "src/modes": "205f85b86b13becaf01d3732d7e4c1bcf7f75a76"
+  },
+  "entries": [
+    {
+      "bytes": 1070,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "3fa6a64e52f30d3ad836f98b3f0da6f4b6263bb8",
+      "path": "LICENSE",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 4896,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "A general-purpose [Claude Code](https://claude.ai/code) action for GitHub PRs and issues that can answer questions and implement code changes. This action intelligently detects when to activate based on your workflow context\u2014whether responding to @claude mentions, issue assignments, or executing automation tasks\u2026",
+        "title": "Claude Code Action"
+      },
+      "mode": "100644",
+      "oid": "b0b5c73821c138b8aefe0b26dc9f269670b03b28",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 25392,
+      "kind": "configuration",
+      "mode": "100644",
+      "oid": "488fb0137ea4a112c84310e387386cb28b8b5e80",
+      "path": "action.yml",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1071,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "ad75c9e774b8073e78474d009a7da582410a7d03",
+      "path": "base-action/LICENSE",
+      "resource_id": "res-aa42ceb300f876e387c5",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 23036,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "This GitHub Action allows you to run [Claude Code](https://www.anthropic.com/claude-code) within your GitHub Actions workflows. You can use this to build any custom workflow on top of Claude Code.",
+        "references": [
+          "https://github.com/anthropics/claude-code-action"
+        ],
+        "title": "Claude Code Base Action"
+      },
+      "mode": "100644",
+      "oid": "8f24ab513b5f15736459f9ff8d5513acb84edb57",
+      "path": "base-action/README.md",
+      "resource_id": "res-aa42ceb300f876e387c5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5329,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "6fb457992569f923d66ec03ec75a020cee11551d",
+      "path": "base-action/src/cancel.ts",
+      "resource_id": "res-92cddb5babc77a6d78ef",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1204,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3cf3961912c2f1d739bdcb3cc43a8fb179c1265a",
+      "path": "base-action/src/execution-file.ts",
+      "resource_id": "res-aa91f1368406c7418c1e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4117,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1a9117c8e02908dff2dd190abfeacd2fb109bd4d",
+      "path": "base-action/src/index.ts",
+      "resource_id": "res-14e9aa46a27e5cabf394",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7918,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0eb12e74472801d2c4685457f66bb2e28123b4f8",
+      "path": "base-action/src/install-plugins.ts",
+      "resource_id": "res-a57d43519c3bf963ed50",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1015,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1426c969d96b1903e3ca3846ca0d483171c488f5",
+      "path": "base-action/src/log.ts",
+      "resource_id": "res-b6b3db237feefefdcda7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 14228,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "dc3a101286f631b12dbc7fb1f62660f4f427bad6",
+      "path": "base-action/src/parse-sdk-options.ts",
+      "resource_id": "res-8ec433890a1f7749761c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2020,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d792193b867d80b341a2c50d4c7523ff3b6fb73f",
+      "path": "base-action/src/prepare-prompt.ts",
+      "resource_id": "res-a10c18a0934ff1132931",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 843,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "fd367805d85d5cebe0d84ca2e837c760a4342c5e",
+      "path": "base-action/src/private-env.ts",
+      "resource_id": "res-888650597932cb1d58bb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 757,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "79834990e342b5cda4f88cf41373deea311d3a5c",
+      "path": "base-action/src/program-lookup.ts",
+      "resource_id": "res-469f143a3c26ab1caa67",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1338,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "37d5a72eb08a045cd24e76db27a8a794f2b16422",
+      "path": "base-action/src/retry.ts",
+      "resource_id": "res-76bb00b7030efb095d6f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 826,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "beb655a2a125fb643f9887cd0a174fa52091a342",
+      "path": "base-action/src/rule-path.ts",
+      "resource_id": "res-29ba39338e21914c45f2",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11061,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1fd4d84427de2b99fdf21ae6a13797ffb0817c31",
+      "path": "base-action/src/run-claude-sdk.ts",
+      "resource_id": "res-f30d5291a7c720519ef6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 893,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "746114840005ab62189613efd69babc6459f4767",
+      "path": "base-action/src/run-claude.ts",
+      "resource_id": "res-3fa8da5890efa5aa8dcd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2348,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "0fe68414fb483e439c824dc032c06405871f8b7c",
+      "path": "base-action/src/setup-claude-code-settings.ts",
+      "resource_id": "res-1264fb3a5f23dd487869",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3675,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7fc17be9172a91228021015003579aa5935b16b2",
+      "path": "base-action/src/validate-env.ts",
+      "resource_id": "res-c683db7a98e1cf93264e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7524,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "98ca4f4881b936d710e5e84ed4535e5bc90ec229",
+      "path": "base-action/src/workload-identity.ts",
+      "resource_id": "res-a7b55a334bb8f904b818",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2992,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The action doesn't give Claude tools for these. In [auto mode](./usage.md#permission-mode), the default, a tool call outside your allow rules can still run if the safety review passes it. For a strict list, use `--permission-mode acceptEdits`.",
+        "title": "Capabilities and Limitations"
+      },
+      "mode": "100644",
+      "oid": "17ded77f48c167a1fc818775f90be0d31b0a0767",
+      "path": "docs/capabilities-and-limitations.md",
+      "resource_id": "res-363c38e222b6214cd9de",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3942,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You can authenticate with Claude using any of these four methods:",
+        "title": "Cloud Providers"
+      },
+      "mode": "100644",
+      "oid": "43934faf0b7a5fb10e7d23a1872d1aa47a268e73",
+      "path": "docs/cloud-providers.md",
+      "resource_id": "res-7a0177596674a836c523",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 14113,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You can add custom MCP (Model Context Protocol) servers to extend Claude's capabilities using the `--mcp-config` flag in `claude_args`. These servers merge with the built-in GitHub MCP servers.",
+        "title": "Advanced Configuration"
+      },
+      "mode": "100644",
+      "oid": "56c3458eb65e5fc8065856ef70fd609d099398da",
+      "path": "docs/configuration.md",
+      "resource_id": "res-17ed18489a956f326ec0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5539,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "These examples show how to configure Claude to act automatically based on GitHub events. When you provide a `prompt` input, the action automatically runs in agent mode without requiring manual @mentions. Without a `prompt`, it runs in interactive mode, responding to @claude mentions.",
+        "title": "Custom Automations"
+      },
+      "mode": "100644",
+      "oid": "66909625aa2feb843a22ffbe1d1be9fb0eae67c0",
+      "path": "docs/custom-automations.md",
+      "resource_id": "res-d7f82babe4e17de6fefb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2289,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The action intelligently detects the appropriate execution mode based on your workflow context, eliminating the need for manual mode configuration.",
+        "title": "Experimental Features"
+      },
+      "mode": "100644",
+      "oid": "2c628674727eb1f203f122ad0f52ed16e76bd8a2",
+      "path": "docs/experimental.md",
+      "resource_id": "res-d3c796caa8b45cf8dc1f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11649,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This FAQ addresses common questions and gotchas when using the Claude Code GitHub Action.",
+        "title": "Frequently Asked Questions (FAQ)"
+      },
+      "mode": "100644",
+      "oid": "f7be4d37bc61bcff2619077fdfe91fb48b670068",
+      "path": "docs/faq.md",
+      "resource_id": "res-57cdcc6b6701a7ce3b3a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12780,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide helps you migrate from Claude Code Action v0.x to v1.0. The new version introduces intelligent mode detection and simplified configuration while maintaining backward compatibility for most use cases.",
+        "title": "Migration Guide: v0.x to v1.0"
+      },
+      "mode": "100644",
+      "oid": "1fae329e8aca17d086998eecac71bd29fbab2d9d",
+      "path": "docs/migration-guide.md",
+      "resource_id": "res-c27572d4a0b169a6124b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 41601,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "For `workflow_run` events, the action checks the repository access of the actor that started the upstream run (for example, the author of the fork pull request that triggered your CI workflow) in addition to the workflow actor. When the run came from a fork, it also checks the fork's owner, because GitHub credits a\u2026",
+        "title": "Security"
+      },
+      "mode": "100644",
+      "oid": "6f28a804b401ac7089937d608c19d472c8f49360",
+      "path": "docs/security.md",
+      "resource_id": "res-2c506cc756a5333f8fb5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9794,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "1. Install the Claude GitHub app to your repository: https://github.com/apps/claude 2. Add authentication to your repository secrets ([Learn how to use secrets in GitHub Actions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions)): - Either\u2026",
+        "title": "Setup Guide"
+      },
+      "mode": "100644",
+      "oid": "695f8af9f29085fe9fcf0dfdd206489ede765bde",
+      "path": "docs/setup.md",
+      "resource_id": "res-4ca53116333428d7d34e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 18488,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This guide provides complete, ready-to-use solutions for common automation scenarios with Claude Code Action. Each solution includes working examples, configuration details, and expected outcomes.",
+        "title": "Solutions & Use Cases"
+      },
+      "mode": "100644",
+      "oid": "1e44d2fde4e04a7a2996e3e1a95014e2cec4ad81",
+      "path": "docs/solutions.md",
+      "resource_id": "res-30342f56b15297eebb79",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 26180,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Add a workflow file to your repository (e.g., `.github/workflows/claude.yml`):",
+        "title": "Usage"
+      },
+      "mode": "100644",
+      "oid": "e9f9aaae84d7cafe0ec73aff181cfd59bbef72e0",
+      "path": "docs/usage.md",
+      "resource_id": "res-72376d0b487d7231cf31",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 876,
+      "kind": "package",
+      "metadata": {
+        "name": "@anthropic-ai/claude-code-action",
+        "version": "1.0.0"
+      },
+      "mode": "100644",
+      "oid": "c9eb7c5c942f4ca234091c52f85d8f3d38f53f1c",
+      "path": "package.json",
+      "resource_id": "res-7ae45ad102eab3b6d7e7",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 448,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d65b437fd38ddc8e2128287d21aff2bb77020e3f",
+      "path": "src/entrypoints/cleanup-ssh-signing.ts",
+      "resource_id": "res-3650c13500b60d891db9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1946,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "47deaeaa041d0c9b3ce6e5990c55722f739524d8",
+      "path": "src/entrypoints/collect-inputs.ts",
+      "resource_id": "res-6868cfd22daa894761db",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12877,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c8d63e3074b815ac747ce06356ef358f413a19b6",
+      "path": "src/entrypoints/format-turns.ts",
+      "resource_id": "res-c60674a688416bcecdbe",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7094,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d7fbb3855915359617d011ff05e1366699350151",
+      "path": "src/entrypoints/post-buffered-inline-comments.ts",
+      "resource_id": "res-00e588630addfd0517fa",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 24729,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "ac7edff5a0e075e2ed85b647ad93a7c4bbb63507",
+      "path": "src/entrypoints/run.ts",
+      "resource_id": "res-46e5d33ce5d2c9d88420",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9353,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "286d9b15d9ab0ddc8d0fa6c20a79259cd0e8e369",
+      "path": "src/entrypoints/update-comment-link.ts",
+      "resource_id": "res-10b3eca8879bd5579bc9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3294,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "46e1366513359e0df14159dcb99ac818a8040770",
+      "path": "src/modes/detector.ts",
+      "resource_id": "res-941cfcbe40ae807ce0b6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1818,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "311101128bfc30e0fa097b4c9db8ea3990a2c7b5",
+      "path": "src/modes/permission-mode.ts",
+      "resource_id": "res-678916219672a3134eba",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "525223019186d1e5e7b6f919eb1422090bb7cca8",
+    "tree": "6245729819a70e0dd1828b15f59d6eca6b94e390"
+  }
+}

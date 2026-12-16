@@ -1,0 +1,25 @@
+{
+  "cache_version": 2,
+  "files": {
+    "CATALOG.md": "703c844c6f850d592e20284826bbc867e97cd6758431c8db43e4a9db4ce2410a",
+    "COLLECTIONS.md": "41772c7a2512315558dab916481286ee493bb1b92c71c5167fb4e39cddb51b35",
+    "INVENTORY.md": "802823f7998eaa8282afec29f862b7c74aca33ad5f7e80dc1d524f0259aaf305",
+    "REVIEW.md": "26cbf6594604f838cecf694173b12c4d1b99d268f40b1f942abc379c2663cdfb",
+    "START.md": "e2c83a8e17b9eead1233c627cfd68c959a0be97e60614d161122cb068f50d468",
+    "VERIFICATION.md": "e5ffaf3895cb05d263a5a5f4b33a56400b7deeba2e7ef8ee580b3c3464452c79",
+    "categories/document-43cc23fa.json": "dc36ec15ae5e21ca35bc8430fc9a706a7437563a4fc5599df81747d03a21e03d",
+    "categories/document-43cc23fa.md": "4447cf172348cf4269c591cc1545a776958c97a0686980edd37626a5cf8564f5",
+    "categories/guide-83ca68be.json": "a231a698c51953734c4b4f816a35b6a16ffb7fa805ed965449a2cc10e16883db",
+    "categories/guide-83ca68be.md": "58cf00531141cb2fff24b6aceeb9abe4616c78aa4c6f08192e6da43c3ff04e7d",
+    "duplicates.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "enrichment.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "index.json": "a77134b3ff6487589b76f0738a56b9f43d7bb6e43df93205d516ab7bc65e701e",
+    "inventory.json": "5b69ab96ae74a9c301d784b1c3591df3a04c5c9f70aa536294edc29141f97e7f",
+    "registry.json": "2d1add9a076053d783fe02333befead15a5cac0b629e57a1f8fcd8128105a865",
+    "registry.yaml": "892d9c461d26dcc7cd5d556e2e7480b5b2ab59ba7433812daa3912b135e896bf",
+    "review.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "verification.json": "2b224af4c27ad58a241d8bec279d11900b1c4bb6b0912aa99a4ebe231d8b21b0"
+  },
+  "generator": "repository-compiler",
+  "source": "6de8a6e8fbff8758649ef3f17f0dddd63a5795e9"
+}

@@ -1,0 +1,304 @@
+{
+  "directories": {
+    "docs": "4d8872548d26a71e5af6386b2253efdce30c41db",
+    "docs/usage": "5db14f6afe8f8d0fbddf98c721e9ad32e2877a58",
+    "src": "5a3994da1ef44bf42efed3c0c856b56b9e53c9ff",
+    "src/minisweagent": "6762f6d0fc723776da4febb6815f6edda3b72d4f",
+    "src/minisweagent/agents": "e34c316bbcaf3473574c6bfb53cf894607abc65f",
+    "src/minisweagent/environments": "56b2ad1eb6c0a6d834b95949e03a72d0e00d42f6"
+  },
+  "entries": [
+    {
+      "bytes": 1094,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "503821c9dbe06f13a48e54088eb6cd203adb407f",
+      "path": "LICENSE.md",
+      "resource_id": "res-50c86b7ed8ac2cf95bd4",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11106,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "In 2024, we built [SWE-bench](https://github.com/swe-bench/SWE-bench) & [SWE-agent](https://github.com/swe-agent/swe-agent) and helped kickstart the coding agent revolution.",
+        "references": [
+          "https://github.com/swe-agent/swe-agent",
+          "https://github.com/swe-bench/SWE-bench"
+        ],
+        "title": "The minimal AI software engineering agent"
+      },
+      "mode": "100644",
+      "oid": "7db1d82dfa92eaa00adeb10c8681677a9e6ec639",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1408,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Interactive setup wizard that helps you configure your default model and API keys.",
+        "title": "`mini-extra config`"
+      },
+      "mode": "100644",
+      "oid": "747ed213b4db150505e42022cac1071be22651b1",
+      "path": "docs/usage/config.md",
+      "resource_id": "res-1a2a7f6d90890bb1ebf1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1879,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Hold down the `Alt`/`Option` key and use the mouse to select the text.",
+        "title": "Inspector: Browse agent trajectories"
+      },
+      "mode": "100644",
+      "oid": "d6780326d8d34895ec9a071565ebf662f8c91aff",
+      "path": "docs/usage/inspector.md",
+      "resource_id": "res-65e0a4057481c8eec1db",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3113,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You can switch between the modes with the `/c`, `/y`, and `/u` commands that you can enter any time the agent is waiting for input. You can also press `Ctrl+C` to interrupt the agent at any time, allowing you to switch between modes.",
+        "title": "`mini`"
+      },
+      "mode": "100644",
+      "oid": "e31137af692ebbe983a9f1bc6ed25555669ac714",
+      "path": "docs/usage/mini.md",
+      "resource_id": "res-afbb5862511225ae283d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3710,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Trajectory files contain the full history of an agent run, including all messages, configuration, and metadata.",
+        "title": "Output files"
+      },
+      "mode": "100644",
+      "oid": "54d2066806f02dba6362a6efbd03f0e703296f21",
+      "path": "docs/usage/output_files.md",
+      "resource_id": "res-bdde298eb3a435e428ce",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3757,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "See the [SWE-bench FAQ](swebench.md#faq) \u2014 most entries (cost limits, KeyboardInterrupt behavior, docker troubleshooting, singularity backend) apply equally to ProgramBench.",
+        "title": "ProgramBench"
+      },
+      "mode": "100644",
+      "oid": "556cdd052236c3fbda1ab85a5860a9a4a6fb5959",
+      "path": "docs/usage/programbench.md",
+      "resource_id": "res-e3214d4c29088b2d9e7c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 763,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "from minisweagent.agents.default import DefaultAgent from minisweagent.models import get_model from minisweagent.environments.local import LocalEnvironment",
+        "title": "Python bindings"
+      },
+      "mode": "100644",
+      "oid": "dc3bf31f866f172ed25bce0b9e4441a6d76128d3",
+      "path": "docs/usage/python_bindings.md",
+      "resource_id": "res-50797544e443d9a4482a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8643,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Yes, you can set global cost limits with the `MSWEA_GLOBAL_CALL_LIMIT` and `MSWEA_GLOBAL_COST_LIMIT` environment variables/global config. See [global configuration](../advanced/global_configuration.md) for more details.",
+        "title": "SWE-bench"
+      },
+      "mode": "100644",
+      "oid": "c053473c5f6e0e1b7d637c272fa1b65fc53be55a",
+      "path": "docs/usage/swebench.md",
+      "resource_id": "res-13d40c4876cccfac2e06",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7285,
+      "kind": "package",
+      "metadata": {
+        "description": "Mini SWE Agent - A simple AI software engineering agent",
+        "name": "mini-swe-agent"
+      },
+      "mode": "100644",
+      "oid": "0bd3e1329252af4399805959d78d5984f2bbf2b0",
+      "path": "pyproject.toml",
+      "resource_id": "res-50c86b7ed8ac2cf95bd4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2371,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "This file provides: - Path settings for global config file & relative directories - Version numbering - Protocols for the core components of mini-swe-agent. By the magic of protocols & duck typing, you can pretty much ignore them, unless you want the static type checking."
+      },
+      "mode": "100644",
+      "oid": "8dbc904c36c3ed31b3c7d9697e44dbf0cf6c0e87",
+      "path": "src/minisweagent/__init__.py",
+      "resource_id": "res-9cdaab22fde4e844fd20",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 194,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "This is what happens when you do `python -m minisweagent` or `pipx run mini-swe-agent`."
+      },
+      "mode": "100644",
+      "oid": "c0871f3aaa600ec7db34e2d238ba19de56264727",
+      "path": "src/minisweagent/__main__.py",
+      "resource_id": "res-f43794b1a08662684d27",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 196,
+      "kind": "guide",
+      "metadata": {
+        "title": "Agent implementations"
+      },
+      "mode": "100644",
+      "oid": "9da23503b15c75d990a35151aedef6ff87a82bd2",
+      "path": "src/minisweagent/agents/README.md",
+      "resource_id": "res-13e64fdc1021ca6f4623",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 980,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Agent implementations for mini-SWE-agent."
+      },
+      "mode": "100644",
+      "oid": "e625b5d4b3485835fe9592079ddc1fcfea71f20e",
+      "path": "src/minisweagent/agents/__init__.py",
+      "resource_id": "res-59295ccfe2df367c4f6f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8043,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Basic agent class. See https://mini-swe-agent.com/latest/advanced/control_flow/ for visual explanation or https://minimal-agent.com for a tutorial on the basic building principles."
+      },
+      "mode": "100644",
+      "oid": "ca310e37d7c61888c576f73f5e1790ac769407b1",
+      "path": "src/minisweagent/agents/default.py",
+      "resource_id": "res-3c9983f83ab79ac8d1ef",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10352,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "A small generalization of the default agent that puts the user in the loop. There are three modes: - human: commands issued by the user are executed immediately - confirm: commands issued by the LM but not whitelisted are confirmed by the user - yolo: commands issued by the LM are executed immediately without confirmat"
+      },
+      "mode": "100644",
+      "oid": "01e77e0ce8e5c2c20d978a7399be0659a53d55c5",
+      "path": "src/minisweagent/agents/interactive.py",
+      "resource_id": "res-cf70027ea1e645b246c6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 566,
+      "kind": "guide",
+      "metadata": {
+        "references": [
+          "https://github.com/containers/bubblewrap",
+          "https://github.com/swe-agent/swe-rex"
+        ],
+        "title": "Environments"
+      },
+      "mode": "100644",
+      "oid": "ef8c23de361a1f8adf897aa0dd10b8faaa584553",
+      "path": "src/minisweagent/environments/README.md",
+      "resource_id": "res-c79ce2bb78be5e4c1ab0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1434,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "Environment implementations for mini-SWE-agent."
+      },
+      "mode": "100644",
+      "oid": "08ae2c65c061c086360ea8949f4a92d2bf38bcb6",
+      "path": "src/minisweagent/environments/__init__.py",
+      "resource_id": "res-7dc687d797edd13a3404",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6427,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "42e65e35a9af9e126d7e6846060922f8c95b2d5a",
+      "path": "src/minisweagent/environments/docker.py",
+      "resource_id": "res-14925b0b5d5fb28a2086",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3617,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2b12d33ec90c8db7bb8a36002ba09706be6e7f45",
+      "path": "src/minisweagent/environments/local.py",
+      "resource_id": "res-501aee04b6fcdb7945d9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5545,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "a06e952c504cd07be43931a4a700de51568cecc0",
+      "path": "src/minisweagent/environments/singularity.py",
+      "resource_id": "res-578be93cfca54c65a701",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 729,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b11e404c98f62ace8c5c75b9a683105d49984a6c",
+      "path": "src/minisweagent/exceptions.py",
+      "resource_id": "res-b83adfdfac0ca75aac8c",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "3be1959ccd92f18450ef09c590546d0aa3fce528",
+    "tree": "92582377acadec833626bf5703f2b70c0a366b76"
+  }
+}

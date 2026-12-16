@@ -1,0 +1,5 @@
+{
+  "sweagent/agent/__init__.py": [
+    "sweagent/environment/__init__.py"
+  ]
+}

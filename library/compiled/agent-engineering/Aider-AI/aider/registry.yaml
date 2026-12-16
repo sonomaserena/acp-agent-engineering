@@ -1,0 +1,62 @@
+collections: []
+resources:
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: a53ed9d9aa30679f638ba87e3435d162c5851c01d8d3828cd3c978b27c23d59e
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: See the [installation instructions](https://aider.chat/docs/install.html) and [usage documentation](https://aider.chat/docs/usage.html)
+      for more details.
+    references:
+    - https://github.com/Aider-AI/aider
+    title: Change directory into your codebase
+  path: README.md
+  status: extracted
+  summary: See the [installation instructions](https://aider.chat/docs/install.html) and [usage documentation](https://aider.chat/docs/usage.html)
+    for more details.
+  title: Change directory into your codebase
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 2
+  files: 2
+  fingerprint: 14bb9034959ef8c89a0d9daf977b69aeefb99f7fefa4e93e8297ff0be2af5244
+  id: res-76f8f07d9c62418fa2fe
+  issues:
+  - needs description
+  kind: support-set
+  path: aider/
+  status: review
+  summary: ''
+  title: aider
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: c1f813b29a305e61fb80e621b74e507eaa4bb9253f3e719e86fa84ff6e1468a7
+  id: ref-27b0817e8f7295c2725c
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/Aider-AI/aider
+  provenance:
+    repository: https://github.com/Aider-AI/aider
+    source: README.md
+    status: linked
+    upstream: https://github.com/Aider-AI/aider
+  status: review
+  summary: ''
+  title: https://github.com/Aider-AI/aider
+snapshots: {}
+source:
+  commit: ea2b4390ca588eb64503a4f0346ecc1f0bd2235a
+  tree: b05ed4c074bcee1f091e90510f43d145047739a3
+version: 1

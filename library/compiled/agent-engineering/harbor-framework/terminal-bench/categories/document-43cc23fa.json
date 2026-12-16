@@ -1,0 +1,50 @@
+[
+  {
+    "collection": null,
+    "id": "res-eca12c0a30e25b4b4652",
+    "path": "CONTRIBUTING.md",
+    "status": "extracted",
+    "summary": "Terminal-Bench welcomes community contributions. This guide describes how Terminal-Bench manages issues and PRs and how to contribute in a way that is likely to be accepted.",
+    "title": "Contributing"
+  },
+  {
+    "collection": null,
+    "id": "res-8936340d2e7844f9c8b7",
+    "path": "docs/RELEASING.md",
+    "status": "extracted",
+    "summary": "A release publishes the tasks on `main` as a new dataset version, such as `4.2.0`.",
+    "title": "Releasing Terminal-Bench"
+  },
+  {
+    "collection": null,
+    "id": "res-92630b3c8b002ca491a0",
+    "path": "docs/REVIEWING.md",
+    "status": "extracted",
+    "summary": "This guide describes how to review task PRs. Every task must pass automated checks and receive maintainer approval before merge.",
+    "title": "Reviewing Tasks for Terminal Bench 3"
+  },
+  {
+    "collection": null,
+    "id": "res-4ad8553386fd02bc8d43",
+    "path": "docs/SEPARATE_VERIFIER_CONVERSION.md",
+    "status": "extracted",
+    "summary": "This guide describes how to convert a Terminal-Bench task from Harbor's shared verifier mode, where the verifier runs in the agent container after the agent finishes, to separate verifier mode, where the verifier runs in a fresh container and sees only declared artifacts plus any verifier-owned files.",
+    "title": "Separate Verifier Conversion Guide"
+  },
+  {
+    "collection": null,
+    "id": "res-c5e9053937045eb78b29",
+    "path": "docs/TASK_REVIEW_AUTOMATION.md",
+    "status": "extracted",
+    "summary": "PRs that add or modify tasks go through automated checks on push and on-demand checks triggered by maintainers. Maintainers discuss feedback on the PR throughout the process, using check and trial results to guide the conversation. Results are posted as PR comments; lint findings appear as annotations on the PR's\u2026",
+    "title": "Task Review Automation"
+  },
+  {
+    "collection": null,
+    "id": "res-9045c8117cf3199599d4",
+    "path": "docs/task-guidelines.md",
+    "status": "extracted",
+    "summary": "1. Verifiable: the task must be checkable with a program that is all-but-guaranteed to detect errors and all-but-guaranteed to return \"valid\" for correct solutions. 2. Well specified: The problem description completely describes what the verification algorithm will look for. Nothing is left up to guessing. 3.\u2026",
+    "title": "task-guidelines.md"
+  }
+]

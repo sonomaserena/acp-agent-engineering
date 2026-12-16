@@ -1,0 +1,281 @@
+{
+  "schema": "acp-execution-research/discovery@1",
+  "registration_status": "staged; not active in production",
+  "entries": [
+    {
+      "id": "execution-research:EX-01",
+      "title": "cloudflare/agents",
+      "annotation": "Study how Cloudflare binds durable agent state, scheduling and request handling. Useful when deciding what must survive a browser session versus what can stay transient.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/cloudflare/agents/tree/c0b41c0c2c0b839eb3232860bf87afc0134960d6",
+      "library_start": "library/compiled/agent-engineering/cloudflare/agents/START.md",
+      "machine_index": "library/compiled/agent-engineering/cloudflare/agents/index.json",
+      "registry": "library/compiled/agent-engineering/cloudflare/agents/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-02",
+      "title": "cloudflare/mcp",
+      "annotation": "Inspect the MCP package and tool definitions for schema, adapter and tool registration patterns. Useful for designing a small MCP surface without importing the generated API catalog.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/cloudflare/mcp/tree/4fcda295372bafd01d275789751e1036dc55a3f8",
+      "library_start": "library/compiled/agent-engineering/cloudflare/mcp/START.md",
+      "machine_index": "library/compiled/agent-engineering/cloudflare/mcp/index.json",
+      "registry": "library/compiled/agent-engineering/cloudflare/mcp/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-03",
+      "title": "cloudflare/sandbox-sdk",
+      "annotation": "Compare workspace lifecycle, process boundaries and checkpoint semantics in the Sandbox SDK. Use it to specify a reproducible job boundary, not as an instruction to deploy a new service.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/cloudflare/sandbox-sdk/tree/61cac81b53334b314e4a4daf04486b9cee9b65c2",
+      "library_start": "library/compiled/agent-engineering/cloudflare/sandbox-sdk/START.md",
+      "machine_index": "library/compiled/agent-engineering/cloudflare/sandbox-sdk/index.json",
+      "registry": "library/compiled/agent-engineering/cloudflare/sandbox-sdk/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-04",
+      "title": "github/gh-aw",
+      "annotation": "Compare repository-native agent workflows with explicit permissions and approved output channels. The architecture and compilation notes help distinguish authoring a workflow from granting it authority.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/github/gh-aw/tree/852765c4acf8f1341fe5d410d0a4dde65f345c6a",
+      "library_start": "library/compiled/agent-engineering/github/gh-aw/START.md",
+      "machine_index": "library/compiled/agent-engineering/github/gh-aw/index.json",
+      "registry": "library/compiled/agent-engineering/github/gh-aw/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-05",
+      "title": "openai/codex-action",
+      "annotation": "Use the action source and security notes to separate workflow inputs, actor checks and runner privilege. The checked-in generated distribution is not part of this acquisition.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/openai/codex-action/tree/7c536bb5d85a1862fb9196883f1e73ac7f857114",
+      "library_start": "library/compiled/agent-engineering/openai/codex-action/START.md",
+      "machine_index": "library/compiled/agent-engineering/openai/codex-action/index.json",
+      "registry": "library/compiled/agent-engineering/openai/codex-action/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-06",
+      "title": "anthropics/claude-code-action",
+      "annotation": "Compare the base action and orchestration layers with Codex Action. Useful for reviewing who authorizes a workflow, what triggers it and what results it returns.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/anthropics/claude-code-action/tree/ea94c5a800710a9cf760c5eb9ba06f3a3d36851b",
+      "library_start": "library/compiled/agent-engineering/anthropics/claude-code-action/START.md",
+      "machine_index": "library/compiled/agent-engineering/anthropics/claude-code-action/index.json",
+      "registry": "library/compiled/agent-engineering/anthropics/claude-code-action/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-07",
+      "title": "oraios/serena",
+      "annotation": "Use the standalone SolidLSP subset to study language-server connections and editor-independent code navigation. Serena application code is not included.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/oraios/serena/tree/15c49a362957deeb31adacabe482ec1e32b1667c",
+      "library_start": "library/compiled/agent-engineering/oraios/serena/START.md",
+      "machine_index": "library/compiled/agent-engineering/oraios/serena/index.json",
+      "registry": "library/compiled/agent-engineering/oraios/serena/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-08",
+      "title": "SWE-agent/SWE-agent",
+      "annotation": "Use agent and environment code to understand the interface between task state and an isolated workspace. Benchmark trajectories and fixtures stay upstream.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/SWE-agent/SWE-agent/tree/3ea751c087f32b16e039a2233dd6eefecef325d5",
+      "library_start": "library/compiled/agent-engineering/SWE-agent/SWE-agent/START.md",
+      "machine_index": "library/compiled/agent-engineering/SWE-agent/SWE-agent/index.json",
+      "registry": "library/compiled/agent-engineering/SWE-agent/SWE-agent/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-09",
+      "title": "SWE-agent/mini-swe-agent",
+      "annotation": "Use this smaller reference to see what an agent loop and an environment adapter need at minimum. Compare it with SWE-agent before borrowing a more elaborate architecture.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/SWE-agent/mini-swe-agent/tree/04d809ceab9df28f9adaed044884180159172930",
+      "library_start": "library/compiled/agent-engineering/SWE-agent/mini-swe-agent/START.md",
+      "machine_index": "library/compiled/agent-engineering/SWE-agent/mini-swe-agent/index.json",
+      "registry": "library/compiled/agent-engineering/SWE-agent/mini-swe-agent/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-10",
+      "title": "Aider-AI/aider",
+      "annotation": "Read repomap.py for a concrete example of ranking and budgeting structural repository context. Pair it with Tree-sitter for syntax structure and SCIP for stable semantic symbols.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/Aider-AI/aider/tree/5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+      "library_start": "library/compiled/agent-engineering/Aider-AI/aider/START.md",
+      "machine_index": "library/compiled/agent-engineering/Aider-AI/aider/index.json",
+      "registry": "library/compiled/agent-engineering/Aider-AI/aider/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-11",
+      "title": "tree-sitter/tree-sitter",
+      "annotation": "Use the C query API, parser-use guides and tags/highlighting examples for syntax and symbol extraction. Nested Unicode tables and embedded libc are outside this snapshot.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/tree-sitter/tree-sitter/tree/4f55ce652eca7bffe6239e3eb0cfc48940748796",
+      "library_start": "library/compiled/agent-engineering/tree-sitter/tree-sitter/START.md",
+      "machine_index": "library/compiled/agent-engineering/tree-sitter/tree-sitter/index.json",
+      "registry": "library/compiled/agent-engineering/tree-sitter/tree-sitter/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-12",
+      "title": "scip-code/scip",
+      "annotation": "Use the SCIP schema and design docs for portable symbol and occurrence metadata. This is a stronger reference for cross-file navigation than relying on directory listings alone.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/scip-code/scip/tree/c3a4ab4db743a9bbd5a056edb79b5a0aa2394246",
+      "library_start": "library/compiled/agent-engineering/scip-code/scip/START.md",
+      "machine_index": "library/compiled/agent-engineering/scip-code/scip/index.json",
+      "registry": "library/compiled/agent-engineering/scip-code/scip/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-13",
+      "title": "temporalio/temporal",
+      "annotation": "Use Temporal design notes and selected quota code to reason about retries, queue boundaries and work that must survive a disconnected client. Runtime setup and the linked submodule stay upstream.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/temporalio/temporal/tree/d79f955886cd59b4dd5591698141fff3e60eaff6",
+      "library_start": "library/compiled/agent-engineering/temporalio/temporal/START.md",
+      "machine_index": "library/compiled/agent-engineering/temporalio/temporal/index.json",
+      "registry": "library/compiled/agent-engineering/temporalio/temporal/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-14",
+      "title": "modelcontextprotocol/ext-tasks",
+      "annotation": "Use task handles and result retrieval to distinguish an MCP tool call from durable work. The earlier pilot established compiler behavior; this delivery omits the logo and rebuilds the index for the smaller tree.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/modelcontextprotocol/ext-tasks/tree/09781e83a0ff0367b7df591ceb21ad9562d0e229",
+      "library_start": "library/compiled/agent-engineering/modelcontextprotocol/ext-tasks/START.md",
+      "machine_index": "library/compiled/agent-engineering/modelcontextprotocol/ext-tasks/index.json",
+      "registry": "library/compiled/agent-engineering/modelcontextprotocol/ext-tasks/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-15",
+      "title": "agentclientprotocol/agent-client-protocol",
+      "annotation": "Use protocol docs and versioned schemas to compare session, message and client capabilities. Useful for designing interoperability without assuming that ACP and MCP serve the same role.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/agentclientprotocol/agent-client-protocol/tree/2624ef67b53d50f4802a8a41b303b93501d45ed5",
+      "library_start": "library/compiled/agent-engineering/agentclientprotocol/agent-client-protocol/START.md",
+      "machine_index": "library/compiled/agent-engineering/agentclientprotocol/agent-client-protocol/index.json",
+      "registry": "library/compiled/agent-engineering/agentclientprotocol/agent-client-protocol/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-16",
+      "title": "agentclientprotocol/codex-acp",
+      "annotation": "Study permission handling, async tasks and recovery at the Codex-to-ACP translation boundary. The large generated app-server surface and tests stay upstream.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/agentclientprotocol/codex-acp/tree/1e3de7b654dba706d141ffb364b58dc25fa311ed",
+      "library_start": "library/compiled/agent-engineering/agentclientprotocol/codex-acp/START.md",
+      "machine_index": "library/compiled/agent-engineering/agentclientprotocol/codex-acp/index.json",
+      "registry": "library/compiled/agent-engineering/agentclientprotocol/codex-acp/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-17",
+      "title": "agentclientprotocol/claude-agent-acp",
+      "annotation": "Study session indexing and permission handling in a second ACP adapter. Compare how each adapter represents recovery and user intervention without assuming behavior transfers between them.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/agentclientprotocol/claude-agent-acp/tree/4443eb471401a3669f69da85730a3e5da8800524",
+      "library_start": "library/compiled/agent-engineering/agentclientprotocol/claude-agent-acp/START.md",
+      "machine_index": "library/compiled/agent-engineering/agentclientprotocol/claude-agent-acp/index.json",
+      "registry": "library/compiled/agent-engineering/agentclientprotocol/claude-agent-acp/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-18",
+      "title": "e2b-dev/E2B",
+      "annotation": "Use the SDK guides and protocol material to compare remote sandbox APIs across Python and JavaScript. Hosted availability and pricing are outside the acquisition.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/e2b-dev/E2B/tree/9012acf1c7816512a677ce4deb9b99c4f4acdf7f",
+      "library_start": "library/compiled/agent-engineering/e2b-dev/E2B/START.md",
+      "machine_index": "library/compiled/agent-engineering/e2b-dev/E2B/index.json",
+      "registry": "library/compiled/agent-engineering/e2b-dev/E2B/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-19",
+      "title": "e2b-dev/runtime",
+      "annotation": "Use runtime design and typed interfaces to distinguish orchestration, sandbox metadata and the in-sandbox daemon. No infrastructure or samples were deployed.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/e2b-dev/runtime/tree/d99bd4ed307e002c960d935778957426ac90f25f",
+      "library_start": "library/compiled/agent-engineering/e2b-dev/runtime/START.md",
+      "machine_index": "library/compiled/agent-engineering/e2b-dev/runtime/index.json",
+      "registry": "library/compiled/agent-engineering/e2b-dev/runtime/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-20",
+      "title": "harbor-framework/terminal-bench",
+      "annotation": "Use the project-level review guidance to design completion criteria and independent verification. Task data, leaderboard submissions, legacy experiments and result datasets stay upstream.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/harbor-framework/terminal-bench/tree/8d13a232511b6eb7ce4e2b68ec0decd53df72cc5",
+      "library_start": "library/compiled/agent-engineering/harbor-framework/terminal-bench/START.md",
+      "machine_index": "library/compiled/agent-engineering/harbor-framework/terminal-bench/index.json",
+      "registry": "library/compiled/agent-engineering/harbor-framework/terminal-bench/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-21",
+      "title": "facebookresearch/TUA-Bench",
+      "annotation": "External reference for reviewing tool-use task and scoring design. Noncommercial license and use-specific rights need separate review; no benchmark files or excerpts acquired.",
+      "status": "REFERENCE_ONLY",
+      "pinned_upstream": "https://github.com/facebookresearch/TUA-Bench/tree/ab71bf8c88f09e98323b47b3980189bf88bc2eba",
+      "library_start": null,
+      "machine_index": null,
+      "registry": null,
+      "record_scope": null
+    },
+    {
+      "id": "execution-research:EX-22",
+      "title": "promptfoo/promptfoo",
+      "annotation": "Use evaluator runtime and assertions to plan repeatable quality checks. Offensive/red-team material, fixtures, site assets and vendor code are outside this acquisition.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/promptfoo/promptfoo/tree/fe106340735f72245690793f6125a087002f72d2",
+      "library_start": "library/compiled/agent-engineering/promptfoo/promptfoo/START.md",
+      "machine_index": "library/compiled/agent-engineering/promptfoo/promptfoo/index.json",
+      "registry": "library/compiled/agent-engineering/promptfoo/promptfoo/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-23",
+      "title": "langfuse/langfuse",
+      "annotation": "Use the selected open-source documentation to design trace, score and event boundaries. Enterprise directories and implementation remain outside this snapshot.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/langfuse/langfuse/tree/b113ad6592ede65ae8b206669edac98e7907db3f",
+      "library_start": "library/compiled/agent-engineering/langfuse/langfuse/START.md",
+      "machine_index": "library/compiled/agent-engineering/langfuse/langfuse/index.json",
+      "registry": "library/compiled/agent-engineering/langfuse/langfuse/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-24",
+      "title": "modelcontextprotocol/inspector",
+      "annotation": "Use the Inspector’s client interface and diagnostics to plan MCP discovery and error checks. Treat the project’s Apache/MIT transition and documentation attribution separately.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/modelcontextprotocol/inspector/tree/e2a07b2019bc885bc5a36b4a13eb3b37a0d87b0a",
+      "library_start": "library/compiled/agent-engineering/modelcontextprotocol/inspector/START.md",
+      "machine_index": "library/compiled/agent-engineering/modelcontextprotocol/inspector/index.json",
+      "registry": "library/compiled/agent-engineering/modelcontextprotocol/inspector/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    },
+    {
+      "id": "execution-research:EX-25",
+      "title": "open-policy-agent/opa",
+      "annotation": "Use the selected Rego and storage interfaces to separate policy decisions from the code that performs an action. This is a policy-engine reference, not a new enforcement system.",
+      "status": "SCOPED_SNAPSHOT_VERIFIED",
+      "pinned_upstream": "https://github.com/open-policy-agent/opa/tree/5774d2ab488d48f11f66dc1fa680ee19f1df4861",
+      "library_start": "library/compiled/agent-engineering/open-policy-agent/opa/START.md",
+      "machine_index": "library/compiled/agent-engineering/open-policy-agent/opa/index.json",
+      "registry": "library/compiled/agent-engineering/open-policy-agent/opa/registry.json",
+      "record_scope": "acp-agent-engineering:<compiled-library-path>#res-…"
+    }
+  ]
+}

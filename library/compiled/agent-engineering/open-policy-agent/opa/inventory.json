@@ -1,0 +1,169 @@
+{
+  "directories": {
+    "docs": "e805aebcbfa90ab35fa0676114ca80b1b1c914ef",
+    "docs/docs": "5e8f5eb6639f43bc53a4d9fc7fddfd9e4749189e",
+    "docs/docs/cicd": "433dfac1ed532a8a0cd35406f90d880591b68297",
+    "v1": "7a39400d402b56711cbc4a6033288de68466bd9d",
+    "v1/ast": "e96a0958e3b5b4c94e37e411f77f7577c76941fc",
+    "v1/rego": "3e3d41917f5858f50674836a8f5ee2998da35350",
+    "v1/storage": "0094371a0abccf60f671b80b730a0ffe7a089975"
+  },
+  "entries": [
+    {
+      "bytes": 11358,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "8f71f43fee3f78649d238238cbde51e6d7055c82",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9132,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Open Policy Agent (OPA) is an open source, general-purpose policy engine that enables unified, context-aware policy enforcement across the entire stack.",
+        "title": "![logo](./logo/logo-144x144.png) Open Policy Agent"
+      },
+      "mode": "100644",
+      "oid": "860399b5b7ac265f89508796831990a45eb485c4",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3100,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "LLM models can call tools, which is sometimes called tool use. The LLM does not run a tool itself, but returns a structured request that names the tool and its parameters, and the program around the LLM, often called the harness or AI agent, runs the tool. For example, an LLM that needs to get the latest OPA\u2026",
+        "title": "Agent Tool Calling"
+      },
+      "mode": "100644",
+      "oid": "012378883bb4b0f3fc75c229c1fd8f3e3691f38b",
+      "path": "docs/docs/agent-tool-calling.mdx",
+      "resource_id": "res-8da888bc8d023d27fa47",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4420,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "OPA supports implementing policy-as-code guardrails in <abbr title=\"continuous integration/continuous deployment\">CI/CD</abbr> pipelines. With OPA, you can automatically verify configurations, validate outputs, and enforce organizational policies before code reaches production. OPA can implement custom checks\u2026",
+        "title": "Using OPA in CI/CD Pipelines"
+      },
+      "mode": "100644",
+      "oid": "2fc07389a76e4b944903dd20ccb30311be235531",
+      "path": "docs/docs/cicd/index.md",
+      "resource_id": "res-1c1df2df1913d5402a75",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 804,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The commands exposed in the `opa` executable are listed here in alphabetical order.",
+        "title": "CLI Reference"
+      },
+      "mode": "100644",
+      "oid": "cced609c9b4c0942125bdfb1fe612bb515ef2b6f",
+      "path": "docs/docs/cli.md",
+      "resource_id": "res-6d6c29e11efae8ae3564",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 17978,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "OPA exposes domain-agnostic APIs that your service can call to manage and enforce policies. Read this page if you want to integrate an application, service, or tool with OPA.",
+        "title": "Integrating OPA"
+      },
+      "mode": "100644",
+      "oid": "736bfb92b16f058760fb611fc2588ffe9d156066",
+      "path": "docs/docs/integration.md",
+      "resource_id": "res-335b1042af1db9f08ca5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21136,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "OPA can periodically report decision logs to remote HTTP servers, using custom plugins, or to the console output; or any combination thereof. The decision logs contain events that describe policy queries. Each event includes the policy that was queried, the input to the query, bundle metadata, and other information\u2026",
+        "title": "Decision Logs"
+      },
+      "mode": "100644",
+      "oid": "c3116a39dac51448519ab7f6c9004a538492db69",
+      "path": "docs/docs/management-decision-logs.md",
+      "resource_id": "res-6f129401c99a20bb0980",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 121128,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "OPA is purpose built for policy evaluation and uses its declarative language Rego to reason about structured data like API requests, infrastructure-as-code files, and configuration data. Rego lets you express desired rules and decisions as code, and is designed to be easy to read and write while being optimized for\u2026",
+        "title": "Policy Language"
+      },
+      "mode": "100644",
+      "oid": "13b3d9febeb28dad6a6e81d1c16d5ccaa299453b",
+      "path": "docs/docs/policy-language.md",
+      "resource_id": "res-012e0ff834cae3786364",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 27107,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This document provides guidelines for deploying OPA inside untrusted environments. You should read this document if you are deploying OPA as a service.",
+        "title": "Security"
+      },
+      "mode": "100644",
+      "oid": "10d6295659fa5e3f26a324abe88d8d3bc5b5c7b4",
+      "path": "docs/docs/security.md",
+      "resource_id": "res-6a30746e2f7803f74498",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 48156,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "7a1e62bff57fb25649941b8235d4b1c536bc92fa",
+      "path": "v1/ast/policy.go",
+      "resource_id": "res-dbb43f85605b6c9aa21d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 92001,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "d221b68883973fd547b57aeeaf32566af6f92038",
+      "path": "v1/rego/rego.go",
+      "resource_id": "res-dbb43f85605b6c9aa21d",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9357,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "97325ae4b23b5ade9be91da0bbd47b684cb2490e",
+      "path": "v1/storage/interface.go",
+      "resource_id": "res-dbb43f85605b6c9aa21d",
+      "role": "support",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "dcbe443b1b1f59e1f2c839258a36ad26f3be4013",
+    "tree": "41fdd6b045f9256799b0b32c3c7f8ec20052c8ec"
+  }
+}

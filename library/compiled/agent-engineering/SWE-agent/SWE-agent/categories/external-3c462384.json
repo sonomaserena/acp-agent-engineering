@@ -1,0 +1,26 @@
+[
+  {
+    "collection": null,
+    "id": "ref-38113cce90c0fcf2ce0b",
+    "path": "https://github.com/SWE-agent/mini-SWE-agent",
+    "status": "review",
+    "summary": "",
+    "title": "https://github.com/SWE-agent/mini-SWE-agent"
+  },
+  {
+    "collection": null,
+    "id": "ref-c60d0694dd28298708f3",
+    "path": "https://github.com/SWE-agent/mini-swe-agent",
+    "status": "review",
+    "summary": "",
+    "title": "https://github.com/SWE-agent/mini-swe-agent"
+  },
+  {
+    "collection": null,
+    "id": "ref-b88380c7177d7ee2f31a",
+    "path": "https://github.com/SWE-bench/SWE-smith",
+    "status": "review",
+    "summary": "",
+    "title": "https://github.com/SWE-bench/SWE-smith"
+  }
+]

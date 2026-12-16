@@ -1,0 +1,170 @@
+[
+  {
+    "collection": null,
+    "id": "res-394059c43993a34ec7a8",
+    "path": "src/agent-message-text/AgentMessageText.ts",
+    "status": "review",
+    "summary": "",
+    "title": "AgentMessageText.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-4f392f10542a189531c1",
+    "path": "src/agent-message-text/CodexFileCitations.ts",
+    "status": "review",
+    "summary": "",
+    "title": "CodexFileCitations.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-432e8bd695cf39083fc9",
+    "path": "src/agent-message-text/CodexHeartbeat.ts",
+    "status": "review",
+    "summary": "",
+    "title": "CodexHeartbeat.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-fa3be8bebcd929423f6c",
+    "path": "src/app-server-recovery/AppServerExit.ts",
+    "status": "review",
+    "summary": "",
+    "title": "AppServerExit.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-d7f29b74c29e8843540a",
+    "path": "src/app-server-recovery/AppServerRecovery.ts",
+    "status": "review",
+    "summary": "",
+    "title": "AppServerRecovery.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-10b09567e2ca7127cca5",
+    "path": "src/app-server-recovery/CodexAppServerSupervisor.ts",
+    "status": "review",
+    "summary": "",
+    "title": "CodexAppServerSupervisor.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-cbb6a54dd945fd24e310",
+    "path": "src/app-server-recovery/ConnectionLoss.ts",
+    "status": "review",
+    "summary": "",
+    "title": "ConnectionLoss.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-b8f44a39ce68acd0dcf0",
+    "path": "src/app-server-recovery/CrashLoopGuard.ts",
+    "status": "review",
+    "summary": "",
+    "title": "CrashLoopGuard.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-d93e4b32aef4c73b2b4a",
+    "path": "src/app-server-recovery/LossAwareConnection.ts",
+    "status": "review",
+    "summary": "",
+    "title": "LossAwareConnection.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-0d34173fab1b8c693aad",
+    "path": "src/async-tasks/AcpAsyncTasks.ts",
+    "status": "review",
+    "summary": "",
+    "title": "AcpAsyncTasks.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-554630c74ca238bbd445",
+    "path": "src/async-tasks/AsyncTaskExtension.ts",
+    "status": "review",
+    "summary": "",
+    "title": "AsyncTaskExtension.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-92662734610317bf1f33",
+    "path": "src/async-tasks/BackgroundTerminalApi.ts",
+    "status": "review",
+    "summary": "",
+    "title": "BackgroundTerminalApi.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-8fe9007bdb349c550e27",
+    "path": "src/async-tasks/CodexBackgroundTasks.ts",
+    "status": "review",
+    "summary": "",
+    "title": "CodexBackgroundTasks.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-ed34abc3b610da3bfda2",
+    "path": "src/permissions/CodexApprovalHandler.ts",
+    "status": "review",
+    "summary": "",
+    "title": "CodexApprovalHandler.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-40d2cbccd70f6d14820c",
+    "path": "src/permissions/command-decision-contract.ts",
+    "status": "review",
+    "summary": "",
+    "title": "command-decision-contract.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-fc318c0df424df8f4959",
+    "path": "src/permissions/json.ts",
+    "status": "review",
+    "summary": "",
+    "title": "json.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-ee32c1262abaacd04900",
+    "path": "src/permissions/lifecycle.ts",
+    "status": "review",
+    "summary": "",
+    "title": "lifecycle.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-17a343e603702552aa37",
+    "path": "src/permissions/mcp.ts",
+    "status": "review",
+    "summary": "",
+    "title": "mcp.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-53ab132da3471119e0b9",
+    "path": "src/permissions/metadata.ts",
+    "status": "review",
+    "summary": "",
+    "title": "metadata.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-c98ebc59aa0558066be1",
+    "path": "src/permissions/option-ids.ts",
+    "status": "review",
+    "summary": "",
+    "title": "option-ids.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-32adb70778048a481a80",
+    "path": "src/permissions/options.ts",
+    "status": "review",
+    "summary": "",
+    "title": "options.ts"
+  }
+]

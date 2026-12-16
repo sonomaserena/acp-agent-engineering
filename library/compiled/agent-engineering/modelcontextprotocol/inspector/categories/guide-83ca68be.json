@@ -1,0 +1,42 @@
+[
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "extracted",
+    "summary": "A developer tool for inspecting [Model Context Protocol](https://modelcontextprotocol.io) (MCP) servers. It ships as a single package, `@modelcontextprotocol/inspector`, that provides four ways to inspect a server:",
+    "title": "MCP Inspector"
+  },
+  {
+    "collection": null,
+    "id": "res-1741b6a18f7df5d49301",
+    "path": "clients/cli/README.md",
+    "status": "extracted",
+    "summary": "CLI for the Inspector: connect, run a `--method`, disconnect. Invoked as `mcp-inspector --cli`.",
+    "title": "MCP Inspector CLI Client"
+  },
+  {
+    "collection": null,
+    "id": "res-feb3fa2b4f429b0203ba",
+    "path": "clients/tui/README.md",
+    "status": "extracted",
+    "summary": "The Terminal User Interface (TUI) client brings the interactive exploration capabilities of the Web Client directly to your terminal. It is built using [Ink](https://github.com/vadimdemedes/ink) to provide a rich, React-like component experience in a command-line environment.",
+    "title": "MCP Inspector TUI Client"
+  },
+  {
+    "collection": null,
+    "id": "res-b5eed40c1aeadf0c6ed4",
+    "path": "clients/web/README.md",
+    "status": "extracted",
+    "summary": "The browser incarnation of the Inspector: a **Vite + React + [Mantine](https://mantine.dev)** single-page app backed by a small **Node (Hono)** server. The SPA is presentational \u2014 it renders data and fires callbacks; all MCP state comes from the shared `@inspector/core` hooks. The backend proxies MCP connections,\u2026",
+    "title": "MCP Inspector Web Client"
+  },
+  {
+    "collection": null,
+    "id": "res-38ba88a56addaab91f66",
+    "path": "specification/README.md",
+    "status": "extracted",
+    "summary": "The existing Inspector is hard to maintain for a number of reasons. We decided to create a more maintainable Inspector from the ground up, that retains the deterministic boundary of operation, but exposes a plugin architecture.",
+    "title": "Inspector V2 Brief"
+  }
+]

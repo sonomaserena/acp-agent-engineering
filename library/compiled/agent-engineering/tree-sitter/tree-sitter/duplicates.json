@@ -1,0 +1,7 @@
+{
+  "LICENSE": [
+    "crates/highlight/LICENSE",
+    "crates/tags/LICENSE",
+    "lib/LICENSE"
+  ]
+}

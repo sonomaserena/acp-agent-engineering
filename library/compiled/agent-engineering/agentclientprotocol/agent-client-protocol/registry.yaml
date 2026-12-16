@@ -1,0 +1,1133 @@
+collections: []
+resources:
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: e1279ec6ff98466c574117636b04c7f66eb90739b8d69640e22cd5b495582513
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The Agent Client Protocol (ACP) standardizes communication between _code editors_ (interactive
+      programs for viewing and editing source code) and _coding agents_ (programs that use generative
+      AI to autonomously modify code).
+    references:
+    - https://github.com/agentclientprotocol/java-sdk
+    - https://github.com/agentclientprotocol/kotlin-sdk
+    - https://github.com/agentclientprotocol/python-sdk
+    title: Agent Client Protocol
+  path: README.md
+  status: extracted
+  summary: The Agent Client Protocol (ACP) standardizes communication between _code editors_ (interactive
+    programs for viewing and editing source code) and _coding agents_ (programs that use generative AI
+    to autonomously modify code).
+  title: Agent Client Protocol
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 987ea4726b12c8c2eebd6be983cc51d54e0f354ce25104f18f33564a0e593aed
+  id: res-e8b082f2a081b764776a
+  issues: []
+  kind: document
+  metadata:
+    description: The easiest way to find and install ACP-compatible agents.
+    excerpt: The ACP Registry is an easy way for developers to distribute their ACP-compatible agents
+      to any client that speaks the protocol.
+    title: ACP Registry
+  path: docs/get-started/_registry_agents.mdx
+  status: extracted
+  summary: The easiest way to find and install ACP-compatible agents.
+  title: ACP Registry
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 58740512974372b8e2f8b3a430ba570686ac031a73d8363986bbfa92615ac27d
+  id: res-345afe3eefd795ff1b3f
+  issues: []
+  kind: document
+  metadata:
+    description: Find a coding Agent and connect it to your ACP Client.
+    excerpt: An Agent can edit files and run commands for you. Your [Client](/get-started/clients) is
+      where you give it a task and review its changes.
+    title: Agents
+  path: docs/get-started/agents.mdx
+  status: extracted
+  summary: Find a coding Agent and connect it to your ACP Client.
+  title: Agents
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 6df47836492a0063a1bc7ed3f4fbaea6ff8da9b74f30d9294500d76a2fe9fe93
+  id: res-73d3be76cd7256463e35
+  issues: []
+  kind: document
+  metadata:
+    description: Overview of the Agent Client Protocol architecture.
+    excerpt: The Agent Client Protocol defines a standard interface for communication between AI agents
+      and client applications. The architecture is designed to be flexible, extensible, and platform-agnostic.
+    title: Architecture
+  path: docs/get-started/architecture.mdx
+  status: extracted
+  summary: Overview of the Agent Client Protocol architecture.
+  title: Architecture
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: f642e42480d4d9dc690d4755229f215101c5735eb1aef43b6129e1a896dc4da6
+  id: res-687d16c11a5609d4f196
+  issues: []
+  kind: document
+  metadata:
+    description: Find an editor, app, or chat service for working with an ACP Agent.
+    excerpt: A Client sends your prompts to an [Agent](/get-started/agents) and shows its replies, tool
+      calls, and permission requests.
+    title: Clients
+  path: docs/get-started/clients.mdx
+  status: extracted
+  summary: Find an editor, app, or chat service for working with an ACP Agent.
+  title: Clients
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 5190b894f18885e38b23aa66e435780fb1fc1315c1a6d443caee487dccd3b20e
+  id: res-168f7c7a2edcb3d7f6ff
+  issues: []
+  kind: document
+  metadata:
+    description: Get started with the Agent Client Protocol.
+    excerpt: The Agent Client Protocol (ACP) standardizes communication between code editors/IDEs and
+      coding agents and is suitable for both local and remote scenarios.
+    title: Introduction
+  path: docs/get-started/introduction.mdx
+  status: extracted
+  summary: Get started with the Agent Client Protocol.
+  title: Introduction
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: da946f1e002025924ffba2defd596d38163610147da98cb29ff945b66643b6b7
+  id: res-22e69d17c5c789320fe8
+  issues: []
+  kind: document
+  metadata:
+    description: The easiest way to find and install ACP-compatible agents.
+    excerpt: The ACP Registry is an easy way for developers to distribute their ACP-compatible agents
+      to any client that speaks the protocol.
+    title: ACP Registry
+  path: docs/get-started/registry.mdx
+  status: extracted
+  summary: The easiest way to find and install ACP-compatible agents.
+  title: ACP Registry
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 1f952772f2683eedd8a8d4c71a4a48b3a4afd11e5600aa9e3f17fd9730b8a93c
+  id: res-f5a7d86097c0cb9c1e9e
+  issues: []
+  kind: document
+  metadata:
+    description: How the Agent Client Protocol relates to MCP, A2A, the Agent Communication Protocol,
+      and LSP.
+    excerpt: The Agent Client Protocol (ACP) defines how a Client, such as a code editor or another agent,
+      talks to an AI coding Agent. Several other protocols cover nearby problems or share the acronym.
+      This page explains where each one fits.
+    title: ACP and other protocols
+  path: docs/get-started/related-protocols.mdx
+  status: extracted
+  summary: How the Agent Client Protocol relates to MCP, A2A, the Agent Communication Protocol, and LSP.
+  title: ACP and other protocols
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: ce959b8c1c27c2dfb3968dfde3f7cabb7af34a1f3a6c4e191cef7720c1a9fcb2
+  id: res-b38fda95237e543beb21
+  issues: []
+  kind: document
+  metadata:
+    description: How Agents communicate their execution plans
+    excerpt: A plan describes how the Agent intends to carry out a task. It can be a list of steps or
+      a Markdown document.
+    title: Agent Plan
+  path: docs/protocol/v1/agent-plan.mdx
+  status: extracted
+  summary: How Agents communicate their execution plans
+  title: Agent Plan
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: dea54d7dd2f50bd3f4132589d6423dc66309db1198dd13bd8245bd9c87ef92ab
+  id: res-e51192c020b4c7793442
+  issues: []
+  kind: document
+  metadata:
+    description: Authenticating with agents and logging out
+    excerpt: "ACP authentication is negotiated during [initialization](/protocol/v1/initialization). Agents
+      advertise available authentication methods in `authMethods`. Each authentication method type defines
+      the flow a Client uses. Agents that support ending an authenticated state advertise the `logout`
+      capability. Agents that\u2026"
+    title: Authentication
+  path: docs/protocol/v1/authentication.mdx
+  status: extracted
+  summary: Authenticating with agents and logging out
+  title: Authentication
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 72f7b337e382422d3ea6e8b7841e6e75089e278862543b65f3440a02b1952db5
+  id: res-1f418fb8d819b044b562
+  issues: []
+  kind: document
+  metadata:
+    description: Mechanisms for request cancellation
+    excerpt: ACP uses JSON-RPC 2.0 for making requests and getting responses.
+    title: Request Cancellation
+  path: docs/protocol/v1/cancellation.mdx
+  status: extracted
+  summary: Mechanisms for request cancellation
+  title: Request Cancellation
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 47fd18195f1644cf7ca63cbd22cf0f12fcec8ca6fb3485d3d778d6dd462afba4
+  id: res-2898740f7d4f6533e6bb
+  issues: []
+  kind: document
+  metadata:
+    description: Understanding content blocks in the Agent Client Protocol
+    excerpt: 'A content block is one piece of user-facing content: text, an image, audio, a link to a
+      resource, or an embedded resource.'
+    title: Content
+  path: docs/protocol/v1/content.mdx
+  status: extracted
+  summary: Understanding content blocks in the Agent Client Protocol
+  title: Content
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 9dbe98b550f08eb72461b8bc8a821f46470961ed33972edf4e0ed97be527ea1a
+  id: res-d5096856d49470f2c00e
+  issues: []
+  kind: document
+  metadata:
+    description: Requesting structured information from users
+    excerpt: 'Elicitation lets an Agent ask a user for structured information through the Client. It is
+      based on the locked [MCP 2026-07-28 release-candidate elicitation specification](https://modelcontextprotocol.io/specification/draft/client/elicitation)
+      and supports two modes:'
+    title: Elicitation
+  path: docs/protocol/v1/elicitation.mdx
+  status: extracted
+  summary: Requesting structured information from users
+  title: Elicitation
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 3b584c908f5678d6a11dbb211eec8ff646e44753c35d4fcf874cee5c3ff2c5e6
+  id: res-bc4b47e0c36edcb58753
+  issues: []
+  kind: document
+  metadata:
+    description: Error handling in the Agent Client Protocol
+    excerpt: 'Failed requests return a [JSON-RPC 2.0 error object](https://www.jsonrpc.org/specification#error_object):'
+    title: Errors
+  path: docs/protocol/v1/error.mdx
+  status: extracted
+  summary: Error handling in the Agent Client Protocol
+  title: Errors
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 5751d5726e629ae2a9aa8fc3977150e0fac48962b94750cd634f3fc78fcf0346
+  id: res-5b5be693a1fe29edc666
+  issues: []
+  kind: document
+  metadata:
+    description: Adding custom data and capabilities
+    excerpt: Implementations can add custom behavior without breaking peers that don't know about it.
+      They can attach custom data in `_meta` fields, define custom methods whose names start with `_`,
+      and advertise custom capabilities during initialization.
+    title: Extensibility
+  path: docs/protocol/v1/extensibility.mdx
+  status: extracted
+  summary: Adding custom data and capabilities
+  title: Extensibility
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 9e602847eb417ffbe7249b77d82af598bad73794a5b07c5dc5382315463f5e6a
+  id: res-24bfb29367674181bb6e
+  issues: []
+  kind: document
+  metadata:
+    description: Client filesystem access methods
+    excerpt: The filesystem methods allow Agents to read and write text files within the Client's environment.
+      These methods enable Agents to access unsaved editor state and allow Clients to track file modifications
+      made during agent execution.
+    title: File System
+  path: docs/protocol/v1/file-system.mdx
+  status: extracted
+  summary: Client filesystem access methods
+  title: File System
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 8945c10ff1f7e254b65c7f3eeca324759347be1ad50161cb3134300b3e340264
+  id: res-d6b7e3e473b364dfd5b5
+  issues: []
+  kind: document
+  metadata:
+    description: How all Agent Client Protocol connections begin
+    excerpt: The Initialization phase allows [Clients](/protocol/v1/overview#client) and [Agents](/protocol/v1/overview#agent)
+      to negotiate protocol versions, capabilities, and authentication methods.
+    title: Initialization
+  path: docs/protocol/v1/initialization.mdx
+  status: extracted
+  summary: How all Agent Client Protocol connections begin
+  title: Initialization
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: a04499e891336eb0b3bf4511ac0fd60612ceec0d862c7e1078edb0da4bef3707
+  id: res-082bde3fd7bd31033b7a
+  issues: []
+  kind: document
+  metadata:
+    description: How the Agent Client Protocol works
+    excerpt: The Agent Client Protocol allows [Agents](#agent) and [Clients](#client) to communicate by
+      exposing methods that each side can call and sending notifications to inform each other of events.
+    title: Overview
+  path: docs/protocol/v1/overview.mdx
+  status: extracted
+  summary: How the Agent Client Protocol works
+  title: Overview
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: ed81f56c86b4c98fbfab7a4c3067fcaf36747f04e71e3baa42ea701b0f14440c
+  id: res-a8b566962a145e9a5fa4
+  issues: []
+  kind: document
+  metadata:
+    description: Understanding the core conversation flow
+    excerpt: A prompt turn represents a complete interaction cycle between the [Client](/protocol/v1/overview#client)
+      and [Agent](/protocol/v1/overview#agent), starting with a user message and continuing until the
+      Agent completes its response. This may involve multiple exchanges with the language model and tool
+      invocations.
+    title: Prompt Turn
+  path: docs/protocol/v1/prompt-turn.mdx
+  status: extracted
+  summary: Understanding the core conversation flow
+  title: Prompt Turn
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: ac857fa4a1b050265d02004b62c8038c9b54c1bd6903baf604b9cd0465ec1b2f
+  id: res-7e6e6b5097b57bc35e7c
+  issues: []
+  kind: document
+  metadata:
+    description: Schema definitions for the Agent Client Protocol
+    excerpt: Defines the requests and notifications that Clients send to Agents. Some are optional.
+    title: Schema
+  path: docs/protocol/v1/schema.mdx
+  status: extracted
+  summary: Schema definitions for the Agent Client Protocol
+  title: Schema
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 4f19a416843d34873984c33ef5a0d19805ad5eb22a616003454fc55dd5a58801
+  id: res-253c9d20c2adad8c571c
+  issues: []
+  kind: document
+  metadata:
+    description: Trust model and security guidance for Agents and Clients
+    excerpt: This page describes ACP's trust model and security guidance that spans features. Guidance
+      for a single feature is on that feature's page. See [Feature Guidance](#feature-guidance).
+    title: Security Considerations
+  path: docs/protocol/v1/security.mdx
+  status: extracted
+  summary: Trust model and security guidance for Agents and Clients
+  title: Security Considerations
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 6685354cfb9db32d162467a7cd1d0413795aeb0362c2635b5d52e8c1aa9c8060
+  id: res-61ff4dcd39b61bb69d21
+  issues: []
+  kind: document
+  metadata:
+    description: Flexible configuration selectors for agent sessions
+    excerpt: Agents can provide an arbitrary list of configuration options for a session, which Clients
+      show to users as selectors. Options can cover models, model parameters, modes, reasoning levels,
+      and more.
+    title: Session Config Options
+  path: docs/protocol/v1/session-config-options.mdx
+  status: extracted
+  summary: Flexible configuration selectors for agent sessions
+  title: Session Config Options
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 1bbe070db545c70f5679abe30c842bcd2f02145706d710bc75f95b4c5a2681b5
+  id: res-056fe51b6c70681389b5
+  issues: []
+  kind: document
+  metadata:
+    description: Removing sessions from session history
+    excerpt: The `session/delete` method lets Clients remove sessions from an Agent's `session/list` results,
+      so users can clean up session history from any ACP Client.
+    title: Session Delete
+  path: docs/protocol/v1/session-delete.mdx
+  status: extracted
+  summary: Removing sessions from session history
+  title: Session Delete
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 7462c4c4924bd50e5d08fad77610cc04930e4cfd83d694742c93c507561bd3bd
+  id: res-ce4ad907a7e85bdfd60d
+  issues: []
+  kind: document
+  metadata:
+    description: Discovering existing sessions
+    excerpt: The `session/list` method returns the sessions an Agent knows about. Clients use it to show
+      session history and let users switch between sessions.
+    title: Session List
+  path: docs/protocol/v1/session-list.mdx
+  status: extracted
+  summary: Discovering existing sessions
+  title: Session List
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: b83ab47c936d6ffabd0ffce377d16e8097514e2221b0b158c82040cf713ec4dd
+  id: res-c77e0d86e8a8cb62367e
+  issues: []
+  kind: document
+  metadata:
+    description: Switch between different agent operating modes
+    excerpt: Agents can provide a set of modes they can operate in. Modes often affect the system prompts
+      used, the availability of tools, and whether they request permission before running.
+    title: Session Modes
+  path: docs/protocol/v1/session-modes.mdx
+  status: extracted
+  summary: Switch between different agent operating modes
+  title: Session Modes
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 231101cdbdaef4f348d439a7e27b48f6292b792b6e8ce95dab522b93ede040ff
+  id: res-3b76d11de1a1e93df921
+  issues: []
+  kind: document
+  metadata:
+    description: Creating and loading sessions
+    excerpt: Sessions represent a specific conversation or thread between the [Client](/protocol/v1/overview#client)
+      and [Agent](/protocol/v1/overview#agent). Each session has its own context, conversation history,
+      and state, so one Agent can run several independent sessions.
+    title: Session Setup
+  path: docs/protocol/v1/session-setup.mdx
+  status: extracted
+  summary: Creating and loading sessions
+  title: Session Setup
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 3403dc4f35124c617c6bc3c5d92a63b9a353acd911b23b78179d3a8a5bbde532
+  id: res-571c18fb5b7439b35663
+  issues: []
+  kind: document
+  metadata:
+    description: Renaming sessions from the Client
+    excerpt: The `session/set_title` method sets the title of a session. Clients call it when a user renames
+      a session, for example from a list of past sessions. The Agent stores the new title with the session
+      and returns the title it stored.
+    title: Session Titles
+  path: docs/protocol/v1/session-titles.mdx
+  status: extracted
+  summary: Renaming sessions from the Client
+  title: Session Titles
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 60a11ab3f8e50fbbacbda792c524dac04124b56a9ca0f6e74c121bd5a33b86d8
+  id: res-b1fbf8dc027d59fe562c
+  issues: []
+  kind: document
+  metadata:
+    description: Advertise available slash commands to clients
+    excerpt: Agents can advertise a set of slash commands that users can invoke. These commands provide
+      quick access to specific agent capabilities and workflows. Commands are run as part of regular [prompt](/protocol/v1/prompt-turn)
+      requests where the Client includes the command text in the prompt.
+    title: Slash Commands
+  path: docs/protocol/v1/slash-commands.mdx
+  status: extracted
+  summary: Advertise available slash commands to clients
+  title: Slash Commands
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 617452be7c9af845965c0fe859f2352cbcb5a72c1b2b46cd5d13c8b0e5d0c79c
+  id: res-5d5ffd3f69a4ff5afbf0
+  issues: []
+  kind: document
+  metadata:
+    description: How Agents expose the child sessions they delegate work to
+    excerpt: "An [Agent](/protocol/v1/overview#agent) can delegate work to subagents. It can expose a
+      subagent to the [Client](/protocol/v1/overview#client) as a **child session**: a session with its
+      own `sessionId` that the Agent creates and owns. The child's messages, thoughts, plans, and tool
+      calls arrive as ordinary\u2026"
+    title: Subagents
+  path: docs/protocol/v1/subagents.mdx
+  status: extracted
+  summary: How Agents expose the child sessions they delegate work to
+  title: Subagents
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 9e3cc7e66ee927ebe9487ddacf69576916aa1db56902c8173343221d340f538f
+  id: res-d5002705f8943c1f4dcd
+  issues: []
+  kind: document
+  metadata:
+    description: Executing and managing terminal commands
+    excerpt: The terminal methods allow Agents to execute shell commands within the Client's environment.
+      These methods enable Agents to run build processes, execute scripts, and interact with command-line
+      tools while providing real-time output streaming and process control.
+    title: Terminals
+  path: docs/protocol/v1/terminals.mdx
+  status: extracted
+  summary: Executing and managing terminal commands
+  title: Terminals
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 2cd7dfacc37872488a4b3faed6d4fb4f0dbe6f2708de930e8221aface11184e2
+  id: res-5c80a342f683cd5ed804
+  issues: []
+  kind: document
+  metadata:
+    description: How Agents report tool call execution
+    excerpt: Tool calls are actions the language model asks the Agent to perform during a [prompt turn](/protocol/v1/prompt-turn),
+      such as reading a file or running a command. The Agent executes them on the model's behalf.
+    title: Tool Calls
+  path: docs/protocol/v1/tool-calls.mdx
+  status: extracted
+  summary: How Agents report tool call execution
+  title: Tool Calls
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: f233cdb5be477b675cd27a8664d4614c23f47a04b6699e4beac5199cda7de65f
+  id: res-ce9cc52f636d6ecfcdcf
+  issues: []
+  kind: document
+  metadata:
+    description: Mechanisms for agents and clients to communicate with each other
+    excerpt: ACP uses JSON-RPC to encode messages. JSON-RPC messages **MUST** be UTF-8 encoded.
+    title: Transports
+  path: docs/protocol/v1/transports.mdx
+  status: extracted
+  summary: Mechanisms for agents and clients to communicate with each other
+  title: Transports
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: fe8b1b015d14e616e0bddd5d5ace2a21592c6fc889a5b665c473bc240f9377fd
+  id: res-54accfd22dadb1255c0f
+  issues: []
+  kind: document
+  metadata:
+    description: How Agents communicate their execution plans
+    excerpt: A plan describes how the Agent intends to carry out a task. It can be a list of steps or
+      a Markdown document.
+    title: Agent Plan
+  path: docs/protocol/v2/agent-plan.mdx
+  status: extracted
+  summary: How Agents communicate their execution plans
+  title: Agent Plan
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 25e50b7d193d353d33cf5d9efe100ca54997a5a6deec2bbd40622e9f8be8dbcb
+  id: res-e86e7668e233b6dc62eb
+  issues: []
+  kind: document
+  metadata:
+    description: Authenticating with agents and logging out
+    excerpt: "ACP authentication is negotiated during [initialization](/protocol/v2/initialization). Agents
+      advertise available authentication methods in `authMethods`. A non-empty list makes `auth/login`
+      and `auth/logout` available, while each authentication method type defines whether the Client invokes
+      `auth/login`. Agents\u2026"
+    title: Authentication
+  path: docs/protocol/v2/authentication.mdx
+  status: extracted
+  summary: Authenticating with agents and logging out
+  title: Authentication
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: f12c3274698a06c533613e92bdc2c2ae22fcc5e4e3489e3c3770ff1315bb6e51
+  id: res-00fd1119b894a06ee904
+  issues: []
+  kind: document
+  metadata:
+    description: Mechanisms for request cancellation
+    excerpt: ACP uses JSON-RPC 2.0 for making requests and getting responses.
+    title: Request Cancellation
+  path: docs/protocol/v2/cancellation.mdx
+  status: extracted
+  summary: Mechanisms for request cancellation
+  title: Request Cancellation
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 6fbc5dc59ac48d504a31425c4097f27d2d12b38a27d7997ff317de3b9b3904f1
+  id: res-c583d5a7a071a435a465
+  issues: []
+  kind: document
+  metadata:
+    description: Understanding content blocks in the Agent Client Protocol
+    excerpt: 'A content block is one piece of user-facing content: text, an image, audio, a link to a
+      resource, or an embedded resource.'
+    title: Content
+  path: docs/protocol/v2/content.mdx
+  status: extracted
+  summary: Understanding content blocks in the Agent Client Protocol
+  title: Content
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 1d0f09aaab37a6d4caaf4f8c0c39fba8eda71d77cb09b037f3f03576c82ffbc8
+  id: res-18b51c291aebe17667ea
+  issues: []
+  kind: document
+  metadata:
+    description: Requesting structured information from users
+    excerpt: 'Elicitation lets an Agent ask a user for structured information through the Client. It is
+      based on the locked [MCP 2026-07-28 elicitation specification](https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation)
+      and supports two modes:'
+    title: Elicitation
+  path: docs/protocol/v2/elicitation.mdx
+  status: extracted
+  summary: Requesting structured information from users
+  title: Elicitation
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 464adeebe732284731f2ed2fcbc90fab4832ad4d7058a1912bfc8fca30cadec2
+  id: res-93b7ab36174ed5fb009b
+  issues: []
+  kind: document
+  metadata:
+    description: Error handling in the Agent Client Protocol
+    excerpt: 'Failed requests return a [JSON-RPC 2.0 error object](https://www.jsonrpc.org/specification#error_object):'
+    title: Errors
+  path: docs/protocol/v2/error.mdx
+  status: extracted
+  summary: Error handling in the Agent Client Protocol
+  title: Errors
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 6e4f407cf366472f118992e98030ea62eb54cead24156783e249b0f104c823c0
+  id: res-a4b0d623540b6f68c46c
+  issues: []
+  kind: document
+  metadata:
+    description: Adding custom data and capabilities
+    excerpt: Implementations can add custom behavior without breaking peers that don't know about it.
+      They can attach custom data in `_meta` fields, define custom methods and enum values whose names
+      start with `_`, and advertise custom capabilities during initialization.
+    title: Extensibility
+  path: docs/protocol/v2/extensibility.mdx
+  status: extracted
+  summary: Adding custom data and capabilities
+  title: Extensibility
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 16dbbdb673e06d6d80b9f37c1d1ebd614a35807a50718ecf6eb25f04d031af60
+  id: res-a31ae36895f83a9ee784
+  issues: []
+  kind: document
+  metadata:
+    description: How all Agent Client Protocol connections begin
+    excerpt: The Initialization phase allows [Clients](/protocol/v2/overview#client) and [Agents](/protocol/v2/overview#agent)
+      to negotiate protocol versions, capabilities, and authentication methods.
+    title: Initialization
+  path: docs/protocol/v2/initialization.mdx
+  status: extracted
+  summary: How all Agent Client Protocol connections begin
+  title: Initialization
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 1dd54d5a9865f1c4cc7aefdb905c7df150754cc45735b0b31ac7efc9c8a1c022
+  id: res-8a6c9d0e147442f419f3
+  issues: []
+  kind: document
+  metadata:
+    description: 'A complete guide to ACP v2 for implementers familiar with v1: breaking changes, new
+      features, and step-by-step migration'
+    excerpt: ACP v2 is a consolidation release. It redesigns the prompt lifecycle, unifies streaming and
+      non-streaming updates, makes the schema forward-compatible by default, and removes Client APIs that
+      few implementations used.
+    title: Migrating from v1
+  path: docs/protocol/v2/migration.mdx
+  status: extracted
+  summary: 'A complete guide to ACP v2 for implementers familiar with v1: breaking changes, new features,
+    and step-by-step migration'
+  title: Migrating from v1
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: f40883aaa16300feddceb2a3f65488b7ff3dcc21fcd8ae3b33e0457515c2ea15
+  id: res-1209c1ffccad36708db5
+  issues: []
+  kind: document
+  metadata:
+    description: How the Agent Client Protocol works
+    excerpt: The Agent Client Protocol allows [Agents](#agent) and [Clients](#client) to communicate by
+      exposing methods that each side can call and sending notifications to inform each other of events.
+    title: Overview
+  path: docs/protocol/v2/overview.mdx
+  status: extracted
+  summary: How the Agent Client Protocol works
+  title: Overview
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: ab6593e49313435f341249cdfa6d6501001781b5fa564091fdc43b204e7979e4
+  id: res-3d0ae540af74a02c3e70
+  issues: []
+  kind: document
+  metadata:
+    description: How prompts, state updates, and completion fit together
+    excerpt: "A prompt starts or contributes to [foreground work](#foreground-and-background-work) in
+      a session. Foreground work can also start without a prompt, such as when the Agent follows up on
+      a background task that finished. It reports the same states either way. The [Agent](/protocol/v2/overview#agent)
+      can continue that\u2026"
+    title: Prompt Lifecycle
+  path: docs/protocol/v2/prompt-lifecycle.mdx
+  status: extracted
+  summary: How prompts, state updates, and completion fit together
+  title: Prompt Lifecycle
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 8246c457d539077568ac17b5eb04186d41a883fe7593a20b67fe4a5dd198f1eb
+  id: res-5c3803dffe7e4edddf17
+  issues: []
+  kind: document
+  metadata:
+    description: Schema definitions for the Agent Client Protocol
+    excerpt: Defines the requests and notifications that Clients send to Agents. Some are optional.
+    title: Schema
+  path: docs/protocol/v2/schema.mdx
+  status: extracted
+  summary: Schema definitions for the Agent Client Protocol
+  title: Schema
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 2781838941ba5512a98cc85a89ec45c59eaf53da2339e05fda94a046d0e01117
+  id: res-5abc27ffd7540495730b
+  issues: []
+  kind: document
+  metadata:
+    description: Trust model and security guidance for Agents and Clients
+    excerpt: This page describes ACP's trust model and security guidance that spans features. Guidance
+      for a single feature is on that feature's page. See [Feature Guidance](#feature-guidance).
+    title: Security Considerations
+  path: docs/protocol/v2/security.mdx
+  status: extracted
+  summary: Trust model and security guidance for Agents and Clients
+  title: Security Considerations
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: ffd6dd505a954c9fce9955a7cddbee956fb595802f0d794ad3997942b10aa323
+  id: res-dd8cb4f1f27f599fe27c
+  issues: []
+  kind: document
+  metadata:
+    description: Configuration selectors for Agent sessions
+    excerpt: Agents can provide an arbitrary list of configuration options for a session, which Clients
+      show to users as selectors. Options can cover modes, models, model parameters, reasoning levels,
+      and more.
+    title: Session Config Options
+  path: docs/protocol/v2/session-config-options.mdx
+  status: extracted
+  summary: Configuration selectors for Agent sessions
+  title: Session Config Options
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: c6b8d7e81496ce9b64ccdcc99aa813dae5ffe39bea0578de72d69a667371cd3f
+  id: res-9cae03ef6fab897e6b91
+  issues: []
+  kind: document
+  metadata:
+    description: Removing sessions from session history
+    excerpt: The `session/delete` method lets Clients remove sessions from an Agent's `session/list` results,
+      so users can clean up session history from any ACP Client.
+    title: Session Delete
+  path: docs/protocol/v2/session-delete.mdx
+  status: extracted
+  summary: Removing sessions from session history
+  title: Session Delete
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 49a125a5e8362d22620d37fd79e3fdc6ec68263e0dc85a0812bef4ff2eeb8a6c
+  id: res-1796b22ddd21ef0c6640
+  issues: []
+  kind: document
+  metadata:
+    description: Discovering existing sessions
+    excerpt: The `session/list` method returns the sessions an Agent knows about. Clients use it to show
+      session history and let users switch between sessions. It does not return [child sessions](/protocol/v2/subagents),
+      which the Agent announces on their parent session.
+    title: Session List
+  path: docs/protocol/v2/session-list.mdx
+  status: extracted
+  summary: Discovering existing sessions
+  title: Session List
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: c8d586b59194e8727e443aec687107d65fa3842b85b9a75168fd0d94b0fa6952
+  id: res-951365c435b465e8a7d1
+  issues: []
+  kind: document
+  metadata:
+    description: Creating and resuming sessions
+    excerpt: Sessions represent a specific conversation or thread between the [Client](/protocol/v2/overview#client)
+      and [Agent](/protocol/v2/overview#agent). Each session has its own context, conversation history,
+      and state, so one Agent can run several independent sessions.
+    title: Session Setup
+  path: docs/protocol/v2/session-setup.mdx
+  status: extracted
+  summary: Creating and resuming sessions
+  title: Session Setup
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 997c3e62eb71c06aaa940f4929a15fcc3274f4e235335433c340fbc66df13a14
+  id: res-f0000203430a8aae26d6
+  issues: []
+  kind: document
+  metadata:
+    description: Renaming sessions from the Client
+    excerpt: The `session/set_title` method sets the title of a session. Clients call it when a user renames
+      a session, for example from a list of past sessions. The Agent stores the new title with the session
+      and returns the title it stored.
+    title: Session Titles
+  path: docs/protocol/v2/session-titles.mdx
+  status: extracted
+  summary: Renaming sessions from the Client
+  title: Session Titles
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 976555e8bc63e09cb44c3b466ce01e2ae5b515a5a591ea748e7aa5d858d1ca97
+  id: res-9a4919ed4eeecdb83301
+  issues: []
+  kind: document
+  metadata:
+    description: Advertise available slash commands to clients
+    excerpt: Agents can advertise a set of slash commands that users can invoke. Commands are run as part
+      of regular [prompt](/protocol/v2/prompt-lifecycle) requests where the Client includes the command
+      text in the prompt.
+    title: Slash Commands
+  path: docs/protocol/v2/slash-commands.mdx
+  status: extracted
+  summary: Advertise available slash commands to clients
+  title: Slash Commands
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d954eb506a6eaca7d5606ef5007324954db835a51165070565e5df0622635d53
+  id: res-2dccc240e15478dbc45e
+  issues: []
+  kind: document
+  metadata:
+    description: How Agents expose the child sessions they delegate work to
+    excerpt: "An [Agent](/protocol/v2/overview#agent) can delegate work to subagents. It can expose a
+      subagent to the [Client](/protocol/v2/overview#client) as a **child session**: a session with its
+      own `sessionId` that the Agent creates and owns. The child's messages, thoughts, plans, tool calls,
+      and state arrive as ordinary\u2026"
+    title: Subagents
+  path: docs/protocol/v2/subagents.mdx
+  status: extracted
+  summary: How Agents expose the child sessions they delegate work to
+  title: Subagents
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: d14a84418af2ffafdbcaad4335a252fbf2a6cc80cd046c1587bbdbeda6a5f52c
+  id: res-68355c4ab044ac229410
+  issues: []
+  kind: document
+  metadata:
+    description: How Agents report tool call execution
+    excerpt: Tool calls are actions the language model asks the Agent to perform during a [session](/protocol/v2/prompt-lifecycle),
+      such as reading a file or running a command. The Agent executes them on the model's behalf.
+    title: Tool Calls
+  path: docs/protocol/v2/tool-calls.mdx
+  status: extracted
+  summary: How Agents report tool call execution
+  title: Tool Calls
+- basis: source metadata
+  category: document
+  collection: null
+  file_kinds:
+    document: 1
+  files: 1
+  fingerprint: 65641d6b40db2ee9fc49d7d308e42c28a5bf5004af3b35910a62f4892596b222
+  id: res-27399da8c15e7116e2d4
+  issues: []
+  kind: document
+  metadata:
+    description: Mechanisms for Agents and Clients to communicate with each other
+    excerpt: ACP uses JSON-RPC to encode messages. JSON-RPC messages **MUST** be UTF-8 encoded.
+    title: Transports
+  path: docs/protocol/v2/transports.mdx
+  status: extracted
+  summary: Mechanisms for Agents and Clients to communicate with each other
+  title: Transports
+- basis: structure only
+  category: support-set
+  collection: null
+  file_kinds:
+    data: 8
+  files: 8
+  fingerprint: df8345857c601b203a0601b55a7b5a178e5630e47dc0f7f18095be957c7258f4
+  id: res-081af5474f301a88b042
+  issues:
+  - needs description
+  kind: support-set
+  path: schema/
+  status: review
+  summary: ''
+  title: schema
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 7624ae01e39c44b823c1bf5f62ee8ae2c8385a2d58398a9b18c978d07604be05
+  id: ref-8753727d08089f9c0a6f
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/agentclientprotocol/java-sdk
+  provenance:
+    repository: https://github.com/agentclientprotocol/java-sdk
+    source: README.md
+    status: linked
+    upstream: https://github.com/agentclientprotocol/java-sdk
+  status: review
+  summary: ''
+  title: https://github.com/agentclientprotocol/java-sdk
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 1ccf26e2e74139a14900ab78aba4d9d4d6b596d340ad7bfa2861eb7776346198
+  id: ref-e89a22ddb0ee8e3da1c8
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/agentclientprotocol/kotlin-sdk
+  provenance:
+    repository: https://github.com/agentclientprotocol/kotlin-sdk
+    source: README.md
+    status: linked
+    upstream: https://github.com/agentclientprotocol/kotlin-sdk
+  status: review
+  summary: ''
+  title: https://github.com/agentclientprotocol/kotlin-sdk
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 85082583b85667d136f0e64e8c705bc61c616f208ea43eccbde5f6f2a0739950
+  id: ref-a93f3e40146aeefe98a9
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/agentclientprotocol/python-sdk
+  provenance:
+    repository: https://github.com/agentclientprotocol/python-sdk
+    source: README.md
+    status: linked
+    upstream: https://github.com/agentclientprotocol/python-sdk
+  status: review
+  summary: ''
+  title: https://github.com/agentclientprotocol/python-sdk
+snapshots: {}
+source:
+  commit: ae0bb3cba85a11e845ef15ec77f4d8177597421a
+  tree: 69a148cc21aa4b222b9fa6b74656c627e717ec61
+version: 1

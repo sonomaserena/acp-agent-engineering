@@ -1,0 +1,26 @@
+[
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "extracted",
+    "summary": "Agents are persistent, stateful execution environments for agentic workloads, powered by Cloudflare [Durable Objects](https://developers.cloudflare.com/durable-objects/). Each agent has its own state, storage, and lifecycle \u2014 with built-in support for real-time communication, scheduling, AI model calls, MCP,\u2026",
+    "title": "Cloudflare Agents"
+  },
+  {
+    "collection": null,
+    "id": "res-1db9c8a5caccbf381cb8",
+    "path": "licenses/README.md",
+    "status": "extracted",
+    "summary": "This directory contains the full license texts for third-party dependencies.",
+    "title": "License Files"
+  },
+  {
+    "collection": null,
+    "id": "res-0c3d7309e51353300f92",
+    "path": "packages/agents/README.md",
+    "status": "extracted",
+    "summary": "Persistent AI agents on Cloudflare's global network. They remember context, reason through problems, schedule their own work, and take action\u2014all without you managing servers.",
+    "title": "agents"
+  }
+]

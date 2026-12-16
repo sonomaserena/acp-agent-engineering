@@ -1,0 +1,95 @@
+{
+  "imported": [
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "oid": "4606e72e042564097e8780d66c1d4dcb611869bd"
+    },
+    {
+      "path": "NOTICE",
+      "mode": "100644",
+      "oid": "13d5f039c6630cf278fb46b94aa0221a02f01f75"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "oid": "639e7ee9e3fe282ef87df86a77d2fd76025a47bf"
+    },
+    {
+      "path": "action.yml",
+      "mode": "100644",
+      "oid": "7508b94895621f3f5d06cc3073a7b290667d9100"
+    },
+    {
+      "path": "docs/security.md",
+      "mode": "100644",
+      "oid": "7273e78c355e6fabd40f448f3abad38365bb2163"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "oid": "f9fa5b1a4bf2aa3aa531a72183fa406aecf131ee"
+    },
+    {
+      "path": "src/checkActorPermissions.ts",
+      "mode": "100644",
+      "oid": "11e83a403f01487980469d682f7f8bdee79756ff"
+    },
+    {
+      "path": "src/checkOutput.ts",
+      "mode": "100644",
+      "oid": "463a4cd96797abc6237df018e190c3ef9f484a53"
+    },
+    {
+      "path": "src/dropSudo.ts",
+      "mode": "100644",
+      "oid": "eb22ec36f7202f9618459bcf821cf6d69e82cdbb"
+    },
+    {
+      "path": "src/linuxCredentials.ts",
+      "mode": "100644",
+      "oid": "99f9116bdf2aebbadde36a61498812b01550af96"
+    },
+    {
+      "path": "src/main.ts",
+      "mode": "100644",
+      "oid": "e4374a1e46b4436ae951bb93502a53b91d2e4366"
+    },
+    {
+      "path": "src/readServerInfo.ts",
+      "mode": "100644",
+      "oid": "68ca6b93a76ff6b7e406afb5cc84f866224d8465"
+    },
+    {
+      "path": "src/runCodexExec.ts",
+      "mode": "100644",
+      "oid": "4d4aaca961295221667ae2a8bbd5060e8c70012f"
+    },
+    {
+      "path": "src/writeProxyConfig.ts",
+      "mode": "100644",
+      "oid": "56cbff4bcd32b6a402bb5882d77b924a872950bd"
+    }
+  ],
+  "omitted": {
+    ".github/workflows/ci.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/cla.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".gitignore": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "CHANGELOG.md": "Not in the reviewed research scope; use pinned upstream link",
+    "CLA.md": "Not in the reviewed research scope; use pinned upstream link",
+    "dist/main.js": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "examples/test-sandbox-protections.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "examples/unprivileged-user.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "pnpm-lock.yaml": "Not in the reviewed research scope; use pinned upstream link",
+    "test/actionHardening.test.mjs": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/checkActorPermissions.test.mjs": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/checkOutput.test.mjs": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/dropSudo.test.mjs": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/dropSudoRootPath.test.mjs": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/dropSudoSocketAcl.test.mjs": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/linuxCredentials.test.mjs": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/runCodexExec.test.mjs": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/runCodexExecLifecycle.test.mjs": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "tsconfig.json": "Not in the reviewed research scope; use pinned upstream link"
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "directories": {
+    "docs": "64ce377ecbc4adebc3c22007a4b45546ebba66cf",
+    "packages": "73f77bd3e0817bfcad5c8d4f7ed89ce7a10e8125",
+    "packages/mcp": "755a6fc2fd9e61ee0bdef81302e0a0cdf8c41660",
+    "packages/mcp/src": "e1802e7aed8b3df3efafaac32857e1f3eb55846d",
+    "src": "a5b46f2e48ad4814d6b73338a94e7746c6512840",
+    "src/tools": "cd024533305a595dd2a4241d9f54284637d9e149"
+  },
+  "entries": [
+    {
+      "bytes": 11357,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12099,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "MCP URL: `https://mcp.cloudflare.com/mcp`",
+        "references": [
+          "https://github.com/cloudflare/api-schemas",
+          "https://github.com/cloudflare/forge",
+          "https://github.com/cloudflare/mcp-server-cloudflare",
+          "https://github.com/cloudflare/skills"
+        ],
+        "title": "Cloudflare MCP Server"
+      },
+      "mode": "100644",
+      "oid": "91151422f2928f6e91e79fc885d442774f0122ed",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16301,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "An MCP App is a tool whose result an [MCP Apps](https://github.com/modelcontextprotocol/ext-apps) host (ChatGPT, Claude) renders with a static HTML resource. Clients without Apps read the same result as JSON text and `structuredContent`, so an App never hides information from the model.",
+        "title": "MCP Apps"
+      },
+      "mode": "100644",
+      "oid": "75e4f8648528da38628bafed7ca2c29d3adf2fac",
+      "path": "docs/mcp-apps.md",
+      "resource_id": "res-4527c02c831a72a99931",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 18904,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The authenticated `/mcp` endpoint implements webhook delivery from the [MCP Events extension](https://github.com/modelcontextprotocol/ext-events/blob/main/specification/beta/events/events.mdx) (`io.modelcontextprotocol/events`): `events/list`, `events/subscribe` and `events/unsubscribe`. It declares the extension\u2026",
+        "title": "MCP Events for real-time issues"
+      },
+      "mode": "100644",
+      "oid": "504a1800535b61b908f41de39a4a64d04279f067",
+      "path": "docs/mcp-events.md",
+      "resource_id": "res-9a63f14371b172088b52",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10668,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Given an exact Worker name (and optionally its account), the collector makes a bounded scan (at most 48 fixed GET reads, each retried up to 3 times on a short 429, and 45 seconds for the whole call, finding the account included) of the Worker's configured one-hop relationships: incoming and outgoing service\u2026",
+        "title": "Worker diagram App"
+      },
+      "mode": "100644",
+      "oid": "ed998c99d229de29b447b584082f510e667fa3c5",
+      "path": "docs/worker-diagram.md",
+      "resource_id": "res-e7407a1ccaaf62341b16",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7711,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Builds MCP servers for Cloudflare Workers from tools, resources and prompts: your own, or ones a source provides.",
+        "title": "@cloudflare/mcp"
+      },
+      "mode": "100644",
+      "oid": "c55d6d1333614f32f8f19ab8f98f08fa06f25d81",
+      "path": "packages/mcp/README.md",
+      "resource_id": "res-ba5dea79fe8446f1a946",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1460,
+      "kind": "package",
+      "metadata": {
+        "description": "A library to build MCP servers on Cloudflare workers.",
+        "name": "@cloudflare/mcp",
+        "version": "0.0.0"
+      },
+      "mode": "100644",
+      "oid": "6a219bdd8e8e568e6d9a7a90db44c9600d9e9231",
+      "path": "packages/mcp/package.json",
+      "resource_id": "res-adc96623016293ce329a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3605,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "596386b4c0d5afb952a05a784826acbf85858c8d",
+      "path": "packages/mcp/src/context.ts",
+      "resource_id": "res-ea3da29dbd6c55b5496e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 547,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "487fa2ab6832ddb14c64245d26c054e5c93c583d",
+      "path": "packages/mcp/src/index.ts",
+      "resource_id": "res-5deaef31cdabad1ece97",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1878,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b4dfb9b0d40905a876d670ac83e4d27a10e950ff",
+      "path": "packages/mcp/src/prompt.ts",
+      "resource_id": "res-f9c92e8669ca77a725ee",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2980,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e978991ee50ae2f6b05478f1e8ce56f5d2ee65ce",
+      "path": "packages/mcp/src/resource.ts",
+      "resource_id": "res-1f6021ccca0fdc664ce0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3110,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "50f90fb560ca63472ec2778784a0d6bede8e2676",
+      "path": "packages/mcp/src/schema.ts",
+      "resource_id": "res-87b2d8449d145a124d73",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 19578,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "abbff20c00d1215a7558cec451f014feed427217",
+      "path": "packages/mcp/src/server.ts",
+      "resource_id": "res-6712a8dfb545cac462bf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 477,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "40aae0ad32fbd855b4fc61cc7aadf4dec9dfe199",
+      "path": "packages/mcp/src/source.ts",
+      "resource_id": "res-7b7da9670d3dc51ce373",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3388,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "92206115d94585343ff7163d2b300fde0c31fbef",
+      "path": "packages/mcp/src/tool.ts",
+      "resource_id": "res-6715dc6c28a3bee0192d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3247,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "8f4200722f2025f356a319e4614fb4437ab21f35",
+      "path": "src/tools/api-call-result.ts",
+      "resource_id": "res-ffa8c3c4205ca5772666",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7275,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "da5dbd5f0bf48554b1f9e97ceadee87be46e1316",
+      "path": "src/tools/docs-search.ts",
+      "resource_id": "res-192f5b0e7bf8b31abf88",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 42003,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "569a5bd00a1e0ccf3d0e2a83a16a97db6ce7337f",
+      "path": "src/tools/execute.ts",
+      "resource_id": "res-05d3ebdfce6c78b8b929",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 19226,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4b102a655fc6364e00f11df68f0e04f30fac9de4",
+      "path": "src/tools/forge-tools.ts",
+      "resource_id": "res-8bd750f2543b0f47a2f1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 854,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "3fb3b36f15c8457856686ca4f7e719011c26ee67",
+      "path": "src/tools/network-retry.ts",
+      "resource_id": "res-e2e9f2d9f7315b22a8d0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4667,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "1089ab3e07187e0b6aa9642c2b3436986bc80d9d",
+      "path": "src/tools/response-body.ts",
+      "resource_id": "res-f5f26c1827322a8db759",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4032,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "297e24adbe67c1644c05969244d1c2482bc52e4f",
+      "path": "src/tools/search.ts",
+      "resource_id": "res-aa3360856c18601915d6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10205,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "b3b10bfaf973ce12feafc032917b6c68b928e04d",
+      "path": "src/tools/submit-feedback.ts",
+      "resource_id": "res-909c0c18701c9b6988a0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1106,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "c246d3b5b4cbd403ff9a1f8c292ab8755cb0a404",
+      "path": "src/tools/tool-error.ts",
+      "resource_id": "res-b5196980e805041efe76",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4348,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "33d80be6010279bc80a472b0554c3789f5f3c986",
+      "path": "src/tools/tool-list-response.ts",
+      "resource_id": "res-56f826950cd4fe7f171f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5054,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "09521e5ec2f11bc59fe564fd1e1d50e9bf720777",
+      "path": "src/tools/whoami.ts",
+      "resource_id": "res-0cb363d42810a141d29a",
+      "role": "entrypoint",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "d27457aecc5f0e93f5fda9e6c6eeb023a1032731",
+    "tree": "895ff7cedbf00464e09eca9067314d33c9b87b6f"
+  }
+}

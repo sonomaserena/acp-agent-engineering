@@ -1,0 +1,426 @@
+{
+  "directories": {
+    "docs": "4fd2cebe72ec99cacb2f3b4605c50d6cbd4bdc29",
+    "docs/config": "4a00b17f224c6136c7e5c9a05a0ec281ae983b22",
+    "docs/usage": "abcb312d79a28d203455f8df9abb2fdb7e9052d4",
+    "sweagent": "6285b9d792d83a4342070f01a9b2f9c788942488",
+    "sweagent/agent": "1e6952f426eac321e11c80f562f20fc6ae475a0e",
+    "sweagent/environment": "06eaae6182347e02701533eed8b9019e487f36c7"
+  },
+  "entries": [
+    {
+      "bytes": 1147,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "e702436e21844c5c519de31ab68277a6d3b427d9",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 8158,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "SWE-agent enables your language model of choice (e.g. GPT-4o or Claude Sonnet 4) to autonomously use tools to [fix issues in real GitHub repositories](https://swe-agent.com/latest/usage/hello_world), [find cybersecurity vulnerabilities](https://enigma-agent.com/), or [perform any custom\u2026",
+        "references": [
+          "https://github.com/SWE-agent/mini-SWE-agent",
+          "https://github.com/SWE-agent/mini-swe-agent",
+          "https://github.com/SWE-bench/SWE-smith"
+        ]
+      },
+      "mode": "100644",
+      "oid": "e241ede47c338b69eb13cbc5423047e1edf1d50f",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3127,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page contains details describing how to write your own configurations to control how agents can interact with the `SWEEnv` environment.",
+        "title": "Configuration"
+      },
+      "mode": "100644",
+      "oid": "4f5716088bc53d7b31f9faf17640778471184efa",
+      "path": "docs/config/config.md",
+      "resource_id": "res-bcc8bf4beca3fddb4f9e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2868,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "An important way to show LMs how to use commands and interact with the environment is through providing a demonstration - which is basically a completed [trajectory](../usage/trajectories.md) that the LM can learn from.",
+        "title": "Changing the demonstrations"
+      },
+      "mode": "100644",
+      "oid": "83d5979ea2f617f659629811d1220c946fc30bda",
+      "path": "docs/config/demonstrations.md",
+      "resource_id": "res-39c17d5569ca052cceca",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1311,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page details all environment variables that are currently in use by SWE-agent.",
+        "title": "Environment variables"
+      },
+      "mode": "100644",
+      "oid": "8dc584ad62129e4220d380cbcae5c017989e577c",
+      "path": "docs/config/env.md",
+      "resource_id": "res-e69092ad44d0379e6b7d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 891,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "SWE-agent runs on docker images (`python:3.11` by default). If you are running on SWE-Bench, every instance has a docker image that we pull from dockerhub.",
+        "title": "Environments"
+      },
+      "mode": "100644",
+      "oid": "fdcf60207d5d5cd3686736398307c817be0a9d97",
+      "path": "docs/config/environments.md",
+      "resource_id": "res-18f540b2cafa9690bc40",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5467,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "See [the model section](../installation/keys.md) in the installation guide. Remember to unset spending limits and configure the action parser if you cannot support function calling.",
+        "title": "Models"
+      },
+      "mode": "100644",
+      "oid": "dd1aff0eb82773f41447e6eb6237fb5a03d7a99d",
+      "path": "docs/config/models.md",
+      "resource_id": "res-45d63f825803095445fc",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1060,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The following diagram illustrates where each template is shown within a single episode of solving one task instance."
+      },
+      "mode": "100644",
+      "oid": "0b4afcade9a75b94fe373239112b2b4827014280",
+      "path": "docs/config/templates.md",
+      "resource_id": "res-e67e46b107127fc14c0a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2203,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Tools are one one of the ways to configure and extend the agent.",
+        "title": "Configuring tools"
+      },
+      "mode": "100644",
+      "oid": "2eea7af763afcb15071630b238a7d7878fdf5dc0",
+      "path": "docs/config/tools.md",
+      "resource_id": "res-af4cc2dc8a72335a0900",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8624,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Every SWE-agent tool is organized as a \"bundle\" - a directory containing:",
+        "title": "Adding Custom Tools"
+      },
+      "mode": "100644",
+      "oid": "730cb4482b115ced32dbd64d1dbf3a517610b2e2",
+      "path": "docs/usage/adding_custom_tools.md",
+      "resource_id": "res-ad0a5e5791d324b34f3f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 9695,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "So you've decided to run SWE-agent on a lot of issues in parallel. Great, the `run-batch` command is exactly here for that. Let's run on three [SWE-bench](https://www.swebench.com/) issues which will be downloaded automatically.",
+        "title": "Batch mode"
+      },
+      "mode": "100644",
+      "oid": "d176314ae6f69a8b8a8699696f337ac57cb0d983",
+      "path": "docs/usage/batch_mode.md",
+      "resource_id": "res-10d63eb98e257b0fec02",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12112,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Before we start with a more structured explanation of the command line options, here are a few examples that you might find immediately useful:",
+        "title": "Command line basics"
+      },
+      "mode": "100644",
+      "oid": "035cfe6ae8fcca98eb5b01ab37b024a6267cf295",
+      "path": "docs/usage/cl_tutorial.md",
+      "resource_id": "res-6d53f871acf223cd3bd9",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1354,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "All functionality of SWE-agent is available via the command line interface via the `sweagent` command.",
+        "title": "SWE-agent command line interface"
+      },
+      "mode": "100644",
+      "oid": "c993977e15f6b6b02fdd88e4ff109398a0e69f7f",
+      "path": "docs/usage/cli.md",
+      "resource_id": "res-663fe42f952ce882f90c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6148,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Let's start with a new problem statement. For this, put the problem you want to solve in a markdown file `problem.md`, for example:",
+        "title": "Using SWE-agent for coding challenges"
+      },
+      "mode": "100644",
+      "oid": "0c5f6cf2f1ed961bf79d15a965d72e06950d49c7",
+      "path": "docs/usage/coding_challenges.md",
+      "resource_id": "res-356249844eb7af4e4802",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3949,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Examples of configurations for SWE-bench submissions:",
+        "title": "Competitive runs"
+      },
+      "mode": "100644",
+      "oid": "4ebc116f658ca47dd7ceb0b820fa82e9411dd1e3",
+      "path": "docs/usage/competitive_runs.md",
+      "resource_id": "res-c48e33f652ca87740dfd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4538,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "After installing SWE-agent, you have the `sweagent` command available. Run `sweagent --help` to see the list of subcommands. The most important ones are",
+        "title": "Hello world"
+      },
+      "mode": "100644",
+      "oid": "01d7c8b509d75b446aa5bca125ce8a23d3792a3a",
+      "path": "docs/usage/hello_world.md",
+      "resource_id": "res-b841e7c3453dd8e1986f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1668,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This part of the documentation covers more details about configuring and developing SWE-agent. Just want to run it? See [getting started](../index.md) instead!",
+        "title": "User guides"
+      },
+      "mode": "100644",
+      "oid": "a1b7a9d4cbab59a59b665de1348f572db20d365d",
+      "path": "docs/usage/index.md",
+      "resource_id": "res-15c410571e14efe10767",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2925,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "You should see a folder called `trajectories` in your working directory. Let's go to one of the *experiment directories*:",
+        "title": "Inspecting trajectories"
+      },
+      "mode": "100644",
+      "oid": "a590fb7ab89e4ff15dd8ab8000cad2f769a99e4b",
+      "path": "docs/usage/inspector.md",
+      "resource_id": "res-65e0a4057481c8eec1db",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 604,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Given an unsorted integer array nums. Return the smallest positive integer that is not present in nums."
+      },
+      "mode": "100644",
+      "oid": "26ae86f414e55949013caff685187460747f6b37",
+      "path": "docs/usage/leetcode_example.md",
+      "resource_id": "res-4eff511637cd9fe89f40",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4301,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "SWE-agent supports multimodal AI models that can process both text and images. This enables the agent to work with visual context from GitHub issues, such as screenshots, diagrams, and UI mockups.",
+        "title": "Multimodal Support"
+      },
+      "mode": "100644",
+      "oid": "7bf06319289a0d42a56d27b62c78151d2556ce16",
+      "path": "docs/usage/multimodal.md",
+      "resource_id": "res-e863837e816ea934abaa",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4789,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The [`trajectories/`](https://github.com/SWE-agent/SWE-agent/tree/main/trajectories) folder is the default location that experiment results (for example invocations of [`sweagent run`](cl_tutorial.md)) will be written to.",
+        "title": "Output files"
+      },
+      "mode": "100644",
+      "oid": "ae63a6861c07d2073482e532cdb4f0a35986f241",
+      "path": "docs/usage/trajectories.md",
+      "resource_id": "res-41d4d570606dc21e67c6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 550,
+      "kind": "document",
+      "metadata": {
+        "excerpt": "Congratulations, this is currently the last tutorial!",
+        "title": "What's next?"
+      },
+      "mode": "100644",
+      "oid": "b2d28f8cd13e9ba1bfc9e9876a490f87fec9280e",
+      "path": "docs/usage/whats_next.md",
+      "resource_id": "res-b5d6d57d0404fc31b6d4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 0,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "path": "sweagent/agent/__init__.py",
+      "resource_id": "res-5a8eb33fd383539b5366",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 12060,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "61f1c8a0eda827e7b4e7b3322b5b947e706ec777",
+      "path": "sweagent/agent/action_sampler.py",
+      "resource_id": "res-5a8eb33fd383539b5366",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 55804,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "4844aeb7c42e06121fe37ba223e9263c04b53c3b",
+      "path": "sweagent/agent/agents.py",
+      "resource_id": "res-5a8eb33fd383539b5366",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 14869,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "2ca8c03dfa7a2f8f8f4bd9b7f47108f37d972b2b",
+      "path": "sweagent/agent/history_processors.py",
+      "resource_id": "res-5a8eb33fd383539b5366",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 37757,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "496b226574b84c1b65edde284dfbfaa48b4f4b8d",
+      "path": "sweagent/agent/models.py",
+      "resource_id": "res-5a8eb33fd383539b5366",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 11064,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "881d54bc9fcfd2245a146c783c5b4a568091858e",
+      "path": "sweagent/agent/problem_statement.py",
+      "resource_id": "res-5a8eb33fd383539b5366",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 25829,
+      "kind": "code",
+      "metadata": {
+        "excerpt": "The reviewer implements a retry loop for the agent to retry solving the issue and to select the best solution."
+      },
+      "mode": "100644",
+      "oid": "546441ef2f85fd8f1f09d45c9dea541cbd854b94",
+      "path": "sweagent/agent/reviewer.py",
+      "resource_id": "res-5a8eb33fd383539b5366",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 0,
+      "duplicate_of": "sweagent/agent/__init__.py",
+      "kind": "code",
+      "mode": "100644",
+      "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "path": "sweagent/environment/__init__.py",
+      "resource_id": "res-5a8eb33fd383539b5366",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 9519,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "655db8dd9de19b9c044ced88c0fe14b7fc63d110",
+      "path": "sweagent/environment/repo.py",
+      "resource_id": "res-5a8eb33fd383539b5366",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 10989,
+      "kind": "code",
+      "mode": "100644",
+      "oid": "cbe01952643decdf8c519b10a659e254e9a02384",
+      "path": "sweagent/environment/swe_env.py",
+      "resource_id": "res-5a8eb33fd383539b5366",
+      "role": "support",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "e72bc8e3df97f846a5a77e4a1e32de42562cc849",
+    "tree": "9f6e1896be5de13cdd6f48c49d3b452039aa7713"
+  }
+}

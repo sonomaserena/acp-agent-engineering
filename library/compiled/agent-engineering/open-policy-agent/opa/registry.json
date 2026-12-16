@@ -1,0 +1,199 @@
+{
+  "collections": [],
+  "resources": [
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1,
+        "rights": 1
+      },
+      "files": 2,
+      "fingerprint": "7298bfe0de275baa6abffab23d7c08e183a72272007a63d666648496c0940cb8",
+      "id": "res-b335630551682c19a781",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Open Policy Agent (OPA) is an open source, general-purpose policy engine that enables unified, context-aware policy enforcement across the entire stack.",
+        "title": "![logo](./logo/logo-144x144.png) Open Policy Agent"
+      },
+      "path": "README.md",
+      "status": "extracted",
+      "summary": "Open Policy Agent (OPA) is an open source, general-purpose policy engine that enables unified, context-aware policy enforcement across the entire stack.",
+      "title": "![logo](./logo/logo-144x144.png) Open Policy Agent"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "228fc49198473313fd5954e2e5da5d6146bb3b9002df1105829944bad49ffb88",
+      "id": "res-8da888bc8d023d27fa47",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "LLM models can call tools, which is sometimes called tool use. The LLM does not run a tool itself, but returns a structured request that names the tool and its parameters, and the program around the LLM, often called the harness or AI agent, runs the tool. For example, an LLM that needs to get the latest OPA\u2026",
+        "title": "Agent Tool Calling"
+      },
+      "path": "docs/docs/agent-tool-calling.mdx",
+      "status": "extracted",
+      "summary": "LLM models can call tools, which is sometimes called tool use. The LLM does not run a tool itself, but returns a structured request that names the tool and its parameters, and the program around the LLM, often called the harness or AI agent, runs the tool. For example, an LLM that needs to get the latest OPA\u2026",
+      "title": "Agent Tool Calling"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "1a786eeae6eb7ec6b14ccad67472207cf3fb50fb6c1daddf0ec413b3123f9e72",
+      "id": "res-1c1df2df1913d5402a75",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "OPA supports implementing policy-as-code guardrails in <abbr title=\"continuous integration/continuous deployment\">CI/CD</abbr> pipelines. With OPA, you can automatically verify configurations, validate outputs, and enforce organizational policies before code reaches production. OPA can implement custom checks\u2026",
+        "title": "Using OPA in CI/CD Pipelines"
+      },
+      "path": "docs/docs/cicd/index.md",
+      "status": "extracted",
+      "summary": "OPA supports implementing policy-as-code guardrails in <abbr title=\"continuous integration/continuous deployment\">CI/CD</abbr> pipelines. With OPA, you can automatically verify configurations, validate outputs, and enforce organizational policies before code reaches production. OPA can implement custom checks\u2026",
+      "title": "Using OPA in CI/CD Pipelines"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "9b174afd6e5eafc9d57900c3a47f3c0cf4647ef63928e242b5536914f31cd852",
+      "id": "res-6d6c29e11efae8ae3564",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "The commands exposed in the `opa` executable are listed here in alphabetical order.",
+        "title": "CLI Reference"
+      },
+      "path": "docs/docs/cli.md",
+      "status": "extracted",
+      "summary": "The commands exposed in the `opa` executable are listed here in alphabetical order.",
+      "title": "CLI Reference"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "44d476a013bf6ff3e4108e2ebd0c01a9ff036f9d33f6377f72feb7e34beae402",
+      "id": "res-335b1042af1db9f08ca5",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "OPA exposes domain-agnostic APIs that your service can call to manage and enforce policies. Read this page if you want to integrate an application, service, or tool with OPA.",
+        "title": "Integrating OPA"
+      },
+      "path": "docs/docs/integration.md",
+      "status": "extracted",
+      "summary": "OPA exposes domain-agnostic APIs that your service can call to manage and enforce policies. Read this page if you want to integrate an application, service, or tool with OPA.",
+      "title": "Integrating OPA"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "8ec5187584789c9abb6e88de9676f0157652cd20417d8f75d1f45bff72b375b0",
+      "id": "res-6f129401c99a20bb0980",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "OPA can periodically report decision logs to remote HTTP servers, using custom plugins, or to the console output; or any combination thereof. The decision logs contain events that describe policy queries. Each event includes the policy that was queried, the input to the query, bundle metadata, and other information\u2026",
+        "title": "Decision Logs"
+      },
+      "path": "docs/docs/management-decision-logs.md",
+      "status": "extracted",
+      "summary": "OPA can periodically report decision logs to remote HTTP servers, using custom plugins, or to the console output; or any combination thereof. The decision logs contain events that describe policy queries. Each event includes the policy that was queried, the input to the query, bundle metadata, and other information\u2026",
+      "title": "Decision Logs"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "ac9e1dccae70095477fdc8e15b0ad0cb2199ea5119bafb5dd3c784bfcf21a1b0",
+      "id": "res-012e0ff834cae3786364",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "OPA is purpose built for policy evaluation and uses its declarative language Rego to reason about structured data like API requests, infrastructure-as-code files, and configuration data. Rego lets you express desired rules and decisions as code, and is designed to be easy to read and write while being optimized for\u2026",
+        "title": "Policy Language"
+      },
+      "path": "docs/docs/policy-language.md",
+      "status": "extracted",
+      "summary": "OPA is purpose built for policy evaluation and uses its declarative language Rego to reason about structured data like API requests, infrastructure-as-code files, and configuration data. Rego lets you express desired rules and decisions as code, and is designed to be easy to read and write while being optimized for\u2026",
+      "title": "Policy Language"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "e0a12d63adb1d549eff1a25fa2aebaf8a5435881660190783aaefc1ac7a7ba55",
+      "id": "res-6a30746e2f7803f74498",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This document provides guidelines for deploying OPA inside untrusted environments. You should read this document if you are deploying OPA as a service.",
+        "title": "Security"
+      },
+      "path": "docs/docs/security.md",
+      "status": "extracted",
+      "summary": "This document provides guidelines for deploying OPA inside untrusted environments. You should read this document if you are deploying OPA as a service.",
+      "title": "Security"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 3
+      },
+      "files": 3,
+      "fingerprint": "9075d8a2bbe4e5f26c70268cd1d5ef952d47ddd82e4dad3e66bd9f937a27ecac",
+      "id": "res-dbb43f85605b6c9aa21d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "support-set",
+      "path": "v1/",
+      "status": "review",
+      "summary": "",
+      "title": "v1"
+    }
+  ],
+  "snapshots": {},
+  "source": {
+    "commit": "dcbe443b1b1f59e1f2c839258a36ad26f3be4013",
+    "tree": "41fdd6b045f9256799b0b32c3c7f8ec20052c8ec"
+  },
+  "version": 1
+}

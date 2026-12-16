@@ -1,0 +1,22 @@
+{
+  "code": {
+    "count": 2,
+    "guide": "categories/code-5694d08a.md",
+    "records": "categories/code-5694d08a.json"
+  },
+  "document": {
+    "count": 7,
+    "guide": "categories/document-43cc23fa.md",
+    "records": "categories/document-43cc23fa.json"
+  },
+  "guide": {
+    "count": 1,
+    "guide": "categories/guide-83ca68be.md",
+    "records": "categories/guide-83ca68be.json"
+  },
+  "support-set": {
+    "count": 1,
+    "guide": "categories/support-set-ce92ac75.md",
+    "records": "categories/support-set-ce92ac75.json"
+  }
+}

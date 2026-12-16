@@ -1,0 +1,200 @@
+[
+  {
+    "fingerprint": "9932cc8f778da09a350b2719cd552decc682cf3aa56c447ee4fc03008d1c902c",
+    "id": "res-394059c43993a34ec7a8",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/agent-message-text/AgentMessageText.ts",
+    "title": "AgentMessageText.ts"
+  },
+  {
+    "fingerprint": "434c0d27a5fbd2e1e9b92ecd185636d58375bdb245f9072c03b6733726b7da3a",
+    "id": "res-4f392f10542a189531c1",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/agent-message-text/CodexFileCitations.ts",
+    "title": "CodexFileCitations.ts"
+  },
+  {
+    "fingerprint": "3d4d0b177b080f4bc3a501e04fa96ce7e6d2222cae2bf6f4376bbda15faeefc4",
+    "id": "res-432e8bd695cf39083fc9",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/agent-message-text/CodexHeartbeat.ts",
+    "title": "CodexHeartbeat.ts"
+  },
+  {
+    "fingerprint": "e6a10aa2c9863ea1f2a07e711c6071f2617263823863cf45e12f96a59272e5b2",
+    "id": "res-fa3be8bebcd929423f6c",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/app-server-recovery/AppServerExit.ts",
+    "title": "AppServerExit.ts"
+  },
+  {
+    "fingerprint": "0bcff9e4086ce20c1ed378bc276bb0bf32241fa59dd47a0a369f3c41bb0edb21",
+    "id": "res-d7f29b74c29e8843540a",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/app-server-recovery/AppServerRecovery.ts",
+    "title": "AppServerRecovery.ts"
+  },
+  {
+    "fingerprint": "2f22d203484466b0092c9d5bddea72df05ff6d1f6d719beee70a23cb261a735a",
+    "id": "res-10b09567e2ca7127cca5",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/app-server-recovery/CodexAppServerSupervisor.ts",
+    "title": "CodexAppServerSupervisor.ts"
+  },
+  {
+    "fingerprint": "5ab0de8ed6a4cd12694f689f78bda9d1951a781b6755f66e6b092595b82a3b56",
+    "id": "res-cbb6a54dd945fd24e310",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/app-server-recovery/ConnectionLoss.ts",
+    "title": "ConnectionLoss.ts"
+  },
+  {
+    "fingerprint": "9a5b8f63e3d65495a5aacefbe7d6c370ef723fe2e63d71904ff6ceecff666723",
+    "id": "res-b8f44a39ce68acd0dcf0",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/app-server-recovery/CrashLoopGuard.ts",
+    "title": "CrashLoopGuard.ts"
+  },
+  {
+    "fingerprint": "98b9d4e86cf8a0b530b076801d3c624a4a0880bc5a9ebc7a11cc2bac0edc538c",
+    "id": "res-d93e4b32aef4c73b2b4a",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/app-server-recovery/LossAwareConnection.ts",
+    "title": "LossAwareConnection.ts"
+  },
+  {
+    "fingerprint": "44df86bba1b7b2cf1a2403e3a26aa1ffbfdcf5a9f7f6a05ccf33f23b0792d956",
+    "id": "res-0d34173fab1b8c693aad",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/async-tasks/AcpAsyncTasks.ts",
+    "title": "AcpAsyncTasks.ts"
+  },
+  {
+    "fingerprint": "4915c9f3da68f70bc72a42e27a67e6bc8b264275f5dae869c3a40cad0acf620b",
+    "id": "res-554630c74ca238bbd445",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/async-tasks/AsyncTaskExtension.ts",
+    "title": "AsyncTaskExtension.ts"
+  },
+  {
+    "fingerprint": "ab5f4ee17bef52de9fe17b9beb037c1e0a081dd41c1cf446a0cecfc0e794dec6",
+    "id": "res-92662734610317bf1f33",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/async-tasks/BackgroundTerminalApi.ts",
+    "title": "BackgroundTerminalApi.ts"
+  },
+  {
+    "fingerprint": "7193ea6ea76f697a47244513fdd96ab785c597dc4e8dc64ad3537a1454b76903",
+    "id": "res-8fe9007bdb349c550e27",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/async-tasks/CodexBackgroundTasks.ts",
+    "title": "CodexBackgroundTasks.ts"
+  },
+  {
+    "fingerprint": "40194080e028f0f14fb7429c06085149c9ab50266e9d42ca83cf746d737238a5",
+    "id": "res-ed34abc3b610da3bfda2",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/permissions/CodexApprovalHandler.ts",
+    "title": "CodexApprovalHandler.ts"
+  },
+  {
+    "fingerprint": "05857bb0d2d88677dfe4a1e41ad481f80aee3b71a40368ff0fa05e1bebfa3ca6",
+    "id": "res-40d2cbccd70f6d14820c",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/permissions/command-decision-contract.ts",
+    "title": "command-decision-contract.ts"
+  },
+  {
+    "fingerprint": "21180ba40691af85ba680405b28320b15da533c57e12897a62a198470cea3103",
+    "id": "res-fc318c0df424df8f4959",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/permissions/json.ts",
+    "title": "json.ts"
+  },
+  {
+    "fingerprint": "7e089817f7c9749727f0842f1bd0c2bcb49c46a76ec95450ccae411834cd0a6c",
+    "id": "res-ee32c1262abaacd04900",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/permissions/lifecycle.ts",
+    "title": "lifecycle.ts"
+  },
+  {
+    "fingerprint": "c52b429c810dae398b40bf503490356911b18ded65a4eac6dd9032f21d2253ae",
+    "id": "res-17a343e603702552aa37",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/permissions/mcp.ts",
+    "title": "mcp.ts"
+  },
+  {
+    "fingerprint": "025dde38a638634d9cf18ca55988d59a4c0de2058da28663dd03ca6407ed4dcb",
+    "id": "res-53ab132da3471119e0b9",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/permissions/metadata.ts",
+    "title": "metadata.ts"
+  },
+  {
+    "fingerprint": "8026bd26fdebadae43873da1861cee43efba43bfb2b2828cb489dd809f4de4fa",
+    "id": "res-c98ebc59aa0558066be1",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/permissions/option-ids.ts",
+    "title": "option-ids.ts"
+  },
+  {
+    "fingerprint": "273626a90f3418bdfd9fb7082de1ed48a4de0efc84bb38101d5741bee7a78550",
+    "id": "res-32adb70778048a481a80",
+    "issues": [
+      "needs description"
+    ],
+    "path": "src/permissions/options.ts",
+    "title": "options.ts"
+  },
+  {
+    "fingerprint": "a168a4a201dd2da76c6a4a47a9c32bc5e3f2b019890c9413a1f725a7fd545199",
+    "id": "ref-8c3dc2a0187cafccea2a",
+    "issues": [
+      "external reference not inspected"
+    ],
+    "path": "https://github.com/openai/codex",
+    "title": "https://github.com/openai/codex"
+  }
+]

@@ -1,0 +1,584 @@
+{
+  "imported": [
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "oid": "1de02305f81f6dc087b6229a1d86a31774d2fa31"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "oid": "6627295d870c191f845e426c07930e4f2e1dcd76"
+    },
+    {
+      "path": "docs/get-started/_registry_agents.mdx",
+      "mode": "100644",
+      "oid": "a982be1b5824c414f836cac41b9f30bd4e3bedbe"
+    },
+    {
+      "path": "docs/get-started/agents.mdx",
+      "mode": "100644",
+      "oid": "5ee566102e7e78c0f909b9845d3ac000ad8cd37c"
+    },
+    {
+      "path": "docs/get-started/architecture.mdx",
+      "mode": "100644",
+      "oid": "87966308ed95320fe4b58f5429672e4ce9e181be"
+    },
+    {
+      "path": "docs/get-started/clients.mdx",
+      "mode": "100644",
+      "oid": "d954f0496bded2c1b8b1125f17071132bd2f801c"
+    },
+    {
+      "path": "docs/get-started/introduction.mdx",
+      "mode": "100644",
+      "oid": "e5890c2bbc21bdf5a5967fa4af8e0aa610c92958"
+    },
+    {
+      "path": "docs/get-started/registry.mdx",
+      "mode": "100644",
+      "oid": "bda085d6cd3a4a9ce36d106c6bc3b99cbe160edd"
+    },
+    {
+      "path": "docs/get-started/related-protocols.mdx",
+      "mode": "100644",
+      "oid": "0169b1cfc743aed268941eb68d0d7697b9c59d6f"
+    },
+    {
+      "path": "docs/protocol/v1/agent-plan.mdx",
+      "mode": "100644",
+      "oid": "410b0bfcaf7b6a6eac35efbf7aa4cee04944daea"
+    },
+    {
+      "path": "docs/protocol/v1/authentication.mdx",
+      "mode": "100644",
+      "oid": "ab014ca4965b1f19e0ea71bebb7f5a808c380a02"
+    },
+    {
+      "path": "docs/protocol/v1/cancellation.mdx",
+      "mode": "100644",
+      "oid": "e50493a70933f26d6a7cf605deffd2fb7d23f708"
+    },
+    {
+      "path": "docs/protocol/v1/content.mdx",
+      "mode": "100644",
+      "oid": "abff7ab675964bc2435a9ff558b7f546a8fcff01"
+    },
+    {
+      "path": "docs/protocol/v1/elicitation.mdx",
+      "mode": "100644",
+      "oid": "8115c6822ab93d1cc41bf491541024d7d65f302c"
+    },
+    {
+      "path": "docs/protocol/v1/error.mdx",
+      "mode": "100644",
+      "oid": "843cf8669c5a79ad073838300f68996f322d62b2"
+    },
+    {
+      "path": "docs/protocol/v1/extensibility.mdx",
+      "mode": "100644",
+      "oid": "32e13da193f5d621c6aad6127847f6010d5cac89"
+    },
+    {
+      "path": "docs/protocol/v1/file-system.mdx",
+      "mode": "100644",
+      "oid": "62fff50a2b8d23596dff133de41f01f3a59c714b"
+    },
+    {
+      "path": "docs/protocol/v1/initialization.mdx",
+      "mode": "100644",
+      "oid": "7aeb9737b3079300b66192c262f71b3152a5031f"
+    },
+    {
+      "path": "docs/protocol/v1/overview.mdx",
+      "mode": "100644",
+      "oid": "c24bc88fda33af6b881dd774d71e586e6bff70e7"
+    },
+    {
+      "path": "docs/protocol/v1/prompt-turn.mdx",
+      "mode": "100644",
+      "oid": "272e34e861c7f6930ce58f7bcc571b0332309f92"
+    },
+    {
+      "path": "docs/protocol/v1/schema.mdx",
+      "mode": "100644",
+      "oid": "401ae5a52a6dc48434e08497838bc0e9074120ef"
+    },
+    {
+      "path": "docs/protocol/v1/security.mdx",
+      "mode": "100644",
+      "oid": "fc76703610708cef9578f72e3479fc4a0d8be04b"
+    },
+    {
+      "path": "docs/protocol/v1/session-config-options.mdx",
+      "mode": "100644",
+      "oid": "0d3deeae73f6e1118af3471bfa8758e7e2a15bee"
+    },
+    {
+      "path": "docs/protocol/v1/session-delete.mdx",
+      "mode": "100644",
+      "oid": "a05f5a0219a0daecc60803e6c7f3d09c75618a6e"
+    },
+    {
+      "path": "docs/protocol/v1/session-list.mdx",
+      "mode": "100644",
+      "oid": "ef2aabf63a61b28df9e719f562aed0a0c1132530"
+    },
+    {
+      "path": "docs/protocol/v1/session-modes.mdx",
+      "mode": "100644",
+      "oid": "0781b4e552124b3ec5c93a4f64e865fc0860168c"
+    },
+    {
+      "path": "docs/protocol/v1/session-setup.mdx",
+      "mode": "100644",
+      "oid": "9e7bd4d1a9877bc03baaaf2f5de517f6c3aa36d6"
+    },
+    {
+      "path": "docs/protocol/v1/session-titles.mdx",
+      "mode": "100644",
+      "oid": "d2caf563a4b5b5098b77344909f134318e6c16aa"
+    },
+    {
+      "path": "docs/protocol/v1/slash-commands.mdx",
+      "mode": "100644",
+      "oid": "bf14ff726d9e5ba1fc3d4e16e9bbdcf417d3315e"
+    },
+    {
+      "path": "docs/protocol/v1/subagents.mdx",
+      "mode": "100644",
+      "oid": "e023f567be9757e585affbe26ae8b163b51ce740"
+    },
+    {
+      "path": "docs/protocol/v1/terminals.mdx",
+      "mode": "100644",
+      "oid": "6a5fb5c672ee0a81853659934a9cea1d6eade8e6"
+    },
+    {
+      "path": "docs/protocol/v1/tool-calls.mdx",
+      "mode": "100644",
+      "oid": "078ae1afb630d42762738d8f114157056d9b673b"
+    },
+    {
+      "path": "docs/protocol/v1/transports.mdx",
+      "mode": "100644",
+      "oid": "0d6ae6e1c295734bca8a243ac8cd132038f1b1f3"
+    },
+    {
+      "path": "docs/protocol/v2/agent-plan.mdx",
+      "mode": "100644",
+      "oid": "aedae91f39ff8e32e618d6bfce4292417045cebb"
+    },
+    {
+      "path": "docs/protocol/v2/authentication.mdx",
+      "mode": "100644",
+      "oid": "d0c9eeb4668e147e5f21ae92b8a7e1dbed8c1b1c"
+    },
+    {
+      "path": "docs/protocol/v2/cancellation.mdx",
+      "mode": "100644",
+      "oid": "0acb988bea7477c0e9051d86acc16337f5206a7d"
+    },
+    {
+      "path": "docs/protocol/v2/content.mdx",
+      "mode": "100644",
+      "oid": "ce9a8911f9903916c2bd43856201e9d64f55903e"
+    },
+    {
+      "path": "docs/protocol/v2/elicitation.mdx",
+      "mode": "100644",
+      "oid": "4ac56e5afbaee4db5d349b86ecf0fe15bc749857"
+    },
+    {
+      "path": "docs/protocol/v2/error.mdx",
+      "mode": "100644",
+      "oid": "874df2b91e4295b98c0a8a6d1a02fe69e428ecc3"
+    },
+    {
+      "path": "docs/protocol/v2/extensibility.mdx",
+      "mode": "100644",
+      "oid": "44d14f0d75df66b20b90928df79c985427a5629d"
+    },
+    {
+      "path": "docs/protocol/v2/initialization.mdx",
+      "mode": "100644",
+      "oid": "01f5ee15d7b3353b1136037093762fa26c0c4c17"
+    },
+    {
+      "path": "docs/protocol/v2/migration.mdx",
+      "mode": "100644",
+      "oid": "ada8a13585acf12423018bfa71aadbb1cd8d4cb2"
+    },
+    {
+      "path": "docs/protocol/v2/overview.mdx",
+      "mode": "100644",
+      "oid": "fcd3a339cfa64fb43b23c7a8d356d5a02ee90eb5"
+    },
+    {
+      "path": "docs/protocol/v2/prompt-lifecycle.mdx",
+      "mode": "100644",
+      "oid": "0bb02e93251cdbe336ff68947193bf6b9151ab41"
+    },
+    {
+      "path": "docs/protocol/v2/schema.mdx",
+      "mode": "100644",
+      "oid": "7078706c01b09bb555a55238098bad07a74e1e68"
+    },
+    {
+      "path": "docs/protocol/v2/security.mdx",
+      "mode": "100644",
+      "oid": "90eb7609fd35de1b9b26d37a8fe176cd33827975"
+    },
+    {
+      "path": "docs/protocol/v2/session-config-options.mdx",
+      "mode": "100644",
+      "oid": "663fc07fc773ed5a8df30d2fd3cce3f67f16c413"
+    },
+    {
+      "path": "docs/protocol/v2/session-delete.mdx",
+      "mode": "100644",
+      "oid": "f57793fa5728dda14707064cfb99796dd9fb85fb"
+    },
+    {
+      "path": "docs/protocol/v2/session-list.mdx",
+      "mode": "100644",
+      "oid": "174b311be4def4615143ff293a02364c9f3ec38e"
+    },
+    {
+      "path": "docs/protocol/v2/session-setup.mdx",
+      "mode": "100644",
+      "oid": "bdc3fef68121390e45b62c8d8680edddd359a215"
+    },
+    {
+      "path": "docs/protocol/v2/session-titles.mdx",
+      "mode": "100644",
+      "oid": "a3f98eb39732fc0678b9d387c940f1c2c65ac979"
+    },
+    {
+      "path": "docs/protocol/v2/slash-commands.mdx",
+      "mode": "100644",
+      "oid": "c2120e9da76eec408089a96ad0d33aa51c740ef5"
+    },
+    {
+      "path": "docs/protocol/v2/subagents.mdx",
+      "mode": "100644",
+      "oid": "b9623af3d4b5aba7c4877f2b5df25cda03bf8981"
+    },
+    {
+      "path": "docs/protocol/v2/tool-calls.mdx",
+      "mode": "100644",
+      "oid": "ac6af4400c71f6102323c0d00d386374b8ead8ef"
+    },
+    {
+      "path": "docs/protocol/v2/transports.mdx",
+      "mode": "100644",
+      "oid": "34ff514cb71923b5f9abc350e1fb6cb41f13482e"
+    },
+    {
+      "path": "schema/v1/meta.json",
+      "mode": "100644",
+      "oid": "c2479a5e249e480aecb8ec57766f38298c3aa4f5"
+    },
+    {
+      "path": "schema/v1/meta.unstable.json",
+      "mode": "100644",
+      "oid": "156eee7c3887e5bb3e644e750bae0ff3f204d09a"
+    },
+    {
+      "path": "schema/v1/schema.json",
+      "mode": "100644",
+      "oid": "1a3ffa801c6f78d7ab70e8c183d4da4bd8ee6e2a"
+    },
+    {
+      "path": "schema/v1/schema.unstable.json",
+      "mode": "100644",
+      "oid": "1f2022bbbaaf0ee4790121601529fa88745ae525"
+    },
+    {
+      "path": "schema/v2/meta.json",
+      "mode": "100644",
+      "oid": "061b3f879864283d806055ec61862df2338943c1"
+    },
+    {
+      "path": "schema/v2/meta.unstable.json",
+      "mode": "100644",
+      "oid": "be0e8eebc1a565df425379e257c8fdec4e803901"
+    },
+    {
+      "path": "schema/v2/schema.json",
+      "mode": "100644",
+      "oid": "342d3a406c33a1bd0a42be7f983ea2f2b2b21751"
+    },
+    {
+      "path": "schema/v2/schema.unstable.json",
+      "mode": "100644",
+      "oid": "d2635a93a55663a8602ffbb0011071a0b094bf60"
+    }
+  ],
+  "omitted": {
+    ".github/CODEOWNERS": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/ISSUE_TEMPLATE/05_bug_report.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/ISSUE_TEMPLATE/10_accepted_protocol_changes.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/ISSUE_TEMPLATE/config.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/dependabot.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/ci.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/deny.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/publish-schema.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/release-plz.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/sync-registry.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".gitignore": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".prettierignore": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".prettierrc": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".release-plz.toml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "AGENTS.md": "Not in the reviewed research scope; use pinned upstream link",
+    "CHANGELOG.md": "Not in the reviewed research scope; use pinned upstream link",
+    "CLAUDE.md": "Git link or nonregular entry; not dereferenced",
+    "CODE_OF_CONDUCT.md": "Not in the reviewed research scope; use pinned upstream link",
+    "CONTRIBUTING.md": "Not in the reviewed research scope; use pinned upstream link",
+    "Cargo.lock": "Not in the reviewed research scope; use pinned upstream link",
+    "Cargo.toml": "Not in the reviewed research scope; use pinned upstream link",
+    "GOVERNANCE.md": "Not in the reviewed research scope; use pinned upstream link",
+    "MAINTAINERS.md": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/Cargo.toml": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/dispatch.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/lib.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/rpc.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/serde_util.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v1/agent.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v1/client.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v1/content.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v1/elicitation.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v1/error.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v1/ext.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v1/mcp.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v1/mod.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v1/plan.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v1/protocol_level.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v1/proxy.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v1/quota.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v1/rpc.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v1/tool_call.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/agent.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/client.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/content.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/elicitation.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/error.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/ext.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/mcp.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/mod.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/plan.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/protocol_level.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/proxy.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/quota.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/rpc.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/schema_util.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/terminal.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/v2/tool_call.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/src/version.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-client-protocol-schema/tests/compaction.rs": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "agent-client-protocol-schema/tests/experimental_compatibility.rs": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "agent-client-protocol-schema/tests/method_dispatch.rs": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "clippy.toml": "Not in the reviewed research scope; use pinned upstream link",
+    "deny.toml": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/README.md": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/acp-agent-registry-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/acp-v2-draft.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/acp-v2-preview.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/additional-directories-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/auth-methods-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/auth-status-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/boolean-config-option-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/client-system-prompt-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/elicitation-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/implementation-information.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/logout-method-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/message-id-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/model-config-category-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/plan-operations-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/request-cancellation-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/sdk-1-0-releases.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/sergey-ignatov-lead-maintainer.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/session-close-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/session-compaction-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/session-config-options-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/session-delete-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/session-info-update-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/session-list-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/session-notices-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/session-options-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/session-resume-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/session-titles-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/session-usage-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/speed-config-category-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/subagents-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/tool-call-name-stabilized.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/announcements/transports-working-group.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/assets/acp-docs-logo-mark.webp": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/assets/acp-docs-logo.webp": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/assets/publications/ACP AppServer, Berlin, 28.01.26.pdf": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/assets/publications/ACP M\u00fcnchen, 25.02.26.pdf": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/assets/publications/ACP Schweiz, 17.02.26.pdf": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/assets/publications/ACP Talk Berlin, 2025.11.26.pdf": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/assets/publications/ACP talk Amsterdam, 29.01.26.pdf": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/assets/publications/ACP talk London, 02.06.26.pdf": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/assets/publications/ACP talk London, 11.03.26.pdf": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/assets/publications/ACP talk Shanghai, 11.04.26.pdf": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/assets/publications/ACP talk Shanghai, 21.03.26.pdf": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/brand.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/community/code-of-conduct.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/community/communication.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/community/contributing.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/community/governance.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/community/working-interest-groups.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/docs.json": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/images/architecture-diagram.png": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/images/mcp-proxy.d2": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/images/mcp-proxy.svg": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/images/mcp.d2": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/images/mcp.svg": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/images/server-client.d2": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/images/server-client.svg": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "docs/libraries/community.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/libraries/java.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/libraries/kotlin.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/libraries/python.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/libraries/rust.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/libraries/testing.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/libraries/typescript.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/logo/dark.svg": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/logo/fav-dark.png": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/logo/fav-light.png": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/logo/light.svg": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/agent-plan.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/authentication.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/cancellation.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/content.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/elicitation.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/error.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/extensibility.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/file-system.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/initialization.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/overview.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/prompt-turn.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/schema.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/security.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/session-config-options.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/session-delete.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/session-fork.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/session-list.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/session-modes.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/session-setup.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/session-titles.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/slash-commands.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/subagents.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/terminals.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/tool-calls.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v1/draft/transports.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/agent-plan.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/authentication.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/cancellation.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/content.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/elicitation.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/error.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/extensibility.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/initialization.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/overview.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/prompt-lifecycle.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/schema.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/security.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/session-config-options.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/session-delete.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/session-fork.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/session-list.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/session-setup.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/session-titles.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/slash-commands.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/subagents.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/tool-calls.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/protocol/v2/draft/transports.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/publications.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/TEMPLATE": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/about.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/acp-agent-registry.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/additional-directories.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/agent-skills.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/auth-methods.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/boolean-config-option.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/client-system-prompt.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/custom-llm-endpoint.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/elicitation.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/get-auth-state.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/introduce-rfd-process.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/logout-method.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/mcp-over-acp.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/message-id.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/meta-propagation.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/model-config-category.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/plan-operations.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/prompt-suggestions.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/proxy-chains.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/quotas-and-limits.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/request-cancellation.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/rust-sdk-v1.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-archive.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-close.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-compaction.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-config-options.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-cursors.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-delete.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-fork.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-info-update.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-list.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-notices.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-options.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-resume.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-rewind.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-set-title.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-status.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/session-usage.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/speed-config-category.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/streamable-http-websocket-transport.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/subagents.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/token-usage.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/tool-call-name.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/updates.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/background-work.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/client-filesystem-terminal-capabilities.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/diff-file-states.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/enum-variant-extension.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/idempotency-keys.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/message-updates.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/meta-patches.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/overview.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/permission-requests.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/plan-variants.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/prompt.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/required-session-methods.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/session-replay-complete.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/session-resume-replay.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/terminal-output.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/rfds/v2/tool-call-updates.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/snippets/author.jsx": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/updates.mdx": "Not in the reviewed research scope; use pinned upstream link",
+    "package-lock.json": "Not in the reviewed research scope; use pinned upstream link",
+    "package.json": "Not in the reviewed research scope; use pinned upstream link",
+    "schema-generator/Cargo.toml": "Not in the reviewed research scope; use pinned upstream link",
+    "schema-generator/src/main.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "schema-generator/src/wire.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "schema/v1/CHANGELOG.md": "Not in the reviewed research scope; use pinned upstream link",
+    "schema/v1/Cargo.toml": "Not in the reviewed research scope; use pinned upstream link",
+    "schema/v1/src/lib.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "schema/v2/CHANGELOG.md": "Not in the reviewed research scope; use pinned upstream link",
+    "schema/v2/Cargo.toml": "Not in the reviewed research scope; use pinned upstream link",
+    "schema/v2/src/lib.rs": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/generate_registry_docs.py": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/schema-tests/elicitation.test.mjs": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/schema-tests/envelopes.test.mjs": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/schema-tests/mcp.test.mjs": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/schema-tests/publications.mjs": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/schema-tests/publications.test.mjs": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/spellcheck.sh": "Not in the reviewed research scope; use pinned upstream link",
+    "typos.toml": "Not in the reviewed research scope; use pinned upstream link"
+  }
+}

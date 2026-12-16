@@ -1,0 +1,440 @@
+{
+  "imported": [
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "oid": "3fa6a64e52f30d3ad836f98b3f0da6f4b6263bb8"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "oid": "b0b5c73821c138b8aefe0b26dc9f269670b03b28"
+    },
+    {
+      "path": "action.yml",
+      "mode": "100644",
+      "oid": "488fb0137ea4a112c84310e387386cb28b8b5e80"
+    },
+    {
+      "path": "base-action/LICENSE",
+      "mode": "100644",
+      "oid": "ad75c9e774b8073e78474d009a7da582410a7d03"
+    },
+    {
+      "path": "base-action/README.md",
+      "mode": "100644",
+      "oid": "8f24ab513b5f15736459f9ff8d5513acb84edb57"
+    },
+    {
+      "path": "base-action/src/cancel.ts",
+      "mode": "100644",
+      "oid": "6fb457992569f923d66ec03ec75a020cee11551d"
+    },
+    {
+      "path": "base-action/src/execution-file.ts",
+      "mode": "100644",
+      "oid": "3cf3961912c2f1d739bdcb3cc43a8fb179c1265a"
+    },
+    {
+      "path": "base-action/src/index.ts",
+      "mode": "100644",
+      "oid": "1a9117c8e02908dff2dd190abfeacd2fb109bd4d"
+    },
+    {
+      "path": "base-action/src/install-plugins.ts",
+      "mode": "100644",
+      "oid": "0eb12e74472801d2c4685457f66bb2e28123b4f8"
+    },
+    {
+      "path": "base-action/src/log.ts",
+      "mode": "100644",
+      "oid": "1426c969d96b1903e3ca3846ca0d483171c488f5"
+    },
+    {
+      "path": "base-action/src/parse-sdk-options.ts",
+      "mode": "100644",
+      "oid": "dc3a101286f631b12dbc7fb1f62660f4f427bad6"
+    },
+    {
+      "path": "base-action/src/prepare-prompt.ts",
+      "mode": "100644",
+      "oid": "d792193b867d80b341a2c50d4c7523ff3b6fb73f"
+    },
+    {
+      "path": "base-action/src/private-env.ts",
+      "mode": "100644",
+      "oid": "fd367805d85d5cebe0d84ca2e837c760a4342c5e"
+    },
+    {
+      "path": "base-action/src/program-lookup.ts",
+      "mode": "100644",
+      "oid": "79834990e342b5cda4f88cf41373deea311d3a5c"
+    },
+    {
+      "path": "base-action/src/retry.ts",
+      "mode": "100644",
+      "oid": "37d5a72eb08a045cd24e76db27a8a794f2b16422"
+    },
+    {
+      "path": "base-action/src/rule-path.ts",
+      "mode": "100644",
+      "oid": "beb655a2a125fb643f9887cd0a174fa52091a342"
+    },
+    {
+      "path": "base-action/src/run-claude-sdk.ts",
+      "mode": "100644",
+      "oid": "1fd4d84427de2b99fdf21ae6a13797ffb0817c31"
+    },
+    {
+      "path": "base-action/src/run-claude.ts",
+      "mode": "100644",
+      "oid": "746114840005ab62189613efd69babc6459f4767"
+    },
+    {
+      "path": "base-action/src/setup-claude-code-settings.ts",
+      "mode": "100644",
+      "oid": "0fe68414fb483e439c824dc032c06405871f8b7c"
+    },
+    {
+      "path": "base-action/src/validate-env.ts",
+      "mode": "100644",
+      "oid": "7fc17be9172a91228021015003579aa5935b16b2"
+    },
+    {
+      "path": "base-action/src/workload-identity.ts",
+      "mode": "100644",
+      "oid": "98ca4f4881b936d710e5e84ed4535e5bc90ec229"
+    },
+    {
+      "path": "docs/capabilities-and-limitations.md",
+      "mode": "100644",
+      "oid": "17ded77f48c167a1fc818775f90be0d31b0a0767"
+    },
+    {
+      "path": "docs/cloud-providers.md",
+      "mode": "100644",
+      "oid": "43934faf0b7a5fb10e7d23a1872d1aa47a268e73"
+    },
+    {
+      "path": "docs/configuration.md",
+      "mode": "100644",
+      "oid": "56c3458eb65e5fc8065856ef70fd609d099398da"
+    },
+    {
+      "path": "docs/custom-automations.md",
+      "mode": "100644",
+      "oid": "66909625aa2feb843a22ffbe1d1be9fb0eae67c0"
+    },
+    {
+      "path": "docs/experimental.md",
+      "mode": "100644",
+      "oid": "2c628674727eb1f203f122ad0f52ed16e76bd8a2"
+    },
+    {
+      "path": "docs/faq.md",
+      "mode": "100644",
+      "oid": "f7be4d37bc61bcff2619077fdfe91fb48b670068"
+    },
+    {
+      "path": "docs/migration-guide.md",
+      "mode": "100644",
+      "oid": "1fae329e8aca17d086998eecac71bd29fbab2d9d"
+    },
+    {
+      "path": "docs/security.md",
+      "mode": "100644",
+      "oid": "6f28a804b401ac7089937d608c19d472c8f49360"
+    },
+    {
+      "path": "docs/setup.md",
+      "mode": "100644",
+      "oid": "695f8af9f29085fe9fcf0dfdd206489ede765bde"
+    },
+    {
+      "path": "docs/solutions.md",
+      "mode": "100644",
+      "oid": "1e44d2fde4e04a7a2996e3e1a95014e2cec4ad81"
+    },
+    {
+      "path": "docs/usage.md",
+      "mode": "100644",
+      "oid": "e9f9aaae84d7cafe0ec73aff181cfd59bbef72e0"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "oid": "c9eb7c5c942f4ca234091c52f85d8f3d38f53f1c"
+    },
+    {
+      "path": "src/entrypoints/cleanup-ssh-signing.ts",
+      "mode": "100644",
+      "oid": "d65b437fd38ddc8e2128287d21aff2bb77020e3f"
+    },
+    {
+      "path": "src/entrypoints/collect-inputs.ts",
+      "mode": "100644",
+      "oid": "47deaeaa041d0c9b3ce6e5990c55722f739524d8"
+    },
+    {
+      "path": "src/entrypoints/format-turns.ts",
+      "mode": "100644",
+      "oid": "c8d63e3074b815ac747ce06356ef358f413a19b6"
+    },
+    {
+      "path": "src/entrypoints/post-buffered-inline-comments.ts",
+      "mode": "100644",
+      "oid": "d7fbb3855915359617d011ff05e1366699350151"
+    },
+    {
+      "path": "src/entrypoints/run.ts",
+      "mode": "100644",
+      "oid": "ac7edff5a0e075e2ed85b647ad93a7c4bbb63507"
+    },
+    {
+      "path": "src/entrypoints/update-comment-link.ts",
+      "mode": "100644",
+      "oid": "286d9b15d9ab0ddc8d0fa6c20a79259cd0e8e369"
+    },
+    {
+      "path": "src/modes/detector.ts",
+      "mode": "100644",
+      "oid": "46e1366513359e0df14159dcb99ac818a8040770"
+    },
+    {
+      "path": "src/modes/permission-mode.ts",
+      "mode": "100644",
+      "oid": "311101128bfc30e0fa097b4c9db8ea3990a2c7b5"
+    }
+  ],
+  "omitted": {
+    ".claude/agents/code-quality-reviewer.md": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".claude/agents/documentation-accuracy-reviewer.md": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".claude/agents/performance-reviewer.md": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".claude/agents/security-code-reviewer.md": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".claude/agents/test-coverage-reviewer.md": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".claude/approvals.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".claude/commands/commit-and-pr.md": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".claude/commands/label-issue.md": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".claude/commands/review-pr.md": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".claude/settings.json": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".claude/workflows/pr-stamp-sweep.js": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".gitattributes": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/ISSUE_TEMPLATE/bug_report.md": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/egress-firewall.yaml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/release.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/scripts/check_workflow_hardening.py": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/ci-all.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/ci.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/claude-review.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/claude.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/issue-triage.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/non-write-users-check.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/release.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/sync-base-action.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/test-base-action.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/test-custom-executables.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/test-mcp-servers.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/test-settings.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/test-structured-output.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".github/workflows/workflow-hardening.yml": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".gitignore": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".npmrc": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".prettierignore": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    ".prettierrc": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "CLAUDE.md": "Not in the reviewed research scope; use pinned upstream link",
+    "CODE_OF_CONDUCT.md": "Not in the reviewed research scope; use pinned upstream link",
+    "CONTRIBUTING.md": "Not in the reviewed research scope; use pinned upstream link",
+    "ROADMAP.md": "Not in the reviewed research scope; use pinned upstream link",
+    "SECURITY.md": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-approval-check/README.md": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-approval-check/action.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-approval-check/agent-identities.example.yaml": "Not in the reviewed research scope; use pinned upstream link",
+    "agent-approval-check/agent_approval_check.py": "Not in the reviewed research scope; use pinned upstream link",
+    "base-action/.gitignore": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/.npmrc": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/.prettierrc": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/CLAUDE.md": "Not in the reviewed research scope; use pinned upstream link",
+    "base-action/CODE_OF_CONDUCT.md": "Not in the reviewed research scope; use pinned upstream link",
+    "base-action/CONTRIBUTING.md": "Not in the reviewed research scope; use pinned upstream link",
+    "base-action/MIRROR_DISCLAIMER.md": "Not in the reviewed research scope; use pinned upstream link",
+    "base-action/action.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "base-action/bun.lock": "Not in the reviewed research scope; use pinned upstream link",
+    "base-action/examples/issue-triage.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "base-action/package-lock.json": "Not in the reviewed research scope; use pinned upstream link",
+    "base-action/package.json": "Not in the reviewed research scope; use pinned upstream link",
+    "base-action/scripts/install-hooks.sh": "Not in the reviewed research scope; use pinned upstream link",
+    "base-action/scripts/pre-push": "Not in the reviewed research scope; use pinned upstream link",
+    "base-action/test-local.sh": "Not in the reviewed research scope; use pinned upstream link",
+    "base-action/test-mcp-local.sh": "Not in the reviewed research scope; use pinned upstream link",
+    "base-action/test/execution-file.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/index.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/install-plugins.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/log.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/mcp-test/.mcp.json": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/mcp-test/.npmrc": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/mcp-test/bun.lock": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/mcp-test/package.json": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/mcp-test/simple-mcp-server.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/parse-sdk-options.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/parse-shell-args.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/prepare-prompt.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/program-lookup.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/readme.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/retry.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/run-claude-sdk.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/setup-claude-code-settings.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/validate-env.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/test/workload-identity.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "base-action/tsconfig.json": "Not in the reviewed research scope; use pinned upstream link",
+    "bun.lock": "Not in the reviewed research scope; use pinned upstream link",
+    "bunfig.toml": "Not in the reviewed research scope; use pinned upstream link",
+    "docs/create-app.html": "Not in the reviewed research scope; use pinned upstream link",
+    "examples/agent-approval-check.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "examples/ci-failure-auto-fix.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "examples/claude-wif.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "examples/claude.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "examples/issue-deduplication.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "examples/issue-triage.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "examples/manual-code-analysis.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "examples/pr-review-comprehensive.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "examples/pr-review-filtered-authors.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "examples/pr-review-filtered-paths.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "examples/test-failure-analysis.yml": "Not in the reviewed research scope; use pinned upstream link",
+    "github-app-manifest.json": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/edit-issue-labels.sh": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/gh.sh": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/git-add.sh": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/git-commit.sh": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/git-env.sh": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/git-push.sh": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/git-rm.sh": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/install-hooks.sh": "Not in the reviewed research scope; use pinned upstream link",
+    "scripts/pre-commit": "Not in the reviewed research scope; use pinned upstream link",
+    "src/create-prompt/index.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/create-prompt/types.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/api/client.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/api/config.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/api/queries/github.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/constants.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/context.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/data/fetcher.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/data/formatter.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/branch-cleanup.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/branch.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/comment-logic.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/comments/common.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/comments/create-initial.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/comments/update-claude-comment.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/comments/update-with-branch.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/config-branch.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/config-paths.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/fetch-depth.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/git-config.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/git-programs.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/lfs-config.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/restore-config.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/session-guard.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/operations/tool-config.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/token.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/types.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/utils/actor-filter.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/utils/html-to-text.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/utils/image-downloader.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/utils/sanitizer.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/validation/actor.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/validation/fork-pr.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/validation/permissions.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/validation/trigger.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/github/validation/untrusted-pr.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp/binary-detection.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp/commit-checks.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp/github-actions-pagination.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp/github-actions-server.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp/github-comment-server.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp/github-file-ops-schemas.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp/github-file-ops-server.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp/github-inline-comment-server.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp/inline-comment-buffer.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp/install-mcp-server.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp/path-validation.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/mcp/update-git-reference.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/modes/agent/index.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/modes/agent/parse-tools.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/modes/tag/index.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/utils/branch-template.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/utils/extract-user-request.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "src/utils/retry.ts": "Not in the reviewed research scope; use pinned upstream link",
+    "test/action-metadata.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/actor-filter.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/actor.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/agent-mode-moderation.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/binary-detection.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/branch-cleanup-lfs-config.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/branch-cleanup-restored-config.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/branch-cleanup.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/branch-template.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/cancel.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/comment-logic.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/comments-common.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/commit-checks.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/config-branch.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/config-paths.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/create-prompt.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/data-fetcher.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/data-formatter.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/delete-files-prompt-schema.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/exec-git.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/extract-user-request.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/fetch-depth.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/fixtures/graphql-endpoint-probe.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/fixtures/sample-turns-expected-output.md": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/fixtures/sample-turns.json": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/fork-pr.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/format-turns.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/gh-wrapper.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/git-config.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/git-programs.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/git-wrappers.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/github-actions-pagination.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/github-actions-server.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/github-context.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/github-file-ops-path-validation.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/github-graphql-url.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/html-to-text.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/image-changed-body.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/image-downloader.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/inline-comment-buffer.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/install-custom-executable.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/install-mcp-server.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/install-pipefail.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/integration-sanitization.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/mockContext.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/modes/agent.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/modes/detector.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/modes/parse-tools.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/modes/permission-mode.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/modes/tag.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/parse-permissions.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/permissions.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/post-buffered-inline-comments.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/prepare-context.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/private-env.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/public-comment-redaction.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/pull-request-target.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/restore-config.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/sanitizer.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/session-guard.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/setup-branch-validation.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/ssh-signing.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/structured-output-interpolation.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/token.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/tool-config.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/trigger-validation.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/untrusted-pr.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/update-claude-comment.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/update-git-reference.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/url-encoding.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "test/validate-branch-name.test.ts": "Fixture, generated/vendor, media, workflow or out-of-scope path",
+    "tsconfig.json": "Not in the reviewed research scope; use pinned upstream link"
+  }
+}

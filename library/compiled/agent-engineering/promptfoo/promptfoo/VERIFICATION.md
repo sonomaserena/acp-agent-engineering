@@ -1,0 +1,40 @@
+# Verification and reconciliation
+
+Commit `1c481c91e892f5e7ef432468676d66e675acb83f`  
+Tree `cdfd2a86fe623d6b407f8103f6512a4b39f4a5e8`
+
+Every tracked leaf is assigned once or explicitly marked as compiler output. Directory tree IDs are recorded separately. JSON and YAML agree. Resource IDs and review membership reconcile.
+
+This verifies structure only. Inspect the [review queue](REVIEW.md) for missing descriptions, unknown formats and inaccessible content. External references, archives, submodules, symlink targets and LFS payloads are never traversed.
+
+| Measure | Count |
+|---|---:|
+| Paths | 23 |
+| Support paths | 1 |
+| Entrypoints | 22 |
+| Extracted unreviewed | 19 |
+| Directories | 7 |
+| Generated excluded | 0 |
+| Blobs | 23 |
+| Distinct blobs | 23 |
+| Duplicate groups | 0 |
+| Duplicate paths | 0 |
+| Lfs pointers | 0 |
+| Symlinks | 0 |
+| Submodules | 0 |
+| Archives | 0 |
+| Unknown files | 0 |
+| Resources | 22 |
+| External | 0 |
+| Needing review | 3 |
+| Review records | 3 |
+| Imported collections | 0 |
+| Acquisition records | 0 |
+
+## Review reasons
+
+Counts overlap.
+
+- needs description — 3
+
+[Machine report](verification.json) · [Start](START.md)

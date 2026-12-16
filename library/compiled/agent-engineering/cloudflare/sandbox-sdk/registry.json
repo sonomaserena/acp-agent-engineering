@@ -1,0 +1,775 @@
+{
+  "collections": [],
+  "resources": [
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "88b9ff6f882c1838f85fd0f965e5cce46c64bcfdbc67c31424f7406754b65de1",
+      "id": "res-140eef3ba41bdcf401d5",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page explains how the repository is put together and why. It is for people who change the package, the shim, or the examples. To use the package, read the [Sandbox documentation](https://developers.cloudflare.com/sandbox/).",
+        "title": "Architecture"
+      },
+      "path": "docs/architecture.md",
+      "status": "extracted",
+      "summary": "This page explains how the repository is put together and why. It is for people who change the package, the shim, or the examples. To use the package, read the [Sandbox documentation](https://developers.cloudflare.com/sandbox/).",
+      "title": "Architecture"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "abb7cb17df6bca4deaa9ac7d707185a909915115ff3241439a75fa031534a034",
+      "id": "res-42c9e8de9b02b38190aa",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page explains how the examples in `examples/` are written, how to add one, and how to deploy one. Each example is a Worker that someone can deploy and use for one job, such as running a coding agent, previewing a web app, or backing up a directory. The examples are also where application policy lives, which\u2026",
+        "title": "Examples"
+      },
+      "path": "docs/examples.md",
+      "status": "extracted",
+      "summary": "This page explains how the examples in `examples/` are written, how to add one, and how to deploy one. Each example is a Worker that someone can deploy and use for one job, such as running a coding agent, previewing a web app, or backing up a directory. The examples are also where application policy lives, which\u2026",
+      "title": "Examples"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "bbda9617381be1f6501ba47b197ab39f072243eee8c73a4c20aecaf99b5dec13",
+      "id": "res-c5175610592ce29ea849",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page explains how a change reaches a release of `@cloudflare/sandbox`: how to describe it, how a maintainer publishes it, and what to do when a run fails.",
+        "title": "Releasing"
+      },
+      "path": "docs/releasing.md",
+      "status": "extracted",
+      "summary": "This page explains how a change reaches a release of `@cloudflare/sandbox`: how to describe it, how a maintainer publishes it, and what to do when a run fails.",
+      "title": "Releasing"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "595fa631ac84404d781b2157416f5aa2d2711e46fa2ddf28fb3672857fd8eccd",
+      "id": "res-64ed23fd298275fe0161",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page explains how `S3Mount` and `S3Gateway` work and why. For how to use them, see [Mount an R2 bucket](https://developers.cloudflare.com/sandbox/files/mount-an-r2-bucket/) and the [S3Mount reference](https://developers.cloudflare.com/sandbox/reference/s3-mounts/). For the wire format between the package and\u2026",
+        "title": "S3 mounts design"
+      },
+      "path": "docs/s3-mount-design.md",
+      "status": "extracted",
+      "summary": "This page explains how `S3Mount` and `S3Gateway` work and why. For how to use them, see [Mount an R2 bucket](https://developers.cloudflare.com/sandbox/files/mount-an-r2-bucket/) and the [S3Mount reference](https://developers.cloudflare.com/sandbox/reference/s3-mounts/). For the wire format between the package and\u2026",
+      "title": "S3 mounts design"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "517c250958e0014fa58ab61003e9859dc159a417570216a8ab68eadf418d6dbf",
+      "id": "res-b0be431c2c48c62d9a8f",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page describes how `@cloudflare/sandbox` and `sandbox-shim` talk to each other. The package starts the shim with `exec()` as `/usr/local/bin/sandbox-shim <command> <arguments>`, one process per operation. For why the shim exists, see [Architecture](architecture.md).",
+        "title": "Shim protocol"
+      },
+      "path": "docs/shim-protocol.md",
+      "status": "extracted",
+      "summary": "This page describes how `@cloudflare/sandbox` and `sandbox-shim` talk to each other. The package starts the shim with `exec()` as `/usr/local/bin/sandbox-shim <command> <arguments>`, one process per operation. For why the shim exists, see [Architecture](architecture.md).",
+      "title": "Shim protocol"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "document",
+      "collection": null,
+      "file_kinds": {
+        "document": 1
+      },
+      "files": 1,
+      "fingerprint": "593b45518ec7ce5a5ddad3eef664d258aa7b49dcb01bfa8637ffbf2434b40ed5",
+      "id": "res-c22885d97fa21ad974a3",
+      "issues": [],
+      "kind": "document",
+      "metadata": {
+        "excerpt": "This page explains how to check a change before you commit it: what each command runs, what it proves, and what it cannot prove.",
+        "title": "Testing"
+      },
+      "path": "docs/testing.md",
+      "status": "extracted",
+      "summary": "This page explains how to check a change before you commit it: what each command runs, what it proves, and what it cannot prove.",
+      "title": "Testing"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "example",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "725dcfa729bd7ee376f6d9f9d640ef811891343b77caef307233f2117ebf1c78",
+      "id": "res-088cf743ebaa067113c3",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Deploy this Worker to save Container disk and start from that snapshot. For a step-by-step guide, see [Save and restore a sandbox with snapshots](https://developers.cloudflare.com/sandbox/files/save-and-restore-a-workspace/).",
+        "title": "Checkpoint a workspace"
+      },
+      "path": "examples/checkpoint-workspace/README.md",
+      "status": "extracted",
+      "summary": "Deploy this Worker to save Container disk and start from that snapshot. For a step-by-step guide, see [Save and restore a sandbox with snapshots](https://developers.cloudflare.com/sandbox/files/save-and-restore-a-workspace/).",
+      "title": "Checkpoint a workspace"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "example",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "a75cb6aff3e9e8ae5b27156886d256d8460194739896fa548bc343fc9410e59d",
+      "id": "res-723786fa4868dc916ba2",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Start a project with a Worker, a Durable Object, and a Container that already work together. The Worker sends each request to a Durable Object by name. The Durable Object starts its Container, reads and writes files with `Files`, and runs commands with `exec()`.",
+        "title": "Minimal sandbox"
+      },
+      "path": "examples/minimal/README.md",
+      "status": "extracted",
+      "summary": "Start a project with a Worker, a Durable Object, and a Container that already work together. The Worker sends each request to a Durable Object by name. The Durable Object starts its Container, reads and writes files with `Files`, and runs commands with `exec()`.",
+      "title": "Minimal sandbox"
+    },
+    {
+      "basis": "source metadata",
+      "category": "package",
+      "collection": null,
+      "file_kinds": {
+        "package": 1,
+        "rights": 1
+      },
+      "files": 2,
+      "fingerprint": "6c30a88bf34a8431791f8faf190cc9bb18ab036d95f4a4dbc7b4ac8efc8f87f8",
+      "id": "res-81e41eb394bc8bd1b6b7",
+      "issues": [],
+      "kind": "package",
+      "metadata": {
+        "description": "Structured workspace file operations for Cloudflare sandboxes",
+        "license": "Apache-2.0",
+        "name": "@cloudflare/sandbox",
+        "version": "1.0.3"
+      },
+      "path": "packages/sandbox/package.json",
+      "status": "extracted",
+      "summary": "Structured workspace file operations for Cloudflare sandboxes",
+      "title": "@cloudflare/sandbox"
+    },
+    {
+      "basis": "source excerpt",
+      "category": "guide",
+      "collection": null,
+      "file_kinds": {
+        "guide": 1
+      },
+      "files": 1,
+      "fingerprint": "b566d8daa9093a2daf146235450f9219dcc1a6f6b0a8c1cbdefb79521253f9c0",
+      "id": "res-cd31c4b6093cd28ba306",
+      "issues": [],
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Run untrusted or generated code in a Linux sandbox that belongs to one user, task, or session. Your Worker decides who gets a sandbox, which hosts it can reach, and which credentials stay out of it.",
+        "title": "Cloudflare Sandbox SDK"
+      },
+      "path": "packages/sandbox/README.md",
+      "status": "extracted",
+      "summary": "Run untrusted or generated code in a Linux sandbox that belongs to one user, task, or session. Your Worker decides who gets a sandbox, which hosts it can reach, and which credentials stay out of it.",
+      "title": "Cloudflare Sandbox SDK"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "0eb9cc5359f56f793b89da7324790792d3c1c94060c51ee697f2f07027ad9a5f",
+      "id": "res-447e288a845e4cdee69b",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/directory-backup/contracts.ts",
+      "status": "review",
+      "summary": "",
+      "title": "contracts.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "f8e3c6610a335f0e84980e0223f3a504ab95116d3019b1d13a4a46a550646f62",
+      "id": "res-bf875ed9e38e8964fecc",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/directory-backup/directory-backup-gateway.ts",
+      "status": "review",
+      "summary": "",
+      "title": "directory-backup-gateway.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "c3acf9853c546f6f85b1ca975188e03edc51aaf176894d9e4894d9d70a63699b",
+      "id": "res-0b8b847c35fedd6ec586",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/directory-backup/directory-backup.ts",
+      "status": "review",
+      "summary": "",
+      "title": "directory-backup.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "eac26d61e1ba37718af2f9068c4b24fe02a97d05ab027d3a861cdfad129fea8c",
+      "id": "res-9f1419ab9148e1019ee6",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/directory-backup/gateway.ts",
+      "status": "review",
+      "summary": "",
+      "title": "gateway.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "39ce29e0e1e92925f936893bbbd4a2d5e60fdca534c06b955a86057eb810e771",
+      "id": "res-b0648859d217b40a1dd7",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/directory-backup/protocol.ts",
+      "status": "review",
+      "summary": "",
+      "title": "protocol.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "4fe0088d5a9716f559ddb91f2b3c1ad68b633ffe7c3a94e574babdebc317fbf1",
+      "id": "res-14d97fb1801c9ebab274",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/files/command.ts",
+      "status": "review",
+      "summary": "",
+      "title": "command.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "023719aa96e57431aac9cab04cd21efdcc5ea680ed06715c4221fba6615e1fb9",
+      "id": "res-1e86e182f9a4d7fae3db",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/files/content.ts",
+      "status": "review",
+      "summary": "",
+      "title": "content.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "e1915166edfa830200cf97bf409d93b7f4555445cfd815879ad9dc43c65a64dc",
+      "id": "res-c7458618dd80b5c4675b",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/files/file-type.ts",
+      "status": "review",
+      "summary": "",
+      "title": "file-type.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "424e222cbe7ba58717cf38206638f583ae1c03aa7202335c1ef52afad31e2b70",
+      "id": "res-92d639c013b72e6db666",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/files/files.ts",
+      "status": "review",
+      "summary": "",
+      "title": "files.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "ba60f90735c1b1e216adf265085705aab10d6af605df95804ecf3e1afb483ed5",
+      "id": "res-77279acc7dd091d7911d",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/files/read-directory.ts",
+      "status": "review",
+      "summary": "",
+      "title": "read-directory.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "b4822601411d20d6b3c578cd9a202c1e9459d4ac3248faf5effd664fc2e3c1cd",
+      "id": "res-d6342d93bd3ee52c8040",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/files/read-file.ts",
+      "status": "review",
+      "summary": "",
+      "title": "read-file.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "e4a6408853077c218f09c21cad155b5790eef292bb9b81a7ca25b7c3e8661d3a",
+      "id": "res-fd64c6a0b19dd4840c61",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/files/stat-file.ts",
+      "status": "review",
+      "summary": "",
+      "title": "stat-file.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "fa2d1317dfd6dca913db0fa33bfa45bbdb57b5912f73288c11916046879593c1",
+      "id": "res-28a7ec4f77f60fa362ef",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/files/write-file.ts",
+      "status": "review",
+      "summary": "",
+      "title": "write-file.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "4975d7d3fe3c1e78c119539a7c40fabbba8a27e9d1d93d7466927a6bb96e78a0",
+      "id": "res-e35d6de0cc93f167fe82",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/index.ts",
+      "status": "review",
+      "summary": "",
+      "title": "index.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "6a9250e8bd667b18f97944946630c0f0aee294607669aa6eb3d72b355d727a73",
+      "id": "res-9d2e37ad377e53e065c5",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/s3-mount/contracts.ts",
+      "status": "review",
+      "summary": "",
+      "title": "contracts.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "3ce4cf43719da48ce92621eeba443d1809b69909c62c458dfd7f93af70660f83",
+      "id": "res-f8a9bb2856fb567c0db3",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/s3-mount/credentials.ts",
+      "status": "review",
+      "summary": "",
+      "title": "credentials.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "09e3458e760f8717fcab62b8ca5a0f015eea39657e2ad58709173eec2de9b548",
+      "id": "res-9b27dd8cd4b0970f1e20",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/s3-mount/gateway-policy.ts",
+      "status": "review",
+      "summary": "",
+      "title": "gateway-policy.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "ef6fe1ae2359fb10c509ea08d4e586d1043f306ec4601112df87eba67fc26161",
+      "id": "res-b967ac9808b71b98dd59",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/s3-mount/gateway.ts",
+      "status": "review",
+      "summary": "",
+      "title": "gateway.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "9b8b9f09a80ffba8e0abef6521b1ca8ecca50ec826697d553d44bd83282fe5db",
+      "id": "res-ba32ba27370eebce4fef",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/s3-mount/protocol.ts",
+      "status": "review",
+      "summary": "",
+      "title": "protocol.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "4eb020051680d16b97bc095db2d8ec2e9eaecea0295ea2b31843804fa7c2357f",
+      "id": "res-5e5337248e410845bc57",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/s3-mount/reconcile.ts",
+      "status": "review",
+      "summary": "",
+      "title": "reconcile.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "b621b18db43a4e6a7e69d5b08ae845dcfeb7f562bc2abf1638809f3f4b2889e2",
+      "id": "res-63bb3c6f79d34a99b962",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/s3-mount/request.ts",
+      "status": "review",
+      "summary": "",
+      "title": "request.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "1ddc40b5c3f1e3f954a886368c58c76af3d20004cecb556da07352e343c72a65",
+      "id": "res-dc294c4c3341a34b3f78",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/s3-mount/route.ts",
+      "status": "review",
+      "summary": "",
+      "title": "route.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "c0b73598c40ac44538039f243f142535a6a8200377fb80bfa62471817733c531",
+      "id": "res-1e6762680b4e3f7c4a58",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/s3-mount/s3-gateway.ts",
+      "status": "review",
+      "summary": "",
+      "title": "s3-gateway.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "31431ede2eacad0742d3084c07bed574318bb613c6a9944c66f40d9be1626bba",
+      "id": "res-a98124b4f1e9ae9899f7",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/s3-mount/s3-mount.ts",
+      "status": "review",
+      "summary": "",
+      "title": "s3-mount.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "12d73eba693dff25107f936c731c291cbec36ce1c78548b4d31880965f76f85c",
+      "id": "res-f4b6164e5cfcf6996eda",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/shared/bounded-body.ts",
+      "status": "review",
+      "summary": "",
+      "title": "bounded-body.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "ea26fe14524ed3fd0b46179d99593d254b3884541f2fe82a4f7c05310dba9dc2",
+      "id": "res-e2d8fc30fbfd82199263",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/shared/errors.ts",
+      "status": "review",
+      "summary": "",
+      "title": "errors.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "1496e3fa9e48a521bed89860d8c3dbd2d726f8c7f99827b9ccec6f8afccf61e9",
+      "id": "res-c3432eb860854baac0fe",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/shared/node-os.d.ts",
+      "status": "review",
+      "summary": "",
+      "title": "node-os.d.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "54346b75332898ad412fe5147cc2947f345fda5bc2f40ee3a43eae27590d7558",
+      "id": "res-4bcce3ba0ba1a25d990e",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/shared/options.ts",
+      "status": "review",
+      "summary": "",
+      "title": "options.ts"
+    },
+    {
+      "basis": "structure only",
+      "category": "code",
+      "collection": null,
+      "file_kinds": {
+        "code": 1
+      },
+      "files": 1,
+      "fingerprint": "597f4617d8e42ca3a67c251c0429e6cc7dff1fbe48074a00911fb32c1ffe46eb",
+      "id": "res-7d5b56a6c81727f788af",
+      "issues": [
+        "needs description"
+      ],
+      "kind": "code",
+      "path": "packages/sandbox/src/shared/shim.ts",
+      "status": "review",
+      "summary": "",
+      "title": "shim.ts"
+    }
+  ],
+  "snapshots": {},
+  "source": {
+    "commit": "20a9a051cf18699dbcb621da55ebf269f28cdcb3",
+    "tree": "fe0b8851f6a777c57a2de6a1cdc89c09c6ea2bb4"
+  },
+  "version": 1
+}

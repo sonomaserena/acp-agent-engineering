@@ -1,0 +1,27 @@
+{
+  "cache_version": 2,
+  "files": {
+    "CATALOG.md": "401e65adde747f80ca752251ff0ef146608bf49d27762475b4d1ffb163f49ab7",
+    "COLLECTIONS.md": "59b8fa90717d23cdfe98b07b81297258ba66f7e9a26dd36887c0b11c23825927",
+    "INVENTORY.md": "d4a0c6cd1095700a8d2a2e76ab1a75e035a268811d88db42d5ba38b9aa317f3e",
+    "REVIEW.md": "c2985a3525961f13f8d1b81821bbe0e8ad1c3510a63e821c987449feea3c358a",
+    "START.md": "70a9c80a66f3ecccf0eaceabb9c409d7438b9be3ce55fe03a9a3545e90baab61",
+    "VERIFICATION.md": "9b391cdbf5128b4a57a1ad2842a62a97924923b722117aae9038bbd66a265982",
+    "categories/code-5694d08a.json": "fcefbdd83ea35e0c21d6dc1e680cd6369bebf4504270e0445c52dfcff2163778",
+    "categories/code-5694d08a.md": "b2fd29e0b8a00a919b09aceff993548c82ae1ac96d5ba27694be0a80058c9088",
+    "categories/document-43cc23fa.json": "47d12e267af9a51a8e858cb04b64e3a434deb6979d3d302e03957ef295697285",
+    "categories/document-43cc23fa.md": "7177c59e1553f29cfea5c17743285e5f7db0b842e34db52edcf78989a1142604",
+    "categories/guide-83ca68be.json": "1195b54eb1843728638ce3f38abdd95f41387491c03aadf0ca19ae3c337e2a65",
+    "categories/guide-83ca68be.md": "e4423d53eea5f2f9935be9e2c2939be3c28cdb6bdac321e1b3a409e6d392ba99",
+    "duplicates.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "enrichment.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "index.json": "0ce276ccbc21a935d5d82875eb17cb293be44079252900cd4957a7234fec6ef2",
+    "inventory.json": "8c890368db8167a27c8c18fd214b6a21b43bab1c1d3945656c0264d30528536c",
+    "registry.json": "998148eb16373029faffaa9e8e2c61d4fa637838891db59628f522584664c245",
+    "registry.yaml": "959084c4c5aa3030d1ff87535990ad67dacfc4817b8660760d32485f5b2ddee9",
+    "review.json": "907dbfcb89b56cd0170c2a7d3d10ca2c295531aad33e53ca94f60db2e2a0f1cb",
+    "verification.json": "c9b4f611eaebfb142e50f511ce7cb81debc9e7ec16cadbf26827deebd7e8bbc6"
+  },
+  "generator": "repository-compiler",
+  "source": "dcbe443b1b1f59e1f2c839258a36ad26f3be4013"
+}

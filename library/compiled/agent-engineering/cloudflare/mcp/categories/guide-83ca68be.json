@@ -1,0 +1,18 @@
+[
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "extracted",
+    "summary": "MCP URL: `https://mcp.cloudflare.com/mcp`",
+    "title": "Cloudflare MCP Server"
+  },
+  {
+    "collection": null,
+    "id": "res-ba5dea79fe8446f1a946",
+    "path": "packages/mcp/README.md",
+    "status": "extracted",
+    "summary": "Builds MCP servers for Cloudflare Workers from tools, resources and prompts: your own, or ones a source provides.",
+    "title": "@cloudflare/mcp"
+  }
+]

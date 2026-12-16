@@ -1,0 +1,265 @@
+{
+  "directories": {
+    "docs": "78dec8f2da7ca5a24fcc6f41b877ef27e37a0dd0",
+    "docs/src": "9c1c6872d2e0213a558a6d2b5301feb2f1f352cd",
+    "docs/src/content": "10daa4fc757276661066b1bcfcfd75e32d5cd871",
+    "docs/src/content/docs": "512234caa9d7102ca9496e37733749fa7021e36f",
+    "docs/src/content/docs/introduction": "e10177a2cb611ab1ac3e27ff93f5f18255ca4720",
+    "docs/src/content/docs/reference": "e4efcb205e7fda025de15bb8ac962782caabb06b",
+    "docs/src/content/docs/setup": "77aff8e01900a4001ea1387c7df9558bfb933581",
+    "schemas": "d92aa1d5d3fcf7dc732dd33eda81ecfd426d7ed8"
+  },
+  "entries": [
+    {
+      "bytes": 1060,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "28a50fa22639e32febe14e4ffc7a732b0ba8c90a",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 59573,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "Hello fellow agent! Welcome to GitHub Agentic Workflows = Actions + Agent + Safety. Here are some pointers to get you started in using this tool.",
+        "references": [
+          "https://github.com/githubnext/gh-aw-workshop"
+        ],
+        "title": "GitHub Agentic Workflows"
+      },
+      "mode": "100644",
+      "oid": "85bd7969375705337f7b7937465c91426fe4f40f",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10105,
+      "kind": "document",
+      "metadata": {
+        "description": "Intended uses, limitations, safeguards, and responsible deployment considerations for GitHub Agentic Workflows.",
+        "excerpt": "An AI system includes the technology, the people who use or are affected by it, and the environment in which it operates. This note describes the intended uses, behavior, limitations, and responsible deployment considerations for GitHub Agentic Workflows (`gh-aw`). It is about the framework, not a certification of\u2026",
+        "title": "AI Transparency"
+      },
+      "mode": "100644",
+      "oid": "5ffc7c3bc0a231cf6ed3d8910b50e297f2ddc310",
+      "path": "docs/src/content/docs/introduction/ai-transparency.mdx",
+      "resource_id": "res-c333dfe8e994f8944c13",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 41741,
+      "kind": "document",
+      "metadata": {
+        "description": "Security architecture for GitHub Agentic Workflows across hosted runners, ARC with Docker-in-Docker, and Cloud Hypervisor microVM isolation.",
+        "excerpt": "import { Aside } from '@astrojs/starlight/components'; import { Image } from 'astro:assets'; import safeOutputsIsolation from '../../../assets/diagrams/architecture-2026-08-29.svg';",
+        "title": "Security Architecture"
+      },
+      "mode": "100644",
+      "oid": "e41bbf2f927cfff6deb24a5ddec96b7c82e908cb",
+      "path": "docs/src/content/docs/introduction/architecture.mdx",
+      "resource_id": "res-5a2fad9fec5b31bcd100",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5789,
+      "kind": "document",
+      "metadata": {
+        "description": "Learn how GitHub Agentic Workflows (gh-aw) compiles Markdown with YAML frontmatter into GitHub Actions workflows that run AI agents securely.",
+        "excerpt": "GitHub Agentic Workflows compiles Markdown workflow files into [GitHub Actions](https://docs.github.com/en/actions) workflows that run AI agents for complex, multi-step repository tasks. GitHub Actions supplies the triggers, runners, logs, and job orchestration; `gh-aw` adds the AI engine, natural-language\u2026",
+        "title": "How Agentic Workflows Work"
+      },
+      "mode": "100644",
+      "oid": "bc9044310d5455d7b72fbe2010ad19490af898d0",
+      "path": "docs/src/content/docs/introduction/how-they-work.mdx",
+      "resource_id": "res-2cd9531fe5227c130f5d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4945,
+      "kind": "document",
+      "metadata": {
+        "description": "Learn what GitHub Agentic Workflows (gh-aw) is, how agentic workflows use Markdown and YAML frontmatter, and how AI agents run through GitHub Actions.",
+        "excerpt": "import { Image } from 'astro:assets'; import workflowCompileFlow from '../../../assets/diagrams/overview-2026-08-30.svg';",
+        "title": "What are Agentic Workflows?"
+      },
+      "mode": "100644",
+      "oid": "d8c7cd0928c8362773ba57d4c00b05f7f45c42b2",
+      "path": "docs/src/content/docs/introduction/overview.mdx",
+      "resource_id": "res-93cb249cc123c5a99bd6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 14028,
+      "kind": "document",
+      "metadata": {
+        "description": "Choose and configure Docker, Cloud Hypervisor, NVX, or ARC DinD for an agentic workflow.",
+        "excerpt": "Agentic workflows use AWF (Agent Workflow Firewall) to isolate the agent. The supported agent runtime profiles are Docker, privileged Docker with legacy iptables networking, preview Cloud Hypervisor, and preview NVX. ARC DinD is a runner topology, not a value of `sandbox.agent.runtime`.",
+        "title": "Agent Runtime Selection"
+      },
+      "mode": "100644",
+      "oid": "c4686199f160ec13690e6199141f7c88e33dd402",
+      "path": "docs/src/content/docs/reference/agent-runtimes.md",
+      "resource_id": "res-ebc00e2dfc46ea31548a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 45957,
+      "kind": "document",
+      "metadata": {
+        "description": "Advanced technical documentation on how GitHub Agentic Workflows compiles markdown files into GitHub Actions YAML, including job orchestration, action pinning, artifacts, and MCP integration.",
+        "excerpt": "This guide documents the internal compilation process that transforms markdown workflow files into executable GitHub Actions YAML. Understanding this process helps when debugging workflows, optimizing performance, or contributing to the project.",
+        "title": "Compilation Process"
+      },
+      "mode": "100644",
+      "oid": "29f15f49d031be2fdc87aa200ba42771859a0bf5",
+      "path": "docs/src/content/docs/reference/compilation-process.md",
+      "resource_id": "res-50bb61706612cdae2a6e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8181,
+      "kind": "document",
+      "metadata": {
+        "description": "Complete guide to concurrency control in GitHub Agentic Workflows, including agent job concurrency configuration and engine isolation.",
+        "excerpt": "GitHub Agentic Workflows uses dual-level concurrency control to prevent resource exhaustion and ensure predictable execution: - **Per-workflow**: Limits based on workflow name and trigger context (issue, PR, branch) - **Per-engine**: Limits AI execution across all workflows via `engine.concurrency`",
+        "title": "Concurrency Control"
+      },
+      "mode": "100644",
+      "oid": "daf92ffced84fdc47f62c7c827cbb6a64ed1f9d6",
+      "path": "docs/src/content/docs/reference/concurrency.md",
+      "resource_id": "res-254e99a4e8ecfa33817b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 49599,
+      "kind": "document",
+      "metadata": {
+        "description": "Complete guide to all available frontmatter configuration options for GitHub Agentic Workflows, including triggers, permissions, AI engines, and workflow settings.",
+        "excerpt": "The [frontmatter](/gh-aw/reference/glossary/#frontmatter) (YAML configuration section between `---` markers) of GitHub Agentic Workflows includes the triggers, permissions, AI [engines](/gh-aw/reference/glossary/#engine) (which AI model/provider to use), and workflow settings. For example:",
+        "title": "Frontmatter"
+      },
+      "mode": "100644",
+      "oid": "0623e28ed91fb7e46a7b6fd1ded7ba4a9d755295",
+      "path": "docs/src/content/docs/reference/frontmatter.md",
+      "resource_id": "res-6d478912950527786985",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5713,
+      "kind": "document",
+      "metadata": {
+        "description": "Configure GitHub Actions permissions for agentic workflows",
+        "excerpt": "The `permissions:` section controls what GitHub API operations your workflow can perform. GitHub Agentic Workflows uses read-only permissions by default for security, with write operations handled through [safe outputs](/gh-aw/reference/safe-outputs/).",
+        "title": "GitHub Tools Read Permissions"
+      },
+      "mode": "100644",
+      "oid": "ae288f0f621aaf0593dbec1896ae8b5e65bb7e4b",
+      "path": "docs/src/content/docs/reference/permissions.md",
+      "resource_id": "res-bb38672772af1f07de03",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 174521,
+      "kind": "document",
+      "metadata": {
+        "description": "Learn about safe output processing features that enable creating GitHub issues, comments, and pull requests without giving workflows write permissions.",
+        "excerpt": "The [`safe-outputs:`](/gh-aw/reference/glossary/#safe-outputs) (validated GitHub operations) element of your workflow's [frontmatter](/gh-aw/reference/glossary/#frontmatter) declares that your agentic workflow should conclude with optional automated actions based on the agentic workflow's output. This enables your\u2026",
+        "title": "Safe Outputs"
+      },
+      "mode": "100644",
+      "oid": "8775dd6c6a0fd1ca95df1d04b12494a3f0742025",
+      "path": "docs/src/content/docs/reference/safe-outputs.md",
+      "resource_id": "res-b302fee23f676e914148",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 28495,
+      "kind": "document",
+      "metadata": {
+        "description": "Configure GitHub API tools, browser automation, and AI capabilities available to your agentic workflows, including GitHub tools and custom MCP servers.",
+        "excerpt": "Some tools are available by default. All tools declared in imported components are merged into the final workflow.",
+        "title": "Tools"
+      },
+      "mode": "100644",
+      "oid": "11f7f4be631e388f08bf8dfc63bec56b5b1988cd",
+      "path": "docs/src/content/docs/reference/tools.md",
+      "resource_id": "res-768be6771e694415bbf8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 180060,
+      "kind": "document",
+      "metadata": {
+        "description": "Complete guide to all available CLI commands for managing agentic workflows with the GitHub CLI extension, including installation, compilation, and execution.",
+        "excerpt": "The `gh aw` CLI extension enables developers to create, manage, and execute AI-powered workflows directly from the command line. It transforms natural language Markdown files into GitHub Actions.",
+        "title": "CLI Commands"
+      },
+      "mode": "100644",
+      "oid": "9dd345fd2b1ba8cc5f2fc7f4b35f01b04c67316f",
+      "path": "docs/src/content/docs/setup/cli.md",
+      "resource_id": "res-a66a7dcb94e90fa72f65",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 37791,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "c0880ac2500929139201be491edfaadf12c5136e",
+      "path": "schemas/agent-output.json",
+      "resource_id": "res-739332f425d4f78c8ab2",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 262477,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "0e3f4ecb1406ee5aa6440dc639d1e59cd4257b40",
+      "path": "schemas/audit.schema.json",
+      "resource_id": "res-739332f425d4f78c8ab2",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 412171,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "d68e61f74d7b0b634afb7875bd222a6896330ca7",
+      "path": "schemas/logs-jsonl.schema.json",
+      "resource_id": "res-739332f425d4f78c8ab2",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 340522,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "a8e036d43f6dde94e3c29ad6dc64dd7ea64be8f1",
+      "path": "schemas/logs.schema.json",
+      "resource_id": "res-739332f425d4f78c8ab2",
+      "role": "support",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "4d9a141316c13093e78a433b20fcb1720ac85655",
+    "tree": "5eeb9dca0eb28e4deb2fd90a249f207d2dc04cf2"
+  }
+}

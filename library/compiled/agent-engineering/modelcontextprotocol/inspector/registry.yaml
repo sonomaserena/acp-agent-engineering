@@ -1,0 +1,149 @@
+collections: []
+resources:
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+    rights: 1
+  files: 2
+  fingerprint: 5c411e70c1ed931bbcc42fb15e904e90bf928354d55d448268e410daca48b08c
+  id: res-b335630551682c19a781
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'A developer tool for inspecting [Model Context Protocol](https://modelcontextprotocol.io)
+      (MCP) servers. It ships as a single package, `@modelcontextprotocol/inspector`, that provides four
+      ways to inspect a server:'
+    references:
+    - https://github.com/vadimdemedes/ink
+    title: MCP Inspector
+  path: README.md
+  status: extracted
+  summary: 'A developer tool for inspecting [Model Context Protocol](https://modelcontextprotocol.io)
+    (MCP) servers. It ships as a single package, `@modelcontextprotocol/inspector`, that provides four
+    ways to inspect a server:'
+  title: MCP Inspector
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 658358f3345be824845141c21fda99aa55f72b010f092d159f32b16332a139e0
+  id: res-1741b6a18f7df5d49301
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: 'CLI for the Inspector: connect, run a `--method`, disconnect. Invoked as `mcp-inspector
+      --cli`.'
+    title: MCP Inspector CLI Client
+  path: clients/cli/README.md
+  status: extracted
+  summary: 'CLI for the Inspector: connect, run a `--method`, disconnect. Invoked as `mcp-inspector --cli`.'
+  title: MCP Inspector CLI Client
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: d5a894b8edaf3f73ff9ddceac83a11f6a423bf1c73559f50e7728b1dbf4f21c7
+  id: res-feb3fa2b4f429b0203ba
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The Terminal User Interface (TUI) client brings the interactive exploration capabilities
+      of the Web Client directly to your terminal. It is built using [Ink](https://github.com/vadimdemedes/ink)
+      to provide a rich, React-like component experience in a command-line environment.
+    references:
+    - https://github.com/vadimdemedes/ink
+    title: MCP Inspector TUI Client
+  path: clients/tui/README.md
+  status: extracted
+  summary: The Terminal User Interface (TUI) client brings the interactive exploration capabilities of
+    the Web Client directly to your terminal. It is built using [Ink](https://github.com/vadimdemedes/ink)
+    to provide a rich, React-like component experience in a command-line environment.
+  title: MCP Inspector TUI Client
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 5217af9e3f2e003908681eecf2a0b63b6262cd63eac4f918052c62c528ea2fc6
+  id: res-b5eed40c1aeadf0c6ed4
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: "The browser incarnation of the Inspector: a **Vite + React + [Mantine](https://mantine.dev)**
+      single-page app backed by a small **Node (Hono)** server. The SPA is presentational \u2014 it renders
+      data and fires callbacks; all MCP state comes from the shared `@inspector/core` hooks. The backend
+      proxies MCP connections,\u2026"
+    title: MCP Inspector Web Client
+  path: clients/web/README.md
+  status: extracted
+  summary: "The browser incarnation of the Inspector: a **Vite + React + [Mantine](https://mantine.dev)**
+    single-page app backed by a small **Node (Hono)** server. The SPA is presentational \u2014 it renders
+    data and fires callbacks; all MCP state comes from the shared `@inspector/core` hooks. The backend
+    proxies MCP connections,\u2026"
+  title: MCP Inspector Web Client
+- basis: structure only
+  category: code
+  collection: null
+  file_kinds:
+    code: 4
+  files: 4
+  fingerprint: afa67888e6febef2cc3542f04c63739acbe742988940e20b0888a7a2570f23e6
+  id: res-81ee925eae903a1702d0
+  issues:
+  - needs description
+  kind: support-set
+  path: core/
+  status: review
+  summary: ''
+  title: core
+- basis: source excerpt
+  category: guide
+  collection: null
+  file_kinds:
+    guide: 1
+  files: 1
+  fingerprint: 0d57e80945b9ee6aef0b6016d54762eefcb409e8a7f1b82034a156365332cf37
+  id: res-38ba88a56addaab91f66
+  issues: []
+  kind: guide
+  metadata:
+    excerpt: The existing Inspector is hard to maintain for a number of reasons. We decided to create
+      a more maintainable Inspector from the ground up, that retains the deterministic boundary of operation,
+      but exposes a plugin architecture.
+    title: Inspector V2 Brief
+  path: specification/README.md
+  status: extracted
+  summary: The existing Inspector is hard to maintain for a number of reasons. We decided to create a
+    more maintainable Inspector from the ground up, that retains the deterministic boundary of operation,
+    but exposes a plugin architecture.
+  title: Inspector V2 Brief
+- basis: README.md
+  category: external
+  collection: null
+  files: 0
+  fingerprint: 52e86ac8b5dce8112942e474f93993a010a6c27f5723cf790e875c72dc135739
+  id: ref-72d897f262273c2f4ae5
+  issues:
+  - external reference not inspected
+  kind: external
+  path: https://github.com/vadimdemedes/ink
+  provenance:
+    repository: https://github.com/vadimdemedes/ink
+    source: README.md
+    status: linked
+    upstream: https://github.com/vadimdemedes/ink
+  status: review
+  summary: ''
+  title: https://github.com/vadimdemedes/ink
+snapshots: {}
+source:
+  commit: 1f0e883c231b34b88829adf9c1a0e760e9c736ba
+  tree: 835f7e94f05374ac909580fc470a9be172353006
+version: 1

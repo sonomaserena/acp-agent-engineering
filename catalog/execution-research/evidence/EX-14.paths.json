@@ -1,0 +1,467 @@
+{
+  "imported": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "mode": "100644",
+      "oid": "08eff7a13b6d8d096505c125dea551bb298281f0"
+    },
+    {
+      "path": ".github/workflows/deploy.yml",
+      "mode": "100644",
+      "oid": "974d3204bfb3c0c15d837dcd239dcce57a003706"
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "mode": "100644",
+      "oid": "04f5a9fd1b6e907633a52b1b71509ce5c7da4afa"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "oid": "292adc34ba457838917a0fca33f7fbaf05cc5f49"
+    },
+    {
+      "path": ".vitepress/config.mts",
+      "mode": "100644",
+      "oid": "f821c002988b391c4c9ae1a02736a9ab97297435"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "mode": "100644",
+      "oid": "5932add9d0ea03efc88789d470c0cc81401169d6"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "oid": "764e4b0b7dab103bbfdf8fe2336e66b1222c7b30"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "oid": "83721348b21415bc1cda345305f21d17b9de95e2"
+    },
+    {
+      "path": "MAINTAINERS.md",
+      "mode": "100644",
+      "oid": "c83e9d0d21c87aa84f2720065b78ab38e4562340"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "oid": "70b5fd90dc9f4caf6a690e09b28a7492b0bc0bd9"
+    },
+    {
+      "path": "SECURITY.md",
+      "mode": "100644",
+      "oid": "6eaed0a9b419d7da71d50a90843a438ab39c700f"
+    },
+    {
+      "path": "index.md",
+      "mode": "100644",
+      "oid": "3e7df7e68b0c203744ac48bcc0699115add86ea9"
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "oid": "8719537670aa5fbf611528ead2d2cdfedeaa7f0c"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "oid": "32a839bf27b0a1d7d50f0ef938a0e94fa32e71cb"
+    },
+    {
+      "path": "packages/ext-tasks/.prettierignore",
+      "mode": "100644",
+      "oid": "59541ba2d438b8699e46785418f0fe793b751c50"
+    },
+    {
+      "path": "packages/ext-tasks/LICENSE",
+      "mode": "100644",
+      "oid": "83721348b21415bc1cda345305f21d17b9de95e2"
+    },
+    {
+      "path": "packages/ext-tasks/README.md",
+      "mode": "100644",
+      "oid": "0a471ab527db926df3a0e2e25b0967998183b9c4"
+    },
+    {
+      "path": "packages/ext-tasks/eslint.config.mjs",
+      "mode": "100644",
+      "oid": "09b34021f4c80d39347fa19467a1596682154fd3"
+    },
+    {
+      "path": "packages/ext-tasks/package.json",
+      "mode": "100644",
+      "oid": "87084c2c45a413eb22599e76f1fe2bad72cfeb5f"
+    },
+    {
+      "path": "packages/ext-tasks/schema/v1/schema.json",
+      "mode": "100644",
+      "oid": "17cdb3dbcc577ce6cca0781e4ecc0dca84cc2c67"
+    },
+    {
+      "path": "packages/ext-tasks/schema/v1/schema.ts",
+      "mode": "100644",
+      "oid": "402150cd1e6b3369f10f897125f56ec5a1af0c9f"
+    },
+    {
+      "path": "packages/ext-tasks/schema/v2/schema.json",
+      "mode": "100644",
+      "oid": "1d0ec255bbcc5744264be53bba0e09e7eb8a5615"
+    },
+    {
+      "path": "packages/ext-tasks/schema/v2/schema.ts",
+      "mode": "100644",
+      "oid": "b6f6bffc1c19698d75a2ce3b69525ae0c3bfb8b8"
+    },
+    {
+      "path": "packages/ext-tasks/scripts/check-exports.mjs",
+      "mode": "100644",
+      "oid": "f9e1cccaeb0ac6b050f3245a8e4fc3836a831e9a"
+    },
+    {
+      "path": "packages/ext-tasks/scripts/check-peer-range.mjs",
+      "mode": "100644",
+      "oid": "f1df4661f8cdf979dc3205f0620063ba73844f8f"
+    },
+    {
+      "path": "packages/ext-tasks/scripts/check-schema-provenance.mjs",
+      "mode": "100644",
+      "oid": "5fbf62d21990ba4a2e8b1ab3367fad3a6e88cc7a"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/api.ts",
+      "mode": "100644",
+      "oid": "a9411de2b2f0b7f30255836930832eb9153ce7c1"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/client-adapter.test.ts",
+      "mode": "100644",
+      "oid": "d6bb35eaca7149d6bc2af6b0197111e76cf0706c"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/declarations-capabilities.test.ts",
+      "mode": "100644",
+      "oid": "f9f50cb47644cd0e9c0ea43e254f5fe75826ec30"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/execution.ts",
+      "mode": "100644",
+      "oid": "60f097b5accc6e4582f57ac7d8c8215a2357202e"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/immediate-session-basics.test.ts",
+      "mode": "100644",
+      "oid": "2cee726ffdc5146eb6548ae166fcd2732af0a1e8"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/index.ts",
+      "mode": "100644",
+      "oid": "919ddef07936892f74d222585790926807c7b175"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/input-routing.ts",
+      "mode": "100644",
+      "oid": "7fc45ac6403426116b3c9a0186ce5aba22118557"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/internal.ts",
+      "mode": "100644",
+      "oid": "68db664b2fe07db275b4728ba80180a1bda35e6f"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/port.ts",
+      "mode": "100644",
+      "oid": "fe59bc5522b0fc0eb4dcad3fe1c28b3e23e5b120"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/protocol-matrix.test.ts",
+      "mode": "100644",
+      "oid": "05f056aec6cc79141ad01f598ae98424eb1752a4"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/request-input-continuation.test.ts",
+      "mode": "100644",
+      "oid": "45b9a5d3280198077fa2f85fd22f389914f4b038"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/sdk-client-adapter.ts",
+      "mode": "100644",
+      "oid": "1f27048fa0251ad24c189811dd6cad621506dc01"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/session-facade.test.ts",
+      "mode": "100644",
+      "oid": "cf9c8c84c7a811db9d04b7f6cd09c7713916136a"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/session.ts",
+      "mode": "100644",
+      "oid": "192abf4efbfcf0cb9c7c1ea1fa3cafd109a43a0b"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/task-controller.test.ts",
+      "mode": "100644",
+      "oid": "cfcef76d2244bdabad34e671a483f770978dc15e"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/task-controller.ts",
+      "mode": "100644",
+      "oid": "2715ab00112ac33f4caac91f3bcc2d025b718b33"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/task-lifecycle-races.test.ts",
+      "mode": "100644",
+      "oid": "0760147a93132916687100397b2c87cc8b1acfb6"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/task-protocol-v1.ts",
+      "mode": "100644",
+      "oid": "bbd8c42a217aaa8eed35e5d98c57bb8ed5ec1988"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/task-protocol-v2.ts",
+      "mode": "100644",
+      "oid": "91ec5eb65285c6d0162778694cfedb453e4eb8df"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/task-resumption.test.ts",
+      "mode": "100644",
+      "oid": "c875436e52997ba8c2870c77193c65d767c61067"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/tool-declarations.ts",
+      "mode": "100644",
+      "oid": "19883e23ad19b515b34f17ed96c210fab233e319"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/v1-input-task.test.ts",
+      "mode": "100644",
+      "oid": "a9d1405f76db71fc0eb152c8c68cb526648db771"
+    },
+    {
+      "path": "packages/ext-tasks/src/client/v2-input-task.test.ts",
+      "mode": "100644",
+      "oid": "efa4168ae51f3b15375d2d9e74bc68320056bf28"
+    },
+    {
+      "path": "packages/ext-tasks/src/core/index.test.ts",
+      "mode": "100644",
+      "oid": "170a3f9d019ee9b764253816b35f18dde6f6ccd3"
+    },
+    {
+      "path": "packages/ext-tasks/src/core/index.ts",
+      "mode": "100644",
+      "oid": "876801ff68223045ef6bcbebe915f84a656dfc86"
+    },
+    {
+      "path": "packages/ext-tasks/src/core/v1/index.test.ts",
+      "mode": "100644",
+      "oid": "ea988aae05f4bfbb84d70937b2ef7049247e9b91"
+    },
+    {
+      "path": "packages/ext-tasks/src/core/v1/index.ts",
+      "mode": "100644",
+      "oid": "113db08fba91fdfd1817db5be20e850d0947d52c"
+    },
+    {
+      "path": "packages/ext-tasks/src/core/v1/negotiation.ts",
+      "mode": "100644",
+      "oid": "4f1c2640ca66683cbc6f349a2c01ef5d560b8dc4"
+    },
+    {
+      "path": "packages/ext-tasks/src/core/v1/schemas.ts",
+      "mode": "100644",
+      "oid": "910c2f7b2244bcea4d2ddded260d2c816adf6c55"
+    },
+    {
+      "path": "packages/ext-tasks/src/core/v2/index.test.ts",
+      "mode": "100644",
+      "oid": "056207c74649fb60a8adf6211ddc21e1ea6e36e8"
+    },
+    {
+      "path": "packages/ext-tasks/src/core/v2/index.ts",
+      "mode": "100644",
+      "oid": "9c48a276a8cb6efbfca84f5b31e3387a041e1fe6"
+    },
+    {
+      "path": "packages/ext-tasks/src/core/v2/integration.ts",
+      "mode": "100644",
+      "oid": "73e2c1540e47f3d775e0c4689928876c281166b6"
+    },
+    {
+      "path": "packages/ext-tasks/src/core/v2/schemas.ts",
+      "mode": "100644",
+      "oid": "0370ffbf53ca845001fabc8ecb6ca9b5b0e7b8e3"
+    },
+    {
+      "path": "packages/ext-tasks/src/receiver/index.ts",
+      "mode": "100644",
+      "oid": "d8e352d886c370d2e9c7b350fb6944534842efa2"
+    },
+    {
+      "path": "packages/ext-tasks/src/receiver/receiver.test.ts",
+      "mode": "100644",
+      "oid": "5580c8d13654db84eb79c4274549004c21cd9036"
+    },
+    {
+      "path": "packages/ext-tasks/test-support/client/fake-port.ts",
+      "mode": "100644",
+      "oid": "a035a69e5414d31bcde0a172a4ed8ba26fc5c046"
+    },
+    {
+      "path": "packages/ext-tasks/test-support/client/semantic.ts",
+      "mode": "100644",
+      "oid": "bd4059f09a34d2bd8971b42a6bccea43b67aa348"
+    },
+    {
+      "path": "packages/ext-tasks/tsconfig.eslint.json",
+      "mode": "100644",
+      "oid": "8791751ecd854d0409dccfb0d8cd34c2c9d6e475"
+    },
+    {
+      "path": "packages/ext-tasks/tsconfig.json",
+      "mode": "100644",
+      "oid": "06215f4e5f32f4e86008ca87df4a2e1ba7422f6b"
+    },
+    {
+      "path": "packages/ext-tasks/tsconfig.test.json",
+      "mode": "100644",
+      "oid": "b71f450be219df877cfbe592ec5d7c084ae6ccd3"
+    },
+    {
+      "path": "packages/ext-tasks/vitest.config.ts",
+      "mode": "100644",
+      "oid": "ae847ff6d9cdd6c3e1300cfa6584201c8e3edfef"
+    },
+    {
+      "path": "schema/2026-07-28/schema.json",
+      "mode": "100644",
+      "oid": "1d0ec255bbcc5744264be53bba0e09e7eb8a5615"
+    },
+    {
+      "path": "schema/2026-07-28/schema.ts",
+      "mode": "100644",
+      "oid": "b6f6bffc1c19698d75a2ce3b69525ae0c3bfb8b8"
+    },
+    {
+      "path": "schema/2026-07-28/spec.schema.json",
+      "mode": "100644",
+      "oid": "1da79666df5b06de72c80065e27cafee09038ef7"
+    },
+    {
+      "path": "schema/2026-07-28/spec.types.ts",
+      "mode": "100644",
+      "oid": "2d6623aaeabf4f2825af0c5dea56b285c68491ba"
+    },
+    {
+      "path": "schema/draft/schema.json",
+      "mode": "100644",
+      "oid": "2d6cfbe6b7dfc9f1174c5ac7137b6c7d736838f6"
+    },
+    {
+      "path": "schema/draft/schema.ts",
+      "mode": "100644",
+      "oid": "6535854d790c8f2a64747521579bfcb47820d1b8"
+    },
+    {
+      "path": "schema/draft/spec.schema.json",
+      "mode": "100644",
+      "oid": "bb467a3203568a853bf2a59bb7232602c9a9941e"
+    },
+    {
+      "path": "schema/draft/spec.types.ts",
+      "mode": "100644",
+      "oid": "c7e50be4be7809547446db68241cfe9017acbadf"
+    },
+    {
+      "path": "scripts/fetch-spec-schema.ts",
+      "mode": "100644",
+      "oid": "2496c99112ffc2c0e13f2ba90c049758b6db5fd4"
+    },
+    {
+      "path": "scripts/generate-schemas.ts",
+      "mode": "100644",
+      "oid": "808c3cbfe021b6b52d3887fc6275d759f89b03b5"
+    },
+    {
+      "path": "scripts/snapshot-schema.ts",
+      "mode": "100644",
+      "oid": "51f7943be001b083a26fdb6596bf5742c96ef6f6"
+    },
+    {
+      "path": "seps/1686-tasks.md",
+      "mode": "100644",
+      "oid": "b10c6366378be48f20f7f0eb36f282c8bdd2e298"
+    },
+    {
+      "path": "seps/2663-tasks-extension.md",
+      "mode": "100644",
+      "oid": "b196a5094f24d4f718f47ed0177593ff38b1c998"
+    },
+    {
+      "path": "specification/2026-07-28/tasks.md",
+      "mode": "100644",
+      "oid": "110ba4137f24e622c0978eccdcc23b877a8ed972"
+    },
+    {
+      "path": "specification/draft/tasks.md",
+      "mode": "100644",
+      "oid": "70cca981f2153e6ebe12c0c8067c8420c8102def"
+    },
+    {
+      "path": "tsconfig.json",
+      "mode": "100644",
+      "oid": "e6f480e9b7b99a6625f8b61e8caeae81e11975d5"
+    },
+    {
+      "path": "tsconfig.package.json",
+      "mode": "100644",
+      "oid": "fb14f7089d20b51f831c10a7644dbf3e6e1d6c56"
+    },
+    {
+      "path": "typescript/adapters-and-schemas.md",
+      "mode": "100644",
+      "oid": "b86ebbb6fdd7ee73851e4940c2ae512fa6c35082"
+    },
+    {
+      "path": "typescript/client/execution.md",
+      "mode": "100644",
+      "oid": "1c292e239d4db468f046f85f1fa2631b3a59ae76"
+    },
+    {
+      "path": "typescript/client/input-and-recovery.md",
+      "mode": "100644",
+      "oid": "048f5f38701325d0a34fdbe6fced4d741ca397dc"
+    },
+    {
+      "path": "typescript/getting-started.md",
+      "mode": "100644",
+      "oid": "71c33bd7a2d612093afed71086bac3b9ba270a44"
+    },
+    {
+      "path": "typescript/index.md",
+      "mode": "100644",
+      "oid": "d3e5b95a3cd085d14f6c460da0d74de7e376ac4c"
+    },
+    {
+      "path": "typescript/migrating-from-the-sdk.md",
+      "mode": "100644",
+      "oid": "b62e93a0e57ce45270335f99581a9571423a6941"
+    },
+    {
+      "path": "typescript/receiver.md",
+      "mode": "100644",
+      "oid": "c12de5137f3a8b28f6639f24167cc0c049277d9f"
+    },
+    {
+      "path": "typescript/troubleshooting.md",
+      "mode": "100644",
+      "oid": "533b9cfa12607f3276ed9f9549c599d69e7b4c55"
+    }
+  ],
+  "omitted": {
+    "public/mcp.png": "Upstream brand asset not redistributed"
+  }
+}

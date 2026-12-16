@@ -1,0 +1,29 @@
+{
+  "cache_version": 2,
+  "files": {
+    "CATALOG.md": "46ece9b351fb014a9bdc0e375ce4ba0b66e5aefbc3542c01337a148ea3049dcc",
+    "COLLECTIONS.md": "d7ba4fc063a557b16d59b692b2239712543d9735605747cf0203d9d5a2efb89a",
+    "INVENTORY.md": "5b3ffdcea9ecfb92b2623e2e737de5349d1275d07b715f1ad972e61ff0a11925",
+    "REVIEW.md": "afd01ab52d7d92a38de26bede9936e4ebfc7254d9a3a2c6dfb427fc25aff103f",
+    "START.md": "e9b07d62c50d7f039440eaf5e476440baf7cd296ef7183870d5ac92158deba4f",
+    "VERIFICATION.md": "99a9ee62ac0f87de01a42d2c4bca4d35759388eb9178f57b51a134d813f1673f",
+    "categories/code-5694d08a.json": "988f811c0c6b26eb467cf3426c4cf708e6199fea11df087f3cbd13c46cdecf99",
+    "categories/code-5694d08a.md": "c9c140019d277377a1d79b803697265af6a7e2e8a72cfc9e80dbf4517113da84",
+    "categories/document-43cc23fa.json": "fa45e83354ad75fe1195f61cd08c722c6a3e08c435a27fa07be8b307498b664c",
+    "categories/document-43cc23fa.md": "6a555f0a9748a5fd34439f9204e4a3374301c63f592d351ea970636714276396",
+    "categories/external-3c462384.json": "93c2769af61dc661964cdc6ae81b0363409dce53ed6f1b3f91d209d3769edb08",
+    "categories/external-3c462384.md": "cfeb4a29d2969fe23d83ec4d985b244887e5d7d736f97ca58334001fe29b32f5",
+    "categories/guide-83ca68be.json": "5814b984b333b33957529a122dfcd523b687b74201cdc0bc5d684170c0df0812",
+    "categories/guide-83ca68be.md": "d34a860379d20cb7588db202c4d4dea85d6dfbb5de0c82e97e2eb5559cd1d529",
+    "duplicates.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "enrichment.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "index.json": "8e6d23aefc9b59140c2cbbe28583325cc382e499aacbd5568358f306342e01f5",
+    "inventory.json": "4e8511ba755622067eefb906d1687e102d65de55124d1925b98ba8ff67e73914",
+    "registry.json": "7655ec4470dd608015366ba1339edeab3271cbe2a5e7b7f8b50ae2636c6fc085",
+    "registry.yaml": "32c67b30adfb9e46f87380260d3fe15ba5e290bbee1e32de29fe7b66f11f23f7",
+    "review.json": "e4e5346c131e6a5f92254c5fa9aa3b8a0f9be0abaea0f22915932a462e568add",
+    "verification.json": "606803693ef71a58b22badf2a1dbdcbba7a68c7acc58ea90cb9348bc644ec47b"
+  },
+  "generator": "repository-compiler",
+  "source": "338fd877f0c814e227f4c6d60b56b353bb715241"
+}

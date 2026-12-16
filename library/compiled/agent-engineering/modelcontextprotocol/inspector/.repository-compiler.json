@@ -1,0 +1,27 @@
+{
+  "cache_version": 2,
+  "files": {
+    "CATALOG.md": "e56b3b2ad7206281b8233a26f84d15b82d55535bfa12e5e70fa17dfa3dd2354a",
+    "COLLECTIONS.md": "b664aad3905a2694d762b063c9801bf03324b20228e61ce8702547aea57de4f0",
+    "INVENTORY.md": "d0b07e12b270d8b010686b5cec9684a34a8a076d3eca43284f6e1fcebce27a6a",
+    "REVIEW.md": "d556d92d47efcf241f9be826933d82ecbb7e029c2c8acdb9e53cd16a68554d74",
+    "START.md": "ccad04061f185102324e022c89e3836b7c3f673638f294273656a192d890c1e5",
+    "VERIFICATION.md": "76c909031a66db67312e15add028564a9aaecfe37c826d661f69bf98fce9424d",
+    "categories/code-5694d08a.json": "aca54dae3a858ed6d8b4d4ac9d641ad27f1b9980f3d0cda1d8ebc1d249189c5b",
+    "categories/code-5694d08a.md": "2ff10093f4173d607cf778598e3d7b45a5fcee8f704e2064715031227071480c",
+    "categories/external-3c462384.json": "bddea787db187d621433ee6067cf345e36de7340838d1825ebf25acbf649052d",
+    "categories/external-3c462384.md": "079fc97b563650573669cfffa366abe5a7caa4ee0d3a9b3ed214251f2d18fd64",
+    "categories/guide-83ca68be.json": "6596f9bfe7b471ba1b68738e09092c507db9ad3d44cef5dec8ce9e3bb16ca354",
+    "categories/guide-83ca68be.md": "82ca5ee9b1bca94859043baa29a8ecbc5c4e40e4a2e7c554c8c1f17fd7c85c45",
+    "duplicates.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "enrichment.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "index.json": "f839b7c89d66629425a737d27cb95c7dc8bf741ae21a39507c1c52ab315b3866",
+    "inventory.json": "bbe87ef3a7f0408bea07a447fd31e8b23341a474b543bb0e91f901e8f86dddd4",
+    "registry.json": "afa93c1131837aa5e74494bfc88c31b4b658b52e8ae88f61c2fa7ab163e257fd",
+    "registry.yaml": "e94d64ab19ca7349eb9a0b0aa100bbea4651719d26502478b6716413e5b6427b",
+    "review.json": "a967cf2c2e213f4e655347429031b43b03081ac16ccb175fd8adeba8e5c5a677",
+    "verification.json": "1dd656eba7e842b042adba4beae041cdf489350f2aaae1180eceb72433329723"
+  },
+  "generator": "repository-compiler",
+  "source": "1f0e883c231b34b88829adf9c1a0e760e9c736ba"
+}

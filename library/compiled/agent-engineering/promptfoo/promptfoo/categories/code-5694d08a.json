@@ -1,0 +1,26 @@
+[
+  {
+    "collection": null,
+    "id": "res-63160f9f2d9d2348de8f",
+    "path": "src/assertions/equals.ts",
+    "status": "review",
+    "summary": "",
+    "title": "equals.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-c62f32f8582a9f759dc1",
+    "path": "src/assertions/index.ts",
+    "status": "review",
+    "summary": "",
+    "title": "index.ts"
+  },
+  {
+    "collection": null,
+    "id": "res-8a67408c80c7608297ee",
+    "path": "src/assertions/regex.ts",
+    "status": "review",
+    "summary": "",
+    "title": "regex.ts"
+  }
+]

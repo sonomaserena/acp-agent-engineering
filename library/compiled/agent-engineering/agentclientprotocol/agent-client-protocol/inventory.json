@@ -1,0 +1,922 @@
+{
+  "directories": {
+    "docs": "3ae557413c65f1783372a17ebceff0f8a7cd5c44",
+    "docs/get-started": "17849d3eaeb5ff96666c727c342c06099ac1538e",
+    "docs/protocol": "c6997784906d8f0339b0b84297a4e961a2f76739",
+    "docs/protocol/v1": "91c5aa9af668b9fe1c8fff13aa0b37a9184f648a",
+    "docs/protocol/v2": "194da3d9284c766d89877e6a1f61d279fdbe78b9",
+    "schema": "060b5fd171f94948e528a5c13839938a735b2e41",
+    "schema/v1": "590628144ff6b1a6dbb51c8020c537a451f8adcd",
+    "schema/v2": "eb9cfe281ef4309a41202b28acc993b7f906a8d5"
+  },
+  "entries": [
+    {
+      "bytes": 10782,
+      "kind": "rights",
+      "mode": "100644",
+      "oid": "1de02305f81f6dc087b6229a1d86a31774d2fa31",
+      "path": "LICENSE",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 5486,
+      "kind": "guide",
+      "metadata": {
+        "excerpt": "The Agent Client Protocol (ACP) standardizes communication between _code editors_ (interactive programs for viewing and editing source code) and _coding agents_ (programs that use generative AI to autonomously modify code).",
+        "references": [
+          "https://github.com/agentclientprotocol/java-sdk",
+          "https://github.com/agentclientprotocol/kotlin-sdk",
+          "https://github.com/agentclientprotocol/python-sdk"
+        ],
+        "title": "Agent Client Protocol"
+      },
+      "mode": "100644",
+      "oid": "6627295d870c191f845e426c07930e4f2e1dcd76",
+      "path": "README.md",
+      "resource_id": "res-b335630551682c19a781",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1422,
+      "kind": "document",
+      "metadata": {
+        "description": "The easiest way to find and install ACP-compatible agents.",
+        "excerpt": "The ACP Registry is an easy way for developers to distribute their ACP-compatible agents to any client that speaks the protocol.",
+        "title": "ACP Registry"
+      },
+      "mode": "100644",
+      "oid": "a982be1b5824c414f836cac41b9f30bd4e3bedbe",
+      "path": "docs/get-started/_registry_agents.mdx",
+      "resource_id": "res-e8b082f2a081b764776a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 18912,
+      "kind": "document",
+      "metadata": {
+        "description": "Find a coding Agent and connect it to your ACP Client.",
+        "excerpt": "An Agent can edit files and run commands for you. Your [Client](/get-started/clients) is where you give it a task and review its changes.",
+        "title": "Agents"
+      },
+      "mode": "100644",
+      "oid": "5ee566102e7e78c0f909b9845d3ac000ad8cd37c",
+      "path": "docs/get-started/agents.mdx",
+      "resource_id": "res-345afe3eefd795ff1b3f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2203,
+      "kind": "document",
+      "metadata": {
+        "description": "Overview of the Agent Client Protocol architecture.",
+        "excerpt": "The Agent Client Protocol defines a standard interface for communication between AI agents and client applications. The architecture is designed to be flexible, extensible, and platform-agnostic.",
+        "title": "Architecture"
+      },
+      "mode": "100644",
+      "oid": "87966308ed95320fe4b58f5429672e4ce9e181be",
+      "path": "docs/get-started/architecture.mdx",
+      "resource_id": "res-73d3be76cd7256463e35",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 60509,
+      "kind": "document",
+      "metadata": {
+        "description": "Find an editor, app, or chat service for working with an ACP Agent.",
+        "excerpt": "A Client sends your prompts to an [Agent](/get-started/agents) and shows its replies, tool calls, and permission requests.",
+        "title": "Clients"
+      },
+      "mode": "100644",
+      "oid": "d954f0496bded2c1b8b1125f17071132bd2f801c",
+      "path": "docs/get-started/clients.mdx",
+      "resource_id": "res-687d16c11a5609d4f196",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2292,
+      "kind": "document",
+      "metadata": {
+        "description": "Get started with the Agent Client Protocol.",
+        "excerpt": "The Agent Client Protocol (ACP) standardizes communication between code editors/IDEs and coding agents and is suitable for both local and remote scenarios.",
+        "title": "Introduction"
+      },
+      "mode": "100644",
+      "oid": "e5890c2bbc21bdf5a5967fa4af8e0aa610c92958",
+      "path": "docs/get-started/introduction.mdx",
+      "resource_id": "res-168f7c7a2edcb3d7f6ff",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 102736,
+      "kind": "document",
+      "metadata": {
+        "description": "The easiest way to find and install ACP-compatible agents.",
+        "excerpt": "The ACP Registry is an easy way for developers to distribute their ACP-compatible agents to any client that speaks the protocol.",
+        "title": "ACP Registry"
+      },
+      "mode": "100644",
+      "oid": "bda085d6cd3a4a9ce36d106c6bc3b99cbe160edd",
+      "path": "docs/get-started/registry.mdx",
+      "resource_id": "res-22e69d17c5c789320fe8",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4578,
+      "kind": "document",
+      "metadata": {
+        "description": "How the Agent Client Protocol relates to MCP, A2A, the Agent Communication Protocol, and LSP.",
+        "excerpt": "The Agent Client Protocol (ACP) defines how a Client, such as a code editor or another agent, talks to an AI coding Agent. Several other protocols cover nearby problems or share the acronym. This page explains where each one fits.",
+        "title": "ACP and other protocols"
+      },
+      "mode": "100644",
+      "oid": "0169b1cfc743aed268941eb68d0d7697b9c59d6f",
+      "path": "docs/get-started/related-protocols.mdx",
+      "resource_id": "res-f5a7d86097c0cb9c1e9e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5077,
+      "kind": "document",
+      "metadata": {
+        "description": "How Agents communicate their execution plans",
+        "excerpt": "A plan describes how the Agent intends to carry out a task. It can be a list of steps or a Markdown document.",
+        "title": "Agent Plan"
+      },
+      "mode": "100644",
+      "oid": "410b0bfcaf7b6a6eac35efbf7aa4cee04944daea",
+      "path": "docs/protocol/v1/agent-plan.mdx",
+      "resource_id": "res-b38fda95237e543beb21",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15423,
+      "kind": "document",
+      "metadata": {
+        "description": "Authenticating with agents and logging out",
+        "excerpt": "ACP authentication is negotiated during [initialization](/protocol/v1/initialization). Agents advertise available authentication methods in `authMethods`. Each authentication method type defines the flow a Client uses. Agents that support ending an authenticated state advertise the `logout` capability. Agents that\u2026",
+        "title": "Authentication"
+      },
+      "mode": "100644",
+      "oid": "ab014ca4965b1f19e0ea71bebb7f5a808c380a02",
+      "path": "docs/protocol/v1/authentication.mdx",
+      "resource_id": "res-e51192c020b4c7793442",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3676,
+      "kind": "document",
+      "metadata": {
+        "description": "Mechanisms for request cancellation",
+        "excerpt": "ACP uses JSON-RPC 2.0 for making requests and getting responses.",
+        "title": "Request Cancellation"
+      },
+      "mode": "100644",
+      "oid": "e50493a70933f26d6a7cf605deffd2fb7d23f708",
+      "path": "docs/protocol/v1/cancellation.mdx",
+      "resource_id": "res-1f418fb8d819b044b562",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6488,
+      "kind": "document",
+      "metadata": {
+        "description": "Understanding content blocks in the Agent Client Protocol",
+        "excerpt": "A content block is one piece of user-facing content: text, an image, audio, a link to a resource, or an embedded resource.",
+        "title": "Content"
+      },
+      "mode": "100644",
+      "oid": "abff7ab675964bc2435a9ff558b7f546a8fcff01",
+      "path": "docs/protocol/v1/content.mdx",
+      "resource_id": "res-2898740f7d4f6533e6bb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7618,
+      "kind": "document",
+      "metadata": {
+        "description": "Requesting structured information from users",
+        "excerpt": "Elicitation lets an Agent ask a user for structured information through the Client. It is based on the locked [MCP 2026-07-28 release-candidate elicitation specification](https://modelcontextprotocol.io/specification/draft/client/elicitation) and supports two modes:",
+        "title": "Elicitation"
+      },
+      "mode": "100644",
+      "oid": "8115c6822ab93d1cc41bf491541024d7d65f302c",
+      "path": "docs/protocol/v1/elicitation.mdx",
+      "resource_id": "res-d5096856d49470f2c00e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4887,
+      "kind": "document",
+      "metadata": {
+        "description": "Error handling in the Agent Client Protocol",
+        "excerpt": "Failed requests return a [JSON-RPC 2.0 error object](https://www.jsonrpc.org/specification#error_object):",
+        "title": "Errors"
+      },
+      "mode": "100644",
+      "oid": "843cf8669c5a79ad073838300f68996f322d62b2",
+      "path": "docs/protocol/v1/error.mdx",
+      "resource_id": "res-bc4b47e0c36edcb58753",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4577,
+      "kind": "document",
+      "metadata": {
+        "description": "Adding custom data and capabilities",
+        "excerpt": "Implementations can add custom behavior without breaking peers that don't know about it. They can attach custom data in `_meta` fields, define custom methods whose names start with `_`, and advertise custom capabilities during initialization.",
+        "title": "Extensibility"
+      },
+      "mode": "100644",
+      "oid": "32e13da193f5d621c6aad6127847f6010d5cac89",
+      "path": "docs/protocol/v1/extensibility.mdx",
+      "resource_id": "res-5b5be693a1fe29edc666",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 3596,
+      "kind": "document",
+      "metadata": {
+        "description": "Client filesystem access methods",
+        "excerpt": "The filesystem methods allow Agents to read and write text files within the Client's environment. These methods enable Agents to access unsaved editor state and allow Clients to track file modifications made during agent execution.",
+        "title": "File System"
+      },
+      "mode": "100644",
+      "oid": "62fff50a2b8d23596dff133de41f01f3a59c714b",
+      "path": "docs/protocol/v1/file-system.mdx",
+      "resource_id": "res-24bfb29367674181bb6e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 15118,
+      "kind": "document",
+      "metadata": {
+        "description": "How all Agent Client Protocol connections begin",
+        "excerpt": "The Initialization phase allows [Clients](/protocol/v1/overview#client) and [Agents](/protocol/v1/overview#agent) to negotiate protocol versions, capabilities, and authentication methods.",
+        "title": "Initialization"
+      },
+      "mode": "100644",
+      "oid": "7aeb9737b3079300b66192c262f71b3152a5031f",
+      "path": "docs/protocol/v1/initialization.mdx",
+      "resource_id": "res-d6b7e3e473b364dfd5b5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 11624,
+      "kind": "document",
+      "metadata": {
+        "description": "How the Agent Client Protocol works",
+        "excerpt": "The Agent Client Protocol allows [Agents](#agent) and [Clients](#client) to communicate by exposing methods that each side can call and sending notifications to inform each other of events.",
+        "title": "Overview"
+      },
+      "mode": "100644",
+      "oid": "c24bc88fda33af6b881dd774d71e586e6bff70e7",
+      "path": "docs/protocol/v1/overview.mdx",
+      "resource_id": "res-082bde3fd7bd31033b7a",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 28079,
+      "kind": "document",
+      "metadata": {
+        "description": "Understanding the core conversation flow",
+        "excerpt": "A prompt turn represents a complete interaction cycle between the [Client](/protocol/v1/overview#client) and [Agent](/protocol/v1/overview#agent), starting with a user message and continuing until the Agent completes its response. This may involve multiple exchanges with the language model and tool invocations.",
+        "title": "Prompt Turn"
+      },
+      "mode": "100644",
+      "oid": "272e34e861c7f6930ce58f7bcc571b0332309f92",
+      "path": "docs/protocol/v1/prompt-turn.mdx",
+      "resource_id": "res-a8b566962a145e9a5fa4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 282160,
+      "kind": "document",
+      "metadata": {
+        "description": "Schema definitions for the Agent Client Protocol",
+        "excerpt": "Defines the requests and notifications that Clients send to Agents. Some are optional.",
+        "title": "Schema"
+      },
+      "mode": "100644",
+      "oid": "401ae5a52a6dc48434e08497838bc0e9074120ef",
+      "path": "docs/protocol/v1/schema.mdx",
+      "resource_id": "res-7e6e6b5097b57bc35e7c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 5436,
+      "kind": "document",
+      "metadata": {
+        "description": "Trust model and security guidance for Agents and Clients",
+        "excerpt": "This page describes ACP's trust model and security guidance that spans features. Guidance for a single feature is on that feature's page. See [Feature Guidance](#feature-guidance).",
+        "title": "Security Considerations"
+      },
+      "mode": "100644",
+      "oid": "fc76703610708cef9578f72e3479fc4a0d8be04b",
+      "path": "docs/protocol/v1/security.mdx",
+      "resource_id": "res-253c9d20c2adad8c571c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 22607,
+      "kind": "document",
+      "metadata": {
+        "description": "Flexible configuration selectors for agent sessions",
+        "excerpt": "Agents can provide an arbitrary list of configuration options for a session, which Clients show to users as selectors. Options can cover models, model parameters, modes, reasoning levels, and more.",
+        "title": "Session Config Options"
+      },
+      "mode": "100644",
+      "oid": "0d3deeae73f6e1118af3471bfa8758e7e2a15bee",
+      "path": "docs/protocol/v1/session-config-options.mdx",
+      "resource_id": "res-61ff4dcd39b61bb69d21",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2516,
+      "kind": "document",
+      "metadata": {
+        "description": "Removing sessions from session history",
+        "excerpt": "The `session/delete` method lets Clients remove sessions from an Agent's `session/list` results, so users can clean up session history from any ACP Client.",
+        "title": "Session Delete"
+      },
+      "mode": "100644",
+      "oid": "a05f5a0219a0daecc60803e6c7f3d09c75618a6e",
+      "path": "docs/protocol/v1/session-delete.mdx",
+      "resource_id": "res-056fe51b6c70681389b5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7733,
+      "kind": "document",
+      "metadata": {
+        "description": "Discovering existing sessions",
+        "excerpt": "The `session/list` method returns the sessions an Agent knows about. Clients use it to show session history and let users switch between sessions.",
+        "title": "Session List"
+      },
+      "mode": "100644",
+      "oid": "ef2aabf63a61b28df9e719f562aed0a0c1132530",
+      "path": "docs/protocol/v1/session-list.mdx",
+      "resource_id": "res-ce4ad907a7e85bdfd60d",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4836,
+      "kind": "document",
+      "metadata": {
+        "description": "Switch between different agent operating modes",
+        "excerpt": "Agents can provide a set of modes they can operate in. Modes often affect the system prompts used, the availability of tools, and whether they request permission before running.",
+        "title": "Session Modes"
+      },
+      "mode": "100644",
+      "oid": "0781b4e552124b3ec5c93a4f64e865fc0860168c",
+      "path": "docs/protocol/v1/session-modes.mdx",
+      "resource_id": "res-c77e0d86e8a8cb62367e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 22184,
+      "kind": "document",
+      "metadata": {
+        "description": "Creating and loading sessions",
+        "excerpt": "Sessions represent a specific conversation or thread between the [Client](/protocol/v1/overview#client) and [Agent](/protocol/v1/overview#agent). Each session has its own context, conversation history, and state, so one Agent can run several independent sessions.",
+        "title": "Session Setup"
+      },
+      "mode": "100644",
+      "oid": "9e7bd4d1a9877bc03baaaf2f5de517f6c3aa36d6",
+      "path": "docs/protocol/v1/session-setup.mdx",
+      "resource_id": "res-3b76d11de1a1e93df921",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4613,
+      "kind": "document",
+      "metadata": {
+        "description": "Renaming sessions from the Client",
+        "excerpt": "The `session/set_title` method sets the title of a session. Clients call it when a user renames a session, for example from a list of past sessions. The Agent stores the new title with the session and returns the title it stored.",
+        "title": "Session Titles"
+      },
+      "mode": "100644",
+      "oid": "d2caf563a4b5b5098b77344909f134318e6c16aa",
+      "path": "docs/protocol/v1/session-titles.mdx",
+      "resource_id": "res-571c18fb5b7439b35663",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2796,
+      "kind": "document",
+      "metadata": {
+        "description": "Advertise available slash commands to clients",
+        "excerpt": "Agents can advertise a set of slash commands that users can invoke. These commands provide quick access to specific agent capabilities and workflows. Commands are run as part of regular [prompt](/protocol/v1/prompt-turn) requests where the Client includes the command text in the prompt.",
+        "title": "Slash Commands"
+      },
+      "mode": "100644",
+      "oid": "bf14ff726d9e5ba1fc3d4e16e9bbdcf417d3315e",
+      "path": "docs/protocol/v1/slash-commands.mdx",
+      "resource_id": "res-b1fbf8dc027d59fe562c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 40494,
+      "kind": "document",
+      "metadata": {
+        "description": "How Agents expose the child sessions they delegate work to",
+        "excerpt": "An [Agent](/protocol/v1/overview#agent) can delegate work to subagents. It can expose a subagent to the [Client](/protocol/v1/overview#client) as a **child session**: a session with its own `sessionId` that the Agent creates and owns. The child's messages, thoughts, plans, and tool calls arrive as ordinary\u2026",
+        "title": "Subagents"
+      },
+      "mode": "100644",
+      "oid": "e023f567be9757e585affbe26ae8b163b51ce740",
+      "path": "docs/protocol/v1/subagents.mdx",
+      "resource_id": "res-5d5ffd3f69a4ff5afbf0",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7606,
+      "kind": "document",
+      "metadata": {
+        "description": "Executing and managing terminal commands",
+        "excerpt": "The terminal methods allow Agents to execute shell commands within the Client's environment. These methods enable Agents to run build processes, execute scripts, and interact with command-line tools while providing real-time output streaming and process control.",
+        "title": "Terminals"
+      },
+      "mode": "100644",
+      "oid": "6a5fb5c672ee0a81853659934a9cea1d6eade8e6",
+      "path": "docs/protocol/v1/terminals.mdx",
+      "resource_id": "res-d5002705f8943c1f4dcd",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 12062,
+      "kind": "document",
+      "metadata": {
+        "description": "How Agents report tool call execution",
+        "excerpt": "Tool calls are actions the language model asks the Agent to perform during a [prompt turn](/protocol/v1/prompt-turn), such as reading a file or running a command. The Agent executes them on the model's behalf.",
+        "title": "Tool Calls"
+      },
+      "mode": "100644",
+      "oid": "078ae1afb630d42762738d8f114157056d9b673b",
+      "path": "docs/protocol/v1/tool-calls.mdx",
+      "resource_id": "res-5c80a342f683cd5ed804",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2314,
+      "kind": "document",
+      "metadata": {
+        "description": "Mechanisms for agents and clients to communicate with each other",
+        "excerpt": "ACP uses JSON-RPC to encode messages. JSON-RPC messages **MUST** be UTF-8 encoded.",
+        "title": "Transports"
+      },
+      "mode": "100644",
+      "oid": "0d6ae6e1c295734bca8a243ac8cd132038f1b1f3",
+      "path": "docs/protocol/v1/transports.mdx",
+      "resource_id": "res-ce9cc52f636d6ecfcdcf",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6039,
+      "kind": "document",
+      "metadata": {
+        "description": "How Agents communicate their execution plans",
+        "excerpt": "A plan describes how the Agent intends to carry out a task. It can be a list of steps or a Markdown document.",
+        "title": "Agent Plan"
+      },
+      "mode": "100644",
+      "oid": "aedae91f39ff8e32e618d6bfce4292417045cebb",
+      "path": "docs/protocol/v2/agent-plan.mdx",
+      "resource_id": "res-54accfd22dadb1255c0f",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 19748,
+      "kind": "document",
+      "metadata": {
+        "description": "Authenticating with agents and logging out",
+        "excerpt": "ACP authentication is negotiated during [initialization](/protocol/v2/initialization). Agents advertise available authentication methods in `authMethods`. A non-empty list makes `auth/login` and `auth/logout` available, while each authentication method type defines whether the Client invokes `auth/login`. Agents\u2026",
+        "title": "Authentication"
+      },
+      "mode": "100644",
+      "oid": "d0c9eeb4668e147e5f21ae92b8a7e1dbed8c1b1c",
+      "path": "docs/protocol/v2/authentication.mdx",
+      "resource_id": "res-e86e7668e233b6dc62eb",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6888,
+      "kind": "document",
+      "metadata": {
+        "description": "Mechanisms for request cancellation",
+        "excerpt": "ACP uses JSON-RPC 2.0 for making requests and getting responses.",
+        "title": "Request Cancellation"
+      },
+      "mode": "100644",
+      "oid": "0acb988bea7477c0e9051d86acc16337f5206a7d",
+      "path": "docs/protocol/v2/cancellation.mdx",
+      "resource_id": "res-00fd1119b894a06ee904",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 10994,
+      "kind": "document",
+      "metadata": {
+        "description": "Understanding content blocks in the Agent Client Protocol",
+        "excerpt": "A content block is one piece of user-facing content: text, an image, audio, a link to a resource, or an embedded resource.",
+        "title": "Content"
+      },
+      "mode": "100644",
+      "oid": "ce9a8911f9903916c2bd43856201e9d64f55903e",
+      "path": "docs/protocol/v2/content.mdx",
+      "resource_id": "res-c583d5a7a071a435a465",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16710,
+      "kind": "document",
+      "metadata": {
+        "description": "Requesting structured information from users",
+        "excerpt": "Elicitation lets an Agent ask a user for structured information through the Client. It is based on the locked [MCP 2026-07-28 elicitation specification](https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation) and supports two modes:",
+        "title": "Elicitation"
+      },
+      "mode": "100644",
+      "oid": "4ac56e5afbaee4db5d349b86ecf0fe15bc749857",
+      "path": "docs/protocol/v2/elicitation.mdx",
+      "resource_id": "res-18b51c291aebe17667ea",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 6653,
+      "kind": "document",
+      "metadata": {
+        "description": "Error handling in the Agent Client Protocol",
+        "excerpt": "Failed requests return a [JSON-RPC 2.0 error object](https://www.jsonrpc.org/specification#error_object):",
+        "title": "Errors"
+      },
+      "mode": "100644",
+      "oid": "874df2b91e4295b98c0a8a6d1a02fe69e428ecc3",
+      "path": "docs/protocol/v2/error.mdx",
+      "resource_id": "res-93b7ab36174ed5fb009b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16909,
+      "kind": "document",
+      "metadata": {
+        "description": "Adding custom data and capabilities",
+        "excerpt": "Implementations can add custom behavior without breaking peers that don't know about it. They can attach custom data in `_meta` fields, define custom methods and enum values whose names start with `_`, and advertise custom capabilities during initialization.",
+        "title": "Extensibility"
+      },
+      "mode": "100644",
+      "oid": "44d14f0d75df66b20b90928df79c985427a5629d",
+      "path": "docs/protocol/v2/extensibility.mdx",
+      "resource_id": "res-a4b0d623540b6f68c46c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 16478,
+      "kind": "document",
+      "metadata": {
+        "description": "How all Agent Client Protocol connections begin",
+        "excerpt": "The Initialization phase allows [Clients](/protocol/v2/overview#client) and [Agents](/protocol/v2/overview#agent) to negotiate protocol versions, capabilities, and authentication methods.",
+        "title": "Initialization"
+      },
+      "mode": "100644",
+      "oid": "01f5ee15d7b3353b1136037093762fa26c0c4c17",
+      "path": "docs/protocol/v2/initialization.mdx",
+      "resource_id": "res-a31ae36895f83a9ee784",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 113585,
+      "kind": "document",
+      "metadata": {
+        "description": "A complete guide to ACP v2 for implementers familiar with v1: breaking changes, new features, and step-by-step migration",
+        "excerpt": "ACP v2 is a consolidation release. It redesigns the prompt lifecycle, unifies streaming and non-streaming updates, makes the schema forward-compatible by default, and removes Client APIs that few implementations used.",
+        "title": "Migrating from v1"
+      },
+      "mode": "100644",
+      "oid": "ada8a13585acf12423018bfa71aadbb1cd8d4cb2",
+      "path": "docs/protocol/v2/migration.mdx",
+      "resource_id": "res-8a6c9d0e147442f419f3",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 21104,
+      "kind": "document",
+      "metadata": {
+        "description": "How the Agent Client Protocol works",
+        "excerpt": "The Agent Client Protocol allows [Agents](#agent) and [Clients](#client) to communicate by exposing methods that each side can call and sending notifications to inform each other of events.",
+        "title": "Overview"
+      },
+      "mode": "100644",
+      "oid": "fcd3a339cfa64fb43b23c7a8d356d5a02ee90eb5",
+      "path": "docs/protocol/v2/overview.mdx",
+      "resource_id": "res-1209c1ffccad36708db5",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 81123,
+      "kind": "document",
+      "metadata": {
+        "description": "How prompts, state updates, and completion fit together",
+        "excerpt": "A prompt starts or contributes to [foreground work](#foreground-and-background-work) in a session. Foreground work can also start without a prompt, such as when the Agent follows up on a background task that finished. It reports the same states either way. The [Agent](/protocol/v2/overview#agent) can continue that\u2026",
+        "title": "Prompt Lifecycle"
+      },
+      "mode": "100644",
+      "oid": "0bb02e93251cdbe336ff68947193bf6b9151ab41",
+      "path": "docs/protocol/v2/prompt-lifecycle.mdx",
+      "resource_id": "res-3d0ae540af74a02c3e70",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 379464,
+      "kind": "document",
+      "metadata": {
+        "description": "Schema definitions for the Agent Client Protocol",
+        "excerpt": "Defines the requests and notifications that Clients send to Agents. Some are optional.",
+        "title": "Schema"
+      },
+      "mode": "100644",
+      "oid": "7078706c01b09bb555a55238098bad07a74e1e68",
+      "path": "docs/protocol/v2/schema.mdx",
+      "resource_id": "res-5c3803dffe7e4edddf17",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7123,
+      "kind": "document",
+      "metadata": {
+        "description": "Trust model and security guidance for Agents and Clients",
+        "excerpt": "This page describes ACP's trust model and security guidance that spans features. Guidance for a single feature is on that feature's page. See [Feature Guidance](#feature-guidance).",
+        "title": "Security Considerations"
+      },
+      "mode": "100644",
+      "oid": "90eb7609fd35de1b9b26d37a8fe176cd33827975",
+      "path": "docs/protocol/v2/security.mdx",
+      "resource_id": "res-5abc27ffd7540495730b",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 24686,
+      "kind": "document",
+      "metadata": {
+        "description": "Configuration selectors for Agent sessions",
+        "excerpt": "Agents can provide an arbitrary list of configuration options for a session, which Clients show to users as selectors. Options can cover modes, models, model parameters, reasoning levels, and more.",
+        "title": "Session Config Options"
+      },
+      "mode": "100644",
+      "oid": "663fc07fc773ed5a8df30d2fd3cce3f67f16c413",
+      "path": "docs/protocol/v2/session-config-options.mdx",
+      "resource_id": "res-dd8cb4f1f27f599fe27c",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 2991,
+      "kind": "document",
+      "metadata": {
+        "description": "Removing sessions from session history",
+        "excerpt": "The `session/delete` method lets Clients remove sessions from an Agent's `session/list` results, so users can clean up session history from any ACP Client.",
+        "title": "Session Delete"
+      },
+      "mode": "100644",
+      "oid": "f57793fa5728dda14707064cfb99796dd9fb85fb",
+      "path": "docs/protocol/v2/session-delete.mdx",
+      "resource_id": "res-9cae03ef6fab897e6b91",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 8460,
+      "kind": "document",
+      "metadata": {
+        "description": "Discovering existing sessions",
+        "excerpt": "The `session/list` method returns the sessions an Agent knows about. Clients use it to show session history and let users switch between sessions. It does not return [child sessions](/protocol/v2/subagents), which the Agent announces on their parent session.",
+        "title": "Session List"
+      },
+      "mode": "100644",
+      "oid": "174b311be4def4615143ff293a02364c9f3ec38e",
+      "path": "docs/protocol/v2/session-list.mdx",
+      "resource_id": "res-1796b22ddd21ef0c6640",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 43767,
+      "kind": "document",
+      "metadata": {
+        "description": "Creating and resuming sessions",
+        "excerpt": "Sessions represent a specific conversation or thread between the [Client](/protocol/v2/overview#client) and [Agent](/protocol/v2/overview#agent). Each session has its own context, conversation history, and state, so one Agent can run several independent sessions.",
+        "title": "Session Setup"
+      },
+      "mode": "100644",
+      "oid": "bdc3fef68121390e45b62c8d8680edddd359a215",
+      "path": "docs/protocol/v2/session-setup.mdx",
+      "resource_id": "res-951365c435b465e8a7d1",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4743,
+      "kind": "document",
+      "metadata": {
+        "description": "Renaming sessions from the Client",
+        "excerpt": "The `session/set_title` method sets the title of a session. Clients call it when a user renames a session, for example from a list of past sessions. The Agent stores the new title with the session and returns the title it stored.",
+        "title": "Session Titles"
+      },
+      "mode": "100644",
+      "oid": "a3f98eb39732fc0678b9d387c940f1c2c65ac979",
+      "path": "docs/protocol/v2/session-titles.mdx",
+      "resource_id": "res-f0000203430a8aae26d6",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 7938,
+      "kind": "document",
+      "metadata": {
+        "description": "Advertise available slash commands to clients",
+        "excerpt": "Agents can advertise a set of slash commands that users can invoke. Commands are run as part of regular [prompt](/protocol/v2/prompt-lifecycle) requests where the Client includes the command text in the prompt.",
+        "title": "Slash Commands"
+      },
+      "mode": "100644",
+      "oid": "c2120e9da76eec408089a96ad0d33aa51c740ef5",
+      "path": "docs/protocol/v2/slash-commands.mdx",
+      "resource_id": "res-9a4919ed4eeecdb83301",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 39041,
+      "kind": "document",
+      "metadata": {
+        "description": "How Agents expose the child sessions they delegate work to",
+        "excerpt": "An [Agent](/protocol/v2/overview#agent) can delegate work to subagents. It can expose a subagent to the [Client](/protocol/v2/overview#client) as a **child session**: a session with its own `sessionId` that the Agent creates and owns. The child's messages, thoughts, plans, tool calls, and state arrive as ordinary\u2026",
+        "title": "Subagents"
+      },
+      "mode": "100644",
+      "oid": "b9623af3d4b5aba7c4877f2b5df25cda03bf8981",
+      "path": "docs/protocol/v2/subagents.mdx",
+      "resource_id": "res-2dccc240e15478dbc45e",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 36430,
+      "kind": "document",
+      "metadata": {
+        "description": "How Agents report tool call execution",
+        "excerpt": "Tool calls are actions the language model asks the Agent to perform during a [session](/protocol/v2/prompt-lifecycle), such as reading a file or running a command. The Agent executes them on the model's behalf.",
+        "title": "Tool Calls"
+      },
+      "mode": "100644",
+      "oid": "ac6af4400c71f6102323c0d00d386374b8ead8ef",
+      "path": "docs/protocol/v2/tool-calls.mdx",
+      "resource_id": "res-68355c4ab044ac229410",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 4291,
+      "kind": "document",
+      "metadata": {
+        "description": "Mechanisms for Agents and Clients to communicate with each other",
+        "excerpt": "ACP uses JSON-RPC to encode messages. JSON-RPC messages **MUST** be UTF-8 encoded.",
+        "title": "Transports"
+      },
+      "mode": "100644",
+      "oid": "34ff514cb71923b5f9abc350e1fb6cb41f13482e",
+      "path": "docs/protocol/v2/transports.mdx",
+      "resource_id": "res-27399da8c15e7116e2d4",
+      "role": "entrypoint",
+      "type": "blob"
+    },
+    {
+      "bytes": 1329,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "c2479a5e249e480aecb8ec57766f38298c3aa4f5",
+      "path": "schema/v1/meta.json",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1921,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "156eee7c3887e5bb3e644e750bae0ff3f204d09a",
+      "path": "schema/v1/meta.unstable.json",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 332519,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "1a3ffa801c6f78d7ab70e8c183d4da4bd8ee6e2a",
+      "path": "schema/v1/schema.json",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 467635,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "1f2022bbbaaf0ee4790121601529fa88745ae525",
+      "path": "schema/v1/schema.unstable.json",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1025,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "061b3f879864283d806055ec61862df2338943c1",
+      "path": "schema/v2/meta.json",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 1617,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "be0e8eebc1a565df425379e257c8fdec4e803901",
+      "path": "schema/v2/meta.unstable.json",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 438334,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "342d3a406c33a1bd0a42be7f983ea2f2b2b21751",
+      "path": "schema/v2/schema.json",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    },
+    {
+      "bytes": 604800,
+      "kind": "data",
+      "mode": "100644",
+      "oid": "d2635a93a55663a8602ffbb0011071a0b094bf60",
+      "path": "schema/v2/schema.unstable.json",
+      "resource_id": "res-081af5474f301a88b042",
+      "role": "support",
+      "type": "blob"
+    }
+  ],
+  "source": {
+    "commit": "ae0bb3cba85a11e845ef15ec77f4d8177597421a",
+    "tree": "69a148cc21aa4b222b9fa6b74656c627e717ec61"
+  }
+}

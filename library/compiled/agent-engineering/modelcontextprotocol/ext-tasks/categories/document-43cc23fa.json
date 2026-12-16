@@ -1,0 +1,138 @@
+[
+  {
+    "collection": null,
+    "id": "res-ffdbe3a1e7ee93cacfc0",
+    "path": "CODE_OF_CONDUCT.md",
+    "status": "extracted",
+    "summary": "This repository follows the same Code of Conduct as the main Model Context Protocol project.",
+    "title": "Code of Conduct"
+  },
+  {
+    "collection": null,
+    "id": "res-eca12c0a30e25b4b4652",
+    "path": "CONTRIBUTING.md",
+    "status": "extracted",
+    "summary": "This repository follows the same contributing guidelines as the main Model Context Protocol project.",
+    "title": "Contributing"
+  },
+  {
+    "collection": null,
+    "id": "res-39da3bd6270d44ea37b6",
+    "path": "MAINTAINERS.md",
+    "status": "extracted",
+    "summary": "This document lists the maintainers of the MCP Tasks extension.",
+    "title": "Tasks Extension Maintainers"
+  },
+  {
+    "collection": null,
+    "id": "res-f6ed156e4bf5c7916806",
+    "path": "SECURITY.md",
+    "status": "extracted",
+    "summary": "This repository follows the same security policy as the main Model Context Protocol project.",
+    "title": "Security Policy"
+  },
+  {
+    "collection": null,
+    "id": "res-a48746cae70c44e7e105",
+    "path": "index.md",
+    "status": "extracted",
+    "summary": "MCP Tasks lets servers return durable poll handles instead of blocking on long-running tool calls. Clients poll for progress, provide mid-flight input, and retrieve results after reconnecting.",
+    "title": "Overview"
+  },
+  {
+    "collection": null,
+    "id": "res-1ee64c5f74d89842b8c1",
+    "path": "seps/1686-tasks.md",
+    "status": "extracted",
+    "summary": "This SEP improves support for task-based workflows in the Model Context Protocol (MCP). It introduces both the **task primitive** and the associated **task ID**, which can be used to query the state and results of a task, up to a server-defined duration after the task has completed. This primitive is designed to\u2026",
+    "title": "SEP-1686: Tasks"
+  },
+  {
+    "collection": null,
+    "id": "res-2e7f93ac86b464c6dac0",
+    "path": "seps/2663-tasks-extension.md",
+    "status": "extracted",
+    "summary": "This SEP defines an extension that allows a server to respond to a `tools/call` request with an asynchronous _task handle_ instead of a final result, allowing the client to retrieve the eventual result by polling. The extension introduces three methods: `tasks/get`, `tasks/update`, and `tasks/cancel`; a\u2026",
+    "title": "SEP-2663: Tasks Extension"
+  },
+  {
+    "collection": null,
+    "id": "res-7b462953b4e74eac87b2",
+    "path": "specification/2026-07-28/tasks.md",
+    "status": "extracted",
+    "summary": "This extension allows a server to respond to a `tools/call` request with an asynchronous _task handle_ instead of a final result, allowing the client to retrieve the eventual result by polling. The extension introduces three methods: `tasks/get`, `tasks/update`, and `tasks/cancel`; a polymorphic-result\u2026",
+    "title": "Tasks"
+  },
+  {
+    "collection": null,
+    "id": "res-6518af3774fcfaa9fc75",
+    "path": "specification/draft/tasks.md",
+    "status": "extracted",
+    "summary": "This extension allows a server to respond to a `tools/call` request with an asynchronous _task handle_ instead of a final result, allowing the client to retrieve the eventual result by polling. The extension introduces three methods: `tasks/get`, `tasks/update`, and `tasks/cancel`; a polymorphic-result\u2026",
+    "title": "Tasks"
+  },
+  {
+    "collection": null,
+    "id": "res-430e558f8e2ee40a99fe",
+    "path": "typescript/adapters-and-schemas.md",
+    "status": "extracted",
+    "summary": "Use these APIs for V2 raw dispatch, custom transports, tool declarations, runtime codecs, and versioned wire schemas.",
+    "title": "Integrate adapters and schemas"
+  },
+  {
+    "collection": null,
+    "id": "res-576c395138557a07504a",
+    "path": "typescript/client/execution.md",
+    "status": "extracted",
+    "summary": "const execution = await session.callTool(\"render-report\", { accountId: \"acct-42\", });",
+    "title": "Observe and control execution"
+  },
+  {
+    "collection": null,
+    "id": "res-6399ea7594f063bfd3b8",
+    "path": "typescript/client/input-and-recovery.md",
+    "status": "extracted",
+    "summary": "A long-running tool may pause to ask your application for something: user approval, a model response, or a list of roots. Add one input handler to the session, and the package routes each request back to the execution that caused it.",
+    "title": "Handle application input and recover tasks"
+  },
+  {
+    "collection": null,
+    "id": "res-7bde277383536dbb0428",
+    "path": "typescript/getting-started.md",
+    "status": "extracted",
+    "summary": "Start with a connected `Client` from `@modelcontextprotocol/client`. Create one task-enabled session for that connection:",
+    "title": "Add Tasks to an MCP client"
+  },
+  {
+    "collection": null,
+    "id": "res-a44317259bc97791dd49",
+    "path": "typescript/index.md",
+    "status": "extracted",
+    "summary": "const execution = await session.callTool(\"generate_report\", { format: \"pdf\", }); const { outcome } = await execution.settle();",
+    "title": "TypeScript API"
+  },
+  {
+    "collection": null,
+    "id": "res-f2be54a6e6b214faaee0",
+    "path": "typescript/migrating-from-the-sdk.md",
+    "status": "extracted",
+    "summary": "This guide starts with an MCP TypeScript SDK client that calls tools and handles elicitation and sampling. Each step keeps that behavior while adding Tasks.",
+    "title": "Migrate an MCP SDK client"
+  },
+  {
+    "collection": null,
+    "id": "res-7498443907d4969d9e3b",
+    "path": "typescript/receiver.md",
+    "status": "extracted",
+    "summary": "const receiver = bindTaskReceiver(client, { methods: { \"sampling/createMessage\": true }, sampling: async (request, { signal }) => { return runSampling(request.params, { signal }); }, });",
+    "title": "Receive 2025-11-25 Tasks requests"
+  },
+  {
+    "collection": null,
+    "id": "res-601363620a4bcd6ed024",
+    "path": "typescript/troubleshooting.md",
+    "status": "extracted",
+    "summary": "Create the Tasks session after the SDK client connects:",
+    "title": "Troubleshooting"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "collection": null,
+    "id": "res-4527c02c831a72a99931",
+    "path": "docs/mcp-apps.md",
+    "status": "extracted",
+    "summary": "An MCP App is a tool whose result an [MCP Apps](https://github.com/modelcontextprotocol/ext-apps) host (ChatGPT, Claude) renders with a static HTML resource. Clients without Apps read the same result as JSON text and `structuredContent`, so an App never hides information from the model.",
+    "title": "MCP Apps"
+  },
+  {
+    "collection": null,
+    "id": "res-9a63f14371b172088b52",
+    "path": "docs/mcp-events.md",
+    "status": "extracted",
+    "summary": "The authenticated `/mcp` endpoint implements webhook delivery from the [MCP Events extension](https://github.com/modelcontextprotocol/ext-events/blob/main/specification/beta/events/events.mdx) (`io.modelcontextprotocol/events`): `events/list`, `events/subscribe` and `events/unsubscribe`. It declares the extension\u2026",
+    "title": "MCP Events for real-time issues"
+  },
+  {
+    "collection": null,
+    "id": "res-e7407a1ccaaf62341b16",
+    "path": "docs/worker-diagram.md",
+    "status": "extracted",
+    "summary": "Given an exact Worker name (and optionally its account), the collector makes a bounded scan (at most 48 fixed GET reads, each retried up to 3 times on a short 429, and 45 seconds for the whole call, finding the account included) of the Worker's configured one-hop relationships: incoming and outgoing service\u2026",
+    "title": "Worker diagram App"
+  }
+]

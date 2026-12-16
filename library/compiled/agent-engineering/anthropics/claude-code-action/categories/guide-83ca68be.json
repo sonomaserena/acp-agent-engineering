@@ -1,0 +1,18 @@
+[
+  {
+    "collection": null,
+    "id": "res-b335630551682c19a781",
+    "path": "README.md",
+    "status": "extracted",
+    "summary": "A general-purpose [Claude Code](https://claude.ai/code) action for GitHub PRs and issues that can answer questions and implement code changes. This action intelligently detects when to activate based on your workflow context\u2014whether responding to @claude mentions, issue assignments, or executing automation tasks\u2026",
+    "title": "Claude Code Action"
+  },
+  {
+    "collection": null,
+    "id": "res-aa42ceb300f876e387c5",
+    "path": "base-action/README.md",
+    "status": "extracted",
+    "summary": "This GitHub Action allows you to run [Claude Code](https://www.anthropic.com/claude-code) within your GitHub Actions workflows. You can use this to build any custom workflow on top of Claude Code.",
+    "title": "Claude Code Base Action"
+  }
+]

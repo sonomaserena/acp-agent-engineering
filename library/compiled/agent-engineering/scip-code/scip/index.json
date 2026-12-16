@@ -1,0 +1,27 @@
+{
+  "code": {
+    "count": 1,
+    "guide": "categories/code-5694d08a.md",
+    "records": "categories/code-5694d08a.json"
+  },
+  "document": {
+    "count": 3,
+    "guide": "categories/document-43cc23fa.md",
+    "records": "categories/document-43cc23fa.json"
+  },
+  "external": {
+    "count": 11,
+    "guide": "categories/external-3c462384.md",
+    "records": "categories/external-3c462384.json"
+  },
+  "guide": {
+    "count": 4,
+    "guide": "categories/guide-83ca68be.md",
+    "records": "categories/guide-83ca68be.json"
+  },
+  "unknown": {
+    "count": 1,
+    "guide": "categories/unknown-b23a6a84.md",
+    "records": "categories/unknown-b23a6a84.json"
+  }
+}

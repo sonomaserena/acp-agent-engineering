@@ -1,0 +1,31 @@
+{
+  "changed_outputs": [],
+  "commit": "5f63cce454cf6646958b2df43c0fde30875a8670",
+  "counts": {
+    "acquisition_records": 0,
+    "archives": 0,
+    "blobs": 10,
+    "directories": 7,
+    "distinct_blobs": 10,
+    "duplicate_groups": 0,
+    "duplicate_paths": 0,
+    "entrypoints": 8,
+    "external": 11,
+    "extracted_unreviewed": 6,
+    "generated_excluded": 0,
+    "imported_collections": 0,
+    "lfs_pointers": 0,
+    "needing_review": 14,
+    "paths": 10,
+    "resources": 20,
+    "review_records": 14,
+    "submodules": 0,
+    "support_paths": 2,
+    "symlinks": 0,
+    "unknown_files": 1
+  },
+  "metadata": {
+    "objects_read_for_metadata": 7,
+    "reused_metadata_checks": 0
+  }
+}
