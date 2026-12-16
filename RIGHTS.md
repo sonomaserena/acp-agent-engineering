@@ -53,3 +53,14 @@ This repository is public, as created by its owner. Every snapshot is also publi
 ## Not legal advice
 
 This is a curator's record of what the files say about themselves, checked on 2026-12-16. It is not a legal opinion. Where terms are uncertain, the uncertainty is stated rather than resolved.
+
+## Execution research register
+
+The twenty-four execution research snapshots have their own rights record: [catalog/execution-research/RIGHTS.md](catalog/execution-research/RIGHTS.md), with license evidence at each pinned commit and an omission list per entry under `catalog/execution-research/evidence/`. Each is a selection of unchanged upstream files, not a full tree. Points worth knowing before reuse:
+
+- **EX-07 Serena:** only SolidLSP (`src/solidlsp/`, MIT, with SPDX headers on every file) was taken. The Serena application is GPL-3.0-or-later and was left out. Its GPL text is present only because upstream's `LICENSES/` folder is kept whole.
+- **EX-23 Langfuse:** MIT outside its enterprise directories. Nothing under `ee/`, `web/src/ee/`, `worker/src/ee/` or `packages/shared/src/server/ee/` was copied.
+- **EX-24 MCP Inspector:** code under the Apache-2.0/MIT transition. Documentation is CC-BY-4.0 and needs attribution.
+- **EX-14 MCP Tasks extension:** the branding image `public/mcp.png` was left out.
+- **EX-03 Sandbox SDK:** upstream's root LICENSE is a symlink. The license file it points to, `packages/sandbox/LICENSE`, is kept instead.
+- **EX-21 TUA-Bench:** CC-BY-NC-4.0. No files were copied; it is a pinned link only, pending a use-specific review.
